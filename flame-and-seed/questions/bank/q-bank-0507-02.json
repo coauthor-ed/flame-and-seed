@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0507-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "tight-inner-wall-needs-carrier",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Pyruvate passes the mitochondrion's outer wall freely, yet needs a carrier for the inner wall. What differs between the walls?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Outer has no lipid; inner does" },
+      "isCorrect": false,
+      "feedback": { "en": "Both mitochondrial walls are lipid bilayers. The outer wall is simply leaky to small molecules like pyruvate." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Outer dissolves it; inner binds" },
+      "isCorrect": false,
+      "feedback": { "en": "Pyruvate does not dissolve through the outer bilayer; it passes freely through pores in a leaky outer wall." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Outer is leaky; inner is tight" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Outer is thin; inner is thick" },
+      "isCorrect": false,
+      "feedback": { "en": "Both walls are lipid bilayers of similar thickness. The inner wall is tightly sealed, so pyruvate needs a carrier to cross it." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both walls are lipid bilayers, but the outer wall is leaky to small molecules like pyruvate while the inner wall is tight, so pyruvate needs a carrier to enter the matrix."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

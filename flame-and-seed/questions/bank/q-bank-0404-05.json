@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0404-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "hydrolysis-puts-water-back-to-split",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Before your gut can absorb table sugar, it must split each sucrose into glucose and fructose. What goes into the link?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One molecule of water" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "No added molecule at all" },
+      "isCorrect": false,
+      "misconception": "condensation-keeps-all-atoms",
+      "feedback": { "en": "Leaving nothing added keeps the oxygen bridge unbroken and both rings short of atoms. Splitting a condensation link requires putting one water molecule back." },
+      "probe": { "en": "On the sugar bench, what happened between the two hydroxyls when you joined glucose and fructose, and how did you undo that join?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One molecule of oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen gas brings no hydrogen atoms to rebuild the missing hydroxyl groups. Hydrolysis uses water to restore an H and an O-H." },
+      "whatIf": { "text": { "en": "Suppose oxygen gas split a sucrose link instead of water. Then the separated rings would lack the hydrogens needed to rebuild both hydroxyl groups. That does not happen: on the sugar bench, adding one water molecule back supplies the H and O-H that separate the rings." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One extra glucose ring" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding a third sugar ring would make the chain longer rather than splitting the sucrose bridge. Water is what breaks the link apart." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water slips in only to wash the already loose sugar rings away from each other." },
+      "feedback": { "en": "The two rings are covalently joined through an oxygen bridge, not merely resting side by side. Water's atoms join onto the rings to break that bridge." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water goes into the link only to cool the sugar down so the gut can take it in safely." },
+      "feedback": { "en": "Cooling does not break a covalent bond. Water enters the reaction chemically, restoring the two hydroxyl groups that were lost during joining." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water puts back the H and O-H that left when the two rings joined, splitting the oxygen bridge." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Joining glucose and fructose into sucrose squeezed out one water molecule. Splitting that oxygen bridge by hydrolysis puts one water molecule back in so both rings regain their hydroxyl groups."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

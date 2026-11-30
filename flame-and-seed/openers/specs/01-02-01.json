@@ -1,0 +1,107 @@
+{
+  "lesson": "01-02-01",
+  "name": "MarbleOpener",
+  "kind": "builder (BLD)",
+  "motif": "roll-and-settle",
+  "lighting": "day",
+  "question": "Marbles do not get tired. So what gets spent?",
+  "hook": "The marble rolls down, up, back, a little less each time, until it sits still.",
+  "alt": "An indoor stair landing on a rainy day, a plain wooden floor and a rain-streaked window.",
+  "aria": "Opening film. A marble is let go at the top of a cardboard track. It races down, shoots up the far slope, stops short and rolls back. Each swing is lower than the one before, until it sits still in the dip. Kabir kneels and watches. The question appears: Marbles do not get tired. So what gets spent?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home stair landing on a rainy afternoon, a tall window with grey rain streaks on the left, the bottom of a staircase with a wooden handrail at the far right. A plain smooth wooden floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: rain grey, soft teal wall, honey wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-kneel-look"
+  ],
+  "needsCutouts": [
+    "kabir-kneel-look"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a curved cardboard track: high on the left, a dip, a lower hump on the right"
+    ],
+    [
+      1.0,
+      "the marble is let go at the top"
+    ],
+    [
+      1.6,
+      "up the far slope, short of the top, back"
+    ],
+    [
+      3.0,
+      "smaller swings each time"
+    ],
+    [
+      5.4,
+      "it sits still in the dip; ring on it"
+    ],
+    [
+      5.6,
+      "Kabir slides in, kneeling"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        488
+      ],
+      {
+        "t0": 5.4,
+        "r": 80,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-kneel-look",
+      "right",
+      {
+        "t": 5.6,
+        "h": 0.36
+      }
+    ]
+  ],
+  "draw": "one small draw layer: the track (a U-shaped curve from [330,330] down to the dip at [672,530] and up to [1010,380]) and a marble rolling along it with an amplitude that halves each swing (cos with decay, a pure function of t)",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      660,
+      398,
+      1.15
+    ],
+    [
+      5.6,
+      672,
+      438,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.1
+    ]
+  ],
+  "duration": 10,
+  "props": [],
+  "shifted": -32
+}

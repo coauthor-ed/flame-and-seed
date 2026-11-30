@@ -1,0 +1,124 @@
+{
+ "lesson": "07-01-04",
+ "kind": "biology (L05)",
+ "name": "TwoWaysLoseOpener",
+ "motif": "key-no-lock",
+ "lighting": "dusk",
+ "question": "How can one sign come from two diseases?",
+ "hook": "Keys that never arrive and keys that slide off locks leave sugar piled up.",
+ "alt": "A roadside tea stall at dawn, a plain steel counter.",
+ "aria": "Opening film. Two cells stand on the tea stall counter, each with three locks on top. No keys ever come to the left cell. Keys come to the right cell but slide off locks that stay shut. Sugar beads fall and pile up beside both cells, the same pile. Kabir looks glum. The question appears: How can one sign come from two diseases?",
+ "backdropFrom": "media/L03-04-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian roadside tea stall at dawn, a hanging lamp and a dark kettle shelf on the back wall at the far left, a blue-grey morning sky. A plain steel counter top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, dawn blue, lamp amber, warm brown. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two rows of locks"
+  ],
+  [
+   1,
+   "sugar beads pile up"
+  ],
+  [
+   1.4,
+   "keys arrive on the bottom row and slide off"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "drops",
+   [
+    672,
+    500
+   ],
+   {
+    "times": [
+     1,
+     1.8,
+     2.6,
+     3.4
+    ],
+    "xs": [
+     -90,
+     -30,
+     30,
+     90
+    ],
+    "from": 200,
+    "r": 11,
+    "tone": "lite",
+    "stay": true
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    348
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two rows of three lock plates (lite) at y 330 and y 430; in the top row there are no keys; in the bottom row gold keys arrive at 1.4 s and slide off the locks at 2.4 s; the locks stay dark",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   378,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   383,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -52,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

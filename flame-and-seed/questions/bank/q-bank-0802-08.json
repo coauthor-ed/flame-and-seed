@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0802-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "crossing-tt-and-tt-with-pure-tall-tt",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two tall pea plants look identical. One is TT and one is Tt. If you cross both with TT, what happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Half the Tt children are short" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Half the children are short only when Tt is crossed with tt. Here the other parent is TT, so every child gets at least one T."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All children from both are tall" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Quarter of Tt children are short" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One quarter are short only when two Tt hybrids cross. Crossing Tt with TT gives only TT and Tt boxes, so no tt child appears."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The Tt cross gives medium peas" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pea height does not blend into medium. Every child in TT by Tt receives a dominant T factor and grows tall."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The TT parent gives a tall factor T to every child, so both TT by TT and Tt by TT produce only tall plants (TT and Tt)."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

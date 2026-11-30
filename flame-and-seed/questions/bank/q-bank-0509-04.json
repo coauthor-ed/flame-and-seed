@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0509-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "sunlight-pushes-matter-adds-no-grams",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "Two identical watered saplings grow in clear boxes with plenty of carbon dioxide. Box 1 gets bright light and mild air; Box 2 gets dim light and extra warm soil rich in compost. After a month, Box 1 has gained far more dry mass. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bright light brings far more grams of photon mass directly into the wood than dim light can bring." },
+      "isCorrect": false,
+      "misconception": "light-gives-plant-mass",
+      "feedback": { "en": "Light carries energy, not mass. Every gram of new wood came from atoms in carbon dioxide and water, not from photons." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Warmth in Box 2 stops roots from eating compost, while mild Box 1 lets roots take in more soil." },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Roots do not eat compost or soil to build dry wood mass. Dry mass comes from turning air's carbon dioxide and water into sugar." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Air gases carry no real mass, so Box 1's bright light turns more water into solid wood instead." },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Carbon dioxide in air has real mass and supplies the carbon in dry wood. Water supplies hydrogen, not the carbon backbone of wood." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bright light gives more push to turn CO2 and water into sugar, while adding energy, not grams." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Building sugar from carbon dioxide and water is uphill, and light supplies the energy push. Bright light drives more of those air and water atoms into sugar and wood, while compost and warmth cannot replace light."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

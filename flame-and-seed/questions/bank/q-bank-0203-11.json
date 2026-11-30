@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0203-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "dispersion-grows-with-molecule-size",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Methane fuel is a gas in the kitchen, while mustard oil stays liquid in a bowl, even though both are built from carbon and hydrogen. Why do mustard oil molecules hold together far more strongly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Mustard oil molecules carry permanent charged sides, whereas methane molecules do not." },
+      "isCorrect": false,
+      "feedback": { "en": "Neither mustard oil nor methane has permanently charged sides, because carbon-hydrogen bonds share nearly fairly. Both rely only on dispersion forces, and oil's larger chains add up far more of them." },
+      "probe": { "en": "Do mustard oil's carbon-hydrogen bonds pull electrons strongly to one side, or do carbon and hydrogen share almost fairly?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water vapour in kitchen air pushes oil molecules into a pool, while leaving methane alone." },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not push oil molecules together; oil stays liquid even in a sealed dry bottle. Oil molecules hold onto each other through many weak dispersion pulls along their long chains." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Long oil chains add up many brief electron tugs, while tiny methane manages few." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oil has far more C-H hydrogen bonds inside each molecule, while methane has only four." },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "A shared C-H pair inside a molecule is a covalent bond, not a hydrogen bond, and it does not pull separate molecules together. Oil stays liquid because its long chains make many dispersion pulls between neighbouring molecules." },
+      "whatIf": { "text": { "en": "Suppose having C-H covalent bonds inside a molecule meant those bonds acted as hydrogen bonds pulling neighbours together. Then methane, which has four C-H bonds per molecule, would cling tightly like a sticky liquid too. That does not happen: methane stays a gas because C-H bonds stay inside each molecule and are barely polar." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Larger molecules have more sloshing electrons along their chains, so momentary pulls add up." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each single dispersion tug in oil is stronger than a hydrogen bond, so a long chain adds up huge grip." },
+      "feedback": { "en": "A single dispersion tug is much weaker than a hydrogen bond. Oil holds together as a liquid only because many weak dispersion tugs along a long chain add up." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every extra carbon link in an oil chain adds a permanent dipole pull alongside its brief electron tugs." },
+      "feedback": { "en": "Carbon-hydrogen chains have no permanent dipoles. A long chain adds up many momentary dispersion tugs from sloshing electrons, not permanent dipole pulls." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both methane and mustard oil are nonpolar carbon-hydrogen molecules held only by dispersion forces. Because a mustard oil molecule is much larger than tiny methane, its many brief electron tugs along the chain add up strongly enough to keep oil liquid at room temperature."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,102 @@
+{
+ "lesson": "08-06-01",
+ "kind": "biology (L05)",
+ "name": "DescentOpener",
+ "motif": "tree-grows",
+ "lighting": "day",
+ "question": "How can all living things be one family?",
+ "hook": "A line forks again and again into a tree of eight tips.",
+ "alt": "A garden under a huge banyan tree, a plain low stone platform across the width.",
+ "aria": "Opening film. On the stone platform under the banyan a single green line rises and forks, and forks again, and again, into eight tips, each a bead of a different colour. Then a gold spark from each of the two outermost tips runs back down the branches, and they meet at the one root. Ajji points. The question appears: How can all living things be one family?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. Dense green banyan leaves arching over the whole top of the picture, with soft dappled sunlight coming through. The thick grey trunk and aerial roots of a huge banyan at the far left, a dusty garden path behind. In the foreground a low circular stone seat platform, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of pale grey stone blocks. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: banyan green, trunk grey, sunlit gold, pale stone. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "one line rises"
+  ],
+  [
+   1.4,
+   "it forks"
+  ],
+  [
+   2.2,
+   "each branch forks again"
+  ],
+  [
+   3.0,
+   "eight tips"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    368
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a tree diagram of thin lines (leaf, thick at the bottom) from the root at [672,520]; the trunk rises at 0.6 s, it forks at 1.4 s, each branch forks at 2.2 s and again at 3.0 s into eight tips each ending in a small bead (gold)",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   438,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   443,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 28,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

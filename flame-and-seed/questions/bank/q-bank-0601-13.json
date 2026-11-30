@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-0601-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "copyability-by-pairing-beats-alphabet-richness",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Proteins have twenty bead types while DNA has only four letters. Why did four letters win as the genetic tape?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Four letters do more cell work" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": {
+        "en": "Proteins do almost all the cell's cutting, pumping, and pulling work, whereas DNA only stores and copies recipes."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose DNA won because it did more cutting and pumping work in the cell. Then DNA would catalyse reactions better than enzymes, yet DNA does almost nothing by itself while proteins do the work."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Paired strands make templates" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Twenty beads cannot carry info" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A twenty-bead chain can carry plenty of information in its bead order; it failed as a tape because it has no pairing rule for copying."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Simple letters fold as enzymes" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Enzymes are folded protein chains built from amino acids, whereas DNA serves as a stable, copyable tape."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Each DNA strand serves as a template because its twenty different beads lock together tightly across the middle."
+      },
+      "feedback": {
+        "en": "DNA has four nucleotide letters, not twenty amino-acid beads. Its four letters pair across the two strands."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Paired DNA strands copy cleanly because DNA cuts and pumps its own letters into place without any enzyme help."
+      },
+      "feedback": {
+        "en": "DNA cannot copy itself unaided; cell enzymes read the paired strands as templates."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Letter pairing fixes each partner letter, whereas an amino-acid chain has no pairing rule to template a copy."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A genetic tape must be copyable. Because DNA's four letters pair across two strands, each strand templates the other, whereas a chain of twenty amino acids has no pairing rule."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

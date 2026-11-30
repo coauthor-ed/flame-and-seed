@@ -1,0 +1,113 @@
+{
+ "lesson": "04-05-05",
+ "kind": "biochemistry (L04)",
+ "name": "OneBeadOpener",
+ "motif": "swap-bead",
+ "lighting": "day",
+ "question": "Can one changed bead break a whole protein?",
+ "hook": "A tidy ball of beads has one bead changed. The ball loosens into a ragged lump.",
+ "alt": "A cycle workshop yard at noon, a plain wooden workbench, a bicycle wheel hanging on the wall at the far left.",
+ "aria": "Opening film. A tidy ball of blue beads stands on a bench. One bead turns orange. The ball loosens and clumps into a ragged lump. Kabir puts his hands on his hips. The question appears: Can one changed bead break a whole protein?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian cycle workshop yard at noon, a bicycle wheel hanging on a whitewashed wall at the far left, harsh sunlight and short shadows. A plain wooden workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, whitewash, steel blue, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-hips"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a tidy ball of 30 small blue beads"
+  ],
+  [
+   2.6,
+   "one outer bead turns orange"
+  ],
+  [
+   3.4,
+   "the ball loosens"
+  ],
+  [
+   5.0,
+   "it hangs as a ragged lump"
+  ],
+  [
+   5.0,
+   "Kabir slides in, hands on hips"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    600,
+    308
+   ],
+   {
+    "t0": 2.6,
+    "r": 70,
+    "tone": "flame"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    308
+   ],
+   {
+    "t0": 6.0,
+    "r": 140,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-hips",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a ball of 30 small beads (r 11, water tone) centred at [672,460], ball radius 90; at 2.6 s the outer left bead turns flame tone; from 3.4 to 5.0 s the ball loosens and the beads clump into a ragged lump hanging to the right",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   328,
+   1.4
+  ],
+  [
+   6.5,
+   672,
+   334,
+   1.4
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -112
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0104-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "more-sugar-still-dark",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Ajji stirs five more spoons of sugar into sugar water until it is thick. What happens to the dark LED?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Stays completely dark" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glows faintly at last" },
+      "isCorrect": false,
+      "misconception": "conducts-because-dissolves",
+      "feedback": { "en": "Sugar adds no moving charge to water, so even a thick glass of sugar water leaves the LED completely dark." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Shines like salt water" },
+      "isCorrect": false,
+      "misconception": "conducts-because-dissolves",
+      "feedback": { "en": "More salt makes the LED brighter because salt supplies moving charge. Adding more sugar still supplies none." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flickers while stirred" },
+      "isCorrect": false,
+      "feedback": { "en": "Stirring moves the liquid around, but moving uncharged sugar water does not create an electric current in the wires." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A current needs charge that can move, and sugar water has none. Adding more sugar never turns it into an electrolyte, so the LED stays dark."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0405-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "heat-denaturation-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Egg white turns from a clear liquid into a solid white mat in a hot pan. Put the four steps of heat denaturation in order from start to finish, and set aside the two cards that do not happen."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Newly exposed oily side chains stick to oily side chains on neighbouring chains." } },
+    { "id": "b", "text": { "en": "Heating adds strong jiggle to the folded protein chains in water." } },
+    { "id": "c", "text": { "en": "The chains lock into a tangled solid mat whose pockets no longer work even after cooling." } },
+    { "id": "d", "text": { "en": "Weak pulls holding each fold shake loose, so the chains unfold." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Covalent peptide bonds snap along the backbone into loose single amino acids." } },
+    { "id": "f", "text": { "en": "Carbon and nitrogen atoms inside the protein turn into different elements." } }
+  ],
+  "explanation": {
+    "en": "Heating increases molecular jiggle, which shakes loose the weak pulls holding each fold so the chains unfold, expose their oily side chains to neighbours, and lock into a tangled mat that stays solid after cooling. Covalent peptide bonds stay intact and no atoms turn into other elements."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

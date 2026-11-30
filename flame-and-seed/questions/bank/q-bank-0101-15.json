@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-0101-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "test-must-be-able-to-fail",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "Kabir seals some sugar and water in a jar and weighs it. He shakes it hard and weighs it again: the same reading. He says, \"This proves matter is made of atoms.\" Is he right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes: the mass stayed exactly the same"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The reading fits atoms, but it fits smooth matter just as well. A result both ideas predict cannot pick between them."
+      },
+      "misconception": "fit-means-proof",
+      "probe": {
+        "en": "Think of Kabir's smooth world with no grains at all. What would the sealed jar weigh after shaking there?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Yes: any careful measurement is evidence"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Care is not enough. A measurement counts only if a wrong idea would have given a different number."
+      },
+      "misconception": "fit-means-proof"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No: smooth matter would weigh the same"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No: you can always cut things smaller"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is a claim, not a test. The fixed recipes of compounds are evidence that matter does have a smallest piece."
+      },
+      "misconception": "matter-divisible-forever"
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A test counts only when the other idea predicts a different result."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Atoms are far too small for any balance to weigh."
+      },
+      "feedback": {
+        "en": "A balance cannot weigh one atom, but it can still test atoms, as fixed recipes show."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Shaking is not burning, so the mass could have changed."
+      },
+      "feedback": {
+        "en": "In a sealed jar the total mass stays the same whatever happens inside, in both ideas."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The same reading was certain with grains or without them, so it tells us nothing about atoms. A fixed recipe by mass is a fair test, because smooth matter would allow any recipe."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

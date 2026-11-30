@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0507-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "krebs-yield-is-carriers-not-direct-atp",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "After glycolysis and the Krebs cycle finish breaking down one glucose, ten NADH and two other electron carriers stand full. Where is most of glucose's usable energy at this point, and how does the cell cash it in?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Most of the energy sits in those carriers' electrons, which later power the rest of the thirty ATP on the staircase." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Most of the energy sits in those full NADH buckets, which act like finished ATP coins ready to spend directly on cell work." },
+      "isCorrect": false,
+      "misconception": "nadh-is-like-atp",
+      "feedback": { "en": "NADH is an electron carrier, not an energy coin like ATP. A cell cannot spend NADH directly on work; its electrons must first pass down the staircase." },
+      "probe": { "en": "In earlier lessons on ATP and carriers, what had to happen to NADH's electrons before the cell could spend that energy on work like pumping or muscle contraction?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Most of the energy has already been turned by the Krebs cycle into thirty direct ATP coins sitting inside the matrix." },
+      "isCorrect": false,
+      "misconception": "krebs-makes-most-atp",
+      "feedback": { "en": "The Krebs cycle makes only two ATP directly per glucose. Its main output is full electron carriers that power the rest of the roughly thirty ATP later." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Most of the energy is freed when full NADH buckets empty on their own in the matrix to build ATP coins right there." },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "A full NADH cannot let go of its electrons by itself in water; it needs a stronger puller on the staircase to take them." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Because glycolysis and the Krebs cycle make zero direct ATP, all usable energy must pass through full carriers to the staircase." },
+      "feedback": { "en": "Glycolysis and the Krebs cycle do make four ATP directly per glucose, even though most of the energy sits in the twelve full carriers." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only four ATP are made directly so far, leaving most energy in electrons on twelve carriers for the staircase." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Those twelve carriers hold most energy for the staircase because matrix oxygen directly filled every NADH with electrons." },
+      "feedback": { "en": "Oxygen does not fill NAD+ in the matrix; carbons lose electrons to NAD+ without touching oxygen." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Glycolysis and the Krebs cycle make only four ATP directly per glucose. Most of glucose's usable energy sits in the electrons of ten NADH and two other carriers, which later drive the staircase to make the rest of the roughly thirty ATP."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

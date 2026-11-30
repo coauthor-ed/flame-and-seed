@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0408-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "thymine-vs-uracil-for-c-damage-repair",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A damaged cytosine base in DNA turns into uracil. How does using thymine instead of uracil help the cell repair that damage?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Thymine stops all base damage" },
+      "isCorrect": false,
+      "feedback": { "en": "Thymine does not stop cytosine from taking damage. It simply makes damaged cytosine stand out clearly because real DNA should carry no uracil." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Uracil breaks the sugar spine" },
+      "isCorrect": false,
+      "feedback": { "en": "Uracil is a base ring, not the sugar group that cuts the spine. RNA breaks fast because of ribose's second-carbon hydroxyl, not uracil." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cell machines turn T back to C" },
+      "isCorrect": false,
+      "feedback": { "en": "Turning real thymine into cytosine would corrupt the stored DNA message. Repair tools only swap uracil back to cytosine." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Any U found marks a damaged C" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Because normal DNA uses thymine instead of uracil, any U found in a DNA strand must be a damaged cytosine. That extra carbon on thymine lets the cell spot the error and put C back."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0507-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "matrix-link-step-independent-of-inner-wall",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a cell model, the mitochondrion's inner membrane is removed while its matrix enzymes remain inside the outer membrane. Pyruvate still enters and turns into acetyl-CoA, releasing carbon dioxide and filling NAD+. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The pyruvate-to-acetyl-CoA enzyme needs no inner wall because it uses oxygen directly in the matrix instead of a membrane." },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Converting pyruvate to acetyl-CoA does not use oxygen at all. It works without the inner wall simply because the enzyme sits free in the matrix." },
+      "whatIf": { "text": { "en": "Suppose converting pyruvate to acetyl-CoA used oxygen directly in the matrix. Then an oxygen molecule would have to enter that enzyme and join pyruvate. That does not happen: in the Lens, the enzyme strips carbon dioxide, fills NAD+, and binds CoA with no oxygen molecule taking part." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Removing the inner wall leaves the whole powerhouse working because the inner wall only braces the outer wall." },
+      "isCorrect": false,
+      "feedback": { "en": "The inner wall is not a structural brace; it holds the machinery for the later stages of respiration, which fail without it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mitochondria need only one membrane for every stage of respiration, so the second wall is spare material left over." },
+      "isCorrect": false,
+      "feedback": { "en": "Only the matrix step keeps working without the inner wall; the later steps built into that wall have nowhere to sit." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The pyruvate-to-acetyl-CoA enzyme works in the matrix, while the inner wall is needed for later steps of respiration." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The matrix enzyme works without the inner wall because it uses oxygen directly, while the inner wall holds the later steps." },
+      "feedback": { "en": "Pyruvate conversion does not use oxygen. It works in the matrix simply because its enzyme floats in the matrix fluid." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The enzyme for this step sits free in the matrix, whereas the machinery for later respiration steps sits in the inner wall." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pyruvate becomes acetyl-CoA in the matrix, while the inner wall is needed later only to block water from entering the matrix." },
+      "feedback": { "en": "The inner wall does not simply block water; it holds the protein machinery for the later stages of respiration." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The enzyme that turns pyruvate into acetyl-CoA works in the matrix fluid, so it still runs when the inner wall is removed. The inner wall is required later because it holds the machinery for the following stages."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

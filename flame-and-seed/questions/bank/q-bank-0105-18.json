@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "seed-ash-vs-oil-no-ash",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "After burning, the diya oil left no ash while both moong seeds left a tiny pinch. What made up that ash?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A hidden element found in life" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "No life-only element showed up in the ash. Both the live seed and the dead boiled seed left the exact same ordinary elements from the periodic table." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Unburnt carbon and water only" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon and hydrogen left as carbon dioxide and water vapour. The oil held carbon and hydrogen too, yet it left no ash at all." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Trace metals and phosphorus" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Burnt bits of the room air" },
+      "isCorrect": false,
+      "feedback": { "en": "The diya oil burned in the exact same room air and left zero ash, so the pinch of ash came from the seeds, not the air." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The diya oil held only carbon, hydrogen and oxygen, which all went off as gases. Both moong seeds also held potassium, phosphorus, calcium, magnesium and a trace of iron, which stayed behind in the ash as solid mineral compounds rather than escaping as gases."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

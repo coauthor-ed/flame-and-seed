@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0804-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dosage-matters-world-turns-rr-half-wrinkled",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In Kabir's test, enzyme amount now matters so half the normal branching enzyme makes half-branched starch. What do Rr seeds show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Still round; R always hides r" },
+      "isCorrect": false,
+      "feedback": { "en": "R hid r in real peas only because one copy made enough enzyme for the job. Once enzyme amount matters, half enzyme cannot make a smooth seed." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Half-wrinkled; three phenotypes" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fully wrinkled; half falls short" },
+      "isCorrect": false,
+      "feedback": { "en": "Half-branched starch still branches some sugar, unlike rr which has none. So Rr sits between round RR and wrinkled rr." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Half-wrinkled; two phenotypes" },
+      "isCorrect": false,
+      "feedback": { "en": "RR is smooth, Rr is half-wrinkled, and rr is fully wrinkled. That gives three distinct phenotypes matching the three genotypes." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "When enzyme dosage matters, RR dries smooth, Rr dries half-wrinkled, and rr dries fully wrinkled. The three genotypes now show as three separate phenotypes in a 1:2:1 ratio."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

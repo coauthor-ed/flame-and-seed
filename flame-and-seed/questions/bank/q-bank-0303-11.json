@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0303-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "carbon-score-swing-methane-to-co2",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "When methane (CH4) burns in oxygen to form carbon dioxide (CO2) and water, no ions form at all. On the scoreboard, carbon starts at minus 4 in methane and ends at plus 4 in carbon dioxide. Why did carbon's oxidation number flip from negative to positive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon physically stole four electrons from hydrogen and later gave away eight electrons to oxygen." },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "Methane and carbon dioxide are both covalent molecules with shared pairs, not full ions. Minus 4 and plus 4 are scoreboard counts, not stolen electrons." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oxygen atoms are much heavier than hydrogen atoms, so heavier partners always give carbon a positive score." },
+      "isCorrect": false,
+      "feedback": { "en": "Atomic mass does not decide oxidation numbers; electron pull does. Carbon's score flips because oxygen pulls shared pairs harder than carbon, while hydrogen pulls weaker than carbon." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Methane has four single bonds while carbon dioxide has two double bonds, and double bonds always score plus." },
+      "isCorrect": false,
+      "feedback": { "en": "Bond type alone does not decide the sign: O=O has a double bond and scores zero. Carbon flips from minus 4 to plus 4 because it wins the pull against hydrogen and loses the pull against oxygen." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon wins the electron pull against hydrogen in CH4, then loses the electron pull to oxygen in CO2." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In CH4, carbon pulls harder than hydrogen, so the scoreboard hands all four shared pairs to carbon (minus 4). In CO2, oxygen pulls harder than carbon, so oxygen takes the shared pairs on the scoreboard (plus 4)."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

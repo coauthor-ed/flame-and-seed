@@ -1,0 +1,112 @@
+{
+ "lesson": "05-03-04",
+ "kind": "biology (L05)",
+ "name": "BlockedExitOpener",
+ "motif": "pile-up",
+ "lighting": "dusk",
+ "question": "Block the exit and what fails first?",
+ "hook": "A bar blocks the only way out and bubbles pile up inside the cell.",
+ "alt": "A railway platform at dawn, a plain concrete platform edge, a dark train window at the far left.",
+ "aria": "Opening film. A green cell hangs over the bench, taking in bubbles at its left and letting them out at its right. A warm bar slides over the right side. Bubbles keep coming in, pile up inside, and the cell swells until its skin glows red with strain. Kabir folds his arms. The question appears: Block the exit and what fails first?",
+ "backdropFrom": "media/L04-07-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian railway platform at dawn, a dark train carriage window at the far left, a soft grey-blue sky. A plain concrete platform edge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, dawn blue, signal red, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a cell takes in bubbles"
+  ],
+  [
+   1.0,
+   "a bar blocks its exit"
+  ],
+  [
+   3.0,
+   "bubbles pile up and the cell swells"
+  ],
+  [
+   4.6,
+   "Kabir slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    456
+   ],
+   {
+    "r": 100,
+    "splits": [],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    456
+   ],
+   {
+    "t0": 5.6,
+    "r": 170,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "right",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a warm bar slides across the right edge of the cell at 1.0 s; bubbles (water, r 10) keep entering at the left from 1.2 to 4.6 s and gather inside while the cell grows from r 100 to r 150",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 76,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

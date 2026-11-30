@@ -1,0 +1,175 @@
+{
+ "lesson": "07-02-03",
+ "kind": "biology (L05)",
+ "name": "HopCrawlOpener",
+ "motif": "hop-vs-crawl",
+ "lighting": "day",
+ "question": "Why does a wave only run one way?",
+ "hook": "A wave creeps along one cable and cannot turn back, while a signal hops along a sleeved cable.",
+ "alt": "A school verandah at noon, a low plain wall top across the width.",
+ "aria": "Opening film. On the school verandah two cables run side by side. On the top cable a green wave creeps along slowly. The stretch just behind it rests grey, and a spark that tries to run back into it dies there. The bottom cable is wrapped in sleeves, and its signal hops from gap to gap and reaches the end first. Kabir folds his arms. The question appears: Why does a wave only run one way?",
+ "backdropFrom": "media/L03-01-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school verandah at noon, pillars and a bright courtyard behind, a water pot stand at the far left. A plain low whitewashed wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, sky blue, brick red, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two cables side by side"
+  ],
+  [
+   1,
+   "one signal creeps"
+  ],
+  [
+   1,
+   "the other hops from gap to gap"
+  ],
+  [
+   2.5,
+   "the hopper arrives first"
+  ],
+  [
+   4.8,
+   "Kabir slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "slow",
+   [
+    400,
+    468
+   ],
+   [
+    940,
+    468
+   ],
+   {
+    "t0": 1,
+    "dur": 4.2,
+    "tone": "leaf",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "h1",
+   [
+    400,
+    588
+   ],
+   [
+    570,
+    588
+   ],
+   {
+    "t0": 1,
+    "dur": 0.3,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "h2",
+   [
+    570,
+    588
+   ],
+   [
+    760,
+    588
+   ],
+   {
+    "t0": 1.6,
+    "dur": 0.3,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "h3",
+   [
+    760,
+    588
+   ],
+   [
+    940,
+    588
+   ],
+   {
+    "t0": 2.2,
+    "dur": 0.3,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    528
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two long cables (lite tone, thin) at y 380 and y 500 from x 400 to x 940; the bottom cable is wrapped in three short sleeves (warm) with small gaps between them",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 88,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0801-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "zero-error-copier-vs-rare-slips-in-changing-world",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In a changing world, how does a population with zero copying errors compare to one with rare random slips?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Zero errors always survives best" },
+      "isCorrect": false,
+      "feedback": { "en": "Zero errors keeps all copies alike. When conditions change, not a single individual has a new spelling that fits the new world." },
+      "probe": { "en": "In the Goldilocks simulation, what happened to the perfect zero-error population the very first time the world shifted?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Zero errors makes faster repairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Repairing mismatches is different from adapting to a new world. Even with perfect repair, zero-error copies cannot produce new traits." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both fail equally in all worlds" },
+      "isCorrect": false,
+      "feedback": { "en": "Only the zero-error population dies out at the first shift. With rare slips, a few copies differ and can survive when the world shifts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rare slips help some fit shifts" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A few rare slips help because every copying error improves a protein right away." },
+      "feedback": { "en": "Most copying errors change nothing or harm a protein; only a very few happen to help in a given world." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A few rare slips create new spellings, so some individuals fit new shifts." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Rare random slips help because each organism senses the shift and rewrites its own DNA copy." },
+      "feedback": { "en": "Organisms cannot sense a coming change or rewrite their DNA to fit it. Copying slips are random, and selection keeps what happens to work." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "With zero errors, every individual stays identical, so the first shift wipes them all out. Rare random slips create a little variation, giving some individuals spellings that fit the new world."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

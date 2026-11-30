@@ -1,0 +1,32 @@
+{
+  "id": "blk-l07-01-01-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-01-01/blk-l07-01-01-s07.md",
+  "image": {
+    "src": "media/L07-01-01/blk-l07-01-01-s07.jpg",
+    "alt": "One messenger triggering a relay of many small helper molecules, each step multiplying, ending in a huge release of sugar."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "what-was-the": {
+        "x": 0.412,
+        "y": 0.266,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "a-molecule-from": {
+        "x": 0.288,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

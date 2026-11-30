@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0604-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "one-letter-vs-three-letter-deletion-survival",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Two mRNAs lose letters early: Tape X loses one letter; Tape Y loses three of one codon. Which makes more normal beads?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tape X, only one bead changes" },
+      "isCorrect": false,
+      "misconception": "frameshift-changes-one-codon",
+      "feedback": { "en": "Tape X loses one letter, so every three-letter grouping after the cut shifts. That frameshift scrambles all downstream amino acids, not just one." },
+      "probe": { "en": "After deleting one letter in Tape X, how does the ribosome group the remaining letters from that spot onward?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tape Y, zero beads are lost" },
+      "isCorrect": false,
+      "feedback": { "en": "Tape Y loses three letters making one whole codon, so one amino acid is missing from the chain. Every codon after that stays in frame and makes the normal beads." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither, both shift the frame" },
+      "isCorrect": false,
+      "feedback": { "en": "Only Tape X shifts the reading frame. Removing three letters that make one whole codon in Tape Y keeps every later codon in its original three-letter frame." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Tape Y, only one bead is lost" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Removing three letters leaves one bead out because the ribosome skips any shortened codon and resets its frame with markers." },
+      "feedback": { "en": "Real mRNAs have no markers between codons. The frame stays aligned on Tape Y simply because three letters equals one whole codon." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Removing one whole codon drops a single amino acid and leaves every downstream triplet aligned in frame." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Deleting three letters drops one bead because spare codons fix one-letter cuts after three steps." },
+      "feedback": { "en": "Spare codons cannot repair a frameshift. Tape Y keeps its later beads only because losing a multiple of three letters keeps the rest in frame." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Deleting one letter in Tape X causes a frameshift that scrambles every codon after the deletion. Deleting one whole three-letter codon in Tape Y leaves out one amino acid while keeping every later codon in frame."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

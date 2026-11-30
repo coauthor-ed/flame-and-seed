@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0606-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "stuck-repressor-locks-recipe-shut",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A mutation fills the lac repressor's second pocket; its DNA grip and the cutter gene stay intact. What happens to the cell in lactose?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell wastes ATP making cutters" },
+      "isCorrect": false,
+      "feedback": { "en": "The repressor stays bound to the DNA site past the promoter, so no lactose cutter is made. Instead of wasting ATP, the mutant cannot digest lactose at all." },
+      "probe": { "en": "In a normal cell, what has to bind the repressor's second pocket before it lets go of the DNA?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cell starves in a lactose bath" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cutter gene turns permanently on" },
+      "isCorrect": false,
+      "feedback": { "en": "Because the repressor's DNA grip is intact and it cannot bind allolactose, the repressor stays locked on the DNA and keeps the gene permanently off." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Other genes also get locked off" },
+      "isCorrect": false,
+      "feedback": { "en": "The lac repressor grips only the switch site past the lac promoter. Other genes keep running normally, yet the cell still starves when lactose is its only food." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With no second pocket, the cell starves because the cutter gene itself was deleted." },
+      "feedback": { "en": "The cutter gene is completely intact. The cell starves because the stuck repressor keeps blocking RNA polymerase from copying that intact gene." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "With no second pocket, allolactose cannot bend the repressor off DNA, so the gene stays locked." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The cell starves in lactose because the filled pocket forces the copyist to read both DNA strands." },
+      "feedback": { "en": "RNA polymerase still copies only one strand. It is blocked from moving past the promoter because the repressor never unbinds." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "With its second pocket filled in, the lac repressor cannot bind allolactose and bend off the DNA. The intact cutter gene stays locked shut, so the bacterium starves even in a bath of lactose."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

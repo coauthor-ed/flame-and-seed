@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0402-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "methane-longest-fall-on-scoreboard",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "On the scoreboard plot, methane (CH4), candle wax, charcoal, and carbon monoxide (CO) line up by their carbon scores before burning. Which statement explains the longest carbon fall when these fuels burn completely to carbon dioxide?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon monoxide has the longest fall, because its built-in oxygen boosts burning and releases extra heat." },
+      "isCorrect": false,
+      "misconception": "oxygen-in-fuel-adds-heat",
+      "feedback": { "en": "Oxygen already bonded to carbon in carbon monoxide raises its starting score to plus 2, leaving only a two-point fall to plus 4 rather than adding extra heat." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Methane's carbon has the longest fall, because it actually turned into a real 4- ion with charge to spend." },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "Methane is a neutral covalent molecule, not an ionic compound with a real 4- carbon ion. The minus 4 score simply tracks that carbon pulls slightly harder than all four hydrogens." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Methane's carbon has the longest fall, because all four bonds are to hydrogen, starting it at minus 4." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Snapping methane's four carbon-hydrogen bonds gives the longest fall, because breaking bonds frees stored heat." },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Breaking carbon-hydrogen bonds always costs energy. Methane releases the most heat per carbon because its carbon starts at minus 4 and falls eight full points to plus 4 in carbon dioxide." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In methane, all four bonds on carbon go to hydrogen, giving carbon the lowest possible score of minus 4. Burning completely to carbon dioxide (plus 4) is an eight-point fall, longer than candle wax, charcoal, or carbon monoxide."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0504-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-boiled-enzyme-stays-dead-cooled",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A human enzyme is heated to 80 degrees, then cooled back to 37 degrees. Its cuts stay zero. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Peptide bonds snapped apart" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Heating to 80 degrees does not break the covalent peptide bonds along the backbone. It undoes only the weak pulls holding the fold." },
+      "probe": { "en": "In Book 4's denaturation lesson, what happened to the covalent peptide bonds along a boiled protein's backbone versus the weak pulls holding its fold?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Unfolded chain stays tangled" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Active site works only at 80 C" },
+      "isCorrect": false,
+      "feedback": { "en": "A human enzyme peaks near 37 degrees, not 80 degrees. At 80 degrees its fold is already destroyed." },
+      "whatIf": {
+        "text": { "en": "Suppose this human enzyme's active site worked only at 80 degrees. Then its cuts per second would rise to a peak at 80 degrees. In the dial lab, they drop to zero by 60 degrees instead." }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Optimum moved above 60 C" },
+      "isCorrect": false,
+      "feedback": { "en": "An enzyme's optimum temperature does not shift upward when heated. By 60 degrees the human fold comes apart." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Cooling back to 37 degrees turns water solid around the chain and locks it." },
+      "feedback": { "en": "At 37 degrees water is still liquid, not frozen. The chain stays dead because its unfolded loops tangled and cannot snap back." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Weak pulls let go past 60 degrees, and cooling leaves the chain tangled without its pocket." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heating to 80 degrees burned up all the substrate, so the tangled chain has nothing left to cut." },
+      "feedback": { "en": "Fresh substrate added after cooling still stays uncut. The enzyme itself lost its active site when it unfolded." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Heating a human enzyme past 60 degrees breaks the weak pulls holding its fold, leaving the chain tangled. Cooling back to 37 degrees does not untangle the chain or rebuild the active site."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

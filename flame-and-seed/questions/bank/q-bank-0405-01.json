@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0405-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "acid-neutralises-milk-charges",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Hot milk turns into solid paneer curds when a few drops of nimbu are added. What did the acid do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cancelled the minus charges" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Supplied the white curd matter" },
+      "isCorrect": false,
+      "feedback": { "en": "A few drops of clear juice cannot supply a whole cloth of solid curds. The curd matter was already floating in the milk as separate chains of beads." },
+      "whatIf": { "text": { "en": "Suppose the nimbu juice supplied the white curd matter itself. Then a few drops of clear juice could only make a few drops of solid. That does not happen: half a nimbu curdles a whole pot of milk into a solid block of paneer." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Turned dissolved sugar solid" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar stays dissolved in warm water even when nimbu juice is added. The white curds come from chains of amino-acid beads, not from milk sugar." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Made water actively repel oil" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively push oil or oily beads away. Nimbu curdles milk by giving hydrogen ions that remove the minus charges keeping the chains apart." },
+      "probe": { "en": "In Book 2, when ghee and water separated, what pull between water molecules kept the two layers apart? In hot milk, what kept the floating white chains apart before the nimbu arrived?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Acid turns the milk into salt water, so the dissolved ions automatically cancel every charge." },
+      "feedback": { "en": "Acid does not turn milk into salt water. Its hydrogen ions attach directly to the negative carboxyl groups on the milk chains, cancelling their charge." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Acid gives hydrogen ions back to negative carboxyl side chains, so the chains stop pushing apart and clump." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Acid heats the milk up further until the minus charges evaporate off the surface of the floating clumps into the air." },
+      "feedback": { "en": "Charges do not evaporate into the air when heated. Hydrogen ions from the nimbu attach to the minus carboxyl groups and neutralise them." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Milk's white chains stay apart because negative charges on their carboxyl groups repel each other. Acid from nimbu supplies hydrogen ions that attach to those groups, removing the charge so the chains clump into paneer."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

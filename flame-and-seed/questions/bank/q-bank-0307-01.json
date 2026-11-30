@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0307-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "acid-gives-h-base-takes-h",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two clear bottles hold an acid and a base in water. At the particle level, what sets the base apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It adds extra H+ ions to water" },
+      "isCorrect": false,
+      "feedback": { "en": "Giving extra H+ ions to water is what an acid does, not a base. A base removes H+ ions from water instead." },
+      "whatIf": { "text": { "en": "Suppose a base added extra H+ ions to water. Then soap and chuna would turn hibiscus pink like nimbu instead of green. That does not happen: soap and chuna turn hibiscus green and turmeric red because hydroxide ions, not extra H+ ions, are left in water." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It takes H+ and leaves OH-" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It tastes soapy like bath soap" },
+      "isCorrect": false,
+      "misconception": "taste-decides-acid-base",
+      "feedback": { "en": "Taste and feel are rough clues, not what defines a base at the particle level. Baking soda tastes salty-bitter, not soapy, yet it still tests basic." },
+      "probe": { "en": "In the kitchen counter test, how did baking soda taste, and what did the indicators show about its ions?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It turns water into table salt" },
+      "isCorrect": false,
+      "feedback": { "en": "Table salt is a neutral substance that leaves indicators unchanged. A base leaves hydroxide ions in water instead of making table salt." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Only soapy-tasting bases can pull H+ off water molecules to leave OH- ions behind." },
+      "feedback": { "en": "Taste does not control ion transfer. Baking soda tastes salty-bitter, not soapy, yet it still takes H+ from water and leaves OH- behind." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "When a base pulls a hydrogen ion off a water molecule, the remaining piece is an OH-." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Removing H+ leaves a bare oxygen atom in water, which then grabs fresh H+ from air to form OH-." },
+      "feedback": { "en": "Water molecules do not break into bare oxygen atoms needing air. Losing one H+ ion from H2O directly leaves OH- behind." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "At the particle level, an acid gives hydrogen ions (H+) to water, while a base takes H+ from water molecules and leaves hydroxide ions (OH-) behind. Indicators and slippery feel respond to those ions rather than defining them."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

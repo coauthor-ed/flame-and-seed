@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0504-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "catabolism-pays-to-recharge-atp",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Building proteins turns ATP into ADP. How does a cell restore its ATP supply for the next climb?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "By downhill catabolic falls" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "By uphill anabolic climbs" },
+      "isCorrect": false,
+      "feedback": { "en": "Anabolic climbs run uphill and spend ATP instead of paying to recharge it. Only downhill falls can pay to push ADP back up to ATP." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "By making new ATP from scratch" },
+      "isCorrect": false,
+      "misconception": "atp-is-used-up-not-recycled",
+      "feedback": { "en": "Spent ATP is not thrown away like ash. The cell keeps the same ADP and uses energy from downhill catabolic falls to recharge it back into ATP." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "By cooling the cell slowly" },
+      "isCorrect": false,
+      "feedback": { "en": "Cooling the cell does not pay to push ADP uphill into ATP. Recharging ATP must be coupled to downhill catabolic reactions." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Catabolic reactions break molecules downhill and release free energy. Cells couple those falls to recharge spent ADP back into ATP, ready to pay for more anabolic building."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

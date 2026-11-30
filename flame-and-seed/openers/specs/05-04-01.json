@@ -1,0 +1,110 @@
+{
+ "lesson": "05-04-01",
+ "kind": "biology (L05)",
+ "name": "HillOpener",
+ "motif": "ball-hill",
+ "lighting": "day",
+ "question": "Which reactions in a seedling run uphill?",
+ "hook": "Balls roll down a hill by themselves, but one has to be pushed up.",
+ "alt": "A greenhouse in the morning, a plain potting bench, tall glass panes behind.",
+ "aria": "Opening film. A seedling in a pot and a green hill stand on the greenhouse bench. Two blue balls roll down into the valley by themselves. A gold coin drops onto a third ball in the valley, and it climbs the other slope, uphill, and rests on the top. Kabir peers at it. The question appears: Which reactions in a seedling run uphill?",
+ "backdropFrom": "media/L04-08-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A glass greenhouse at an Indian agricultural college in the morning, tall plain glass panes, soft green light, a row of empty clay pots on a shelf at the far left. A plain potting bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: leaf green, glass blue, wood brown, morning white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a seedling and a hill"
+  ],
+  [
+   1.0,
+   "balls roll down by themselves"
+  ],
+  [
+   3.2,
+   "a gold coin pushes one up"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    430,
+    612
+   ],
+   {
+    "h": 200,
+    "droop": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    800,
+    460
+   ],
+   {
+    "t0": 5.6,
+    "r": 140,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a smooth hill outline (leaf tone) from x 560 to x 1000 with its peak at [780,380]; two water balls roll down the left slope at 1.0 and 2.0 s and rest in the valley; at 3.2 s a gold coin taps a third ball in the valley and it climbs the right slope to a rest at 4.6 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 60,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

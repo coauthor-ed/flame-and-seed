@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0803-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "count-alone-gametes-fail-unless-one-per-pair",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In Kabir's test, each gamete gets 11 chromosomes by count alone, ignoring pairs. What happens when two such gametes join?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every seed sprouts normally" },
+      "isCorrect": false,
+      "misconception": "gamete-needs-only-half-count",
+      "feedback": { "en": "Eleven by count alone is not enough. Most seeds miss one pair and double another, so they fail to sprout." },
+      "probe": { "en": "When gametes take 11 chromosomes without checking pairs, what happens to the pairs inside most of the joined seeds?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No seed can ever carry 22" },
+      "isCorrect": false,
+      "feedback": { "en": "Eleven plus eleven still equals twenty-two in every joined seed, yet having the right total does not save a seed with missing pairs." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra copies fix missing ones" },
+      "isCorrect": false,
+      "feedback": { "en": "A third copy of one chromosome cannot replace a missing member of another pair, because different pairs carry different genes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Most fail while a few survive" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Most seeds double some pairs and miss others, while only rare luck gives one of every pair." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Most seeds fail because eleven chromosomes work only when all eleven come from one parent." },
+      "feedback": { "en": "Eleven is the normal half-count for a moong gamete. Seeds fail not because chromosomes must come from one parent, but because random eleven misses some pairs." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Almost every seed fails because random sorting cuts chromosomes in half unless luck keeps them whole." },
+      "feedback": { "en": "Random sorting does not cut chromosomes in half; each chromosome stays whole. Seeds fail because gametes take two of some pairs and zero of others." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Halving must take one chromosome from each homologous pair, not just any eleven. Count-only gametes leave most joined seeds with missing and doubled pairs, so only a rare lucky seed gets a complete set."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

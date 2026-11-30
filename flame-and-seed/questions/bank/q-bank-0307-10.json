@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0307-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "chemist-salt-is-any-leftover-pair",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Nimbu juice is neutralised with chuna water in a glass. Besides water, what is left sitting in the glass?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Crystals of kitchen table salt" },
+      "isCorrect": false,
+      "misconception": "salt-means-table-salt-only",
+      "feedback": { "en": "Kitchen table salt (sodium chloride) only forms when sodium and chloride ions are the leftovers. Nimbu and chuna leave calcium and citrate ions instead." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nothing else at all, just water" },
+      "isCorrect": false,
+      "feedback": { "en": "Hydrogen and hydroxide ions make water, but the other halves of the citric acid and chuna do not vanish; they stay behind as a salt." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Undissolved lime powder only" },
+      "isCorrect": false,
+      "feedback": { "en": "The calcium ions from chuna pair up with the citrate ions from nimbu juice to form calcium citrate rather than leaving plain lime powder." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Leftover ions of a new salt" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In chemistry, any leftover pair of acid and base ions is called a salt, not just kitchen table salt (sodium chloride). Nimbu juice and chuna water leave calcium and citrate ions in the water, forming calcium citrate."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

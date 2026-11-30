@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-08-03-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-08-03/blk-l04-08-03-s00-open.md",
+  "image": {
+    "src": "media/L04-08-03/open-bg.jpg",
+    "alt": "An old library study at dusk, a plain wooden desk with a green lamp at the far left."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-08-03/ChargaffOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

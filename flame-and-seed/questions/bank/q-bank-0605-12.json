@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0605-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "skipping-exon-alters-fold-without-frameshift",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "In one plant tissue, a gene keeps all five exons and folds into a membrane-anchored protein. In another tissue, the splicing machine skips exon 3, whose length is a multiple of three letters, and a shorter protein floats free instead. What happens to that protein and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each gene can only ever build one working protein, so this shorter floating version must be a broken, useless fragment." },
+      "isCorrect": false,
+      "misconception": "one-gene-one-protein-only",
+      "feedback": { "en": "Skipping a whole exon is normal alternative splicing, not damage. Removing one stretch of beads changes the fold so the same gene produces a working protein with a different job." },
+      "whatIf": { "text": { "en": "Suppose each gene could only ever build one working protein. Then twenty thousand human genes could make at most twenty thousand proteins, yet human cells make over a hundred thousand." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Skipping exon 3 forces the ribosome to read the remaining exons backwards starting from the tail of A's." },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes always start at the capped front end and read forward in threes. Skipping exon 3 simply joins exon 2 straight to exon 4." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Removing a whole exon at exact boundaries drops one stretch of beads cleanly, giving a working fold in frame." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The splicing machine edits the DNA inside the chromosome permanently so that tissue keeps only four exons." },
+      "isCorrect": false,
+      "feedback": { "en": "The splicing machine edits RNA copies, never the master DNA. Both tissues still carry the exact same five-exon gene on their DNA." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Exon 3 holds whole triplets, so exact joins keep the downstream triplets in frame while omitting one stretch of amino acids from the chain." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Removing one exon keeps the rest in frame because the ribosome jumps past any broken stop codon." },
+      "feedback": { "en": "Ribosomes stop whenever they hit a stop codon; the rest stays in frame because the skipped exon holds whole triplets." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Dropping exon 3 changes the fold cleanly because the remaining exons are copied straight from DNA outside the nucleus." },
+      "feedback": { "en": "All exons are copied inside the nucleus and spliced before export; the fold changes cleanly because one whole block of beads is omitted in frame." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Skipping exon 3 cuts at exact boundary signs and joins exon 2 to exon 4; because exon 3 holds whole triplets, the reading frame does not shift. Leaving out that one stretch of amino acids alters the protein's fold so it works in a new location."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

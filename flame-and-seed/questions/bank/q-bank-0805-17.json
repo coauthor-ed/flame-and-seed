@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-0805-17",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "lamarck-vs-darwin-predictions",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Two rules for how a species changes over generations. For each case, predict what each rule expects. Then see what really happens."
+  },
+  "columns": [
+    {
+      "id": "lamarck",
+      "label": { "en": "Lamarck: changes in life pass on" },
+      "note": { "en": "What a body gains or loses during its life, by use, disuse or injury, is handed on to its young." }
+    },
+    {
+      "id": "darwin",
+      "label": { "en": "Darwin: selection sorts variation" },
+      "note": { "en": "Young inherit only their parents' DNA. Those whose chance variation suits the surroundings leave more young." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Breeders trim the ears of every puppy for ten generations. Are the newborn pups' ears shorter?" }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Mother rats learn the way through a maze. Do their pups know the way at birth?" }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Wild dogs chase deer in a forest, and the fastest deer escape most often. After many generations, are the deer faster?" }
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "lamarck": { "r1": "yes", "r2": "yes", "r3": "yes" },
+    "darwin": { "r1": "no", "r2": "no", "r3": "yes" }
+  },
+  "observed": { "r1": "no", "r2": "no", "r3": "yes" },
+  "confidence": true,
+  "skin": "showdown",
+  "explain": {
+    "lamarck": { "en": "Lamarck's rule says a trait gained in life passes to the children, so trimmed ears and a learned maze would show up in the young. They never do, just as Weismann's mice kept their tails. Running deer fits his rule too, but so does selection, so that case cannot decide." },
+    "darwin": { "en": "In Darwin's rule only the DNA is handed on, and trimming or learning does not touch it. Deer get faster because the fastest leave more young. It called every case." }
+  },
+  "explanation": {
+    "en": "A life's use, disuse or injury changes the body, not the DNA handed on. Look for the cases where the two rules disagree: only those can tell them apart."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

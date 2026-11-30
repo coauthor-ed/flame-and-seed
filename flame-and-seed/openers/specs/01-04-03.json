@@ -1,0 +1,157 @@
+{
+  "lesson": "01-04-03",
+  "name": "SplitWaterOpener",
+  "kind": "skill (SKL)",
+  "motif": "bubbles",
+  "lighting": "day",
+  "question": "Water is a compound. What is it made of?",
+  "hook": "Two pencil leads in water, and bubbles stream off both: more off one than the other.",
+  "alt": "A kitchen corner by the sink in morning light, a stone ledge across.",
+  "aria": "Opening film. Two sharpened pencils stand in a bowl of water, wired to a battery. Bubbles start to stream up from both leads, twice as many from one as from the other. Ajji holds one up to see. The question appears: Water is a compound. What is it made of?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian kitchen corner by a steel sink in fresh morning light, a small window with a tulsi plant on its sill at the top left, a row of steel tumblers on a rack at the far right. A plain grey stone kitchen ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: fresh morning blue, white tile, grey stone, steel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-hold-up"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a bowl of water, two pencil leads standing in it"
+    ],
+    [
+      1.2,
+      "bubbles start off both leads"
+    ],
+    [
+      2.2,
+      "one lead streams twice as fast"
+    ],
+    [
+      5.0,
+      "ring on the busy lead"
+    ],
+    [
+      5.4,
+      "Ajji slides in, holding something up"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "bowl",
+      [
+        672,
+        496
+      ],
+      {
+        "w": 400,
+        "deep": 90,
+        "tone": "water"
+      }
+    ],
+    [
+      "pour",
+      "h2",
+      [
+        600,
+        566
+      ],
+      [
+        600,
+        406
+      ],
+      {
+        "on": [
+          [
+            1.2,
+            7.0
+          ]
+        ],
+        "tone": "lite",
+        "n": 16
+      }
+    ],
+    [
+      "pour",
+      "o2",
+      [
+        744,
+        566
+      ],
+      [
+        744,
+        406
+      ],
+      {
+        "on": [
+          [
+            1.4,
+            7.0
+          ]
+        ],
+        "tone": "lite",
+        "n": 8
+      }
+    ],
+    [
+      "ring",
+      [
+        600,
+        466
+      ],
+      {
+        "t0": 5.0,
+        "r": 80,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "ajji-hold-up",
+      "right",
+      {
+        "t": 5.4,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "two pencils (thin bars) standing in the bowl at x 600 and 744, wire to a small battery at [672,300]",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      466,
+      1.4
+    ],
+    [
+      6.4,
+      672,
+      466,
+      1.45
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 26
+}

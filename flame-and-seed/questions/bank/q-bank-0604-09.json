@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0604-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "nonsense-mutation-truncates-protein",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A single-letter mutation changes the fourth codon of a thirty-codon message into UAG. How does the protein chain turn out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Full length with one wrong bead" },
+      "isCorrect": false,
+      "feedback": { "en": "That describes a missense mutation, where the new codon names a different amino acid. UAG is a stop codon, so no fourth amino acid is added." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shifted at every bead past four" },
+      "isCorrect": false,
+      "feedback": { "en": "Swapping one letter for another keeps the three-letter grouping intact. Only deleting or inserting letters shifts the reading frame." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Unchanged because spares cover" },
+      "isCorrect": false,
+      "feedback": { "en": "Spare codons only protect when the new codon still names the same amino acid. Changing a codon into UAG turns it into a stop signal instead." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stopped early after three beads" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "UAG is a stop codon, so the ribosome stops and releases the chain at codon four after joining only three amino acids. Turning a sense codon into a stop codon is a nonsense mutation."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-l09-01-04-s02-attack-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "<!-- SAY kabir proud -->\nAttack two: \"The boiled seed has the loop's every part. Same molecules, same tape. You cannot point to a missing piece.\""
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "\"Not a missing piece: a broken arrow. Its machines are unfolded, so nothing catches energy, so nothing is kept, so nothing is built or copied. A loop with one arrow cut is not a loop. The Levelling has already arrived, and no part of it can climb back.\""
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "\"The boiled seed lost its vital force in the boiling.\""
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Wohler and the dial lab explained the boiled seed without any force: folds lost to heat, at the valley floor. The card came down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "\"The boiled seed is alive, just resting.\""
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The dry seed is resting: paused and restartable. The boiled seed has been through the sim's ten days and is still dead; it stays dead however long you leave it. Paused and broken are different."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [],
+  "tags": [
+    "mod-09-01"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

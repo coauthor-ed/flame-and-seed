@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-01-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-01-01/blk-l06-01-01-s01.md",
+  "image": {
+    "src": "media/L06-01-01/blk-l06-01-01-s01.jpg",
+    "alt": "A 1920s doctor mixing heat-killed deadly bacteria with harmless live bacteria in a dish, something invisible passing between them."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "what": {
+        "x": 0.444,
+        "y": 0.142,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "he-killed-a": {
+        "x": 0.065,
+        "y": 0.115,
+        "w": 0.769,
+        "h": 0.769
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

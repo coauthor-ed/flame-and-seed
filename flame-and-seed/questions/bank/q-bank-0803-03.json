@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0803-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "mendel-first-law-is-pair-separation",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A tall hybrid pea plant carries T and t. Why does each normal pollen grain receive only one of those factors?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pollen discards one at random" },
+      "isCorrect": false,
+      "feedback": { "en": "Pollen does not throw away a chromosome after forming. Instead, meiosis sorts one member of each homologous pair into each grain as it forms." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tall factor destroys the other" },
+      "isCorrect": false,
+      "feedback": { "en": "A dominant spelling like T hides t in the plant's height, but it never destroys t. Both T and t pass whole into half the pollen grains each." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Meiosis parts homologous pairs" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mitosis splits the factor pair" },
+      "isCorrect": false,
+      "misconception": "mitosis-halves-chromosomes",
+      "feedback": { "en": "Mitosis copies every chromosome and sends both T and t into each daughter cell. Only meiosis separates homologous pairs so each pollen grain gets one." },
+      "whatIf": {
+        "text": { "en": "Suppose mitosis made pollen grains. Then every pollen grain would keep both T and t in full pairs, and fertilisation would double chromosome count each generation, yet in the halving simulation pollen gets one of each pair and count stays steady." }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sorting during meiosis separates each pair only after discarding whichever chromosome came from the mother plant." },
+      "feedback": { "en": "Meiosis does not discard the mother's chromosomes. Each pair separates at random, so half the pollen gets T and half gets t." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each homologous pair separates during meiosis only in hybrids, while pure plants send both factors together." },
+      "feedback": { "en": "Meiosis separates homologous pairs in every sexually reproducing plant, pure or hybrid alike, so every pollen grain gets one of each pair." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "T and t sit on a homologous pair, and meiosis sends one member into each pollen grain." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Mendel's T and t sit on a homologous pair. Meiosis separates each pair so every normal pollen grain receives only one chromosome of that pair, carrying either T or t."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

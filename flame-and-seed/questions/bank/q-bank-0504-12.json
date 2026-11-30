@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0504-12",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "enzyme-optimum-and-slowing-evidence-board",
+  "estimatedTimeSec": 135,
+  "skin": "case",
+  "claim": {
+    "en": "Every enzyme works fastest at 37 degrees, and any drop in speed means the enzyme has unfolded."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "In the dial lab, a human gut enzyme's cuts per second peak at 37 degrees." },
+      "source": { "en": "Gut enzyme temperature run" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Heating that human enzyme to 60 degrees unfolds its pocket and drops cuts per second to zero, even after cooling." },
+      "source": { "en": "Boiling and cooling test" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "An enzyme from a hot-spring bacterium peaks at 80 degrees, keeping its folded pocket active far above 37 degrees." },
+      "source": { "en": "Hot-spring bacterium test" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Adding an inhibitor from the bin lowers cuts per second by sitting in an intact pocket and blocking substrate." },
+      "source": { "en": "Inhibitor bin test" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "When a matching substrate enters an enzyme's pocket, the pocket closes around it in an induced fit to strain the link." },
+      "source": { "en": "Induced-fit readout" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim fails because hot-spring enzymes peak at 80 degrees and inhibitors slow intact folds." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim fails because induced fit unfolds every enzyme pocket whenever a substrate molecule enters." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Human gut enzymes peak at 37 degrees and unfold by 60 degrees, proving the whole claim holds." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "Both against cards carry the weight: the hot-spring enzyme refutes the 37-degree rule, and the inhibitor test shows speed can fall while the fold stays intact." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Two clues match human enzymes, which peak at 37 degrees and unfold by 60. Two clues count against the claim: hot-spring enzymes peak at 80 degrees, and inhibitors slow cuts without unfolding the protein. Induced fit describes how a pocket grips its substrate, not why speed changes."
+  },
+  "explanation": {
+    "en": "Optimum temperatures vary by organism, and enzyme speed can fall without unfolding. An inhibitor slows cuts while the active site remains folded."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

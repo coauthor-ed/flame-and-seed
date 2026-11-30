@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0405-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "amine-vs-carboxyl-in-water",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "An amino acid with an extra amine turns positive in water, while one with an extra carboxyl turns negative. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Amine gives H+; carboxyl takes" },
+      "isCorrect": false,
+      "feedback": { "en": "That reverses the two groups. An amine acts as a base and takes a positive hydrogen ion, while a carboxyl acts as an acid and gives one up." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Amine loses OH-; carboxyl gains" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither group trades hydroxide ions from its own structure here. The extra amine acts as a base and takes a positive hydrogen ion, while the extra carboxyl acts as an acid and gives one up." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Amine takes H+; carboxyl gives" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Amine gains OH-; carboxyl loses" },
+      "isCorrect": false,
+      "feedback": { "en": "Gaining a negative hydroxide ion would make the amine negative, not positive. Instead, the amine takes a positive hydrogen ion and the carboxyl gives one up." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "An amine group is a base that takes a positive hydrogen ion (H+) in water, making the side chain positive. A carboxyl group is an acid that gives up an H+ ion, leaving a negative charge behind."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

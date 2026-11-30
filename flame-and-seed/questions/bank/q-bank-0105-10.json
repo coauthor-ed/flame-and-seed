@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0105-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "hill-not-atom-feelings",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Why does sodium's outer electron move to chlorine when the two atoms meet?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Chlorine wants a full shell" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms have no feelings or wishes. An electron moves to chlorine because it sits at lower energy (lower on the Hill) near chlorine's 17 protons." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium tries to empty its shell" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Sodium does not try to give anything away. Its outer electron sits at higher energy and is pulled off easily by chlorine's stronger nucleus." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra shells strengthen pull" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium and chlorine both have three shells. Extra shells would actually put the outer shell further away and weaken the pull." },
+      "whatIf": { "text": { "en": "Suppose extra shells strengthened an atom's pull on electrons. Then chlorine, with one more shell than fluorine above it, would pull harder than fluorine. It does not: fluorine pulls hardest because extra shells push outer electrons further from the nucleus." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Lower energy near chlorine" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Chlorine is heavier than sodium, so gravity pulls the outer electron to lower energy near chlorine." },
+      "feedback": { "en": "The energy drop comes from electric pull by protons, not gravity. Mass is not what pulls the electron across." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Chlorine has more shells than sodium, giving the electron a deeper outer shell to drop into." },
+      "feedback": { "en": "Sodium and chlorine both use shell three. Adding shells puts outer electrons further out and higher in energy, not lower." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Chlorine's 17 protons pull on shell three harder than sodium's 11, putting the electron lower." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Atoms do not want or try. Chlorine's 17 protons in the nucleus pull on shell three much harder than sodium's 11, so the electron sits at lower energy (lower on the Hill) near chlorine."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

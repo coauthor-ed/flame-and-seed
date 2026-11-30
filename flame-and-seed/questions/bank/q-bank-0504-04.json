@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0504-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "catabolic-only-seed-vs-live-seed",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "In Kabir's world, a seed runs all its catabolic falls and recharges ATP, yet its anabolic machines are all switched off. What happens to that seed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Recharged ATP coins stack up with zero heat wasted, keeping the seed cool." },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": { "en": "No real process couples falls with zero heat loss, and a cell cannot stockpile all its store as ATP coins. Without anabolic building, no seedling forms and the store burns off as heat." },
+      "whatIf": { "text": { "en": "Suppose recharging and idling wasted zero heat. Then a catabolic-only seed could break down its entire food store without warming the soil. That does not happen: in the sim, the seed turns its whole store into carbon dioxide, water, and heat into the soil like a slow flame." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Food energy vanishes once growth stops, leaving the soil around it cold." },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never vanishes when growth stops. The chemical energy in the seed's store leaves as heat into the soil as food breaks down to carbon dioxide and water." },
+      "probe": { "en": "In Book 1, when a marble slowed down on a rough track, where did its missing height energy actually appear?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Unlinked catabolic falls still push parts uphill to grow a shoot anyway." },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "Downhill falls happening nearby cannot lift an uphill build without coupled anabolic machines. With those machines switched off, no shoot grows." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It burns its store to carbon dioxide and water, warming the soil slowly." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without anabolic building to spend ATP on, catabolic breakdown still releases heat into the soil." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without anabolic reactions, the seed sets fire to its oil store with oxygen from the air just like an open candle." },
+      "feedback": { "en": "A seed does not ignite in an open flame; it breaks food down through slow catabolic steps that release heat quietly into the soil." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Because anabolic reactions normally cool the cell down, stopping them lets the seed's stored heat escape faster." },
+      "feedback": { "en": "Anabolic reactions do not act as coolers; the heat comes from catabolic falls releasing energy with no building work to capture it." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A living seedling couples catabolic falls to anabolic building. Without anabolic reactions, the catabolic-only seed breaks down its food store to carbon dioxide and water and releases the energy as heat into the soil, like a slow flame."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

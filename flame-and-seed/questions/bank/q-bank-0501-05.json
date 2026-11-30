@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0501-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "every-cell-from-a-cell",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Boiled broth sealed in a clean flask grows no living cells until one bacterium enters. What rule does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Broth makes new living cells" },
+      "isCorrect": false,
+      "misconception": "life-from-nonlife",
+      "feedback": {
+        "en": "The sealed broth stayed clear with no cells at all. Living cells appeared only after an existing living cell entered."
+      },
+      "probe": {
+        "en": "In Book 0, what happened when Pasteur's swan-neck broth stayed sealed away from dust for months?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dead cork turns into new cells" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hooke's cork was only dead, empty plant walls. Dead boxes cannot turn into living cells on their own."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every cell comes from a cell" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water drops fuse into a cell" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water molecules alone never fuse into a living cell. Cells arise only by division from earlier living cells."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "New cells form when an existing cell enters boiled broth and mixes with the minerals inside it."
+      },
+      "feedback": {
+        "en": "Minerals in broth do not build a cell with an incoming cell acting as a spark. The incoming cell itself divides to produce the new cells."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Sealed broth carries dormant sparks that can only wake up and build cells after touching a bacterium."
+      },
+      "feedback": {
+        "en": "Sealed broth has no dormant life sparks. The entering bacterium itself grows and divides to make all the new cells."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "New cells form only when an existing living cell divides, never from plain broth alone."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Sealed boiled broth grows no cells on its own. Cells appear only after a living cell enters and divides, showing Virchow and Pasteur's rule that every cell comes from a cell."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0604-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "charging-enzyme-is-sole-bead-check",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Suppose a tRNA with a lysine anticodon is loaded by force with alanine. What happens when it meets a lysine codon?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Alanine is added to the chain" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The ribosome rejects the tRNA" },
+      "isCorrect": false,
+      "misconception": "ribosome-reads-code-itself",
+      "feedback": { "en": "The ribosome only checks that the tRNA's anticodon pairs with the codon. It never checks the bead on the hook." },
+      "probe": { "en": "At the ribosome, which part of the tRNA is checked against the mRNA codon, and where is the amino acid sitting?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The tRNA drops the wrong bead" },
+      "isCorrect": false,
+      "feedback": { "en": "The tRNA does not know which amino acid it carries. Once charged, it delivers whatever bead sits on its hook." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA blocks the wrong amino acid" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA only stores the sequence of letters; it does not inspect tRNA hooks during protein building." },
+      "whatIf": { "text": { "en": "Suppose DNA checked each bead at the ribosome. Then Kabir's force-loaded alanine would have been stopped there, yet the simulation shows the ribosome took it without asking." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The ribosome checks only that codon and anticodon pair, then joins whatever bead is on the hook." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Alanine fits every tRNA hook better than lysine, so the ribosome prefers adding alanine first." },
+      "feedback": { "en": "Alanine was forced onto this tRNA; normally lysine fits the lysine-tRNA hook via its charging enzyme. The ribosome accepts alanine only because the anticodon matches." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The ribosome reads the amino acid's shape directly and switches the mRNA codon to match alanine." },
+      "feedback": { "en": "The ribosome never reads the amino acid's shape or edits mRNA codons. It pairs codon with anticodon and joins whatever bead is attached." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The ribosome checks only that the tRNA's anticodon pairs with the mRNA codon and never inspects the attached amino acid. Because the charging enzyme is the sole bead check, a forced alanine enters the chain."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

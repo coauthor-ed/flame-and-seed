@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0302-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-mole-bridges-atoms-and-balance",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Chemists needed Avogadro's number to link chemical equations to a real balance. Put the four steps of this reasoning in order, from the problem to the bridge, and set aside any card that does not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Bundling only a thousand hydrogen atoms still gives a mass far too tiny for any scale on Earth to read." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Because elements keep fixed relative mass ratios, that same count of any element weighs its relative atomic mass in grams." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A balanced equation counts atoms in small whole ratios, but one atom is far too light for any balance." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Chemists pick one fixed huge count, Avogadro's number, so that one bundle of hydrogen atoms weighs 1 gram." }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Chemists pick a different Avogadro's number for each element so every mole weighs exactly 1 gram." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Gathering atoms into a large pile makes each individual atom heavier until a shop scale can read it." }
+    }
+  ],
+  "explanation": {
+    "en": "Equations count atoms, yet neither one atom nor a thousand atoms can be weighed on Earth. Choosing Avogadro's number scales one bundle of hydrogen to 1 gram, and fixed relative masses make that same count of any element weigh its relative atomic mass in grams. The count never changes per element, and piling atoms together never makes a single atom heavier."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

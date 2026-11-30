@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0805-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "homology-shared-bone-plan",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A seal's flipper pushes through water. A monkey's arm grips branches. What about these two limbs points to a shared ancestor?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One bone plan under the skin" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nothing; different jobs, no kin" },
+      "isCorrect": false,
+      "misconception": "same-use-means-related",
+      "feedback": { "en": "Jobs change with a way of life; the bone plan inside is what gets inherited. Both limbs have one upper bone, two lower bones, wrist bones and five fingers." },
+      "whatIf": { "text": { "en": "Suppose different jobs meant no kinship. Then a flipper and an arm would be built from different bones. They are not: both have one upper bone, two lower bones, wrist bones and five fingers." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One came from the other" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Neither came from the other. Both lines came from an older shared ancestor, and each kept its bone plan." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Seals needed hand-like flippers" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Need does not build bones. A flipper could be built many ways; it uses the same finger bones as an arm because they were inherited." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Swimming and gripping are different jobs, so the jobs cannot explain one shared bone plan; one ancestor can." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Animals that look alike from outside must be related." },
+      "feedback": { "en": "A flipper and an arm look nothing alike from outside. The clue is inside, in the bones." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The jobs are different, so the shared bones are a coincidence." },
+      "feedback": { "en": "One full set of bones, kept in limbs with different jobs, is not chance. It is what inheriting from one ancestor leaves." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A flipper and an arm do different jobs, yet both are built on one bone plan. Bones kept through a change of job point to a shared ancestor."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

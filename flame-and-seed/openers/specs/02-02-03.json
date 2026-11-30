@@ -1,0 +1,170 @@
+{
+ "lesson": "02-02-03",
+ "name": "BendOpener",
+ "kind": "SAB",
+ "motif": "bend",
+ "lighting": "night",
+ "question": "Why is water bent and not straight?",
+ "hook": "Three balls in a line bend as two puffy clouds squeeze in.",
+ "alt": "A library reading table in the late afternoon, a plain table under a lamp.",
+ "aria": "Opening film. Three balls sit in a straight line. Two soft clouds swell on the middle one and push the line into a bend. Kabir folds his arms and looks on. The question appears: Why is water bent and not straight?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian school library at late afternoon, tall shelves of plain book spines on the left and right, a standing lamp glowing at the far left. A plain long wooden reading table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, warm lamp yellow, cream, deep blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "three balls in a straight line"
+  ],
+  [
+   2.0,
+   "two soft clouds swell on the middle ball"
+  ],
+  [
+   3.5,
+   "the line bends"
+  ],
+  [
+   4.5,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "sticks",
+   [
+    740,
+    440
+   ],
+   {
+    "r": 42,
+    "tone": "water",
+    "arms": [
+     {
+      "a": [
+       [
+        2.2,
+        180
+       ],
+       [
+        3.5,
+        142
+       ]
+      ],
+      "len": 118,
+      "r": 24,
+      "tone": "lite"
+     },
+     {
+      "a": [
+       [
+        2.2,
+        0
+       ],
+       [
+        3.5,
+        38
+       ]
+      ],
+      "len": 118,
+      "r": 24,
+      "tone": "lite"
+     },
+     {
+      "a": -145,
+      "len": 86,
+      "cloud": true,
+      "show": [
+       [
+        2.0,
+        0
+       ],
+       [
+        2.9,
+        1
+       ]
+      ]
+     },
+     {
+      "a": -35,
+      "len": 86,
+      "cloud": true,
+      "show": [
+       [
+        2.2,
+        0
+       ],
+       [
+        3.1,
+        1
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "ring",
+   [
+    740,
+    440
+   ],
+   {
+    "t0": 3.5,
+    "r": 120,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   740,
+   400,
+   1.4
+  ],
+  [
+   6.5,
+   740,
+   400,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.1
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "no draw layer: the sticks preset draws the three balls and the two clouds",
+ "shifted": -3
+}

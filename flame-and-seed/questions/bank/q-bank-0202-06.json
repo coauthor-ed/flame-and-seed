@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0202-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "double-plus-two-singles-trigonal",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A central carbon holds one double bond to oxygen and two single bonds to hydrogens, with no spare pairs. What shape is it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tetrahedral: four pairs push" },
+      "isCorrect": false,
+      "misconception": "double-bond-counts-as-two-groups",
+      "feedback": { "en": "Although four electron pairs are shared, the two pairs in the double bond stay together as one group. That makes three groups around carbon, not four." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Trigonal: three cloud groups" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Linear: oxygen pulls straight" },
+      "isCorrect": false,
+      "feedback": { "en": "A linear shape comes from two groups around the central atom. Here carbon holds one double-bond group plus two single-bond groups: three groups in all." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flat square: four bonds flat" },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Four groups would lift into a tetrahedron rather than a flat square, and here the double bond counts as one group, leaving three groups in a flat triangle." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "One double bond counts as one cloud group, and the two single bonds add two more groups. Three groups around carbon spread into a flat trigonal shape at about 120 degrees."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

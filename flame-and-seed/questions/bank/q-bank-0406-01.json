@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0406-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "crowding-negative-phosphates-costs-energy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In water, pushing a third phosphate group onto a chain of two phosphates costs energy. What resists the push?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Repulsion of negative charges" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Crowding of four oxygen atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "The four oxygens stay unchanged even when the negative charge is switched off, yet uncharged phosphates join without resistance. Charge repulsion causes the push." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mass of heavy phosphorus atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphorus mass does not resist joining the chain. In the uncharged-phosphate test, the exact same phosphorus atoms join without resistance." },
+      "whatIf": { "text": { "en": "Suppose the resistance came from the mass of heavy phosphorus atoms rather than negative charge. Then switching off the negative charge while keeping phosphorus and its four oxygens unchanged would still make joining three phosphates hard. That does not happen: uncharged phosphates join with no resistance." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Attraction of opposite charges" },
+      "isCorrect": false,
+      "feedback": { "en": "Opposite charges pull together and fall down the charge Hill instead of resisting. Each phosphate in water carries negative charge, so like charges push apart." },
+      "probe": { "en": "In water, what charge does each phosphate group carry after giving up its hydrogen ions, and how do two groups with that same charge act when pushed close?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Phosphorus is a metal that steals electrons from water, leaving each phosphate group with a negative charge." },
+      "feedback": { "en": "Phosphorus is a non-metal, not a metal. Its oxide is an acid in water that gives up hydrogen ions, leaving the negatively charged phosphate group." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every phosphate carries negative charge in water, so forcing a third one close climbs the charge Hill." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The negative charges repel only because water actively pushes all charged groups apart whenever they come close." },
+      "feedback": { "en": "Like charges repel each other directly. Water actually grips the separated charges tightly rather than pushing them apart." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In water, each phosphate group carries negative charge after giving up hydrogen ions. Pushing a third negatively charged phosphate onto two others forces like charges close together, climbing the charge Hill."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

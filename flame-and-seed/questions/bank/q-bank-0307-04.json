@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0307-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "rinsing-reverses-turmeric-stain",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "Ajji rubs soap onto a yellow turmeric stain and the spot turns red while her wet fingers feel slippery. When Kabir rinses the cloth under running tap water, the red fades back to yellow. Why did rinsing restore the yellow colour?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tap water is a harsh acid that permanently breaks down the soap and strips away all red colour molecules from the cotton cloth." },
+      "isCorrect": false,
+      "feedback": { "en": "Tap water is nearly neutral, not an acid, and the yellow turmeric stain is still on the cloth rather than stripped away." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The red colour was only a soapy coating sitting on top of the cloth, because a base cannot alter a dye molecule's colour." },
+      "isCorrect": false,
+      "feedback": { "en": "White soap has no red pigment of its own. The turmeric molecule itself changes colour when a base takes a hydrogen ion from it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Turmeric turns red only while fingers feel soapy, because slippery feel on skin is what makes any liquid behave like a base." },
+      "isCorrect": false,
+      "misconception": "taste-decides-acid-base",
+      "feedback": { "en": "Slippery feel is only your skin's response to hydroxide ions, not the cause of being a base. Hydroxide ions, not soapy feel, turned the turmeric red." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rinsing washed away the soap's hydroxide ions, so turmeric molecules took back hydrogen ions and returned to yellow." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Running tap water washes away the soap's hydroxide ions, so the turmeric molecules gain hydrogen ions back and return to their yellow electron sharing. Tap water is nearly neutral, and the colour change flips back and forth inside the dye molecules."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

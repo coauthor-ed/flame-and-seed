@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0606-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "allosteric-shape-change-by-collision",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A bacterium has no brain, yet its lac operon switches on when lactose arrives. What flips that switch?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The cell senses food and reacts" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "A bacterium does not know lactose is there. Switch proteins flip only when small molecules bump into them and change their shape." },
+      "probe": { "en": "In the Crowd inside a bacterium, what actually brings allolactose to the repressor's second pocket?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lactose digests the repressor" },
+      "isCorrect": false,
+      "feedback": { "en": "Lactose does not break the repressor protein down. Allolactose bends it reversibly, so when lactose runs out it grips DNA again." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Genes read the bath themselves" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "DNA cannot detect sugars in the bath. Only shaped molecules colliding by chance with the repressor's second pocket change whether DNA is gripped." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bumps bend the lac repressor" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Random collisions land allolactose in the second pocket, bending the repressor off DNA." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Random collisions bend the repressor off DNA because lactose permanently breaks the protein." },
+      "feedback": { "en": "Allolactose only bends the repressor's fold temporarily. Once lactose is gone, the repressor snaps back to its DNA-gripping shape." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Collisions flip the switch because the bacterium aims lactose straight at the promoter." },
+      "feedback": { "en": "Nothing aims molecules inside the cell, and allolactose fits the repressor's second pocket, not the promoter." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Some incoming lactose turns into allolactose, which bumps randomly from the Crowd into the repressor's second pocket. Fitting that pocket bends the repressor's fold so it lets go of DNA."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0509-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "short-staircase-pumps-ions-for-dam",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Between the two chlorophyll towers, the lifted electron falls down a short staircase of pullers. What does that fall do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It builds glucose right there" },
+      "isCorrect": false,
+      "misconception": "light-reactions-make-sugar-directly",
+      "feedback": { "en": "No sugar is built inside the thylakoid staircase. As the electron falls between towers, it pumps hydrogen ions into the disc to fill a dam." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It splits CO2 into oxygen gas" },
+      "isCorrect": false,
+      "misconception": "photosynthesis-oxygen-from-co2",
+      "feedback": { "en": "Oxygen gas comes from splitting water at the first tower's hole, not from splitting CO2 on the staircase. The fall pumps hydrogen ions into the disc." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It lifts electrons onto NADP+" },
+      "isCorrect": false,
+      "feedback": { "en": "The fall moves the electron downhill, not uphill onto NADP+. A second photon lift at the second tower raises it high enough for NADP+." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It pumps ions into the disc" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "As the electron steps down the short staircase of pullers between the two towers, it pumps hydrogen ions across the thylakoid membrane into the disc, filling an ion dam."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

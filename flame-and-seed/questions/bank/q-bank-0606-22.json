@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0606-22",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "seed-builds-its-own-readers-cookbook-cannot",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Both a cookbook and a seed carry exact recipes in order. Why can the seed build from its recipes without help?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It builds its own tape readers" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It sends master DNA to ribosomes" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "Master DNA stays safely inside the nucleus and only sends out mRNA copies. A seed builds without outside help because its own RNA and protein readers act on those copies." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "DNA builds every protein itself" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA cannot assemble proteins on its own; it only stores sequence order. Machines made from the tape, such as ribosomes and copyists, read the messages and build proteins." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA copies pages faster than ink" },
+      "isCorrect": false,
+      "feedback": { "en": "Speed of copying does not explain why a seed needs no outside cook. A cookbook waits forever for a reader, whereas a live seed carries internal machines that read its tape." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A cookbook waits for an outside cook to read and act on its pages. A live seed carries readers built from its own tape that copy messages, read them, and build new readers and cell parts."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

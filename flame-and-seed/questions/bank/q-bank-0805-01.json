@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0805-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "population-changes-not-individuals",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Birds eat the pale beetles on dark bark. After many generations, most beetles are dark. Did any single beetle turn darker?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, each darkened to hide" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "A beetle cannot change its colour to hide. Each one was born its colour, and the birds took the pale ones before they bred." },
+      "probe": { "en": "In the hunting sim, what happened to a beetle you spotted first? Did it change colour, or was it gone before it had young?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No, dark ones lived to breed" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes, bark rubbed off on them" },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "Colour comes from the parents, not from the bark. A beetle is born the colour its parent was born." },
+      "whatIf": { "text": { "en": "Suppose the bark rubbed dark onto each beetle. Then pale beetles would darken on the bark even with no birds. That does not happen: with no hunting, the colours only drifted and spread." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes, each changed a bit in life" },
+      "isCorrect": false,
+      "misconception": "individuals-evolve",
+      "feedback": { "en": "A single beetle keeps the colour it was born with all its life. The change is in the population: which beetles were left to breed." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The birds removed pale beetles before they bred, so dark parents had more of the young." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A beetle that hides on dark bark for long enough slowly turns dark." },
+      "feedback": { "en": "Hiding does not change the colour a beetle was born with. Its young are born the colour their parents were born." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The beetles needed to be dark, so they became dark." },
+      "feedback": { "en": "Need does not change a colour. Pale beetles needed to hide too, and they were still eaten." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "No beetle changed. The birds removed pale beetles before they bred, so each generation had more dark parents, and the population turned dark."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

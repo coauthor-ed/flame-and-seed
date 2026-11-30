@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0404-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "flipped-rice-same-burn-flat-blood-glucose",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Every alpha link in a plate of cooked rice flips to beta. Compared with ordinary rice, what changes when you burn or eat it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same burn, flat blood glucose" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Zero burn, flat blood glucose" },
+      "isCorrect": false,
+      "feedback": { "en": "Flipping alpha links to beta keeps the exact same atoms and bond counts, so burning still releases the exact same heat per gram." },
+      "whatIf": { "text": { "en": "Suppose flipping alpha links to beta wiped out the rice's burning energy. Then a gram of flipped rice would give zero kilojoules under a burner. That does not happen: both plates hold the same atoms and bonds, so both release the same energy when burned." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Same burn, normal blood glucose" },
+      "isCorrect": false,
+      "misconception": "burning-energy-means-digestible-food",
+      "feedback": { "en": "Equal burning energy does not mean your gut can absorb it. Your alpha cutter slides off beta links, so no glucose enters your blood." },
+      "probe": { "en": "In the flipped-rice run, what happened when your gut's alpha cutter tried to grip the beta links over four hours?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Half burn, slow blood glucose" },
+      "isCorrect": false,
+      "feedback": { "en": "Beta links do not cut burning energy or digestion in half. Burning stays identical, while human digestion drops to zero because the alpha cutter cannot grip beta links." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Burning stays equal, and blood stays flat because beta-linked chains hold no glucose rings." },
+      "feedback": { "en": "Flipped rice is still built entirely from glucose rings. Blood glucose stays flat because human cutters cannot fit the beta link to free those rings." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Burning stays equal because fire needs no cutters, and blood stays flat because beta chains dissolve too slowly." },
+      "feedback": { "en": "Ordinary starch does not dissolve into single sugars on its own either. Blood glucose stays flat because the gut's alpha cutter cannot grip beta links." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Burning stays equal from identical atoms and bonds, while blood stays flat as alpha cutters miss beta links." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Ordinary rice and link-flipped rice hold the exact same atoms and bonds, so both give the same energy when burned. Yet the human alpha cutter slides off beta links, leaving blood glucose flat as the chain passes through uncut."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

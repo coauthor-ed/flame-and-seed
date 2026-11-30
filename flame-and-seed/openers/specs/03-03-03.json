@@ -1,0 +1,115 @@
+{
+  "lesson": "03-03-03",
+  "name": "RopeOpener",
+  "kind": "DET",
+  "motif": "tug-slide",
+  "lighting": "dusk",
+  "question": "Who really wins the tug of war?",
+  "hook": "A knot on the rope slides nearly all the way to one side.",
+  "alt": "A village playground at evening, a low stone platform across the width.",
+  "aria": "Opening film. A rope is stretched between two posts with a bright cloth tied at the middle. The cloth slides almost all the way to the right post and stops. Kabir crosses his arms. The question appears: Who really wins the tug of war?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village playground at evening, a banyan tree on the left and a plain mud wall behind, a pair of low goalposts at the far right. A plain low stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: earth brown, banyan green, evening orange, dusk blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-arms-crossed"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a rope between two posts"
+    ],
+    [
+      1.5,
+      "the cloth starts at the middle"
+    ],
+    [
+      3.0,
+      "it slides nearly to the right"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "zip",
+      "rope",
+      [
+        480,
+        578
+      ],
+      [
+        880,
+        578
+      ],
+      {
+        "t0": 1.5,
+        "dur": 1.6,
+        "bend": 0,
+        "tone": "flame"
+      }
+    ],
+    [
+      "ring",
+      [
+        850,
+        578
+      ],
+      {
+        "t0": 3.2,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-arms-crossed",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: two posts at [480,552] and [880,552], a rope between them, and a bright cloth that slides from the middle to 80 percent right between 1.5 s and 3.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.2
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 78
+}

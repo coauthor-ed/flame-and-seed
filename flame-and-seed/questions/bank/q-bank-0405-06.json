@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0405-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "condensation-releases-water-link",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Two amino acids join by a peptide bond, like a sugar link or ester. What leaves as they join?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A nitrogen gas molecule" },
+      "isCorrect": false,
+      "feedback": { "en": "Nitrogen does not leave as gas. The nitrogen of the amine stays in the chain and bonds directly to the carbon of the next bead's carboxyl." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A single water molecule" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "A whole side-chain group" },
+      "isCorrect": false,
+      "feedback": { "en": "The side chain stays attached to the central carbon. Only an O-H from the carboxyl and an H from the amine leave together as water." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A carbon dioxide molecule" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide does not leave during peptide condensation. The carboxyl carbon stays to form the peptide bond while O-H and H leave as water." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Making a peptide bond is a condensation reaction, just like forming an ester or a sugar link. An O-H from one bead's carboxyl and an H from the next bead's amine leave as one water molecule."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

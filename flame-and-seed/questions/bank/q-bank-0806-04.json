@@ -1,0 +1,29 @@
+{
+  "id": "q-bank-0806-04",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "inherited-ancestry-clues-vs-way-of-life-clues",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Sort each feature into whether it is a clue to shared ancestry or a trait shaped by a way of life."
+  },
+  "categories": [
+    { "id": "inherited", "label": { "en": "Inherited from a shared ancestor" } },
+    { "id": "way-of-life", "label": { "en": "Shaped by how and where it lives" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Five finger bones inside a whale's flipper" }, "correctCategoryId": "inherited" },
+    { "id": "chip-2", "text": { "en": "Streamlined swimming body on a whale and a fish" }, "correctCategoryId": "way-of-life" },
+    { "id": "chip-3", "text": { "en": "Fur and milk glands on an egg-laying platypus" }, "correctCategoryId": "inherited" },
+    { "id": "chip-4", "text": { "en": "Flapping wings on a sparrow and a butterfly" }, "correctCategoryId": "way-of-life" },
+    { "id": "chip-5", "text": { "en": "Flowers and seeds on a thorny cactus" }, "correctCategoryId": "inherited" },
+    { "id": "chip-6", "text": { "en": "Spiny, leafless green desert stems on a cactus" }, "correctCategoryId": "way-of-life" }
+  ],
+  "explanation": {
+    "en": "Hand bones, fur, milk, flowers, and seeds trace back to ancestors. Streamlined bodies, butterfly-vs-bird wings, and spiny desert stems come from similar ways of life."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

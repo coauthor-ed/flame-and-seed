@@ -1,0 +1,62 @@
+{
+  "id": "q-l05-01-01-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir looks again at the cut-open wall: a row of charged heads, an oily middle two tails thick, a row of charged heads. He imagines dropping salt into the water outside the bubble, and then a little oil-loving dye. Which one would get in, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The bubble's middle is two oily tails thick. Anything oily can dissolve in it and cross. A charged ion cannot enter an oily layer, so salt stays out."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The bubble has holes just the size of dye."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "There are no holes. The dye dissolves into the oily middle and out the other side, the way wax dissolves in oil."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Salt is too heavy."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ions are tiny. What stops them is charge: an ion with its water shell cannot enter oil."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The bubble is closed, so nothing gets in."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The dye got in. The wall is choosy, not sealed, and the choosing is by oiliness."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The wall's middle is oil. Ask of anything: can it dissolve in oil? Oil-lovers pass. Charges are stopped."
+  },
+  "hints": [],
+  "tags": [
+    "mod-05-01"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

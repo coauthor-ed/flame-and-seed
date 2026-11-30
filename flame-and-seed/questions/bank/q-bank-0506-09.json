@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0506-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "glycolysis-invests-to-split",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Glycolysis spends two ATP on each glucose before it makes any. What does that early spending do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Warms the sugar up to start it" },
+      "isCorrect": false,
+      "feedback": { "en": "The two ATP are not spent as heat. Their tags go onto the sugar itself and stay there until it splits." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tags the sugar so it splits" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pulls oxygen into the cell" },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": { "en": "None of the ten steps uses oxygen. Bacteria with no air at all still run glycolysis." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pays the power plant to start" },
+      "isCorrect": false,
+      "misconception": "glycolysis-in-mitochondria",
+      "feedback": { "en": "Glycolysis runs in the cytosol, outside the power plant. The tags from the two spent ATP stay on the sugar." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A tag on each end makes the glucose unstable enough to break into two pieces. Those pieces then earn four ATP, so the investment pays back."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

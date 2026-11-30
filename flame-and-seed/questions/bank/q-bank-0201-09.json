@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0201-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "uneven-sharing-in-water",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Oxygen steals electrons from magnesium, forming ions. Hydrogen pulls far harder than magnesium, yet less than oxygen. What bond forms in water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Shared evenly right in centre" },
+      "isCorrect": false,
+      "feedback": { "en": "Equal sharing happens only when both atoms pull equally, as in H2 or O2. Oxygen pulls harder than hydrogen, so the shared electrons sit closer to oxygen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shared unevenly toward oxygen" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stolen because oxygen wants 8" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms have no wishes, and oxygen reaches eight by sharing too. Because hydrogen pulls hard enough, oxygen cannot steal its electron outright." },
+      "probe": { "en": "Does oxygen need to steal electrons to reach eight, or can it reach eight another way when its partner also pulls hard?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stolen: oxygen always steals" },
+      "isCorrect": false,
+      "misconception": "bond-type-fixed-by-element",
+      "feedback": { "en": "No element is locked to one bond type. Oxygen steals from weakly pulling magnesium, yet shares electrons with harder-pulling hydrogen." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen pulls harder than hydrogen, yet not far enough harder to pull the pair completely across." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen has six outer electrons while hydrogen has one, so sharing always leans toward the bigger number." },
+      "feedback": { "en": "Outer electron count alone does not decide who pulls harder. Pull strength on the Tug-of-War decides where the shared pair sits." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Hydrogen is a gas and oxygen is a gas, and two gases can only share unevenly without ever making ions." },
+      "feedback": { "en": "State of matter does not set the bond; two identical oxygen atoms share evenly. Sharing is uneven here because oxygen pulls harder than hydrogen." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Hydrogen pulls hard enough that oxygen cannot steal its electron outright, yet oxygen still pulls harder than hydrogen. So the shared pair sits off-centre toward oxygen: an uneven covalent bond."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

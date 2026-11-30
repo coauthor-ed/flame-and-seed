@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0601-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "sulphur-labels-protein-not-dna",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Hershey and Chase needed one label for protein and another for DNA. Why did radioactive sulphur mark only the phage coat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "DNA refuses radioactive atoms" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "DNA readily takes up radioactive phosphorus. Sulphur stays out of DNA because none of DNA's nucleotides contain sulphur."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Phosphorus keeps sulphur out" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Phosphorus does not block sulphur. Two of protein's amino acids contain sulphur, while DNA's nucleotides have none."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sulphur is in protein, not DNA" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Phosphate sits only in the coat" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Phosphate sits in every nucleotide of DNA, not in the protein coat. That is why phosphorus labelled the DNA core instead."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "explanation": {
+    "en": "Two amino acids in protein contain sulphur, whereas DNA has none. Conversely, DNA has phosphorus in every nucleotide, so the two labels cleanly separated coat from core."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

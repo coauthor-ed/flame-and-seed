@@ -1,0 +1,62 @@
+{
+  "id": "q-l05-08-02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir says the burning feeling in his calves after a sprint \"is the lactic acid dissolving the muscle\". What is closer to the truth?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The muscle switched to fermentation because the staircase could not empty buckets fast enough. While the sprint is on, hydrogen ions pile up, and that is what the burn is. Lactate is not the culprit and not a poison. It is a fuel, and the blood carries it off to the heart and liver, where it is burnt or rebuilt into glucose over the next half hour. The burn itself fades long before the lactate is gone. Nothing dissolves."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The acid dissolves the muscle."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Lactic acid is weak, and the blood's buffer handles it within minutes. The burn is a signal, not damage."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The muscle ran out of oxygen and died a little."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Muscle does not die from a sprint. It ferments for a while, and switches back when breathing catches up."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The burn is the coins running out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A muscle out of ATP locks. It does not burn. The burn is the acid."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Match the symptom to the pathway. Sprint means fermentation, and fermentation means lactate, but the lactate is the fuel the muscle made, not the thing that hurts. What the sprint costs is the acid that comes with it, and that is what the burn is. The burn fades within a minute or two of stopping; the lactate takes half an hour to clear, and the liver is only part of where it goes."
+  },
+  "hints": [],
+  "tags": [
+    "mod-05-08"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

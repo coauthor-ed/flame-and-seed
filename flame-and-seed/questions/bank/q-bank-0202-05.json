@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0202-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "co2-double-bonds-linear",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In carbon dioxide, carbon holds two double bonds (four shared pairs in all) and no spare pairs. What shape does it take?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bent, from four separate pairs" },
+      "isCorrect": false,
+      "misconception": "double-bond-counts-as-two-groups",
+      "feedback": { "en": "The two shared pairs of a double bond stay together between the same two atoms and push as one group, not as two separate groups." },
+      "probe": { "en": "Can the two shared pairs of one double bond point in two different directions away from the same oxygen? What shape does real carbon dioxide have?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Right angle, at 90 degrees" },
+      "isCorrect": false,
+      "feedback": { "en": "A 90-degree right angle would leave one whole side empty. Here the two double-bond groups push completely opposite ways into a 180-degree line." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Trigonal, at 120 degrees" },
+      "isCorrect": false,
+      "feedback": { "en": "A trigonal shape at 120 degrees comes from three cloud groups around the central atom. Carbon in carbon dioxide has only two groups." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Linear, as two cloud groups" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every molecule with three atoms always stretches into a straight line so the outer atoms stay far apart." },
+      "feedback": { "en": "Having three atoms does not force a straight line. Shape depends on how many cloud groups sit around the central atom." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only one pair in each double bond is negative, so the other pairs do not push at all." },
+      "feedback": { "en": "All electrons are negative and repel. A double bond acts as one group because its two pairs stay together between the same two atoms, not because one pair loses charge." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each double bond pushes as one cloud group, so carbon has two groups pointing opposite ways." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Each double bond is two shared pairs travelling together as one cloud group. Two groups around carbon push opposite ways into a linear shape at 180 degrees."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

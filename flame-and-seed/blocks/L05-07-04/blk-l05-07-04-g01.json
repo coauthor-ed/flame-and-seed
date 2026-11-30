@@ -1,0 +1,14 @@
+{
+  "id": "blk-l05-07-04-g01",
+  "type": "mini-game@1",
+  "src": "simulations/L05-07-04/DamTurbineScene-challenge.js",
+  "objective": {
+    "en": "Bank twenty coins of ATP in the till without punching a single hole in the wall."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0303-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "oxidation-number-is-bookkeeping-not-ions",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In water, hydrogen has oxidation number plus 1 and oxygen has minus 2. What does this score mean?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water holds H+ and O2- ions" },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "Water is made of neutral H2O molecules sharing electron pairs, not full ions. The plus 1 and minus 2 are only bookkeeping scores." },
+      "whatIf": { "text": { "en": "Suppose water really contained full H+ and O2- ions like dissolved salt does. Then pure distilled water would conduct electricity and light the LED just like salt water. It does not: pure distilled water left the LED dark." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Score if O took shared pairs" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hydrogen lost a real electron" },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "Nobody in a water molecule actually lost a whole electron. The pair is still shared, just pulled closer to oxygen." },
+      "probe": { "en": "Did pure distilled water conduct and light the LED like salt water, or stay dark?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen wants two extra bonds" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms do not want things, and the score is not a wish for more bonds. It counts what would happen if oxygen took both shared pairs." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "An oxidation number is bookkeeping: assigning shared pairs to the stronger puller lets covalent redox show up." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen actually rips both shared electron pairs clean off hydrogen whenever water sits in a glass at room temperature." },
+      "feedback": { "en": "If oxygen truly ripped the pairs off, water would be made of free ions and would light the LED, which pure water does not." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen gets both shared pairs on the scoreboard simply because oxygen atoms are heavier than hydrogen." },
+      "feedback": { "en": "Mass does not decide the Tug-of-War; pull strength does. Heavier atoms do not always pull electrons harder." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "An oxidation number is bookkeeping, not a real ion charge. In water, oxygen and hydrogen still share pairs, and the score only asks what the count would be if oxygen took them wholly."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

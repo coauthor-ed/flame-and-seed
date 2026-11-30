@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0407-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "base-pairing-uses-weak-h-bonds-not-covalent",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two paired RNA strands are warmed gently and drift apart into intact single strands. Which bonds broke between the two strands?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Peptide bonds across sugars" },
+      "isCorrect": false,
+      "feedback": { "en": "Peptide bonds join amino acids in proteins, not paired bases in RNA." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Covalent bonds between bases" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "Covalent bonds hold atoms together inside each strand and survive gentle warming. The weaker pulls holding the two strands together are hydrogen bonds." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ionic bonds between phosphates" },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphates carry negative charges along the outside spines and do not form ionic pairs across the middle. Hydrogen bonds link the facing bases." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen bonds between bases" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Facing bases between two paired RNA strands are held by weak hydrogen bonds, so gentle warming separates the strands while leaving every covalent backbone bond intact."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

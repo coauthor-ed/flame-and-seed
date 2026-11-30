@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0508-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sprint-chooses-rate-over-yield",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A ten-second sprinter's calves rely on the short pipeline (glycolysis plus fermentation) instead of only the powerhouse. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It makes ATP faster per second" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It gets more total ATP per gram" },
+      "isCorrect": false,
+      "misconception": "faster-burn-means-more-energy",
+      "feedback": { "en": "Faster does not mean more total energy per gram. The short pipeline gets only two ATP per glucose compared with thirty in the powerhouse, so it burns fifteen times as much sugar per ATP." },
+      "whatIf": { "text": { "en": "Suppose burning glucose faster gave more total ATP per gram. Then a sprinter would get more than thirty ATP per glucose. That does not happen: the short pipeline yields only two ATP per glucose and spends fifteen times more sugar per coin." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It adds extra ATP at lactate" },
+      "isCorrect": false,
+      "misconception": "fermentation-makes-atp-itself",
+      "feedback": { "en": "Making lactate from pyruvate adds zero ATP. The only two ATP come from glycolysis, and the lactate step just empties NADH so glycolysis can keep going." },
+      "probe": { "en": "In the idli-batter lesson, how many ATP coins were made when NADH handed electrons to pyruvate, and why did the cell run that step?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It makes zero muscle acid waste" },
+      "isCorrect": false,
+      "feedback": { "en": "Running glycolysis with lactate fermentation produces acid that builds up in the muscle. That acid is why the short pipeline puts on a brake after a short burst." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The short pipeline delivers ATP faster because NADH dumps electrons into cell water straight away." },
+      "feedback": { "en": "NADH cannot drop electrons into cell water. It must hand them to pyruvate to return NAD+ so glycolysis can keep running." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The short pipeline runs in the cytosol without waiting for oxygen or slow powerhouse enzymes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Ten-second muscles use the short pipeline because fermentation skips glycolysis and makes ATP directly." },
+      "feedback": { "en": "Fermentation does not skip glycolysis; it depends on glycolysis for its two ATP and only empties NADH so glycolysis stays running." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In a ten-second sprint, power per second matters more than fuel efficiency. The short pipeline (glycolysis kept running by lactate fermentation) delivers ATP rapidly in the cytosol without waiting for blood oxygen or slower mitochondrial enzymes, even though glycolysis yields only two ATP per glucose and the lactate step adds none."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

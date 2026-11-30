@@ -1,0 +1,121 @@
+{
+ "lesson": "05-07-02",
+ "kind": "biology (L05)",
+ "name": "CarbonTrackerOpener",
+ "motif": "follow-bead",
+ "lighting": "day",
+ "question": "Where does this one carbon atom come out?",
+ "hook": "One marked bead rides a wheel of eight stations and leaves as a puff of breath.",
+ "alt": "A bead shop in the late morning, a plain wooden counter with jars of plain coloured beads on shelves at the left.",
+ "aria": "Opening film. A wheel of eight white stations stands on the shop counter. A two-bead piece rolls in and joins it at the top; one of its beads is gold. The gold bead rides round the wheel. On each turn grey puffs leave at two stations, but the gold bead goes round again. On the third turn it leaves too, inside a puff of breath that floats away. Ajji watches. The question appears: Where does this one carbon atom come out?",
+ "backdropFrom": "media/L04-05-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A colourful Indian bead shop at noon, shelves with jars of plain coloured beads on the left wall, a doorway of bright light on the right. A plain wooden shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, marigold, sky blue, leaf green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a wheel of eight stations"
+  ],
+  [
+   0.8,
+   "one gold bead rides round"
+  ],
+  [
+   2.6,
+   "grey beads drop out"
+  ],
+  [
+   4.6,
+   "Ajji slides in, watching"
+  ],
+  [
+   5.2,
+   "the gold bead leaves as a puff of breath"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "breath",
+   [
+    672,
+    120
+   ],
+   [
+    900,
+    -10
+   ],
+   {
+    "t0": 5.2,
+    "dur": 1.4,
+    "tone": "lite",
+    "bend": -60
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    240
+   ],
+   {
+    "t0": 5.8,
+    "r": 170,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a wheel of eight round stations (lite, r 16) centred on [672,380], radius 130; one gold bead (r 10) rides round it twice between 0.8 and 4.8 s, and at stations three and six a small grey bead drops out",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   320,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -140,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

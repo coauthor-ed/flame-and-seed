@@ -1,0 +1,44 @@
+{
+  "id": "les-04-03-03",
+  "lessonId": "les-04-03-03",
+  "type": "lesson",
+  "title": {
+    "en": "Kinks"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s00-open.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s01.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s02.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s03.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s04.json"
+    },
+    {
+      "blockRef": "questions/L04-03-03/q-l04-03-03-s05.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-a01.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s06.json"
+    },
+    {
+      "blockRef": "blocks/L04-03-03/blk-l04-03-03-s07.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

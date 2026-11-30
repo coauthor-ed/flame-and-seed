@@ -1,0 +1,112 @@
+{
+ "lesson": "05-07-01",
+ "kind": "biology (L05)",
+ "name": "TwoWallsOpener",
+ "motif": "fold-wall",
+ "lighting": "day",
+ "question": "Why would a power plant need two walls?",
+ "hook": "A bean-shaped bag has a second wall folded up inside it.",
+ "alt": "A haveli courtyard at midday, a stone platform between arches.",
+ "aria": "Opening film. A bean-shaped bag lies in the courtyard. A second, green wall draws itself inside it, folded into fingers. Gold dots inside are pushed out across the inner wall and crowd into the thin gap between the two walls. Then a few rush back in through one gate, and a small wheel there spins. Kabir kneels to look. The question appears: Why would a power plant need two walls?",
+ "backdropFrom": "media/L03-05-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian haveli courtyard at midday, carved stone arches on the back wall, a small fountain basin at the far left. A plain flat stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sandstone, arch cream, sky blue, midday gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-kneel-look"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a bean-shaped bag"
+  ],
+  [
+   1.6,
+   "a second wall folds up inside"
+  ],
+  [
+   3.8,
+   "a bead crosses both walls"
+  ],
+  [
+   4.6,
+   "Kabir slides in, kneeling to look"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    468
+   ],
+   {
+    "r": 130,
+    "splits": [],
+    "threads": 0,
+    "tone": "warm"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    468
+   ],
+   {
+    "t0": 5.8,
+    "r": 160,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-kneel-look",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer inside the bag: from 1.6 s a second wall (leaf tone) draws itself as a zigzag of eight folds; at 3.8 s a gold bead (r 9) crosses the outer wall and then the inner wall",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 88,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

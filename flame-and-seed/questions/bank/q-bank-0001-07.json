@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0001-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "drying-stops-microbe-growth",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Ajji's sun-dried mango slices keep for months in an open basket. Why do they not rot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No microbes ever land on them" },
+      "isCorrect": false,
+      "feedback": { "en": "An open basket has no lid, wax or oil to shut dust out. Microbes from the air still fall onto the mango slices." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Drying killed every microbe" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling kills microbes already inside food, but sun-drying does not kill every microbe that lands later. It stops them from growing." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Microbes land but cannot grow" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The basket keeps all dust away" },
+      "isCorrect": false,
+      "feedback": { "en": "Only a closed barrier like a lid, wax or oil keeps dust and microbes out. An open basket lets air and dust reach the slices." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Food keeps for three different reasons: boiling kills microbes, a lid or wax blocks them, and drying removes water so they cannot grow. In an open basket microbes still land on the dried mango, but they cannot grow there."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

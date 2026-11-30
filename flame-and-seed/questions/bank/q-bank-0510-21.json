@@ -1,0 +1,88 @@
+{
+  "id": "q-bank-0510-21",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "medium-steps-catch-atp",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "How do medium energy drops compare with one big drop when a cell breaks down sugar?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One big drop catches more ATP" },
+      "isCorrect": false,
+      "misconception": "bigger-fall-catches-more",
+      "feedback": {
+        "en": "One big drop releases nearly all of the energy at once as heat, pressing at most a tiny fraction as ATP or none at all."
+      },
+      "probe": {
+        "en": "In Level 1 of the slow-fire game, when Kabir walked straight down the single big drop instead of the enzyme pads, how many ATP coins popped out?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "More steps create extra energy" },
+      "isCorrect": false,
+      "misconception": "steps-make-more-energy",
+      "feedback": {
+        "en": "Steps never create extra energy. They only change how much of sugar's fixed energy store is caught in ATP instead of escaping as heat."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Medium steps make zero heat" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": {
+        "en": "Every step still releases some heat. Medium steps catch about a third of sugar's energy as ATP, while about two-thirds leaves as heat."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose medium steps turned all of sugar's energy into ATP with zero heat. Then a germinating seed would stay cold to the touch. That does not happen: every drop releases some heat, and only about a third is caught as ATP."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Medium drops match one ATP" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Medium steps create extra energy out of nothing so each enzyme pad can lift an ATP coin."
+      },
+      "feedback": {
+        "en": "Steps never create extra energy. They only catch part of the fixed energy already stored in sugar."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each medium step cools the sugar down to zero heat, allowing the cell to convert every bit of energy into an ATP coin."
+      },
+      "feedback": {
+        "en": "Even medium steps release about two-thirds of the drop as heat. They only match the drop size to the energy needed to press one ATP."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each medium step releases enough energy to press one ATP coin, instead of wasting one huge drop mostly as heat."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A single huge energy drop wastes almost everything as heat. Stepping sugar down in medium drops matches each drop to the size needed to press one ATP coin, catching far more of the fixed energy."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

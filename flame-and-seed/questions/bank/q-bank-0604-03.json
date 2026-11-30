@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0604-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "trna-two-ends-no-self-knowledge",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A tRNA carries an anticodon at one end and a hook at the other. How does it get the right bead?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its anticodon pulls the bead in" },
+      "isCorrect": false,
+      "feedback": { "en": "A tRNA cannot sense or pull its own amino acid. A matching charging enzyme pairs the two in its pockets." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The ribosome loads its hook" },
+      "isCorrect": false,
+      "feedback": { "en": "The ribosome receives tRNAs that are already charged and never attaches beads onto empty hooks. Charging enzymes do that job earlier." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "An enzyme pairs it using ATP" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only one bead fits that hook" },
+      "isCorrect": false,
+      "feedback": { "en": "As the forced-loading simulation showed, another bead can sit on the hook if put there. The charging enzyme's two pockets keep the pairing accurate." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A charging enzyme has one pocket for the tRNA shape and one pocket for the matching amino acid. When both pockets are filled, it uses one ATP to join the amino acid onto the tRNA hook."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

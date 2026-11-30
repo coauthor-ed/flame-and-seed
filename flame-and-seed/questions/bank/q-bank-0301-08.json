@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0301-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "count-match-guarantees-mass-match",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "In the Lens pan sim, the pans count atoms rather than weighing grams, yet the balanced pans always agree with a real shop balance. Why do matching atom counts guarantee matching mass on a real balance?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every atom of every element carries the exact same mass as any other." },
+      "isCorrect": false,
+      "misconception": "volume-ratio-equals-mass-ratio",
+      "feedback": { "en": "Different elements have very different atom masses: an oxygen atom is much heavier than a hydrogen atom. Mass matches because each element matches separately." },
+      "whatIf": { "text": { "en": "Suppose every element's atoms had the exact same mass. Then water, with two hydrogen atoms for every one oxygen atom, would contain twice as much hydrogen by mass as oxygen. That does not happen: water is always 1 gram of hydrogen for every 8 grams of oxygen because oxygen atoms are 16 times heavier." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Total molecule counts always stay equal on both sides of a reaction." },
+      "isCorrect": false,
+      "feedback": { "en": "Total molecule counts often change: in 2 H2 + O2 giving 2 H2O, three gas molecules become two water molecules. Mass stays equal because every element keeps the same number of atoms on both sides." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each element keeps the same count both sides, so mass must match." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Heat given off in reacting weighs enough to level both pans." },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat has no mass, so it cannot level a balance. The balance stays level because every atom present before the reaction is still present after." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "When each element matches on both sides, the total number of molecules must also stay the same on both pans." },
+      "feedback": { "en": "Molecule counts can change during a reaction, as when three gas molecules form two water molecules. It is keeping every element's atoms intact that keeps the mass fixed." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each element keeping its count fixes the mass because every atom of every element weighs nearly the same." },
+      "feedback": { "en": "Atoms of different elements do not weigh nearly the same: an oxygen atom is 16 times heavier than a hydrogen atom. Mass matches because each element keeps the exact same count on both sides, not because all atoms weigh alike." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "If the left and right sides hold the exact same atoms of every element, their combined mass cannot differ." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Atoms of different elements have different masses, but every atom keeps its own mass when it re-grips. Matching each element's atom count guarantees the same atoms sit on both sides, so the total mass must match."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

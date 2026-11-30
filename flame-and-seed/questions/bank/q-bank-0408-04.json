@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0408-04",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "photo-51-two-chain-helix-evidence-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "Photo 51 gives strong evidence that DNA is a two-chain double helix rather than a straight ladder or three-chain helix."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "The X-ray film shows a clear X pattern, which spirals cast edge on whereas straight ladders cast one streak and coils cast a blur." },
+      "source": { "en": "X-ray pattern geometry" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "A bar is missing at the exact spot predicted for two offset chains, whereas three chains bring that missing bar back." },
+      "source": { "en": "Missing-bar check" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "The bar spacing (3.4 nm per turn, ten rungs per turn) and reach (2.0 nm width) match a two-chain helix model." },
+      "source": { "en": "Spacing and width readings" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Pauling and Corey's three-chain triple helix also scatters X-rays into an X cross on the film." },
+      "source": { "en": "Triple-helix X-ray test" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "No microscope in 1953 could directly see a single DNA molecule; its shape was inferred from X-ray shadows." },
+      "source": { "en": "1953 microscope limit" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "Rosalind Franklin pulled the DNA fibre from calf thymus glands, and Raymond Gosling numbered the plate Photo 51." },
+      "source": { "en": "Lab notebook record" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "support",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The missing bar and exact spacings rule out three chains and confirm two, even though shadows are indirect." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because an X shape fits a double helix, seeing the cross pattern alone proves two chains without checking spacings." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without a direct microscope image of the molecule itself, shadows on X-ray film cannot count as evidence." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": ["c2"],
+    "feedback": { "en": "The missing bar carries the most weight. Without it, the X pattern alone could still fit Pauling's three-chain helix, whereas the missing bar rules out three chains and points to two offset spirals." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Three cards support a two-chain double helix: the X pattern rules out ladders and coils, the missing bar splits two chains from three, and the spacings match 3.4 nm turns and 2.0 nm width. Two cards push back: a triple helix also makes an X, and no microscope showed DNA directly. Where the fibre came from and the plate number are real facts, but they do not test the shape."
+  },
+  "explanation": {
+    "en": "Photo 51 could not show DNA directly under a microscope, and an X shape alone fits three chains too. Combining the X with the missing bar and exact spacings builds a strong indirect case for a two-chain double helix."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

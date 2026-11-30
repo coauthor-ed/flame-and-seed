@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0604-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "muscle-low-oxygen-sickling-chain-of-events",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "A runner with sickle cell disease breathes plenty of air into the lungs, yet her working muscles hurt and small blood vessels get blocked. Why do symptoms strike in hard-working muscles rather than in the lungs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Mutant haemoglobin cannot bind oxygen in the lungs at all, so muscles starve whenever demand rises." },
+      "isCorrect": false,
+      "misconception": "sickle-hb-cannot-fold-or-carry-o2",
+      "feedback": { "en": "Sickle haemoglobin binds oxygen normally in oxygen-rich lungs. Pain and jamming happen in muscles because letting go of oxygen opens the pocket that lets mutant copies stack." },
+      "probe": { "en": "In the blood vessel simulation, at what oxygen level did red blood cells keep their round shape, and when did they bend into sickles?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Muscles take oxygen off haemoglobin, opening the pocket so copies stack into rods and jam vessels." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hard exercise heats the blood enough to snap peptide bonds in haemoglobin inside narrow muscle vessels." },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Exercise warmth does not snap peptide bonds in haemoglobin. Copies stack in working muscles because low oxygen shifts the protein's shape and opens a pocket for the valine patch." },
+      "whatIf": { "text": { "en": "Suppose muscle warmth snapped peptide bonds in haemoglobin. Then healthy runners exercising hard would also get sickled cells and blocked vessels. That does not happen: normal haemoglobin stays round in working muscles." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Muscles make new GAG-to-GUG DNA errors during exercise, which turn round red blood cells into rods." },
+      "isCorrect": false,
+      "feedback": { "en": "The GAG-to-GUG mutation is already present in the gene from the start, not created during exercise. Exercise triggers sickling because working muscles lower oxygen levels." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Releasing oxygen strips iron rings from haemoglobin, so the empty chains collapse into rods." },
+      "feedback": { "en": "Haemoglobin keeps its iron rings when it drops off oxygen. Stacking happens because releasing oxygen changes the protein's shape and opens a surface pocket." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Haemoglobin shifts shape when releasing oxygen, opening a pocket where the next copy's valine patch sticks." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Low oxygen in muscles triggers new GAG-to-GUG mutations that force extra valine beads into haemoglobin chains." },
+      "feedback": { "en": "The mutation is already present in every haemoglobin copy, and no new DNA errors are needed during exercise. Releasing oxygen simply changes the protein's shape." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In the lungs, oxygen binds to haemoglobin and keeps its side pocket closed. In working muscles, haemoglobin lets go of oxygen and shifts shape, opening the pocket so mutant copies stack into rods that sickle red blood cells and jam narrow vessels."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

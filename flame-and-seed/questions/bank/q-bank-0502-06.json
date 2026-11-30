@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0502-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "channel-lining-charge-selectivity",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A narrow channel across a bilayer has a minus-charged lining. Which particle passes through when crowded outside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Negative chloride ions easily" },
+      "isCorrect": false,
+      "feedback": { "en": "A minus-charged lining repels negative chloride ions. Opposite charges attract, so positive ions are the ones that pass." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Positive sodium ions easily" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neutral glucose rings easily" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is too large for a narrow ion tube and needs a shaped carrier pocket that flips, not a narrow ion channel." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Large folded proteins easily" },
+      "isCorrect": false,
+      "feedback": { "en": "A narrow channel is far too tight for large folded proteins; it only admits small ions that match its width and charge." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A narrow channel chooses by both width and lining charge. A minus-charged lining lets small positive ions like sodium pass while turning away negative ions and large molecules."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0806-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "viruses-filed-off-tree-many-origins-no-cells",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Why do biologists file viruses off the tree of life instead of giving them one branch beside bacteria?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They carry no DNA or RNA tape" },
+      "isCorrect": false,
+      "feedback": { "en": "Viruses do carry genetic tapes made of DNA or RNA inside a protein coat; they sit off the tree because they have no cells and no single origin." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They lack cells and one root" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "They hold plant-like ribosomes" },
+      "isCorrect": false,
+      "feedback": { "en": "Viruses carry no ribosomes of their own at all; they borrow a host cell's ribosomes to make proteins." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They cannot mutate or evolve" },
+      "isCorrect": false,
+      "feedback": { "en": "Viruses mutate and evolve very quickly, especially RNA viruses, even though they lack cells and one shared root." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Viruses have no cells, ribosomes, or metabolism of their own, and they arose multiple times rather than from one single root on the tree of life."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

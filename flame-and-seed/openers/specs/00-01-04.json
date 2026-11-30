@@ -1,0 +1,118 @@
+{
+ "lesson": "00-01-04",
+ "kind": "prologue",
+ "name": "BrassLensOpener",
+ "motif": "lens-zoom",
+ "lighting": "dusk",
+ "question": "How far down can the lens go?",
+ "hook": "A brass lens over a root tip zooms through hairs and bricks until the glass goes dark.",
+ "alt": "An old study at dusk, a large plain writing desk across the width.",
+ "aria": "Opening film. At dusk on the old desk lies a sprouting seed. A round lens opens above it. Inside the glass the root tip jumps closer, then its fine hairs, then a wall of tiny bricks, and then the glass goes dark. Kabir peers through his lens. The question appears: How far down can the lens go?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A quiet study at dusk, a small arched window at the far left with a deep blue evening sky, and a warm lamp glowing at the far right. Plain dark wooden shelves in the middle with rows of old books with blank spines, and a plain brass globe stand in the far corner. In the foreground a large old writing desk, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with plain carved panels and brass handles in deep brown. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: deep blue, lamp gold, dark wood, brass. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-lens"
+ ],
+ "props": [
+  "prop-moong-sprout"
+ ],
+ "beats": [
+  [
+   0.4,
+   "a sprouting seed on the desk"
+  ],
+  [
+   1.0,
+   "the lens hovers over it"
+  ],
+  [
+   2.5,
+   "fine hairs fill the glass"
+  ],
+  [
+   3.8,
+   "tiny bricks"
+  ],
+  [
+   4.8,
+   "Kabir slides in with the lens"
+  ],
+  [
+   5.0,
+   "the glass goes dark"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-moong-sprout",
+   [
+    700,
+    562
+   ],
+   {
+    "h": 110
+   }
+  ],
+  [
+   "ring",
+   [
+    700,
+    390
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-lens",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a round brass lens (gold, r 120) at [700,400] held above the sprout; inside it from 1.0 s a root tip, then at 2.5 s fine hairs, then at 3.8 s a grid of tiny bricks, then at 5.0 s the inside of the lens fades to dark",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   440,
+   1.25
+  ],
+  [
+   6.5,
+   700,
+   445,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "handTuned": "a brass lens opens over the sprout's root tip and zooms in three steps (tip, hairs, bricks), then the glass goes dark"
+}

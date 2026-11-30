@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0405-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "peptide-bond-condensation-any-pair",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An oily amino acid joins a plus one, and a polar one joins a minus one. How do the two links compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same link via the shared core" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Different links for each core" },
+      "isCorrect": false,
+      "misconception": "amino-acids-have-different-cores",
+      "feedback": { "en": "All twenty amino acids share the exact same amine and carboxyl core, so they do not need different links. The same peptide bond joins any two beads." },
+      "whatIf": { "text": { "en": "Suppose the twenty amino acids each had a different core needing a different link. Then one single condensation reaction could not join every pair in any order. That does not happen: the same carboxyl-to-amine peptide bond connects any two amino acids in a chain." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Different links via side chains" },
+      "isCorrect": false,
+      "feedback": { "en": "Side chains do not form the link along the chain. The side chains hang off the side while the carboxyl of one shared core joins the amine of the next." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Same link glued by water drops" },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not glue the two beads together. Instead, a water molecule leaves as the carbon of one carboxyl joins the nitrogen of the next amine." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every bead has an amine and a carboxyl on its core, so any bead's carboxyl can join the next's amine." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every bead's amine and carboxyl sit at the tip of its side chain, ready to link in line." },
+      "feedback": { "en": "The amine and carboxyl that form the peptide bond sit on the shared core, not at the tip of the side chain. Side chains stick out from the backbone." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every bead shares an amine and a carboxyl because water converts all twenty side chains into identical cores first." },
+      "feedback": { "en": "Water does not change side chains into cores. All twenty amino acids already carry the same core while keeping their twenty different side chains." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Because all twenty amino acids share the same core with one amine end and one carboxyl end, the carboxyl of any bead can join the amine of any other by the same peptide bond. Their side chains stay free along the chain."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

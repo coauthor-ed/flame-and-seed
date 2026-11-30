@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0705-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "giant-single-cell-surface-to-volume-limit",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A single cell swells toward the size of a pebble without dividing. What happens as it keeps growing?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Larger surface feeds it better" },
+      "isCorrect": false,
+      "misconception": "bigger-cell-feeds-better",
+      "feedback": { "en": "Total surface grows, yet the volume inside grows far faster. Each patch of wall ends up serving much more hungry interior." },
+      "whatIf": { "text": { "en": "Suppose a larger cell fed its centre better because its total surface area is larger. Then a pebble-sized cell would thrive, yet each doubling of radius grows volume eight times but surface only four times, so its core starves." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Larger cells need zero oxygen" },
+      "isCorrect": false,
+      "feedback": { "en": "A larger cell holds more living cytoplasm that burns more fuel, so it needs even more oxygen, not less." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Volume outgrows surface supply" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Volume drops below surface area" },
+      "isCorrect": false,
+      "feedback": { "en": "Volume grows faster than surface area as a cell swells, never slower. That is why big organisms are made of many small cells." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Volume grows faster than surface because a giant cell breaks down its glucose carriers." },
+      "feedback": { "en": "Carriers do not break down. The limit is pure geometry: volume rises with the cube of radius while surface rises only with the square." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Doubling radius shrinks total surface area, leaving less wall to take food in." },
+      "feedback": { "en": "Total surface area does grow when radius doubles, by four times. It falls behind only because volume grows eight times." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Doubling radius multiplies volume eightfold while surface area grows only fourfold." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "As a single cell grows wider, its volume grows faster than its outer surface. Diffusion cannot feed a deep centre, so cells must stay small and divide."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

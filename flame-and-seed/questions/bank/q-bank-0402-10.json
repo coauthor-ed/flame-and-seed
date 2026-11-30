@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0402-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-fat-holds-twice-energy-of-sugar",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Gram for gram, fat holds about twice as much energy as sugar. What makes sugar give so much less?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sugar is partly burned already" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oxygen in fat adds extra heat" },
+      "isCorrect": false,
+      "misconception": "oxygen-in-fuel-adds-heat",
+      "feedback": { "en": "Fat is mostly oxygen-free hydrocarbon chain, while sugar is already half oxygen. Built-in oxygen never adds heat; it means carbon is already partly oxidised and adds mass that cannot fall." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Snapping fat bonds frees heat" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Pulling bonded atoms apart always costs energy. Fat releases more heat because its hydrogen-rich carbons have a longer fall to carbon dioxide and less built-in oxygen per gram." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sugar chains are much too short" },
+      "isCorrect": false,
+      "feedback": { "en": "Chain length alone does not decide heat per gram. Short methane and long candle wax both give high heat per gram because neither carries oxygen." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Sugar already carries oxygens on its carbons, raising its average carbon score to zero and adding mass that cannot fall. Fat is mostly hydrocarbon chain with low-scoring carbons, so one gram of fat has much more fall left."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

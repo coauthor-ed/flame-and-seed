@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0405-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "same-beads-different-order-new-molecule",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Two chains contain the exact same hundred amino acids, joined in a different order. How do the two chains compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same molecule, same properties" },
+      "isCorrect": false,
+      "misconception": "protein-order-does-not-matter",
+      "feedback": { "en": "Order matters just as much as the list of beads. Changing the order puts the side chains in different places, creating a different molecule with different behaviour." },
+      "probe": { "en": "In Book 4 module 2, straight butane and branched butane held the exact same atoms. What made them two different substances with different boiling points?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same molecule, different mass" },
+      "isCorrect": false,
+      "feedback": { "en": "Both chains hold the exact same hundred beads and lost the same ninety-nine water molecules, so their mass matches. What changes is the molecule itself, because the side chains sit in new places." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Different molecules, new shape" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Different atoms, different mass" },
+      "isCorrect": false,
+      "feedback": { "en": "Reordering the same hundred amino acids does not change any atom. Both chains keep the exact same atoms and total mass, yet form different molecules." },
+      "whatIf": { "text": { "en": "Suppose changing the order of the same hundred beads changed the atoms or total mass. Then counting atoms on both chains would give different totals. That does not happen: both chains contain the exact same hundred beads and lost the exact same ninety-nine water molecules." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Switching the order forces different types of chemical bonds between beads, changing the whole backbone." },
+      "feedback": { "en": "Every join along both chains is still the exact same carboxyl-to-amine peptide bond. The chains differ because their side chains sit in different positions along that backbone." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Changing the order places oily, polar, and charged side chains at new spots along the chain." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Reordering the hundred beads drops a different number of water molecules as the peptide bonds form." },
+      "feedback": { "en": "Any chain of a hundred amino acids forms ninety-nine peptide bonds and loses ninety-nine water molecules, no matter the order. It is the new positions of the side chains that make a different molecule." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Two chains made of the same hundred amino acids in a different order keep the same atoms and mass, yet are different molecules. Their side chains sit in new places along the chain, giving a different folded shape."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

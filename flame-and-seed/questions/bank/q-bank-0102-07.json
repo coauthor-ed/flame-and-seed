@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0102-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-machine-runs-itself",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "On a real track with rubbing, Kabir drops the heavy marble to lift the light one. He plans to let the light marble fall back to lift the heavy one, repeating forever with no outside push. Will this machine keep running?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: the light marble climbs higher every round" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "The light marble climbs higher only because it is lighter, not because it holds more energy. When it drops back, it can lift the heavy marble no higher than before, and rubbing takes even more." },
+      "probe": { "en": "Did the light marble climb higher because it holds more energy, or only because it is lighter? What happens to part of the energy each round when rubbing is present?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: it keeps cycling if the thread stays strong" },
+      "isCorrect": false,
+      "feedback": { "en": "A strong thread cannot replace energy turned into warmth. Even with zero rubbing it could never gain anything, and on a real track it runs down." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: each round the track takes some as warmth" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: the energy gets used up and simply vanishes" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never vanishes. The machine stops because rubbing shifts its energy into warming the track and air, where it can no longer lift the marbles." },
+      "whatIf": { "text": { "en": "Suppose energy simply vanished as the marbles moved. Then adding climb, speed, and warmth would give less than the heavy marble's fall. It never did: the three always added up to the exact fall." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Only the heavy marble loses energy to warmth on the track; the light one never rubs." },
+      "feedback": { "en": "Both moving marbles rub against the track and air, so both shift part of their energy into warmth each round." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Warmth from the track slowly pushes the marbles backward until they have no energy at all." },
+      "feedback": { "en": "Warmth does not push marbles backward. Rubbing shifts the marbles' energy into warming the track and air, leaving less to climb." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "No new energy is made, and rubbing shifts part of each round into warmth in the track." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Conservation of energy means the light marble's fall holds no more energy than the heavy marble's drop gave it. On a real track, rubbing shifts part of that energy into warmth each round, so the machine soon stops."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

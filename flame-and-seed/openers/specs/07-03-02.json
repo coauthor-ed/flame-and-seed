@@ -1,0 +1,148 @@
+{
+ "lesson": "07-03-02",
+ "kind": "biology (L05)",
+ "name": "ThresholdOpener",
+ "motif": "fill-and-flip",
+ "lighting": "night",
+ "question": "What number makes the glow suddenly switch on?",
+ "hook": "A jar fills drop by drop, and at one level a lamp switches on.",
+ "alt": "An Indian home study at night, a plain round table under a hanging lamp.",
+ "aria": "Opening film. On the round study table gold drops fall one by one into a tall jar, and the level creeps up. Beside it a lamp stays dark. The moment the level crosses a mark on the jar, the lamp flicks fully on, all at once. Ajji holds up a finger. The question appears: What number makes the glow suddenly switch on?",
+ "backdropFrom": "media/L04-08-06/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home study at night, a plain round table in the pool of a hanging lamp, the room dark around it, a bookshelf in shadow at the far right. A plain round wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, lamp yellow, night blue, cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a tall jar and a dark lamp"
+  ],
+  [
+   0.6,
+   "drops fall in"
+  ],
+  [
+   2.8,
+   "the level crosses the mark"
+  ],
+  [
+   2.9,
+   "the lamp switches on"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "tube",
+   [
+    560,
+    618
+   ],
+   {
+    "w": 130,
+    "h": 200,
+    "level": [
+     [
+      0.5,
+      0.05
+     ],
+     [
+      4,
+      0.9
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "sig",
+   [
+    560,
+    336
+   ],
+   [
+    560,
+    496
+   ],
+   {
+    "on": [
+     [
+      0.6,
+      4
+     ]
+    ],
+    "tone": "gold",
+    "n": 16
+   }
+  ],
+  [
+   "ring",
+   [
+    740,
+    466
+   ],
+   {
+    "t0": 5.8,
+    "r": 180,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a thin mark (glass tone) on the jar at 60 percent of its height; a lamp (gold, r 30) at [860,430] that is dark until the level crosses the mark at 2.8 s and then turns on at once",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   700,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   700,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 66,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

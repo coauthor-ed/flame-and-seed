@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-01-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-04/blk-l01-01-04-s06.md",
+  "image": {
+    "src": "media/L01-01-04/blk-l01-01-04-s06.jpg",
+    "alt": "A rusty iron nail beside a bright untouched gold ring, with a marble poised at the top of a staircase in the background."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-wants-one": {
+        "x": 0.188,
+        "y": 0.375,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "because-gold-is": {
+        "x": 0.37,
+        "y": 0.5,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "that-is-not": {
+        "x": 0.067,
+        "y": 0,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

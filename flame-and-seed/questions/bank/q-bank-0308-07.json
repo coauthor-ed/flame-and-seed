@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0308-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "ice-water-balance-at-zero-degrees",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ice and liquid water sit together in a flask held at exactly 0 C. Why does neither completely take over?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Melting and freezing both stop" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "Melting and freezing do not stop at 0 C. Both continue at matching rates, which is why the amounts of ice and water stay steady." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No heat can flow at steady 0 C" },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": { "en": "A steady temperature does not prevent heat from moving when ice melts or water freezes. At 0 C, melting and freezing simply balance each other." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Heat cost balances ways gain" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Changes taking heat never run" },
+      "isCorrect": false,
+      "misconception": "only-exothermic-runs-alone",
+      "feedback": { "en": "Heat-taking changes can run by themselves whenever temperature-weighted ways outweigh the heat cost, as ice melting does at +10 C." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "At exactly 0 C, the temperature-weighted gain in ways from melting matches the heat cost of loosening the ice lattice. Because the two pushes balance, ice and liquid water sit together at equilibrium."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

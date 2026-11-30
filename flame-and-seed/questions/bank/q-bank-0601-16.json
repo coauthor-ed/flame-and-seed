@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-0601-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "dna-vs-protein-tape-world-grid",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Compare a DNA-tape world with a protein-tape world across four tests. For each test, predict what each world produces, and notice which tests split them."
+  },
+  "columns": [
+    {
+      "id": "dna-tape",
+      "label": { "en": "DNA-tape world" },
+      "note": { "en": "DNA carries the cell's instructions; proteins fold to do cell work." }
+    },
+    {
+      "id": "protein-tape",
+      "label": { "en": "Protein-tape world" },
+      "note": { "en": "Protein coats and chains carry the cell's instructions; DNA is filler." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Hershey-Chase phage test: which radioactive glow enters the bacteria?" },
+      "outcomes": ["phosphorus", "sulphur"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Griffith's mice given heat-killed smooth plus live rough: do live smooth cells grow and kill the mouse?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A dry moong seed waits four years in a jar and is then soaked: does it sprout?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Can the genetic tape molecule carry information in the order of its units?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "phosphorus", "text": { "en": "Phosphorus glow enters" } },
+    { "id": "sulphur", "text": { "en": "Sulphur glow enters" } },
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "dna-tape": { "r1": "phosphorus", "r2": "yes", "r3": "yes", "r4": "yes" },
+    "protein-tape": { "r1": "sulphur", "r2": "no", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "dna-tape": {
+      "en": "In our real DNA-tape world, phosphorus-labelled DNA enters bacteria, heat-proof DNA transforms rough cells into smooth, and deoxyribose keeps dry seed DNA intact for years while four-letter order stores information."
+    },
+    "protein-tape": {
+      "en": "In a protein-tape world, sulphur-labelled protein would enter bacteria, boiling would unfold the tape so Griffith's mice would live, and drifting folds would ruin stored seeds, even though twenty beads can still carry information in order."
+    }
+  },
+  "explanation": {
+    "en": "Both molecules can store information in unit order, so that question does not split them. Hershey-Chase's label test, Griffith's heat test, and long-term seed survival all point to DNA."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,116 @@
+{
+ "lesson": "05-01-02",
+ "kind": "biology (L05)",
+ "name": "LensRootOpener",
+ "motif": "lens-zoom",
+ "lighting": "day",
+ "question": "What is a root tip made of?",
+ "hook": "A lens over a root tip shows it is made of little boxes.",
+ "alt": "A sunny study desk by a window in the late morning, a plain desk top across.",
+ "aria": "Opening film. A moong sprout lies on the desk, its white root curling down. A round lens opens over the tip of the root. Inside, the tip is made of little boxes in brick rows, each with a dark dot. The boxes of one row split in two, one after another. Kabir slides in with his lens. The question appears: What is a root tip made of?",
+ "backdropFrom": "media/L01-04-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian study corner in late morning, a big window with sunlight and a mango tree outside on the left, a pin board with plain blank cards on the right of the back wall. A plain light wooden study desk runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sunny yellow, leaf green, light wood, cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-lens"
+ ],
+ "props": [
+  "prop-moong-sprout"
+ ],
+ "beats": [
+  [
+   0.4,
+   "a moong sprout on the desk"
+  ],
+  [
+   2.0,
+   "a ring of glass settles over the root tip"
+  ],
+  [
+   2.6,
+   "the tip is little boxes in rows"
+  ],
+  [
+   4.4,
+   "the top row splits"
+  ],
+  [
+   4.8,
+   "Kabir slides in with his lens"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-moong-sprout",
+   [
+    560,
+    595
+   ],
+   {
+    "h": 210
+   }
+  ],
+  [
+   "ring",
+   [
+    560,
+    543
+   ],
+   {
+    "t0": 2.0,
+    "r": 95,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-lens",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.44
+   }
+  ]
+ ],
+ "draw": "one small draw layer inside the ring from 2.4 s: a grid of 4 x 5 little square boxes (leaf outlines) in brick rows, the top row splitting in two at 4.4 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   600,
+   493,
+   1.5
+  ],
+  [
+   6.5,
+   600,
+   498,
+   1.5
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 43,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

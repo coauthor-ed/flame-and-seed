@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0105-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "inner-electrons-stay-out",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Chlorine has seventeen electrons, yet only seven take part when it meets sodium. Why do the other ten stay out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Packed inside the tiny nucleus" },
+      "isCorrect": false,
+      "misconception": "electrons-in-nucleus",
+      "feedback": { "en": "Electrons never sit inside the nucleus; only protons and neutrons are there. Chlorine's ten inner electrons sit in the first two shells outside the nucleus." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Buried deep in inner shells" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Frozen still in fixed spots" },
+      "isCorrect": false,
+      "misconception": "electrons-stuck-in-place",
+      "feedback": { "en": "Electrons are never frozen in fixed spots. Those ten electrons stay out of reactions because they sit in full inner shells, shielded beneath the seven outer ones." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Spent when chlorine formed" },
+      "isCorrect": false,
+      "feedback": { "en": "Atoms do not use up their electrons. Chlorine still holds all seventeen electrons, with two in shell one, eight in shell two and seven on the outside." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Chlorine's first ten electrons fill its two inner shells (2 and 8), tucked deep inside the atom. Only the seven valence electrons on the outside are what another atom can reach when reacting."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

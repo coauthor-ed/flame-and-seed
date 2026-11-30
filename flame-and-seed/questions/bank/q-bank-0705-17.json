@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0705-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "broken-stop-receptor-builds-lump",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "One gut lining cell breaks its stop-signal receptors while healthy neighbours keep sending stop signals. What grows over the next month?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A working patch of new lining" },
+      "isCorrect": false,
+      "feedback": { "en": "Cells that ignore stop divide without taking on a normal lining job. Instead of working tissue, they pile up into a useless lump." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A jobless lump of daughters" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nothing, because signals hold" },
+      "isCorrect": false,
+      "feedback": { "en": "Healthy neighbours still send stop signals, yet a cell with broken receptors cannot receive them. It keeps dividing as if no stop signal arrived." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing, unless stop fades out" },
+      "isCorrect": false,
+      "misconception": "cancer-from-lost-body-signals",
+      "feedback": { "en": "Tumours do not need neighbours to fall silent. Once one cell's stop receptors break, it ignores normal stop signals and divides into a lump." },
+      "whatIf": {
+        "text": {
+          "en": "Suppose a tumour grew only when surrounding cells stopped sending stop signals. Then a single cell with broken receptors surrounded by healthy neighbours could not multiply, yet it still divides into a lump."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The cell builds a lump because losing one receptor makes it swallow neighbouring cells." },
+      "feedback": { "en": "The broken cell does not swallow neighbours. It pushes healthy lining aside because it keeps dividing and passing its broken receptor to its daughters." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Broken receptors make a lump because each daughter cell splits into four cells at once." },
+      "feedback": { "en": "Cells still divide into two daughters at a time. The lump grows because those daughters inherit the broken receptor and never stop dividing." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The cell cannot hear stop and passes that broken receptor to its dividing daughters." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "When a cell's stop receptors break, it ignores its neighbours' stop signals and keeps dividing. Its daughters inherit the broken receptor, piling up into a jobless lump called a tumour."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

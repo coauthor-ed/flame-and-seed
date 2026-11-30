@@ -1,0 +1,98 @@
+{
+ "lesson": "08-04-01",
+ "kind": "biology (L05)",
+ "name": "WrinkledPeaOpener",
+ "motif": "flip-square",
+ "lighting": "day",
+ "question": "What is the gene behind a wrinkled pea?",
+ "hook": "A round pea and a wrinkled pea split open to show different insides.",
+ "alt": "A kitchen counter in warm light, a plain stone counter across the width.",
+ "aria": "Opening film. On the counter sit a round pea and a wrinkled pea. A round window opens over each to look inside: the round pea is packed with long branching chains of gold beads; the wrinkled pea holds only loose gold beads. Under each pea a strip of letters appears, its gene: the wrinkled pea's strip has a grey junk stretch stuck in the middle, ringed in gold. Kabir holds out his cupped hands. The question appears: What is the gene behind a wrinkled pea?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A kitchen wall of warm cream paint with a plain open shelf of empty clay pots at the far right. A small window at the far left showing soft green leaves. In the foreground a kitchen counter, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter in plain light grey stone with a pale front panel. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: cream, sage green, warm terracotta, light stone grey. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-cupped"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a round pea and a wrinkled pea"
+  ],
+  [
+   2.0,
+   "both split open"
+  ],
+  [
+   3.0,
+   "a full chain and a broken chain"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands cupped"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    468
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-cupped",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a round pea (leaf, r 40) at [560,500] and a wrinkled pea (leaf, dented outline) at [790,500]; at 2.0 s each splits open: the round one shows a long branching chain of gold beads, the wrinkled one a short chain with a gap",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   472.6,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   472.6,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 68,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

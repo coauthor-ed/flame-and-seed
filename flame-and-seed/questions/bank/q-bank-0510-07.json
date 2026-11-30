@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0510-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "calvin-spends-atp-and-nadph-roles",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In the Calvin cycle, ATP and NADPH have different jobs. What does NADPH do that ATP cannot do on its own?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pushes electrons onto carbon" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Splits water inside the discs" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Light splits water inside the thylakoid discs during the light reactions. In the Calvin cycle, NADPH delivers electrons to reduce fixed carbon."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Donates carbon atoms to sugar" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon atoms enter the cycle from carbon dioxide in the air, not from NADPH. NADPH supplies high-energy electrons."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Supplies heat to run RuBisCO" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Neither ATP nor NADPH heats RuBisCO. ATP tags molecules and reshapes the acceptor, while NADPH pushes electrons onto carbon toward the sugar score."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "ATP pays to attach phosphate tags and reshape the five-carbon acceptor. NADPH pushes electrons onto the fixed carbon, bringing its score down toward the sugar score of zero."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

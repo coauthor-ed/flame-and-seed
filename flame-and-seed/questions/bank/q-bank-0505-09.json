@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0505-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "debranching-fourth-bead-cut-with-water",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "About one glucose in ten leaves glycogen as free glucose rather than tagged glucose. Why must the cell spend an ATP on it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water cut it off without a tag" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Beta links block normal tagging" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Glycogen has only alpha links, even at forks. The branch-point glucose leaves untagged because water splits that link instead of phosphate."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It lost all energy at the fork" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": {
+        "en": "The freed glucose still keeps all its fuel energy. It only lacks the phosphate tag needed to enter the cell's breakdown pathway."
+      },
+      "probe": {
+        "en": "When saliva snipped starch chains with water in digestion, what happened to the fuel energy stored inside the glucose rings?"
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Phosphate slipped off in water" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That fourth glucose was never tagged with phosphate during withdrawal. The debranching enzyme hydrolyses that link with water directly."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Phosphorylase clips only side branches, so main-chain beads must be cut free by water."
+      },
+      "feedback": {
+        "en": "Phosphorylase clips outer chain ends until four beads remain before a fork; it is the debranching enzyme that cuts the fourth link with water."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "At branch forks, water is the only molecule small enough to slip between chains and cut links."
+      },
+      "feedback": {
+        "en": "Size is not what decides the cut. The debranching enzyme specifically uses water on that fourth branch link, whereas phosphorylase uses phosphate at chain ends."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The debrancher splits that fourth link with water, so the free bead still needs an ATP tag."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Glycogen phosphorylase clips most beads using phosphate, giving pre-tagged glucose. At the fork's final bead, the debranching enzyme cuts with water instead, so free glucose leaves untagged and needs one ATP via hexokinase."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

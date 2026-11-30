@@ -1,0 +1,32 @@
+{
+  "id": "blk-l07-02-02-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-02-02/blk-l07-02-02-s07.md",
+  "image": {
+    "src": "media/L07-02-02/blk-l07-02-02-s07.jpg",
+    "alt": "A nerve fibre firing a full all-or-none wave once the threshold is crossed, sodium gates flipping open in a chain down its length."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "why-does-the": {
+        "x": 0.375,
+        "y": 0.288,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "it-should-and": {
+        "x": 0,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

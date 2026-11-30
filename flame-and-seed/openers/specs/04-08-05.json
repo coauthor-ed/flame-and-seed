@@ -1,0 +1,101 @@
+{
+ "lesson": "04-08-05",
+ "kind": "biochemistry (L04)",
+ "name": "RungsOpener",
+ "motif": "rungs",
+ "lighting": "day",
+ "question": "Why is the helix the same width everywhere?",
+ "hook": "A ladder has one long and one short piece in every rung. When two rungs get two long pieces, the ladder bulges.",
+ "alt": "A carpenter's yard at noon, a plain long wooden plank bench, stacked planks at the far left.",
+ "aria": "Opening film. A ladder stands with an even width. Every rung is one long piece and one short piece. Two rungs change to two long pieces and the ladder bulges. Kabir points. The question appears: Why is the helix the same width everywhere?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian carpenter's yard at noon, stacked plain wooden planks at the far left, a corrugated shed roof above, bright light. A plain long wooden plank bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, tin grey, sky blue, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "a ladder with even rungs, each one long piece and one short"
+  ],
+  [
+   3.5,
+   "two middle rungs become two long pieces"
+  ],
+  [
+   4.0,
+   "the ladder buckles and the rails bulge"
+  ],
+  [
+   5.0,
+   "it settles, still bent"
+  ],
+  [
+   5.0,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a ladder of two upright rails (x 560 and 784, y 300 to 540) with eight rungs; each rung is one long bar (leaf tone) and one short bar (warm tone) end to end across the 224 px gap; at 3.5 s the two middle rungs swap to two long bars, so the rails bulge outward around them and settle by 5.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   473,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   473,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 98
+}

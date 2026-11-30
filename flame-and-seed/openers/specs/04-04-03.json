@@ -1,0 +1,109 @@
+{
+ "lesson": "04-04-03",
+ "kind": "chemistry (L04)",
+ "name": "SameBeadOpener",
+ "motif": "bead-link",
+ "lighting": "day",
+ "question": "What do a roti and a shirt share?",
+ "hook": "A roti, a potato, a shirt and a plank sit in a row. The same gold ring lights over each, and a line links them.",
+ "alt": "A weaver's loom shed in the morning, a plain wooden work platform, hanks of undyed cotton on pegs at the left.",
+ "aria": "Opening film. A roti, a potato, a folded cotton shirt and a wooden plank sit in a row. A gold bead floats over each in turn, and thin lines link them into one chain. Kabir holds up his lens. The question appears: What do a roti and a shirt share?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian weaver's shed in the morning, a plain wooden loom frame at the far right, hanks of undyed cotton thread on pegs at the far left, light through slatted windows. A plain wooden work platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cotton white, wood brown, indigo, warm gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-lens"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "four things in a row"
+  ],
+  [
+   1.5,
+   "a gold bead over the roti"
+  ],
+  [
+   2.5,
+   "over the potato"
+  ],
+  [
+   3.5,
+   "over the shirt"
+  ],
+  [
+   4.5,
+   "over the plank"
+  ],
+  [
+   5.0,
+   "thin lines link the four beads"
+  ],
+  [
+   5.5,
+   "Kabir slides in with his lens"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-lens",
+   "right",
+   {
+    "t": 5.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: on the surface at y 552, a roti disc (x 450, warm ellipse), a potato (x 580, warm blob), a folded cotton shirt (x 720, lite rectangle with two small sleeves) and a plank (x 860, warm long thin rectangle); one gold bead (r 14) floats above each at y 430 in turn at 1.5, 2.5, 3.5 and 4.5 s; from 5.0 s a thin gold line joins each bead to the next",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   434,
+   1.15
+  ],
+  [
+   6.5,
+   672,
+   434,
+   1.15
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 48
+}

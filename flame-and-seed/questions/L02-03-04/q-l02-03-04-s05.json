@@ -1,0 +1,62 @@
+{
+  "id": "q-l02-03-04-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In the straight-water world, salt does not dissolve. Kabir says \"so salt would be useless\". What does the failure to dissolve actually tell you?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Dissolving salt needs water molecules to turn a charged side towards each ion and pull it away from the lattice. Straight water has no charged side overall, so the lattice holds."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Salt would be too hard."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hardness is not the issue; the same salt dissolves in bent water and it is the same crystal. What changed is what the water can grab."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Straight water is too cold."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sim holds the glass at room temperature, and it holds the liquid in the glass for the test, so temperature is not the variable. The salt still will not dissolve, because the straight water molecule has no charged side overall."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Salt would dissolve in oil instead."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oil has no charged corners either. Salt in oil does exactly what salt in straight water does: nothing."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Dissolving is a pull. The puller is the charged side of the water molecule. Remove the bend and the two pulls cancel, so the molecule has no charged side and the pull is gone."
+  },
+  "hints": [],
+  "tags": [
+    "mod-02-03"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

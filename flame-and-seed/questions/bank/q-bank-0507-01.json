@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0507-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nested-membranes-make-three-spaces",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A mitochondrion has an outer closed bilayer and a second closed bilayer inside it. How many separate fluid spaces result?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Two: outside space and one room" },
+      "isCorrect": false,
+      "feedback": { "en": "Two nested closed walls create a thin gap between them as well, making three separate fluid spaces." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Three: outside, gap, and matrix" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Four: two walls and two spaces" },
+      "isCorrect": false,
+      "feedback": { "en": "The two bilayers are barriers, not fluid compartments. Counting the spaces around and inside them gives three." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One: walls let all fluids mix" },
+      "isCorrect": false,
+      "feedback": { "en": "Even though small molecules pass the outer wall, both closed bilayers keep separate fluid compartments." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Two nested closed bilayers divide the region into three fluid spaces: the cytosol outside, the thin gap between the two walls, and the innermost matrix."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

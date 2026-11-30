@@ -1,0 +1,26 @@
+{
+  "id": "blk-l02-04-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-04-01/blk-l02-04-01-s06.md",
+  "image": {
+    "src": "media/L02-04-01/blk-l02-04-01-s06.jpg",
+    "alt": "A crowd of molecules jiggling against sticky links, and five blank cards laid out on a board for tomorrow's ranking."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-writes-five": {
+        "x": 0.357,
+        "y": 0.394,
+        "w": 0.606,
+        "h": 0.606
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

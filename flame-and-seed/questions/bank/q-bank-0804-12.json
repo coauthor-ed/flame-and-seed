@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0804-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "polygenic-height-smooth-hill-plus-environment",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "Human height forms a smooth hill rather than three neat steps, and identical twins with the exact same genes can still differ by two centimetres. What explains both observations?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Many discrete genes add small steps, while childhood food and health shape the result." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Height alleles blend smoothly like paint, while chance shifts in growth separate the twins." },
+      "isCorrect": false,
+      "misconception": "traits-blend-like-paint",
+      "feedback": { "en": "Height alleles do not blend like paint; roughly a hundred discrete genes each add small steps, and food and illness in childhood create differences even between twins." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One single height gene builds the hill, while childhood food shifts how strongly that gene acts." },
+      "isCorrect": false,
+      "feedback": { "en": "A single two-allele gene gives at most three heights, never a smooth hill across a population. Many genes plus environment together produce the smooth curve." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Genes play no role in human height, while childhood food and illness alone build the smooth hill." },
+      "isCorrect": false,
+      "feedback": { "en": "Genes strongly influence height, which is why tall parents tend to have taller children and identical twins are very close in height. Phenotype is genotype plus environment." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Height looks blended because roughly a hundred discrete genes each add a small step, forming a smooth hill. Childhood nutrition and illness add environmental spread, so even identical twins can differ slightly."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

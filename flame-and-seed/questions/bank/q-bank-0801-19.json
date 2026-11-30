@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0801-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "neutral-slip-becomes-helpful-when-world-changes",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Why can a single copying slip that makes no difference today become essential for a population's survival ten generations later?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It stays silent until edited" },
+      "isCorrect": false,
+      "feedback": { "en": "No later editing turns a neutral slip into a useful one. The same DNA spelling becomes useful because the world around the organism changed." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Future needs created it early" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Copying slips cannot foresee future needs. The slip appeared by chance long before the new condition arrived." },
+      "probe": { "en": "In the lesson's explanation of copying errors, how do new DNA spellings arise relative to the circumstances that later make them useful?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "New conditions make it useful" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Proofreading swaps it in later" },
+      "isCorrect": false,
+      "feedback": { "en": "Proofreading only removes mismatches during copying; it never saves or swaps in helpful spellings generations later." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Changing surroundings make the slip useful by rewriting its DNA letters." },
+      "feedback": { "en": "Surroundings do not rewrite old DNA letters. The same protein spelling simply works better in the new conditions." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Whether a slip helps changes because organisms pick which proteins to alter in new conditions." },
+      "feedback": { "en": "Organisms do not choose which proteins to alter. A chance slip already present becomes useful when the surroundings change." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Whether a protein change helps or hurts depends on the surroundings the organism meets." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A copying slip is random, so it appears without knowing future conditions. A neutral spelling today can become vital later because whether a protein change helps depends on the world the organism meets."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

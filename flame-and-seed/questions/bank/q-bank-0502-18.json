@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0502-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "blood-side-pump-drives-gut-cotransport",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "With salt and sugar in the gut, what happens when the blood-side sodium-potassium pumps are switched off?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carrier still pumps sugar in" },
+      "isCorrect": false,
+      "misconception": "channels-push-uphill",
+      "feedback": { "en": "The sodium-glucose carrier is passive and cannot push sugar uphill on its own. Once the pump stops, cell sodium climbs to match the gut and the carrier stalls." },
+      "probe": { "en": "In the ORS cell, what had to be true about sodium levels inside the cell versus the gut for the sodium-glucose carrier to keep flipping?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sugar crosses bare tails fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is large and crowded with hydroxyl groups, so it barely crosses a bare phospholipid bilayer without its carrier." },
+      "whatIf": { "text": { "en": "Suppose glucose walked straight across the bare bilayer into blood on its own. Then switching off the blood-side pump would not stall sugar uptake. That does not happen: sugar and water stay in the gut, and the gut cells swell." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Gradient fades so uptake stops" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Gut cells lose water and shrink" },
+      "isCorrect": false,
+      "feedback": { "en": "When the pump stops, sodium piles up inside the gut cells and water follows it inward, so the cells swell and burst instead of shrinking." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Glucose molecules block the blood-side pump channels whenever ATP is absent, sealing the gut wall shut." },
+      "feedback": { "en": "Glucose does not plug the pump. Without the pump, sodium climbs inside the cell, removing the downhill sodium fall that drags glucose in." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Cell sodium rises to match the gut, so sodium cannot fall inward to drag sugar along." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "ATP coins are spent directly by the gut-side sugar carrier itself, so it freezes the moment pumps lose ATP." },
+      "feedback": { "en": "The gut-side carrier does not spend ATP directly. It runs on the sodium gradient maintained by the blood-side pump." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The blood-side sodium-potassium pump keeps gut-cell sodium low. Switch it off and cell sodium rises to match the gut, so sodium can no longer fall through the carrier to drag glucose and water toward blood."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

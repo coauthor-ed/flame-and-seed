@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0502-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "water-channels-change-speed-not-direction",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Water channels in a plant cell's membrane are switched off before dropping it in pure water. What changes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water still enters more slowly" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water moves outward instead" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Inside the cell is still saltier and sweeter than pure water outside, so water moves inward by osmosis. Channels only change speed, not direction." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No water can cross the wall" },
+      "isCorrect": false,
+      "feedback": { "en": "A bare phospholipid bilayer still lets small uncharged water molecules slip through slowly, even with all water channels switched off." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cell bursts without water gates" },
+      "isCorrect": false,
+      "feedback": { "en": "The rigid cellulose fence prevents bursting, not the water channels. Without channels, water simply enters more slowly until turgor balances the pull." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A bare lipid bilayer is still slightly permeable to small water molecules. Switching off water channels slows osmosis down without changing which way water moves or stopping it completely."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

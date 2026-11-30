@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0510-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "lights-off-calvin-cascade-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Suppose you switch off the lamp over Calvin's lit algae flask. Put the four steps in order from first to last, and set aside any card that does not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Empty ADP and NADP+ stop being refilled into ATP and NADPH" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The uphill Calvin cycle stalls and stops fixing labelled carbon dioxide" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Light reactions in the thylakoid discs stop lifting electrons" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Remaining ATP and NADPH in the chloroplast space run out within a minute" }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "RuBisCO unfolds immediately in darkness just as it does in boiling alcohol" }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Mitochondria export NADH into the chloroplast to run the Calvin cycle at night" }
+    }
+  ],
+  "explanation": {
+    "en": "When the lamp goes off, the light reactions stop first, so ADP and NADP+ are no longer refilled into ATP and NADPH. Once the remaining ATP and NADPH run out within a minute, the uphill Calvin cycle stalls. Darkness does not unfold enzymes, and mitochondria do not supply NADPH to chloroplasts."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

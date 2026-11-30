@@ -1,0 +1,114 @@
+{
+ "lesson": "04-04-01",
+ "kind": "chemistry (L04)",
+ "name": "RotiOpener",
+ "motif": "sweet-bite",
+ "lighting": "day",
+ "question": "Why does plain roti turn sweet?",
+ "hook": "A bite is taken from a roti, and little sparkles of sweetness rise from the notch.",
+ "alt": "A kitchen counter at lunchtime, an empty steel surface under a window.",
+ "aria": "Opening film. A plain roti lies on a steel plate. A bite-shaped notch appears and gold sparkles rise from it. Kabir rests his chin in his hands. The question appears: Why does plain roti turn sweet?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian kitchen counter at lunchtime, an empty steel surface under a window. A plain steel kitchen counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, window white, cream, lunchtime gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "backdropFrom": "media/L02-03-01/open-bg.jpg",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a roti on a plate"
+  ],
+  [
+   1.5,
+   "a bite-shaped notch appears"
+  ],
+  [
+   2.5,
+   "gold sparkles rise from the notch"
+  ],
+  [
+   4.5,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "bubbles",
+   [
+    700,
+    398
+   ],
+   {
+    "t0": 2.5,
+    "dur": 2.5,
+    "n": 10,
+    "r": 8,
+    "rise": 110,
+    "w": 160,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    338
+   ],
+   {
+    "t0": 5.2,
+    "r": 130,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a roti seen edge-on as a thick ellipse (warm, 300 x 40) on a steel plate (glass tone) at [672,540]; a bite-shaped notch (the counter shows through) fades in at 1.5 s on its right edge at x 760",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   348,
+   1.35
+  ],
+  [
+   6.5,
+   672,
+   354,
+   1.35
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -102
+}

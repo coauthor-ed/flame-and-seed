@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-0601-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "four-letters-still-spell-endless-recipes",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In 1944, Oswald Avery's extract still transformed bacteria after proteins, fats, and sugars were removed, and stopped only when a DNA-cutting enzyme was added. Yet many scientists still doubted DNA because it had only four letters. What best evaluates that doubt?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Long chains of four letters can spell endless distinct recipes, so doubting DNA for its short alphabet was wrong."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Twenty amino-acid beads make a far richer alphabet, so only proteins were truly able to carry living cell recipes."
+      },
+      "isCorrect": false,
+      "misconception": "richer-alphabet-means-tape",
+      "feedback": {
+        "en": "A four-letter alphabet spells vast numbers of different messages once the chain is long, and cutting DNA alone stopped transformation."
+      },
+      "probe": {
+        "en": "If an alphabet has only four letters, what decides how many different messages it can spell once the chain is very long?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Without seeing a DNA molecule enter a bacterium under a microscope, chemical extracts could not count as evidence."
+      },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": {
+        "en": "Molecules are far too small for light microscopes, yet careful chemical tests count as real evidence just as mass recipes proved atoms."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose only what someone sees directly with a microscope counted as evidence. Then Dalton's atoms, proved by fixed mass recipes without anyone seeing an atom, would never have counted either."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cutting DNA with an enzyme only proved DNA sat nearby, whereas a tiny hidden trace of protein could still act alone."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Avery removed proteins and still got transformation, and only an enzyme specific to DNA stopped it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Long four-letter chains spell endless recipes because DNA folds directly into the slippery smooth coat itself."
+      },
+      "feedback": {
+        "en": "DNA stays inside the cell and carries the recipe; the bacterium's own protein tools build the smooth coat."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Four DNA letters spell different recipes because each letter is actually a different kind of amino acid."
+      },
+      "feedback": {
+        "en": "DNA is built from four nucleotide letters, not amino acids; proteins are built from twenty amino-acid beads."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Repeating four letters in different orders along thousands of steps creates more sequences than a cell needs."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Order along a long chain creates huge variety even from four letters, so doubting DNA for having a short alphabet missed how sequence works."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

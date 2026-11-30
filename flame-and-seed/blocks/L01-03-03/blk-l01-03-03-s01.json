@@ -1,0 +1,44 @@
+{
+  "id": "blk-l01-03-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-03-03/blk-l01-03-03-s01.md",
+  "image": {
+    "src": "media/L01-03-03/blk-l01-03-03-s01.jpg",
+    "alt": "Two identical-looking glasses of water hanging level on a kitchen balance, with a thought bubble showing one water molecule."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-weighs-them": {
+        "x": 0.318,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "it-is-the": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "then-how-is": {
+        "x": 0,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "some-of-its": {
+        "x": 0.15,
+        "y": 0,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0503-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "surface-balance-swallow-equals-spit",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A busy cell pinches vesicles inward all day, yet its outer surface stays the same size. What keeps it steady?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Swallowing uses no outer wall" },
+      "isCorrect": false,
+      "misconception": "swallowing-grows-or-keeps-surface",
+      "feedback": { "en": "Every vesicle pinched inward removes a patch of outer membrane. Without something returning wall, the cell's surface shrinks rapidly." },
+      "probe": { "en": "In the macrophage lesson, what happened to the cell's outer surface percentage after it swallowed five bacteria?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Outgoing vesicles add wall back" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Lysosomes push whole bags out" },
+      "isCorrect": false,
+      "feedback": { "en": "Swallowed membrane that reaches the lysosome is broken down inside, not pushed back out as whole bags." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Outer wall stretches itself out" },
+      "isCorrect": false,
+      "feedback": { "en": "The bilayer does not stretch endlessly to cover missing patches. Outgoing vesicles packed on the workshop floor must fuse with it to restore its area." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each exocytosis vesicle fuses with the outer membrane and adds its wall back at the same rate endocytosis takes it in." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Outgoing vesicles carry digested sugar out of the cell, and those sugars immediately stack together into new lipid wall." },
+      "feedback": { "en": "Sugars from the lysosome pass into the cell for fuel or building, and outgoing vesicles restore the surface because their own bilayer fuses into the outer wall." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every vesicle sent to the acid bag floats straight back out intact, returning the exact same patch of wall." },
+      "feedback": { "en": "Membrane that reaches the lysosome is broken down there. Most returned wall is sorted before reaching the lysosome, and spat-out vesicles are made fresh on the workshop floor." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Endocytosis removes outer membrane as vesicles pinch in, and exocytosis adds membrane back when outgoing vesicles fuse with the outer wall. When the two rates match, the surface stays steady."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

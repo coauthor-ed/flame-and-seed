@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0101-05",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "which-test-splits-two-stories",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Two stories of burning, tested on steel wool and a candle instead of tin. For each test, fill in what each story predicts. Then look for the tests where the two stories disagree."
+  },
+  "columns": [
+    {
+      "id": "phlogiston",
+      "label": { "en": "Phlogiston story" },
+      "note": { "en": "Burning lets a fire-stuff fly out of the thing that burns." }
+    },
+    {
+      "id": "oxygen",
+      "label": { "en": "Oxygen story" },
+      "note": { "en": "Burning is something joining with oxygen from the air." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Steel wool is burned in open air, then the wool is weighed by itself." },
+      "outcomes": ["lighter", "heavier", "same"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A candle is burned in open air, then the candle is weighed." },
+      "outcomes": ["lighter", "heavier", "same"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Steel wool is burned in a sealed bottle, and then the bottle is opened." },
+      "outcomes": ["rush-in", "rush-out"]
+    }
+  ],
+  "outcomes": [
+    { "id": "lighter", "text": { "en": "Gets lighter" } },
+    { "id": "heavier", "text": { "en": "Gets heavier" } },
+    { "id": "same", "text": { "en": "Stays the same" } },
+    { "id": "rush-in", "text": { "en": "Air rushes in" } },
+    { "id": "rush-out", "text": { "en": "Air rushes out" } }
+  ],
+  "answers": {
+    "phlogiston": { "r1": "lighter", "r2": "lighter", "r3": "rush-out" },
+    "oxygen": { "r1": "heavier", "r2": "lighter", "r3": "rush-in" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "phlogiston": { "en": "If burning lets fire-stuff out, anything that burns must get lighter, and the fire-stuff crowding the bottle's air pushes out when it is opened. Real steel wool gets heavier and air rushes in, so this story fails on the first and last tests." },
+    "oxygen": { "en": "Oxygen joins the wool, so the wool gets heavier and the bottle's air is used up, which is why air rushes in. The candle gets lighter because its products leave as gas, so the candle test cannot tell the two stories apart." }
+  },
+  "explanation": {
+    "en": "Only a test where the two stories predict different results can decide between them. The candle test fits both, but the wool tests split them."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

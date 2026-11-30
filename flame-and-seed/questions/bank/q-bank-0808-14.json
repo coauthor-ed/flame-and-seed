@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0808-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "mangrove-traits-selected-by-tidal-dials",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Sundarbans mangroves grow roots upward into the air and push salt out through leaves. Why did those traits become common there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Plants grew them out of need" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Living things cannot invent traits just because they need them. Variants that already handled salt and mud survived better and left more seedlings." },
+      "whatIf": { "text": { "en": "Suppose plants simply grew helpful traits out of need. Then moving a Western Ghats tree to the Thar would let it grow spines and deep roots right away, yet it drops its leaves and dies of thirst." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Salt mud flips root growth up" },
+      "isCorrect": false,
+      "feedback": { "en": "Salty mud kills ordinary trees instead of turning their roots upward. Mangroves inherit the genetic instructions for air roots and salt-pushing leaves." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tides selected suited variants" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Single trees evolved overnight" },
+      "isCorrect": false,
+      "misconception": "individuals-evolve",
+      "feedback": { "en": "An individual tree does not evolve new traits during its own life. Populations shift over generations as better-suited variants survive and reproduce." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sea water favoured suited trees because salt rewrote seedling DNA." },
+      "feedback": { "en": "Salt water does not write helpful DNA instructions. It acts as a sieve that kills unsuited seedlings and leaves suited variants alive." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Plants with air roots and salt glands survived tides best and passed traits on." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Flooded tides sorted out suited trees once single trees reshaped their roots in days." },
+      "feedback": { "en": "Single trees do not reshape their inherited traits in days. Selection sorts inherited variation across many generations." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Twice-daily tidal flooding acted as a natural sieve. Across generations, plants with inherited air roots and salt-pushing leaves survived best and passed those traits on."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0804-08",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "molecular-mechanisms-behind-dominance-and-coexpression",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Six hybrids each inherit one altered allele and one normal allele. Sort each case by how the two alleles' proteins produce the phenotype."
+  },
+  "categories": [
+    {
+      "id": "one-enough",
+      "label": { "en": "One working copy is enough for the full job" }
+    },
+    {
+      "id": "broken-jams",
+      "label": { "en": "A broken protein jams the working copy" }
+    },
+    {
+      "id": "both-show",
+      "label": { "en": "Both alleles show in the cell" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "With half the usual leaf enzyme, a plant still converts all starting material into dark green pigment." },
+      "correctCategoryId": "one-enough"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "A seed carrying a single active transporter gene still fills every grain with rich sugar." },
+      "correctCategoryId": "one-enough"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "A twisted channel subunit joins regular subunits and locks the cell pore shut." },
+      "correctCategoryId": "broken-jams"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "A misshapen switch protein sticks to DNA and prevents the good copy from starting transcription." },
+      "correctCategoryId": "broken-jams"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "A red blood cell carries 60% normal haemoglobin and 40% sickle haemoglobin at the same time." },
+      "correctCategoryId": "both-show"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "A flower petal builds two distinct surface proteins side by side, one from each parent's copy." },
+      "correctCategoryId": "both-show"
+    }
+  ],
+  "explanation": {
+    "en": "Dominance reflects protein behaviour in the cell: a single active copy can saturate the job, a faulty protein can jam its partner, or two distinct products can appear together."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

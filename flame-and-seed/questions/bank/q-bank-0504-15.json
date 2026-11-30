@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0504-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "hexokinase-traps-glucose-with-charge",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Hexokinase moves one phosphate from ATP onto glucose inside a cell. Why does that trap glucose inside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "ATP turns glucose into starch" },
+      "isCorrect": false,
+      "feedback": { "en": "Hexokinase does not link glucose into starch chains. It tags a single glucose with one phosphate from ATP so the molecule stays charged inside." },
+      "whatIf": {
+        "text": { "en": "Suppose hexokinase linked glucose into starch chains instead of adding a single phosphate tag. Then the cell would store starch instead of starting to burn glucose. In the gallery test, hexokinase moves one phosphate from ATP onto one glucose as the first step of burning sugar." }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nearby ATP pushes glucose in" },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "Free ATP sitting nearby cannot push glucose inside. Hexokinase must actually transfer ATP's end phosphate onto glucose so the tagged sugar carries charge." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tagged glucose carries charge" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hexokinase plugs the carrier" },
+      "isCorrect": false,
+      "feedback": { "en": "Hexokinase works in the cell's open room, not as a plug in the membrane carrier. Untagged glucose could still walk out if it were not charged." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Attaching phosphate makes glucose heavy, so it cannot drift to the carrier." },
+      "feedback": { "en": "Mass is not what keeps glucose inside. Its phosphate tag carries a charge, so the membrane carrier cannot let it pass back out." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Once phosphate attaches, the membrane carrier reverses direction and blocks any exit." },
+      "feedback": { "en": "The carrier itself does not reverse. It simply cannot pass the charged phosphate-tagged glucose back across the membrane." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The phosphate tag gives glucose a charge, so it cannot pass back out of the wall." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Hexokinase transfers one phosphate from ATP onto glucose. That tag makes the glucose charged, so it cannot leave through the cell's membrane carrier and stays inside to be burned."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

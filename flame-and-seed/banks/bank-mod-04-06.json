@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-04-06",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "IV.6 Add phosphorus: the energy coin - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0406-01.json", "type": "mcq-single@2", "topicId": "crowding-negative-phosphates-costs-energy", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-06-01.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-02.json", "type": "mcq-single@2", "topicId": "water-hydration-increases-drop", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-06-01.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-03.json", "type": "mcq-single@2", "topicId": "still-three-phosphate-stores-energy", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-06-01.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-04.json", "type": "mcq-single@2", "topicId": "uncharged-phosphate-world-loses-spring", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-04-06-01.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-05.json", "type": "mcq-single@2", "topicId": "why-rings-are-called-bases", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-06-02.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-06.json", "type": "mcq-single@2", "topicId": "base-edge-groups-hydrogen-bond", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-06-02.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-07.json", "type": "mcq-single@2", "topicId": "nucleotide-adds-tail-for-coin", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-06-02.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-08.json", "type": "mcq-single@2", "topicId": "one-base-world-coin-works-no-message", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-04-06-02.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-09.json", "type": "mcq-single@2", "topicId": "body-remakes-weight-by-recycling-adp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-06-03.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-10.json", "type": "mcq-single@2", "topicId": "recharging-atp-costs-more-than-payout", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-06-03.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-11.json", "type": "mcq-single@2", "topicId": "charger-off-halts-seed-despite-folded-proteins", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-04-06-03.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-12.json", "type": "sequence-order@1", "topicId": "atp-spend-and-recharge-cycle-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-04-06-03.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-13.json", "type": "mcq-single@2", "topicId": "leftover-coupled-fall-becomes-heat", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-06-04.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-14.json", "type": "mcq-single@2", "topicId": "glucose-to-atp-keeps-some-as-heat", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-06-04.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-15.json", "type": "mcq-single@2", "topicId": "flame-vs-live-seed-in-coins", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-06-04.json", "chapterId": "flame-and-seed/mod-04-06"},
+    {"ref": "questions/bank/q-bank-0406-16.json", "type": "predict-grid@1", "topicId": "atp-coins-vs-glucose-notes-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-04-06-04.json", "chapterId": "flame-and-seed/mod-04-06"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

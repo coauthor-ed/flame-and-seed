@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0803-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "one-copy-two-divisions-yields-four-halved-gametes",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Before meiosis, a cell copies every chromosome once, then divides twice. Why do the four gametes end up with half the count?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One copy shares out four ways" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Half the copies get dissolved" },
+      "isCorrect": false,
+      "feedback": { "en": "No copies are dissolved or wasted. All joined copies from the single copying round survive and are distributed across the four gametes." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Second division trims the DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither division trims or shortens any chromosome. Each division separates whole homologous partners or joined copies into daughter cells." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "First division erases one set" },
+      "isCorrect": false,
+      "feedback": { "en": "The first division keeps both sets in two daughter cells rather than erasing one. Halving comes from two divisions following one copying round." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Copying once doubles the DNA, and the first division brings each cell back to the starting count. A second division with no new copying leaves four gametes with half the count."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

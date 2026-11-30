@@ -1,0 +1,103 @@
+{
+ "lesson": "06-05-03",
+ "kind": "biology (L05)",
+ "name": "OneGeneOpener",
+ "motif": "many-from-one",
+ "lighting": "day",
+ "question": "How can one gene make several proteins?",
+ "hook": "One dough makes three different sweets, depending on which pieces are kept.",
+ "alt": "A sweet shop in the morning, a plain marble counter with trays of round cream sweets at the far right.",
+ "aria": "Opening film. A strip of five coloured pieces floats over the slab. Three copies of it appear below. Each copy drops a different piece and closes up the gap. Then each copy curls into its own shape: a ring, a hairpin and a spiral. Ajji folds her arms. The question appears: How can one gene make several proteins?",
+ "backdropFrom": "media/L04-04-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian sweet shop in the morning, a wall of plain cream tiles, trays of plain round cream-coloured sweets on a shelf at the far right. A plain marble counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: marble white, saffron, cream, tile blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "one strip of five pieces"
+  ],
+  [
+   1.4,
+   "three copies appear"
+  ],
+  [
+   2.4,
+   "each keeps different pieces"
+  ],
+  [
+   3.4,
+   "each curls into a different shape"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    368
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: one strip of five coloured pieces (warm, leaf, water, gold, lite) at y 380; at 1.4 s three copies appear below it at y 450, 500 and 550 each keeping a different set of pieces; at 3.4 s each copy curls into a different small shape (round, loop, knot)",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   398,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   403,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

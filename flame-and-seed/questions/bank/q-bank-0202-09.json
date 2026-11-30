@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0202-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "phosphine-pyramidal-lone-pair",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "BF3 and PH3 both hold three single bonds. BF3 is flat, yet phosphorus has five outer electrons. What shape does PH3 take?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Flat triangle: three bonds" },
+      "isCorrect": false,
+      "misconception": "lone-pairs-do-not-push",
+      "feedback": { "en": "Three single bonds use only three of phosphorus's five outer electrons. The two electrons left over form a lone pair that pushes the hydrogens out of a flat plane." },
+      "probe": { "en": "After sharing three of its five outer electrons with hydrogens, how many electrons remain on phosphorus, and do they push the shared pairs?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pyramidal: one lone pair" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tetrahedral: four cloud groups" },
+      "isCorrect": false,
+      "feedback": { "en": "Four cloud groups do spread in a tetrahedron, but we name a molecule's shape from the atoms we see. Three hydrogens at three corners make a pyramid." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Linear: all in a row" },
+      "isCorrect": false,
+      "feedback": { "en": "A linear shape happens when only two groups push opposite ways. Phosphorus has four groups around it, so the hydrogens cannot line up straight." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Phosphorus pulls its three hydrogens upward into a tight cone because hydrogen atoms attract each other." },
+      "feedback": { "en": "Hydrogen atoms do not pull each other into a cone. It is the hidden lone pair on phosphorus pushing the shared pairs away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Four groups spread in 3D, and seeing three hydrogens with one lone pair leaves a pyramid." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Any central atom holding three single bonds always bends into a pyramid because three bonds never lie flat." },
+      "feedback": { "en": "Three groups with no lone pair lie completely flat at 120 degrees, as in BF3. A pyramid forms only when a fourth, lone pair pushes them down." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Unlike boron in BF3, phosphorus uses three of its five outer electrons for bonds and keeps two as a lone pair. That fourth cloud pushes the three hydrogens out of a flat plane into a pyramid."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

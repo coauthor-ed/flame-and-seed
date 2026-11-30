@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0306-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "same-split-from-either-starting-side",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A reversible reaction starts with all reactants in flask 1 and all products in identical flask 2. How do their final splits compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Flask 1 keeps more reactants" },
+      "isCorrect": false,
+      "feedback": { "en": "Starting with reactants does not leave extra reactants at the end. As products build up, the two crossing rates adjust until they reach the same balance." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both freeze at their start mix" },
+      "isCorrect": false,
+      "feedback": { "en": "A reversible reaction runs in both directions until the forward and reverse rates match. Neither flask stays frozen at its starting mix." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both settle at the same split" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flask 2 keeps more products" },
+      "isCorrect": false,
+      "feedback": { "en": "In flask 2, products run backward to make reactants until the forward and reverse rates match, so flask 2 ends with the exact same product share as flask 1." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Where a reversible reaction settles depends only on how easily molecules cross each way, not on which side you start from. Starting with all reactants or all products leads to the exact same equilibrium split."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

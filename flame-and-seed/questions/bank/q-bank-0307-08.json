@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0307-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-ten-times-ph-scale-needed",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Kabir builds a plain linear meter from 0 to 14 to display hydrogen ion counts instead of using the ten-times pH scale. When he dips his plain meter into chemist's acid, nimbu juice, and blood, why does the meter become almost useless?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nimbu and blood sit far above 14 on a plain meter because a higher pH number means far more loose hydrogen ions are present." },
+      "isCorrect": false,
+      "misconception": "higher-ph-means-more-acid",
+      "feedback": { "en": "Higher pH means fewer loose hydrogen ions, not more. Nimbu and blood have far smaller H+ counts than chemist's acid, so both pile near zero on a plain scale." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Loose H+ counts span a hundred trillion, so nimbu and blood crush near zero while strong acid sits far above them." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The meter only needs a slightly wider linear range, because each pH step adds just one fixed bunch of hydrogen ions." },
+      "isCorrect": false,
+      "misconception": "ph-scale-is-linear",
+      "feedback": { "en": "Each pH step multiplies the hydrogen ion count by ten rather than adding a fixed bunch. A linear scale would need a hundred trillion marks to separate all samples." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Weak acids like nimbu and slightly basic blood hold zero loose hydrogen ions in water, so any meter reads zero there." },
+      "isCorrect": false,
+      "feedback": { "en": "Both nimbu juice and blood still contain loose hydrogen ions in water. Their counts are just so much smaller than chemist's acid that a linear scale crushes them onto zero." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Loose hydrogen ion counts stretch across a range of a hundred trillion, so a plain linear scale crushes nimbu juice and blood together near zero. Only a ten-times-per-step scale can display such a huge span cleanly on one meter."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

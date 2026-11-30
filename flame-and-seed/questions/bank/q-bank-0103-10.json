@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0103-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "heavy-isotope-as-tracer",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "To trace where hydrogen atoms end up after a reaction, scientists replace ordinary hydrogen in the starting water with heavy hydrogen. Later they check which product weighs more. Why does this method work?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It acts like ordinary hydrogen, only heavier" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It becomes a new element that is easy to spot" },
+      "isCorrect": false,
+      "misconception": "isotope-is-new-element",
+      "feedback": { "en": "Heavy hydrogen still has one proton, so it is the same element, hydrogen. Adding a neutron changes only the mass, not which element it is." },
+      "whatIf": { "text": { "en": "Suppose heavy hydrogen were a new element. Then it would not ride through the same reaction as ordinary hydrogen, so tracing it would tell you nothing about where ordinary hydrogen goes. Instead, heavy water goes through the same reactions, only slightly slower." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It reacts in a special way that leaves a mark" },
+      "isCorrect": false,
+      "feedback": { "en": "If it reacted in its own special way, it would not show where ordinary hydrogen goes. Heavy hydrogen follows the same path as ordinary hydrogen, only a little slower." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It gives the product a different colour to see" },
+      "isCorrect": false,
+      "feedback": { "en": "Heavy water looks identical to ordinary water, with no colour of its own. Scientists tell them apart by mass, because the extra neutron makes heavy hydrogen heavier." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Extra protons make heavy hydrogen weigh more while keeping it the exact same element, hydrogen." },
+      "feedback": { "en": "Adding a proton changes the atom into a different element, helium. Heavy hydrogen still has one proton; its extra mass comes from an extra neutron." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "An extra neutron adds mass while the single proton keeps it acting like ordinary hydrogen." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Extra electrons add most of the extra mass while still keeping it acting like ordinary hydrogen." },
+      "feedback": { "en": "Electrons weigh almost nothing, and neutral heavy hydrogen still has only one electron. Its extra mass comes from a neutron in the nucleus." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Heavy hydrogen has one proton and one neutron, so it stays hydrogen and takes part in the same reactions as ordinary hydrogen, only a little slower. Because of its extra mass, scientists can weigh out which product it ends up in."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

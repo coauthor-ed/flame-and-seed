@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0103-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "faint-flash-means-little",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Two pinches from the same jar in the same flame give brick-red light, one faint and brief, one bright and steady. What differs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only the amount of powder" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They hold different elements" },
+      "isCorrect": false,
+      "feedback": { "en": "Different elements give different flame colours. Both pinches gave the same brick-red, so they hold the same element." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One pinch was a weaker colour" },
+      "isCorrect": false,
+      "feedback": { "en": "Both pinches came from the same jar, so the element and its fixed colour are the same. A smaller amount simply gives a fainter, shorter flash." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The grains had other shapes" },
+      "isCorrect": false,
+      "feedback": { "en": "Grain shape does not change a flame test. What changes brightness and duration is how much of the element enters the flame." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "explanation": {
+    "en": "Both flames show the same brick-red colour, which points to the same element. A smaller amount simply produces a fainter and shorter flash of that colour."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

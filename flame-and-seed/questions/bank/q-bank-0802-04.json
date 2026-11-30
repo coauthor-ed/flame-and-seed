@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0802-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "consistent-3-to-1-across-seven-traits",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Mendel saw 3:1 in grandchildren for height, seed shape, seed colour, and four more traits. What did that regularity tell him?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Height controls seed colour" },
+      "isCorrect": false,
+      "feedback": { "en": "Height and seed colour showed the same three-to-one pattern separately, not because one trait controlled another." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "One hidden rule governs all" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every trait blends by quarters" },
+      "isCorrect": false,
+      "feedback": { "en": "Grandchildren showed the two original pure versions in a three-to-one ratio rather than blending into quarter grades." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Peas copy DNA without errors" },
+      "isCorrect": false,
+      "feedback": { "en": "The three-to-one pattern comes from how two parents pass versions to seeds, not from error-free DNA copying." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Seeing the same three-to-one ratio across seven unrelated pea traits showed that one general rule of inheritance, not a quirk of height or colour, governs them all."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

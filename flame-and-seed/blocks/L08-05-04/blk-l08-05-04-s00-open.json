@@ -1,0 +1,20 @@
+{
+  "id": "blk-l08-05-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-05-04/blk-l08-05-04-s00-open.md",
+  "image": {
+    "src": "media/L08-05-04/open-bg.jpg",
+    "alt": "A tropical shore with a calm sea, a flat sandy rock ledge across the width."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L08-05-04/FinchesOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

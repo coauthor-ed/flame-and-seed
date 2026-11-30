@@ -1,0 +1,138 @@
+{
+ "lesson": "07-01-03",
+ "kind": "biology (L05)",
+ "name": "SteadySugarOpener",
+ "motif": "level-band",
+ "lighting": "day",
+ "question": "How does the body keep sugar in a band?",
+ "hook": "A level rises and falls but never leaves two marks on the jar.",
+ "alt": "A verandah at late afternoon, pillars and a tiled floor running across.",
+ "aria": "Opening film. A tall jar of golden liquid stands on the verandah with two marks on its side. A meal pours in and the level rises to the top mark, where a gold arrow pushes it back down. Play uses sugar up and the level falls to the bottom mark, where an arrow pushes it up again. It always stays between the marks. Ajji watches. The question appears: How does the body keep sugar in a band?",
+ "backdropFrom": "media/L01-05-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian house verandah in late afternoon, two round white pillars at the far left and far right, a wide view of a garden and a low compound wall beyond, long warm shadows. A plain red oxide tiled verandah floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: red oxide, whitewash, garden green, late gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a jar with two marks"
+  ],
+  [
+   1.5,
+   "the level rises after a meal"
+  ],
+  [
+   3.2,
+   "it falls while playing"
+  ],
+  [
+   4,
+   "it settles between the marks"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "blood",
+   [
+    672,
+    540
+   ],
+   {
+    "w": 150,
+    "h": 230,
+    "level": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      1.5,
+      0.8
+     ],
+     [
+      2.4,
+      0.5
+     ],
+     [
+      3.2,
+      0.25
+     ],
+     [
+      4,
+      0.5
+     ]
+    ],
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    388
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two thin marks (leaf tone) across the jar at 70 and 30 percent of its height; a small gold arrow appears at the top mark at 1.8 s and nudges the level down, and at the bottom mark at 3.4 s nudging it up",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   418,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   423,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -12,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

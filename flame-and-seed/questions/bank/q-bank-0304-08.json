@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0304-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "two-bins-vs-jiggle-only-world-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare the real two-bin world with Kabir's jiggle-only world, where there is no grips bin. For each case, fill in what each world predicts the thermometer will do. Then notice which cases split the two worlds."
+  },
+  "columns": [
+    {
+      "id": "two-bins",
+      "label": { "en": "Real world (jiggle and grips)" },
+      "note": { "en": "Heat can raise jiggle (temperature) or fill the grips bin during melting and boiling." }
+    },
+    {
+      "id": "jiggle-only",
+      "label": { "en": "Kabir's world (jiggle only)" },
+      "note": { "en": "There is no grips bin, so every bit of incoming heat goes straight into jiggle." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Heating liquid water from 30 degrees to 60 degrees over a steady flame." },
+      "outcomes": ["rises", "stays-flat"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heating a mix of melting ice and water at 0 degrees on a low flame." },
+      "outcomes": ["rises", "stays-flat"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heating boiling water turning into steam at 100 degrees on a stove." },
+      "outcomes": ["rises", "stays-flat"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Leaving a glass of room-temperature water on a table with no flame." },
+      "outcomes": ["rises", "stays-flat"]
+    }
+  ],
+  "outcomes": [
+    { "id": "rises", "text": { "en": "Temperature rises" } },
+    { "id": "stays-flat", "text": { "en": "Temperature stays flat" } }
+  ],
+  "answers": {
+    "two-bins": { "r1": "rises", "r2": "stays-flat", "r3": "stays-flat", "r4": "stays-flat" },
+    "jiggle-only": { "r1": "rises", "r2": "rises", "r3": "rises", "r4": "stays-flat" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "two-bins": { "en": "In the real world, heat warms liquid water from 30 to 60 degrees, yet during melting at 0 degrees and boiling at 100 degrees the heat goes into the grips bin, keeping the thermometer flat. With no flame, nothing warms." },
+    "jiggle-only": { "en": "With no grips bin, every bit of heat from a flame goes straight into jiggle, so the thermometer would climb right through 0 degrees and 100 degrees. Only when there is no flame at all does the temperature stay flat." }
+  },
+  "explanation": {
+    "en": "Both worlds agree on warming liquid water and on a glass left with no flame. Melting at 0 degrees and boiling at 100 degrees split them, showing that the grips bin is real."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

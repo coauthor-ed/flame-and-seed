@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-01-01/blk-l02-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-02/title-card.jpg",
+    "alt": "Title card for Book II, The Grip: a hammer, a copper sheet and rock salt on a courtyard bench."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L02-01-01/GripOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

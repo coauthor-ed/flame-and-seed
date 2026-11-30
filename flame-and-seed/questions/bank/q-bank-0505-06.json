@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0505-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "glycogenin-needed-to-start-glycogen-chain",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A liver lacks glycogenin and has no starter chains, while glycogen synthase and ATP work normally. What happens after a meal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Synthase starts; sugar is stored" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Glycogen synthase can only extend an existing chain end. Without glycogenin to start the short primer, synthase cannot begin."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Chains fail; water enters cells" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": {
+        "en": "Without glycogenin no chains form, so blood glucose stays high. High dissolved glucose outside draws water out of cells, not into them."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Chains fail; cells lose water" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Brancher starts; sugar is stored" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The branching enzyme only cuts and moves a piece from an already growing chain. It cannot start a glycogen chain from free glucose."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Glycogen synthase cannot start from zero; it needs glycogenin to attach the first few glucoses and hand over a chain end. Without that starter, glucose stays in blood and pulls water from cells by osmosis."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

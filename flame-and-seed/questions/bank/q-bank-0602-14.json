@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0602-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "swapped-sugars-rot-master-lock-messages",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Suppose DNA carried ribose's hydroxyl while mRNA lacked it. What would happen to both molecules in the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Copies fade fast and DNA lasts" },
+      "isCorrect": false,
+      "feedback": { "en": "That is what happens in real cells, not when the sugars are swapped. Giving ribose's hydroxyl to DNA would leave the master open to cutting instead." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Genes last and tough mRNA helps" },
+      "isCorrect": false,
+      "misconception": "long-lived-mrna-is-better",
+      "feedback": { "en": "With ribose's hydroxyl, the DNA master would rot rather than last, and tough permanent mRNAs remove the cell's off switch." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both molecules cut into pieces" },
+      "isCorrect": false,
+      "feedback": { "en": "The mRNA lacking the hydroxyl would resist cutting and stay stuck; only the molecule carrying the reactive hydroxyl becomes easy to cut." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA rots and messages get stuck" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Swapping sugars would give DNA the reactive hydroxyl so the master rots quickly, while mRNA lacking it would stay stuck and keep proteins running without an off switch."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0503-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "blocking-exocytosis-shrinks-surface",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A toxin blocks exocytosis, while endocytosis keeps running at its normal rate. How does the cell's outer surface change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It grows as vesicles pinch in" },
+      "isCorrect": false,
+      "misconception": "swallowing-grows-or-keeps-surface",
+      "feedback": { "en": "Pinching a vesicle inward takes a patch off the outer membrane, so swallowing removes surface instead of adding to it." },
+      "probe": { "en": "When a macrophage swallows a bacterium by endocytosis, what happens to the outer surface area of the cell, and where does the bubble's wall come from?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It holds steady as wall forms" },
+      "isCorrect": false,
+      "misconception": "swallowing-grows-or-keeps-surface",
+      "feedback": { "en": "New membrane made inside can only reach the outer surface when a vesicle fuses by exocytosis. With fusion blocked, no replacement membrane arrives." },
+      "whatIf": { "text": { "en": "Suppose new membrane from the workshop floor could join the outer surface while exocytosis is blocked. Then the cell's surface area and outside delivery would both stay normal. That does not happen: delivered-outside drops to zero and the cell eats its own surface in half an hour." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It shrinks as wall moves in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It bursts from trapped cargo" },
+      "isCorrect": false,
+      "feedback": { "en": "Trapped cargo piles up inside vesicles, yet the outer membrane does not stretch and burst. Because endocytosis keeps pulling patches inward without return, the outer surface shrinks." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each inward vesicle pulls bilayer inside, while the fusion-cutting toxin stops new lipids from being built anywhere." },
+      "feedback": { "en": "The workshop floor still builds lipids inside the cell; they just cannot fuse with the outer membrane to replace what endocytosis takes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each inward vesicle takes a patch of outer bilayer, and blocked fusion stops any membrane return." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Incoming cargo pushes the membrane inward, folding the wall smaller without taking bilayer." },
+      "feedback": { "en": "The outer surface shrinks because whole bilayer patches pinch off as vesicle walls, not because outside cargo pushes it inward." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Every vesicle pinched inward by endocytosis removes a patch of the outer membrane. Because exocytosis is blocked from returning membrane, the cell's outer surface shrinks."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

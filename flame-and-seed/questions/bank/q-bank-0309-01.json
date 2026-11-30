@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0309-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "split-redox-forces-electrons-through-wire",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "An iron nail in copper sulphate only warms the water, yet separating the two halves with a wire lights a lamp. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Electrons must cross the wire" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Wires add brand-new energy" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "A wire adds no energy of its own. All the energy still comes from the same redox fall between iron and copper ions." },
+      "probe": { "en": "When an iron nail sits directly in copper sulphate with no wire at all, what releases the warmth, and what single change lets that same reaction light a lamp?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water uses up all the current" },
+      "isCorrect": false,
+      "misconception": "current-used-up",
+      "feedback": { "en": "Current is not used up by water or a lamp. When the iron nail touches copper sulphate directly, electrons pass straight across at the metal surface and release their energy only as heat." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Copper gives electrons instead" },
+      "isCorrect": false,
+      "misconception": "displacement-runs-both-ways",
+      "feedback": { "en": "Separating the two halves does not flip which metal gives electrons. Iron still sits higher than copper on the metal ladder and gives electrons to copper." },
+      "whatIf": { "text": { "en": "Suppose copper gave electrons to iron instead of taking them. Then dipping a copper nail into iron sulphate would coat it with iron. That does not happen: an iron nail turns pink in copper sulphate, while a copper nail in iron sulphate stays unchanged." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The wire pulls electrons out of copper so they can reach the iron strip." },
+      "feedback": { "en": "Iron gives electrons more easily than copper, so electrons leave iron and travel through the wire toward copper, not the reverse." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Keeping the two halves apart stops direct handoff, so electrons move through the lamp to cross." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Electrons cross the wire only because the metal wire creates a brand-new electric push that did not exist in the glass." },
+      "feedback": { "en": "A wire only gives electrons a road to travel; the push comes from the difference between iron and copper, which was already there." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When the two halves touch, electrons jump straight from iron to copper ions and only warm the water. Splitting the redox reaction forces those same electrons through the outer wire, where they can do useful work in a lamp."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

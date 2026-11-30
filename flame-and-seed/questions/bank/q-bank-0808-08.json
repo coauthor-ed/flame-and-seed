@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0808-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "real-vs-lossless-vs-looped-energy-models",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Three garden energy models are tested: a real 10% web, a no-loss web, and a looped-heat web. For each observation, predict whether each model says Yes or No."
+  },
+  "columns": [
+    {
+      "id": "real",
+      "label": { "en": "Real 10% web" },
+      "note": { "en": "Every eater burns 90% of its meal as heat; only 10% passes up." }
+    },
+    {
+      "id": "lossless",
+      "label": { "en": "No-loss web" },
+      "note": { "en": "100% of energy passes from eaten to eater with zero burned as heat." }
+    },
+    {
+      "id": "looped",
+      "label": { "en": "Looped-heat web" },
+      "note": { "en": "Eaters burn 90% of each meal as heat, and decomposers return spent heat to green leaves." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "A twenty-step predator can live off the same garden plot." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Plants keep getting energy from dead leaves after sunlight is switched off." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Top predators stay much rarer than plant-eaters in the garden." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Each live eater burns food to move, grow, and stay above the valley floor." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "real": { "r1": "no", "r2": "no", "r3": "yes", "r4": "yes" },
+    "lossless": { "r1": "yes", "r2": "no", "r3": "no", "r4": "no" },
+    "looped": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "real": { "en": "In a real 10% web, every eater burns 90% of its meal to stay alive, so chains stay short, top predators stay rare, and plants stop once light turns off." },
+    "lossless": { "en": "With zero burning loss, eaters could not stay alive, twenty-step chains could run, and top predators would not thin out tenfold." },
+    "looped": { "en": "Even if spent heat cycled back to leaves in the dark, each upward step would still lose 90% as heat, keeping twenty-step chains impossible and top predators rare." }
+  },
+  "explanation": {
+    "en": "Real food webs thin tenfold per arrow because living cells must burn most of their food to stay alive, and spent heat never cycles back to leaves."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

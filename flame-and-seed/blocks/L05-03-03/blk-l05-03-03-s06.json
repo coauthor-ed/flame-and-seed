@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-03-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-03-03/blk-l05-03-03-s06.md",
+  "image": {
+    "src": "media/L05-03-03/blk-l05-03-03-s06.jpg",
+    "alt": "A small stomach-shaped acidic sac breaking a swallowed bacterium into pieces, the pieces flowing out to be rebuilt into new cell material."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-macrophage-had": {
+        "x": 0.167,
+        "y": 0.267,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "in-pieces-in": {
+        "x": 0,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0502-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "excess-sugar-reverses-osmosis",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Mahalanabis's ORS uses an exact sugar-to-salt recipe. What happens if you double the sugar in the drink?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Extra sugar speeds water entry" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Making the gut sweeter than the blood pulls water out of the body into the gut by osmosis, instead of moving water into the blood." },
+      "whatIf": { "text": { "en": "Suppose doubling gut sugar pulled more water into the blood. Then a much sweeter drink would hydrate a patient even faster. That does not happen: making the gut sweeter than blood reverses osmosis into the gut and worsens water loss." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra sugar doubles pump speed" },
+      "isCorrect": false,
+      "feedback": { "en": "The blood-side sodium-potassium pump is powered by ATP, not by extra sugar in the gut, and high gut sugar pulls water outward by osmosis." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Gut pumps push sugar faster" },
+      "isCorrect": false,
+      "feedback": { "en": "The gut-side transporter is a passive sodium-glucose carrier, not an ATP pump, and doubling sugar makes the gut too concentrated relative to blood." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Gut pulls water from blood" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Extra glucose molecules plug water channels inside, forcing body water back to the gut." },
+      "feedback": { "en": "Glucose does not plug water channels or force water backward. Water moves by osmosis toward whichever side has higher total solute concentration." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Doubling sugar switches off the blood-side sodium-potassium pump, so water leaks straight out into the gut." },
+      "feedback": { "en": "Extra sugar does not switch off the blood-side pump. It makes the gut fluid more concentrated than blood, pulling water out by osmosis." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Too much sugar makes the gut fluid more concentrated than blood, so osmosis moves water into the gut." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "ORS works as a precise concentration, not just a dose of ingredients. Doubling the sugar makes the gut sweeter than the blood, so water moves out into the gut by osmosis and worsens dehydration."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-09-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "E.1 The loop - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0901-01.json", "type": "mcq-single@2", "topicId": "continuous-energy-flow-needed-for-pumps", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-09-01-01.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-02.json", "type": "mcq-single@2", "topicId": "wall-needed-so-parts-and-coins-stay-together", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-09-01-01.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-03.json", "type": "mcq-single@2", "topicId": "tape-needs-ribosomes-to-replace-worn-proteins", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-09-01-01.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-04.json", "type": "mcq-single@2", "topicId": "first-cell-loop-needed-only-core-four-not-organs", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-09-01-01.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-05.json", "type": "mcq-single@2", "topicId": "flame-is-same-reaction-without-wall-or-steps", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-09-01-02.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-06.json", "type": "mcq-single@2", "topicId": "overheating-unfolds-proteins-breaking-loop-permanently", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-09-01-02.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-07.json", "type": "mcq-single@2", "topicId": "no-turbine-drains-till-in-seconds-even-with-sugar", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-09-01-02.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-08.json", "type": "predict-grid@1", "topicId": "single-part-loop-removals-predict-distinct-failures", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-09-01-02.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-09.json", "type": "mcq-single@2", "topicId": "seven-signs-are-downstream-symptoms-not-cause", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-09-01-03.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-10.json", "type": "mcq-single@2", "topicId": "virus-borrows-wall-fire-and-machines", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-09-01-03.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-11.json", "type": "mcq-single@2", "topicId": "mule-has-full-cell-loops-but-closed-lineage", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-09-01-03.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-12.json", "type": "evidence-board@1", "topicId": "virus-weighed-on-evidence-board-boundary-case", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-09-01-03.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-13.json", "type": "mcq-single@2", "topicId": "respiration-vs-combustion-same-equation-with-load", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-09-01-04.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-14.json", "type": "mcq-single@2", "topicId": "sterile-worker-bee-shows-honest-boundary-like-mule", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-09-01-04.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-15.json", "type": "mcq-single@2", "topicId": "single-arrow-machine-lacks-self-building-and-copying", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-09-01-04.json", "chapterId": "flame-and-seed/mod-09-01"},
+    {"ref": "questions/bank/q-bank-0901-16.json", "type": "mcq-single@2", "topicId": "dry-paused-loop-vs-heat-unfolded-broken-loop", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-09-01-04.json", "chapterId": "flame-and-seed/mod-09-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0001-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "record-keeps-beaten-ideas",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Rani's rule in her science notebook fails one clear test. Why keep the failed rule instead of erasing it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One failed test is too few" },
+      "isCorrect": false,
+      "misconception": "one-exception-does-not-count",
+      "feedback": { "en": "One clear case that breaks a rule is enough to drop the rule, just as one living mule broke the reproduce rule. Keeping the line does not mean the rule still stands." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "To reuse it on easier cases" },
+      "isCorrect": false,
+      "feedback": { "en": "A broken rule is not kept so you can reuse it where it happens to work. It stays in the notebook so you remember what failed and do not repeat the same mistake." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It shows what has been tried" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Notebook rules can never change" },
+      "isCorrect": false,
+      "feedback": { "en": "Science rules do change when tests break them. A failed rule is kept and crossed out once a better rule replaces it, rather than erased." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A failed rule stays in the notebook so the record shows what was tried and what broke it. When a better rule replaces it, the old line is crossed out rather than erased."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

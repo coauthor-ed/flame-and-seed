@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-0304-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-breaking-bonds-always-costs",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Why does breaking a chemical bond between two atoms always cost energy instead of giving energy out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Not all: fuel bonds give energy" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": {
+        "en": "No bond releases energy when it breaks, not even in fuels. Fuels give out heat because the new bonds formed in carbon dioxide and water pay back more than breaking the old bonds cost."
+      },
+      "probe": {
+        "en": "In the bond ledger for methane burning, did breaking the four C-H bonds go into the pay column or the earn column?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Atoms want to keep full shells" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": {
+        "en": "Atoms have no feelings or wishes. Two bonded atoms stay together because an electrical pull holds them in a lower-energy grip, not because they want a full shell."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "You lift atoms out of a pull" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bonds are sticks you must snap" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": {
+        "en": "A chemical bond is not a tiny physical stick that snaps. It is an electrical pull holding two atoms together, and moving them apart takes energy just like lifting a weight."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two bonded atoms sit high on the energy hill, so pulling them apart against their pull pushes them higher."
+      },
+      "feedback": {
+        "en": "Bonded atoms sit low on the energy hill, not high. Falling into a bond lowers their energy, and pulling them apart lifts them back up."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Two bonded atoms sit low on the energy hill, so separating them means lifting them out of their pull."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Pulling atoms apart against their pull costs more energy than making that exact same bond pays back."
+      },
+      "feedback": {
+        "en": "Breaking a bond costs the exact same energy that making that same bond pays back. Both directions of the same bond have the same price."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Two bonded atoms hold each other by an electrical pull, sitting low on the energy hill. Pulling any two bonded atoms apart means lifting them out of that pull, so breaking a bond always costs energy."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

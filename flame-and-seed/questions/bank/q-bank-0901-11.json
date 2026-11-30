@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0901-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "mule-has-full-cell-loops-but-closed-lineage",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A mule eats grass, keeps its blood steady, and repairs cells, yet leaves no herd of offspring. How does the loop describe it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Full cell loops, no next copy" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "No cell wall or ATP staircase" },
+      "isCorrect": false,
+      "feedback": { "en": "A mule's cells have lipid membranes and run full respiration staircases to power muscles and organs. Only the lineage arrow stops." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A paused loop like a dry seed" },
+      "isCorrect": false,
+      "feedback": { "en": "A dry seed pauses every arrow until water arrives. A mule runs an active metabolism every day; only its next generation is closed." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Missing ribosomes in every cell" },
+      "isCorrect": false,
+      "feedback": { "en": "Because a mule grows and repairs tissues, its ribosomes read DNA and build proteins constantly. What stops is leaving a fertile herd." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Every cell in a mule runs a complete closed loop, yet the mule cannot copy itself to continue a lineage. The model marks it honestly as alive as an animal, closed at the generation."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

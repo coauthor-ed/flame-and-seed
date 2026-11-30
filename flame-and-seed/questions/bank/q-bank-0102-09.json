@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0102-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "like-charges-hairs-spread",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "After Kabir rubs a balloon on his dry hair and lifts it away, his hairs spread apart from each other. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each hair has the same charge" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rubbing made the hairs magnets" },
+      "isCorrect": false,
+      "misconception": "charge-is-magnetism",
+      "feedback": { "en": "Rubbing moves electric charge; it does not make magnets. A fridge magnet does nothing to hair or paper bits." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "All charge left the hairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Uncharged hairs with equal amounts of both kinds do not push apart. Rubbing left the hairs with extra charge of one kind." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The balloon pushes them apart" },
+      "isCorrect": false,
+      "feedback": { "en": "The balloon carries the opposite charge to the hair, so it pulls the hair toward itself rather than pushing it away." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "explanation": {
+    "en": "Rubbing moves charge between the balloon and the hair, leaving each hair with extra charge of the same kind. Like charges repel, so the hairs push away from each other."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,180 @@
+{
+  "lesson": "01-01-03",
+  "name": "ShelfOpener",
+  "kind": "detective (DET)",
+  "motif": "pour-split",
+  "lighting": "day",
+  "question": "Which things are one stuff, and which are several?",
+  "hook": "One jar pours out, and two different grains land in two heaps.",
+  "alt": "A bright pantry corner in the morning, open shelves of steel tins above a long wooden table.",
+  "aria": "Opening film. On the kitchen table a jar of khichdi mix tips and pours. The stream lands as two separate heaps: yellow dal and white rice. Beside it a glass of water just stands there. Kabir points at it. The question appears: Which things are one stuff, and which are several?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian pantry corner in the morning, open wooden shelves on the back wall with plain round steel tins and unlabelled glass jars, sunlight from a small window on the right. A plain long light wooden table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: morning yellow, cream wall, light wood, steel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-point"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a jar of khichdi mix and a glass of water on the table"
+    ],
+    [
+      1.2,
+      "the jar pours"
+    ],
+    [
+      1.6,
+      "the stream lands as two heaps, dal and rice"
+    ],
+    [
+      4.4,
+      "the pour stops; two clean heaps"
+    ],
+    [
+      5.0,
+      "ring on the glass of water: one stuff, or several?"
+    ],
+    [
+      5.2,
+      "Kabir slides in, pointing"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "mix",
+      [
+        470,
+        595
+      ],
+      {
+        "w": 120,
+        "h": 160,
+        "tone": "gold",
+        "level": [
+          [
+            1.2,
+            0.9
+          ],
+          [
+            4.4,
+            0.3
+          ]
+        ]
+      }
+    ],
+    [
+      "pour",
+      "p-dal",
+      [
+        500,
+        435
+      ],
+      [
+        620,
+        595
+      ],
+      {
+        "on": [
+          [
+            1.2,
+            4.4
+          ]
+        ],
+        "tone": "gold",
+        "n": 12
+      }
+    ],
+    [
+      "pour",
+      "p-rice",
+      [
+        500,
+        435
+      ],
+      [
+        760,
+        595
+      ],
+      {
+        "on": [
+          [
+            1.4,
+            4.4
+          ]
+        ],
+        "tone": "lite",
+        "n": 12
+      }
+    ],
+    [
+      "vessel",
+      "water",
+      [
+        930,
+        595
+      ],
+      {
+        "w": 90,
+        "h": 130,
+        "tone": "water",
+        "level": 0.8
+      }
+    ],
+    [
+      "ring",
+      [
+        930,
+        530
+      ],
+      {
+        "t0": 5.0,
+        "r": 95,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-point",
+      "left",
+      {
+        "t": 5.2,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "each landing spot grows a small heap (dal gold, rice lite) as the grains arrive",
+  "camera": [
+    [
+      0,
+      640,
+      461,
+      1.25
+    ],
+    [
+      4.6,
+      700,
+      473,
+      1.3
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 43
+}

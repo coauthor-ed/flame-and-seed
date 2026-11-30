@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0508-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "ethanol-still-holds-unspent-electrons",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Yeast fermentation releases carbon dioxide and leaves ethanol behind. Why does ethanol still hold most of glucose's usable energy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ethanol is only two carbons long" },
+      "isCorrect": false,
+      "feedback": { "en": "Having two carbons instead of three does not store more energy. Ethanol holds energy because its carbons have not lost their electrons down an oxygen chain." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ethanol came from oxygen in air" },
+      "isCorrect": false,
+      "feedback": { "en": "Yeast makes ethanol without oxygen, from the two-carbon piece left after pyruvate loses carbon dioxide. Oxygen never enters the molecule from air." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ethanol holds extra ATP inside" },
+      "isCorrect": false,
+      "feedback": { "en": "Ethanol is a small two-carbon waste molecule, not an ATP energy coin. Fermentation makes no ATP beyond the two coins from glycolysis." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ethanol keeps unspent electrons" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Glycolysis takes only a small share of glucose's energy, and fermentation moves NADH's electrons onto the two-carbon piece instead of down a staircase. Ethanol's carbons still hold unspent electrons that could release energy if oxidised."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

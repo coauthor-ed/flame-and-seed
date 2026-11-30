@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0407-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "two-letters-vs-one-letter-encoding-capacity",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A cell wants to spell a protein's amino acid order. Suppose it tries a tape with only two kinds of base, or a tape with only one kind of base. Which tape can still specify a full protein if made long enough, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only the one-letter tape can specify a protein if made long enough, because a longer chain always adds enough extra length to encode twenty beads." },
+      "isCorrect": false,
+      "feedback": { "en": "With only one kind of letter, every position is forced to be the same base, so even a huge tape has just one arrangement and can only signal length." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Neither tape can specify a protein at any length, because encoding twenty kinds of amino acid strictly requires at least four different base letters." },
+      "isCorrect": false,
+      "feedback": { "en": "Two different letters already create difference at every slot. A two-letter tape needs more positions than a four-letter tape, yet multiplying choices by two still reaches enough arrangements." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both tapes can specify a protein equally well at the same length, because the sugar-phosphate backbone itself stores the extra choices needed." },
+      "isCorrect": false,
+      "feedback": { "en": "The sugar-phosphate backbone is identical at every link and carries no code. A one-letter tape cannot encode amino acid order, and a two-letter tape needs extra length to match four letters." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only the two-letter tape can specify a protein if made longer, because two choices per position still multiply to enough distinct arrangements." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Information comes from choosing one arrangement out of many. A one-letter tape has only one arrangement at any length, whereas a two-letter tape multiplies two choices per position and can encode any protein once made long enough."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

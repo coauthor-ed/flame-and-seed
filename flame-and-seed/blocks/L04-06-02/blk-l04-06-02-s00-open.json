@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-06-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-06-02/blk-l04-06-02-s00-open.md",
+  "image": {
+    "src": "media/L04-06-02/open-bg.jpg",
+    "alt": "A school activity room in the afternoon, a long wooden table, three plain open crates on a shelf at the back."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-06-02/NucleotideOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

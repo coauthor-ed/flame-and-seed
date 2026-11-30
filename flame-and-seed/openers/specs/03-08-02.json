@@ -1,0 +1,109 @@
+{
+  "lesson": "03-08-02",
+  "name": "MeltUphillOpener",
+  "kind": "POE",
+  "motif": "melt-spread",
+  "lighting": "day",
+  "question": "How can ice melt if melting is uphill?",
+  "hook": "Ice melts in the heat, though the heat only goes in.",
+  "alt": "A roadside sherbet stall in the afternoon, a plain stall counter under a canopy.",
+  "aria": "Opening film. A block of ice sits on a stall counter in the hot afternoon. It melts into a spreading puddle. Kabir looks puzzled. The question appears: How can ice melt if melting is uphill?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian roadside sherbet stall in the afternoon, a striped canopy on top and a row of empty steel glasses on a shelf at the far right. A plain wooden stall counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: canopy red, steel, wood brown, hot afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-glum"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a block of ice"
+    ],
+    [
+      2.0,
+      "it melts"
+    ],
+    [
+      4.0,
+      "a spreading puddle"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "bowl",
+      [
+        672,
+        496
+      ],
+      {
+        "w": 420,
+        "deep": 60,
+        "tone": "lite"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        364
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-glum",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: an ice block at [672,500] that shrinks from 1.5 s to 4.0 s while a puddle widens beneath it",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      384,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      384,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -56
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-03-03-a01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-03/blk-l02-03-03-a01.md",
+  "simulation": {
+    "src": "simulations/L02-03-03/ForcesMythsJudgeScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

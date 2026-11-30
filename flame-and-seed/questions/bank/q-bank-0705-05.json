@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0705-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "spongy-leaf-air-gaps-for-gas-diffusion",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Under a leaf's upper skin sit tall green cells; below them sit loosely packed spongy cells. Why those air gaps?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Gases diffuse to green cells" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Gases get pushed down to roots" },
+      "isCorrect": false,
+      "feedback": { "en": "Spongy air gaps do not pump gases down to the roots. They let carbon dioxide and oxygen move across the leaf to the sugar-making cells." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water gets pulled without xylem" },
+      "isCorrect": false,
+      "feedback": { "en": "Liquid water enters the leaf through xylem tubes in the veins, not through air gaps between spongy cells." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water stays stored in pockets" },
+      "isCorrect": false,
+      "feedback": { "en": "The spaces between spongy cells hold air, not stored liquid water. That open air path speeds gas exchange with the palisade cells." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Loosely packed spongy cells leave air spaces inside the leaf so carbon dioxide from the lower pores can diffuse quickly to the green palisade cells."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

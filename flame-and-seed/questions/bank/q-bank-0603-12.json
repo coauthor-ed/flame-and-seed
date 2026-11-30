@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0603-12",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "three-stop-codons-end-without-bead",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "On the codon table, UAA, UAG, and UGA list no amino acid. What happens when the reader hits one of them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Reading pauses until AUG comes" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Stop codons mark the end of the protein recipe, not a pause. The reader stops and releases the finished chain."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Three letters get skipped over" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The reader does not skip a stop codon and keep going. Instead, it halts and lets go of the completed chain."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A special end bead is added" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "UAA, UAG, and UGA name no amino acid at all, so no extra bead is attached when the reader reaches them."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The finished chain is let go" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "UAA, UAG, and UGA are stop codons: full stops at the end of a message. Because they name no amino acid, the reader stops and releases the finished protein chain."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

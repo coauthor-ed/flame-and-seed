@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-08-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VIII.1 Copy the whole tape - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0801-01.json", "type": "mcq-single@2", "topicId": "first-division-daughter-strands-semi-conservative", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-01-01.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-02.json", "type": "mcq-single@2", "topicId": "second-division-splits-semi-conservative-from-patchwork", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-01-01.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-03.json", "type": "mcq-single@2", "topicId": "why-base-pairing-forces-semi-conservative-copying", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-01.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-04.json", "type": "mcq-single@2", "topicId": "why-patchwork-cannot-make-pure-light-band", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-01-01.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-05.json", "type": "mcq-single@2", "topicId": "how-dna-polymerase-detects-and-fixes-a-wrong-pair", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-02.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-06.json", "type": "mcq-single@2", "topicId": "repair-patrol-uses-marked-old-strand", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-02.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-07.json", "type": "mcq-single@2", "topicId": "why-dna-uses-t-instead-of-u", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-01-02.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-08.json", "type": "sequence-order@1", "topicId": "proofreading-and-repair-order-with-decoys", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-08-01-02.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-09.json", "type": "mcq-single@2", "topicId": "copying-keeps-daughter-chromosome-count-unchanged", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-01-03.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-10.json", "type": "mcq-single@2", "topicId": "why-chromosomes-wind-into-short-rods", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-01-03.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-11.json", "type": "mcq-single@2", "topicId": "why-lineup-checkpoint-prevents-lopsided-daughters", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-03.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-12.json", "type": "mcq-single@2", "topicId": "cytokinesis-in-plant-cells-after-mitosis", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-01-03.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-13.json", "type": "mcq-single@2", "topicId": "why-cuttings-yeast-buds-hydra-are-clones", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-01-04.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-14.json", "type": "mcq-single@2", "topicId": "advantage-of-cloning-fast-keeps-fit-traits", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-01-04.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-15.json", "type": "mcq-single@2", "topicId": "why-clonal-crops-fall-to-one-disease", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-04.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-16.json", "type": "mcq-single@2", "topicId": "slips-on-vs-off-in-cutting-field-simulation", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-08-01-04.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-17.json", "type": "mcq-single@2", "topicId": "zero-error-copier-vs-rare-slips-in-changing-world", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-01-05.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-18.json", "type": "mcq-single@2", "topicId": "sloppy-error-rate-collapses-without-shift", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-05.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-19.json", "type": "mcq-single@2", "topicId": "neutral-slip-becomes-helpful-when-world-changes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-01-05.json", "chapterId": "flame-and-seed/mod-08-01"},
+    {"ref": "questions/bank/q-bank-0801-20.json", "type": "predict-grid@1", "topicId": "three-error-rates-in-goldilocks-compared", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-08-01-05.json", "chapterId": "flame-and-seed/mod-08-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

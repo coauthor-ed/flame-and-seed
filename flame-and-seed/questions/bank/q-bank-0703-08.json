@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0703-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "dynamic-binding-below-threshold",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Below the threshold, a little signal is already in the pouch, yet the colony stays dark. Why are glow genes still off?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pockets reject every molecule" },
+      "isCorrect": false,
+      "feedback": { "en": "Signal molecules can still enter a switch pocket below threshold, but at low concentration they bind rarely and soon leave." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Switch blocks signal until ten" },
+      "isCorrect": false,
+      "feedback": { "en": "A protein switch cannot count to ten. At low concentration, molecules arrive rarely and unbind quickly, leaving too few switches bent." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Signal leaves pockets too fast" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only one cell gets the signal" },
+      "isCorrect": false,
+      "feedback": { "en": "The leaked signal spreads through the whole pouch, so every cell sees the same low concentration and stays dark together." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "At low concentration, signal molecules rarely hit a switch pocket and quickly unbind when they do, so too few switches stay bent to turn glow genes on."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

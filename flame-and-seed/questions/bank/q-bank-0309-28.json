@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0309-28",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "living-thing-as-slow-flame-evidence-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "A living thing is just a slow flame that turns all of its food's energy drop straight into warmth."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Both a burning peanut and an eaten peanut react the same fat, protein, and carbohydrate with oxygen, turning carbon and hydrogen into carbon dioxide and water." },
+      "source": { "en": "Peanut reaction comparison" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Both the burned peanut and the eaten peanut release about 24 kilojoules in total, and both give off heat." },
+      "source": { "en": "Peanut energy readings" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Part of the eaten peanut's 24 kilojoules comes out as mechanical work as well as body warmth, whereas a flame lifts nothing." },
+      "source": { "en": "Body work and heat readings" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "A sprouting moong seed builds a growing shoot and root from its stored sugar while staying only gently warm." },
+      "source": { "en": "Short-circuit and seed comparison" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "A boiled moong seed sits in the same damp air with the same fuel as a live seed, yet produces no measurable warmth or growth." },
+      "source": { "en": "Boiled seed Ledger entry" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "Ajji pushed a pin through the first peanut to hold it steady beneath a steel cup of water." },
+      "source": { "en": "Bench setup notes" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Same equation and 24 kJ total do not mean all warmth; doing mechanical work and growing rules out a pure short circuit." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim stands, because matching reactants, products, and 24 kJ total prove both are just flames." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim fails because a living body runs a totally different chemical equation from burning and makes far more energy." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "The work reading and the growing seed matter most. If the eaten peanut and sprouting seed gave off only warmth and did no work, the slow-flame claim would still fit the numbers." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Two cards fit the claim: burned and eaten peanuts share the same fuel, carbon and hydrogen products, and 24 kJ total. Three cards count against calling life a pure flame: the eaten peanut does mechanical work, the live seed grows using an internal load while staying gently warm, and the boiled seed stops despite holding the same fuel. How the peanut was pinned under the cup does not test the claim."
+  },
+  "explanation": {
+    "en": "Living things and flames share the same fuel-plus-oxygen reaction and total energy drop, yet life is not a short circuit. Catching part of the fall as mechanical work and growth shows an internal load that a flame lacks."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0306-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "catalyst-vs-heating-predict-grid",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Two ways to speed up a reaction at room temperature: add a catalyst, or raise the temperature. For each row, predict whether the quantity rises, stays the same, or falls."
+  },
+  "columns": [
+    {
+      "id": "catalyst",
+      "label": { "en": "Adding a catalyst" },
+      "note": { "en": "Adds a catalyst while keeping the temperature fixed." }
+    },
+    {
+      "id": "heating",
+      "label": { "en": "Raising the temperature" },
+      "note": { "en": "Warms the mixture up with no catalyst added." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Height of the activation-energy hump" },
+      "outcomes": ["rises", "same", "falls"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Average speed of particle collisions" },
+      "outcomes": ["rises", "same", "falls"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Share of collisions crossing the hump" },
+      "outcomes": ["rises", "same", "falls"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Energy gap between reactants and products" },
+      "outcomes": ["rises", "same", "falls"]
+    }
+  ],
+  "outcomes": [
+    { "id": "rises", "text": { "en": "Rises" } },
+    { "id": "same", "text": { "en": "Stays the same" } },
+    { "id": "falls", "text": { "en": "Falls" } }
+  ],
+  "answers": {
+    "catalyst": { "r1": "falls", "r2": "same", "r3": "rises", "r4": "same" },
+    "heating": { "r1": "same", "r2": "rises", "r3": "rises", "r4": "same" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "catalyst": { "en": "A catalyst offers a lower-hump route at the same temperature, so particle speeds stay unchanged while more collisions can clear the lower hump. It never moves the reactant or product levels, so the energy gap stays the same." },
+    "heating": { "en": "Heating leaves the hump height and the energy gap untouched, but makes particles move and collide faster. With harder hits, a larger share of collisions clears the same hump." }
+  },
+  "explanation": {
+    "en": "Both a catalyst and heating raise the share of collisions crossing the hump, and neither changes the energy gap between reactants and products. They differ in how they help: a catalyst lowers the hump, while heating speeds up collisions."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

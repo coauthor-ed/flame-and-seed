@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0301-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "whole-tiles-never-cut",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "To balance methane burning, CH4 + O2 gives CO2 + H2O, what are you allowed to do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Add a lone O atom to balance O" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen from air comes as whole O2 molecules, not lone O atoms. You can only add whole molecules of the real substances in the reaction." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Change front molecule counts" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Change CH4 into CH2 to fit H" },
+      "isCorrect": false,
+      "misconception": "balance-by-changing-subscripts",
+      "feedback": { "en": "Changing CH4 to CH2 alters the inside numbers, so it is no longer methane. You must keep every formula intact." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Drop the water to fit oxygen" },
+      "isCorrect": false,
+      "feedback": { "en": "Water is a real product of burning methane, so you cannot leave it out. Add whole molecules instead until every element matches." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each formula names a real substance, so you never cut a molecule or edit its inside numbers. You balance methane burning by putting front numbers before whole tiles: CH4 + 2 O2 gives CO2 + 2 H2O."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

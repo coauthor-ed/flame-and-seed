@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-10-06-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-10-06/blk-l05-10-06-s01.md",
+  "image": {
+    "src": "media/L05-10-06/blk-l05-10-06-s01.jpg",
+    "alt": "A small toy steam engine with a spirit burner and a spinning flywheel on the table, beside the three-column notebook page."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-puts-a": {
+        "x": 0.35,
+        "y": 0.18,
+        "w": 0.65,
+        "h": 0.65
+      },
+      "compare-them-she": {
+        "x": 0.1,
+        "y": 0.1,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

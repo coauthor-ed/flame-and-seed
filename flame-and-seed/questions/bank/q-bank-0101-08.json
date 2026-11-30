@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0101-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "test-that-can-fail",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Riya heats tin in a sealed jar. Kabir's phlogiston story (the fire-stuff stays inside the jar) and the oxygen story predict the same reading for the sealed jar. Which next step could show that one story is wrong?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Weigh the sealed jar again, more carefully." },
+      "isCorrect": false,
+      "feedback": { "en": "Both stories already agree on this reading. Weighing it again, however carefully, cannot split them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Open the jar, then weigh the tin by itself." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Burn a candle in the jar and see if it goes out." },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "Both stories explain a flame going out in a jar: one says the air fills with fire-stuff, the other says the oxygen is used up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Look closely at whether the tin changes colour." },
+      "isCorrect": false,
+      "feedback": { "en": "A colour change shows that something happened, and both stories expect a change. It does not say whether the tin gained or lost mass." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The two stories predict opposite results for the tin alone: lighter in one, heavier in the other." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The more careful the weighing, the more sure the answer." },
+      "feedback": { "en": "Care helps only when the two stories expect different numbers. For the sealed jar they expect the same one." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A good test is one whose result fits the oxygen story." },
+      "feedback": { "en": "A result that fits a story does not prove it. A good test is one whose result could show a story is wrong." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A test can decide between two stories only if they predict different results. The tin alone is heavier in the oxygen story and lighter in the phlogiston story, so one weighing settles it."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

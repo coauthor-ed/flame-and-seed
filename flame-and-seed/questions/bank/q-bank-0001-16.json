@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0001-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "difference-in-what-they-are-made-of",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A behaviour checklist fails on a candle flame and a dry seed, and under a hand lens a boiled seed keeps every visible part. To separate living from non-living things next, what should you test?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "What they are made of and how it is arranged" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Whether one more behaviour sign fixes the list" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "A longer list of behaviours will not settle it. A flame passes the behaviour signs, while a dry moong seed shows none of them and is still alive." },
+      "whatIf": { "text": { "en": "Suppose adding another behaviour sign could fix the list. Then a dry moong seed would have to show it while the flame did not. That does not happen: dry in the jar, the live seed shows no active signs at all." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Which visible part the boiled seed is missing" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "The boiled seed is not missing any visible part. Under a hand lens it still has its coat, both halves and the tiny curled shoot, yet it cannot sprout." },
+      "probe": { "en": "Split a boiled moong seed and a live one side by side under a lens, and both show the same coat, halves and shoot. How could a test for a missing visible part tell them apart?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only other cases, leaving out the candle flame" },
+      "isCorrect": false,
+      "misconception": "one-exception-does-not-count",
+      "feedback": { "en": "Leaving out a case that breaks your rule only hides the failure. A sound rule has to handle the flame, the mule and the dry seed without setting any aside." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With behaviour and visible parts ruled out, test inside stuff and arrangement next." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Living things can never share any of the same basic matter as non-living things like a flame." },
+      "feedback": { "en": "Looking inside is right, but we have not tested yet whether the seed and the flame are made of different stuff or the same stuff arranged differently. That is what the next step must check." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Looking inside a boiled seed is the only way to see its spark of life leaving the seed." },
+      "feedback": { "en": "Looking inside checks real matter and how it is arranged, not a vague spark of life. A two-state spark story cannot explain why a boiled seed keeps its parts yet fails to sprout." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A behaviour list failed on the flame and the dry seed, and the boiled seed kept all its visible parts. The next step is to test what the flame and the seed are made of and how that matter is arranged inside."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0801-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "repair-patrol-uses-marked-old-strand",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A repair patrol finds a mismatched G-T pair on a finished helix. How does it know which base to replace?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The patrol picks one at random" },
+      "isCorrect": false,
+      "feedback": { "en": "Picking at random would overwrite the original template base half the time. The marked old strand tells the patrol which letter to keep." },
+      "whatIf": { "text": { "en": "Suppose the patrol guessed between the two strands at random. Then half the time it would overwrite the original template letter and lock the error in forever, yet marking the old strand prevents that." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The T base is always swapped" },
+      "isCorrect": false,
+      "feedback": { "en": "Either base could be the slip depending on which strand was the template. The patrol needs the marked old strand to tell old from new." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The heavier base is kept" },
+      "isCorrect": false,
+      "feedback": { "en": "Base weight does not show which strand is original. Both strands can contain errors if you only compare bases without checking which strand is marked old." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The old strand is marked" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Marks on the old strand guide the patrol so it can rebuild both strands from scratch after erasing them." },
+      "feedback": { "en": "The patrol never erases both strands. It keeps the marked old strand untouched and replaces only the mismatched base on the new strand." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Marking the old strand lets the patrol keep the template letter even though both strands are brand new." },
+      "feedback": { "en": "Both strands are not brand new: semi-conservative copying leaves one original template strand and one newly built strand in each helix." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Marking the original strand tells the patrol which letter was the template and which is new." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Chemical marks on the original strand identify it as the template. The repair patrol keeps that strand's base and replaces the mismatched partner on the new strand."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

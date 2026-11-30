@@ -1,0 +1,119 @@
+{
+  "lesson": "03-02-02",
+  "name": "HeapOpener",
+  "kind": "POE",
+  "motif": "huge-heap",
+  "lighting": "day",
+  "question": "How big must a chemist's dozen be?",
+  "hook": "A pile of rice grows past what anyone can count.",
+  "alt": "A village grain store in the morning, a plain concrete floor.",
+  "aria": "Opening film. Rice grains pour onto the floor and grow into a heap taller than the sacks around it. Kabir is startled by the size of it. The question appears: How big must a chemist's dozen be?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village grain store in morning light, stacked grain sacks at the far left and far right, a high window letting in a sunbeam. A plain flat concrete floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sack brown, concrete grey, rice white, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-startled"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a few grains fall"
+    ],
+    [
+      2.0,
+      "the heap grows"
+    ],
+    [
+      4.0,
+      "the heap is huge"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "pour",
+      "rice",
+      [
+        672,
+        208
+      ],
+      [
+        672,
+        508
+      ],
+      {
+        "on": [
+          [
+            0.8,
+            4.2
+          ]
+        ],
+        "tone": "lite",
+        "liquid": false
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        428
+      ],
+      {
+        "t0": 4.0,
+        "r": 140,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-startled",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a triangular heap of rice at [672,552] whose height grows from 10 to 300 between 1.0 s and 4.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      448,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 8
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0407-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "hairpin-arms-run-antiparallel",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "One end of an RNA strand reads five-prime AUGC. Which stretch further along the same strand pairs with it in a hairpin?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "GCAU, running the other way" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "UACG, running the same way" },
+      "isCorrect": false,
+      "misconception": "antiparallel-not-needed",
+      "feedback": { "en": "When a single strand bends back on itself into a hairpin, the second arm runs in the opposite direction against the first. Reading 5'-to-3', the pairing stretch must be reversed to GCAU." },
+      "probe": { "en": "When you bend one strip of paper back on itself like a hairpin, which way does the folded half run compared with the first half?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "CGUA, running the other way" },
+      "isCorrect": false,
+      "feedback": { "en": "Reversing AUGC to CGUA without swapping each base for its partner puts A against A, U against U, G against G, and C against C, so no pairs hold." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "None, one strand cannot fold" },
+      "isCorrect": false,
+      "misconception": "rna-cannot-fold",
+      "feedback": { "en": "A single RNA strand bends back easily whenever two stretches match in reverse, zipping into a hairpin stem and loop." },
+      "whatIf": { "text": { "en": "Suppose one RNA strand could never fold back to pair with itself. Then a seventy-six-letter RNA would stay a straight line. That does not happen: it folds into a three-loop clover leaf every time." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Bending back puts the arms in opposite directions, so 5'-AUGC faces 3'-UACG." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Bending flips every big base into a small base, turning UACG backwards into GCAU along the loop." },
+      "feedback": { "en": "Bending does not change any base into another; it simply lays the second arm in reverse against the first so A meets U and G meets C." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Ribose sugars along the bend always force the second half of an RNA strand to read GCAU." },
+      "feedback": { "en": "Ribose does not pick the letters. GCAU works only because its letters match AUGC in reverse." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When one RNA strand bends back into a hairpin, the two arms run in opposite directions. Facing 5'-AUGC-3' requires 3'-UACG-5', which reads GCAU from 5' to 3'."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

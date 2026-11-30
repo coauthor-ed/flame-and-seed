@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0501-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "prokaryote-vs-eukaryote-rooms",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Under the Lens, a pond bacterium and a moong root cell differ inside. What puts the bacterium in prokaryotes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No lipid bilayer wraps it" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every cell, including a bacterium, is wrapped in a phospholipid bilayer bubble. Without that outer skin, its chemistry would leak away."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No inner rooms sit inside" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "No living chemistry runs in it" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Full living chemistry runs inside a bacterium's single bubble. Having no inner rooms, not lacking chemistry, puts it among prokaryotes."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No division happens inside it" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Leeuwenhoek saw pond bacteria swimming and dividing. Bacteria divide to make new cells just like any other living cell."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Both bacteria and plant cells are wrapped in a phospholipid bilayer and run living chemistry. Bacteria are prokaryotes because each is one small bubble with no inner rooms."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

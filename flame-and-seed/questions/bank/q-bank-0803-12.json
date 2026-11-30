@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-0803-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "two-genes-different-pairs-vs-close-vs-far-on-same-pair",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "A TtRr plant inherits T with R from one parent and t with r from the other. Compare three placements of T and R."
+  },
+  "columns": [
+    {
+      "id": "diff",
+      "label": { "en": "Different pairs" },
+      "note": { "en": "T and R sit on two separate homologous pairs." }
+    },
+    {
+      "id": "close",
+      "label": { "en": "Close on one pair" },
+      "note": { "en": "T and R sit close together on the same chromosome pair." }
+    },
+    {
+      "id": "far",
+      "label": { "en": "Far on one pair" },
+      "note": { "en": "T and R sit far apart on the same chromosome pair." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Hybrid TtRr makes TR, Tr, tR, and tr gametes in equal quarter shares." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Crossing over between T and R is needed to make Tr and tR gametes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Tr and tR recombinant gametes are rare or absent." }
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Crossing two such TtRr plants follows Mendel's 9:3:3:1 ratio." }
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "diff": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "close": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "no" },
+    "far": { "r1": "no", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "diff": { "en": "On different pairs, independent line-up alone yields all four gametes in equal quarters and produces Mendel's 9:3:3:1 ratio without crossing over." },
+    "close": { "en": "Close together on one pair, T and R almost always travel together, so crossovers between them are rare and the offspring stay near a bundled 3:1." },
+    "far": { "en": "Far apart on one pair, crossing over between T and R happens often enough to make many Tr and tR gametes, though still below an equal quarter share." }
+  },
+  "explanation": {
+    "en": "Independent sorting gives 9:3:3:1 only when two genes sit on different pairs. On the same pair, crossing over makes recombinants at a rate that rises with gene distance."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

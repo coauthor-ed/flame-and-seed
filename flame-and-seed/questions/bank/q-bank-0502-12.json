@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-0502-12",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "classify-transport-mechanisms",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Six molecules or ions cross a cell membrane. Sort each case by the transport mechanism that moves it across the wall."
+  },
+  "categories": [
+    { "id": "direct", "label": { "en": "Direct lipid crossing" } },
+    { "id": "passive-gate", "label": { "en": "Passive protein gate" } },
+    { "id": "active-mover", "label": { "en": "Powered active mover" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Oxygen molecules slip between oily tails into a respiring cell." }, "correctCategoryId": "direct" },
+    { "id": "chip-2", "text": { "en": "Carbon dioxide escaping between fatty tails into leaf air spaces." }, "correctCategoryId": "direct" },
+    { "id": "chip-3", "text": { "en": "Potassium ions drifting outward from crowded inside through a selective tube." }, "correctCategoryId": "passive-gate" },
+    { "id": "chip-4", "text": { "en": "Glucose entering from crowded outside via a shape-flipping pocket." }, "correctCategoryId": "passive-gate" },
+    { "id": "chip-5", "text": { "en": "Three sodium ions forced out into sodium-rich fluid, spending one ATP." }, "correctCategoryId": "active-mover" },
+    { "id": "chip-6", "text": { "en": "Two potassium ions brought into potassium-rich fluid, spending one ATP." }, "correctCategoryId": "active-mover" }
+  ],
+  "explanation": {
+    "en": "Small uncharged gases slip straight through the oily bilayer middle. Channels and carriers move ions or sugar downhill without ATP, whereas pumps spend ATP to lift ions uphill against a gradient."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

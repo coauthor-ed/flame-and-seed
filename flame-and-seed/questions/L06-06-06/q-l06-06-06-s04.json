@@ -1,0 +1,65 @@
+{
+  "id": "q-l06-06-06-s04",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Put the tape's story in order, from gene to protein."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": {
+        "en": "RNA polymerase grips a promoter and copies one strand of a gene into an mRNA; transcription factors and chromatin decide how often it does that at all."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In the nucleus, the copy is spliced, introns out and exons joined exactly, capped and tailed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The message is escorted out through a nuclear pore to the workshop floor."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Charging enzymes match each amino acid to the tRNA that carries it. They read the tRNA itself, not the message, and they check their own work twice."
+      }
+    },
+    {
+      "id": "e",
+      "text": {
+        "en": "A ribosome checks each tRNA's anticodon against the codon, joins the beads by RNA, and shifts, from AUG to a stop."
+      }
+    },
+    {
+      "id": "f",
+      "text": {
+        "en": "The finished chain folds into the shape that does its job, and a stop codon tells the ribosome to let it go."
+      }
+    }
+  ],
+  "correctOrder": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "hints": [],
+  "tags": [
+    "mod-06-06"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

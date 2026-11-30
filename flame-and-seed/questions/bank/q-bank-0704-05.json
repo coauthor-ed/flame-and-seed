@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0704-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "receiver-receptors-required-for-alarm",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Plant B loses its scent receptors, then caterpillars chew nearby plant A. Why does B get eaten worse later?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "B stays deaf and cannot arm up" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "A stops sending any alarm smell" },
+      "isCorrect": false,
+      "feedback": { "en": "Removing B's receptors changes nothing about plant A. Chewed A still releases the airborne plume as usual." },
+      "probe": { "en": "When plant B lost its receptors in the simulation, what happened to plant A's alarm plume and the wasp's arrival?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Wasps miss the chewed A leaves" },
+      "isCorrect": false,
+      "feedback": { "en": "Wasps track chewed plant A with their own antennae receptors, so removing B's receptors does not blind the wasps." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Caterpillars smell B's loss" },
+      "isCorrect": false,
+      "feedback": { "en": "Caterpillars eat deaf plant B worse because B failed to make bitter leaf chemicals, not because they smell missing receptors." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without receptors, B cannot absorb bitter poison drifting from A's chewed leaves." },
+      "feedback": { "en": "Plant A does not send ready-made poison. B builds its own bitter chemicals once its receptors trigger a switch relay." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Removing receptors blocks B's roots from taking up warning sap from A through the soil." },
+      "feedback": { "en": "The alarm travels through the air, not through soil or roots. Sealing air stops B's response even when roots share soil." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without matching receptors, B cannot read A's plume to switch on bitter defence genes." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A signal needs a receiver. Without receptors fitted to A's airborne molecules, B stays deaf, never turns on its bitter defence genes, and suffers heavier damage."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

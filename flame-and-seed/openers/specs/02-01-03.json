@@ -1,0 +1,171 @@
+{
+ "lesson": "02-01-03",
+ "name": "SugarWaterOpener",
+ "kind": "DET",
+ "motif": "dissolve",
+ "lighting": "day",
+ "question": "Sugar dissolves but will not carry current. Why?",
+ "hook": "Sugar pours into water and vanishes, yet the water stays plain and the LED stays dark.",
+ "alt": "A tea corner in the late afternoon, a plain wooden tray table under a hanging lamp.",
+ "aria": "Opening film. A spoon of sugar pours into a glass of water on a tea table. The grains vanish as they sink, and the water looks just as clear as before. Two wire ends lower into the glass, and the LED beside it stays dark. Kabir stands with his arms crossed. The question appears: Sugar dissolves but will not carry current. Why?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A cosy Indian tea corner in warm late-afternoon light, a window with a thin curtain on the left, a steel tiffin stack and a small kettle on a shelf at the far right. A plain wooden tray table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm wood, cream, steel, late-afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a glass of clear water; beside it a dark LED on its battery"
+  ],
+  [
+   1.5,
+   "sugar pours in"
+  ],
+  [
+   3.0,
+   "the grains sink and vanish; the water stays clear"
+  ],
+  [
+   3.3,
+   "two wire ends lower into the glass"
+  ],
+  [
+   4.5,
+   "Kabir slides in, arms crossed; the LED stays dark"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "glass",
+   [
+    672,
+    604
+   ],
+   {
+    "w": 170,
+    "h": 200,
+    "level": 0.7,
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "sugar",
+   [
+    672,
+    190
+   ],
+   [
+    672,
+    478
+   ],
+   {
+    "on": [
+     [
+      1.5,
+      3.0
+     ]
+    ],
+    "tone": "lite"
+   }
+  ],
+  [
+   "ledCircuit",
+   [
+    900,
+    541
+   ],
+   [
+    900,
+    572
+   ],
+   {
+    "batW": 210,
+    "probes": [
+     [
+      642,
+      520
+     ],
+     [
+      702,
+      520
+     ]
+    ],
+    "py": [
+     [
+      3.3,
+      -210
+     ],
+     [
+      3.9,
+      0
+     ]
+    ],
+    "lit": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    900,
+    470
+   ],
+   {
+    "t0": 4.6,
+    "r": 80,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   700,
+   430,
+   1.4
+  ],
+  [
+   6.5,
+   700,
+   436,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "no draw layer",
+ "shifted": 37
+}

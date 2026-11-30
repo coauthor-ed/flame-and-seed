@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0805-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "steady-low-dose-breeds-resistance",
+  "estimatedTimeSec": 120,
+  "confidence": true,
+  "stem": {
+    "en": "A poultry farm mixes a small amount of an antibiotic into the chicken feed every day for years. Now that drug barely touches the gut bacteria of the farm's chickens. What best explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The resistant few were left to breed" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The bacteria learned to resist it" },
+      "isCorrect": false,
+      "misconception": "individuals-evolve",
+      "feedback": { "en": "A bacterium does not learn. A resist slip comes by chance when it is copied, or as a gene handed over by a neighbour, and the daily feed kept removing the bacteria without one." },
+      "probe": { "en": "In the lesson's low-dose run, where did the bacteria that survived come from? Did any of them carry the slip before the first dose?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The feed wrote resistance into them" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "A slip that weakens the drug's grip turns up by chance, and the drug does not aim it. The drug only removed the bacteria that lacked it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The chickens got used to the drug" },
+      "isCorrect": false,
+      "misconception": "body-becomes-resistant",
+      "feedback": { "en": "It is the bacteria that changed, not the chickens. The germs in their guts are now mostly ones with the slip, which the drug grips weakly." },
+      "whatIf": { "text": { "en": "Suppose the chickens' bodies had got used to the drug. Then their gut bacteria, taken out and dosed in a dish, would still die. They do not: the bacteria themselves now carry the slip." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every day the drug removed ordinary bacteria and spared the few with the slip, so their share kept growing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A small amount of drug is too weak to change anything." },
+      "feedback": { "en": "A small amount still kills the ordinary bacteria. That is enough to favour the resistant ones, day after day." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A drug wears out once it has been used for long." },
+      "feedback": { "en": "The drug is the same as before. The bacteria are not: most of them now carry the slip." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A small daily dose kept removing the ordinary bacteria and sparing the resistant ones. Years of that is selection, and the gut bacteria became mostly resistant."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

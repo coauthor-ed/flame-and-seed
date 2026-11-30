@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0309-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "monsoon-bench-radio-setup",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "During a monsoon power cut, Kabir must run a small storm-warning radio through the night. The radio needs at least 2 volts and steady current, while one lemon jar with narrow zinc and copper strips gives under 1 volt. Which bench setup should he build?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Wire three cool jars in a row with wide plates to add their volts and supply steady current all night." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Build one cool jar with very wide plates so the extra metal surface raises its voltage past 2 volts." },
+      "isCorrect": false,
+      "misconception": "bigger-plates-raise-voltage",
+      "feedback": { "en": "Wider plates supply more current, not higher voltage. One zinc-copper lemon jar still gives under 1 volt whatever its plate size, so it cannot reach 2 volts." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Keep three jars warm on a stove with wide plates so faster reactions add extra total energy all night." },
+      "isCorrect": false,
+      "misconception": "faster-burn-means-more-energy",
+      "feedback": { "en": "Warming jars speeds up the reaction so they drain sooner without adding extra total energy. Cool jars hold the same total energy and last longer through the night." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Connect three cool jars with narrow wire-thin strips because extra jars in a row already raise current." },
+      "isCorrect": false,
+      "feedback": { "en": "Wiring jars in a row adds their voltages, not their current capacity. Because a radio needs steady current as well as voltage, wider plates are needed to supply enough current." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Three lemon jars wired in a row add their individual pushes to pass 2 volts, wide plates provide the steady current a radio needs, and keeping the jars cool makes their fixed zinc store last longer through the night."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

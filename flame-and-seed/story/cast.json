@@ -1,0 +1,39 @@
+{
+  "castVersion": 1,
+  "narrator": "ajji",
+  "characters": {
+    "ajji": {
+      "name": {
+        "en": "Ajji (grandmother)"
+      },
+      "short": {
+        "en": "Ajji"
+      },
+      "poses": {
+        "default": "media/cast/ajji-default.png",
+        "explain": "media/cast/ajji-explain.png",
+        "offer": "media/cast/ajji-offer.png",
+        "sniff": "media/cast/ajji-sniff.png",
+        "surprised": "media/cast/ajji-surprised.png",
+        "think": "media/cast/ajji-think.png",
+        "happy": "media/cast/ajji-happy.png"
+      }
+    },
+    "kabir": {
+      "name": {
+        "en": "Kabir"
+      },
+      "poses": {
+        "default": "media/cast/kabir-default.png",
+        "think": "media/cast/kabir-think.png",
+        "proud": "media/cast/kabir-proud.png",
+        "grin": "media/cast/kabir-grin.png",
+        "wonder": "media/cast/kabir-wonder.png",
+        "squeeze": "media/cast/kabir-squeeze.png",
+        "grin-mango": "media/cast/kabir-grin-mango.png",
+        "surprised": "media/cast/kabir-surprised.png",
+        "oops": "media/cast/kabir-oops.png"
+      }
+    }
+  }
+}

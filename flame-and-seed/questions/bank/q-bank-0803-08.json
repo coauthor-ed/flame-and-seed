@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0803-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "meiosis-causal-sequence-copy-swap-pairs-copies",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Put the four steps of meiosis in order from first to last so a pair-carrying cell ends as four shuffled gametes. Set aside the two decoys."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Every chromosome is copied once, with the two copies staying joined." } },
+    { "id": "b", "text": { "en": "Homologous pairs line up and swap matching stretches by crossing over." } },
+    { "id": "c", "text": { "en": "The first division sends one member of each pair to each side at random." } },
+    { "id": "d", "text": { "en": "The second division separates the joined copies into four gametes." } }
+  ],
+  "correctOrder": ["a", "b", "c", "d"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Every chromosome is copied a second time just before the second division." } },
+    { "id": "f", "text": { "en": "All chromosomes from the mother lock onto one side while the father's move together." } }
+  ],
+  "explanation": {
+    "en": "Meiosis copies DNA once, swaps matching stretches within homologous pairs, separates those pairs at random in the first division, and then parts the joined copies in the second division. Copying again before the second division would undo the halving, and pairs sort independently rather than locking by parent."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

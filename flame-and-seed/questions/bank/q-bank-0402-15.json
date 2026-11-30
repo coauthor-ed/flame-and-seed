@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0402-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "pushing-co2-back-up-costs-energy",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "In the push-back panel, carbon dioxide and water are turned back into sugar (carbon score zero) and oxygen gas. How does the energy needed to make one gram of sugar compare with the energy released when that gram burns?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It costs less energy than burning gives out, so cycling sugar and carbon dioxide can run a machine for free." },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "No cycle can give out more energy on the fall than went in on the climb. Making a fuel back from ash always costs at least as much energy as burning released, plus losses." },
+      "probe": { "en": "In Book 1, when Kabir's free-climbing world let a cycle give out more energy on the way down than went in on the way up, where did that extra energy have to come from?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It gives out even more energy, because breaking the carbon-oxygen bonds in carbon dioxide frees stored heat." },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Breaking carbon-oxygen bonds costs energy instead of releasing it. Stripping oxygen off carbon dioxide to make sugar is an uphill, energy-costing step." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It needs no energy input at all, because carbon dioxide still holds carbon and can fuel its own climb back." },
+      "isCorrect": false,
+      "misconception": "any-carbon-compound-can-burn",
+      "feedback": { "en": "Carbon in carbon dioxide sits at plus 4 at the bottom of the Hill with zero fall left. It cannot supply energy to lift itself back up into sugar." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It costs at least as much energy as burning gave out, plus losses, to strip oxygen off carbon again." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The reverse path adds extra mass to carbon, and creating new matter costs energy." },
+      "feedback": { "en": "No matter is created or destroyed; the same atoms are only rearranged. The energy cost comes from reversing the downhill fall and paying losses." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pushing carbon back uphill cannot cost less than the fall released, or a loop would make free energy." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Carbon dioxide and water are liquids at room temperature, so boiling both into gas first uses up all the energy." },
+      "feedback": { "en": "Carbon dioxide is already a gas at room temperature. The energy is spent pulling oxygen off carbon and lifting it back up the Hill, plus losses." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Turning carbon dioxide and water back into sugar pushes carbon uphill from plus 4 to zero. That uphill climb is endergonic and must cost at least as much energy as burning gave out, plus losses."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

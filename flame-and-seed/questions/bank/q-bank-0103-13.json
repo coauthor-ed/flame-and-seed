@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0103-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "bigger-fall-bluer",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In one atom an electron drops a short step; in another it drops much further. Which drop gives the bluer light?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The shorter drop in energy" },
+      "isCorrect": false,
+      "feedback": { "en": "A smaller drop releases less energy, which gives a redder photon, not a bluer one. Blue light carries more energy per photon than red light." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Whichever gives brighter light" },
+      "isCorrect": false,
+      "feedback": { "en": "Brightness only tells you how many photons come out each second. Colour depends on the energy of each single drop, not on how many drops happen." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Whichever flame is hotter" },
+      "isCorrect": false,
+      "misconception": "flame-colour-from-heat",
+      "feedback": { "en": "A hotter flame knocks more electrons up per second, making the light brighter, not bluer. The colour is set by the size of the electron's drop inside the atom." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The larger drop in energy" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "explanation": {
+    "en": "Each photon carries the exact energy lost by one falling electron, and blue photons carry more energy than red ones. So the larger drop gives the bluer light."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

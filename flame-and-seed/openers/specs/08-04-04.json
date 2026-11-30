@@ -1,0 +1,103 @@
+{
+ "lesson": "08-04-04",
+ "kind": "biology (L05)",
+ "name": "CarriersOpener",
+ "motif": "one-in-five",
+ "lighting": "day",
+ "question": "Why does a harmful allele stay in a population?",
+ "hook": "Only the carriers in a row of cells survive the sickness that sweeps through.",
+ "alt": "A village health clinic room, a plain desk top.",
+ "aria": "Opening film. Over the clinic desk a row of ten green discs, one for each person. Two carry one small orange sickle mark; one carries two. A grey fever sweeps along the row: the unmarked discs go grey, the disc with two marks goes grey too, but the two discs with one mark stay green and glow. Kabir looks glum. The question appears: Why does a harmful allele stay in a population?",
+ "backdropFrom": "media/L03-07-05/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian village health clinic, a white wall with a plain window on the left, an empty shelf at the far right. A plain wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: clinic white, wood brown, window blue, noon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a row of ten cells"
+  ],
+  [
+   1.0,
+   "a few carry flame marks"
+  ],
+  [
+   3.0,
+   "a grey sickness sweeps through"
+  ],
+  [
+   4.0,
+   "the one-mark cells stay well"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    372
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a row of ten round discs (leaf, r 24) at y 450 from x 400 to x 940; discs 3 and 7 carry one small flame mark and disc 9 carries two; at 3.0 s a grey (glass tone) wave sweeps across and discs 1, 2, 4, 5, 6, 8, 10 turn grey while 3 and 7 stay leaf and 9 turns grey",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   412,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   417,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -28,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

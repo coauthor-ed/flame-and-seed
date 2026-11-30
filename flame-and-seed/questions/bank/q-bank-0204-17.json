@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0204-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "seed-starch-polar-vs-oil",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A bond count finds many polar bonds and hydrogen bonds in a seed, but almost none in diya oil. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Seeds have many O-H groups" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Seeds contain a special element" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Both oil and seeds are built from ordinary elements like carbon, hydrogen and oxygen. No special life element exists." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oil lacks shared electron pairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Diya oil is made almost entirely of shared electron pairs between carbon and hydrogen. Those pairs are simply nearly fair and lack O-H groups, so they do not form hydrogen bonds." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oil chains repel hydrogen bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "Oil molecules do not repel hydrogen bonds. Their carbon-carbon and carbon-hydrogen chains lack O-H groups and share electrons nearly fairly, so they rely on dispersion forces." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A seed contains starch and water, which have many polar O-H groups that form hydrogen bonds with neighbours. Diya oil is mostly carbon-hydrogen chains without O-H groups, so it shares electrons nearly fairly and relies on dispersion forces."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

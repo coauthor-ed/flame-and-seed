@@ -1,0 +1,44 @@
+{
+  "id": "blk-l01-03-02-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-03-02/blk-l01-03-02-s07.md",
+  "image": {
+    "src": "media/L01-03-02/blk-l01-03-02-s07.jpg",
+    "alt": "A single tiny dense nucleus at the centre of a vast empty atom, with a matchbox for scale hinting at how much of matter is empty space."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-are-you": {
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "and-the-yellow": {
+        "x": 0.25,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "comes-from-the": {
+        "x": 0.1,
+        "y": 0.1,
+        "w": 0.8,
+        "h": 0.8
+      },
+      "tomorrow-a-nucleus": {
+        "x": 0.25,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

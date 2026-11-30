@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0509-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "photon-lifts-electron-not-heat",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A red photon is absorbed by a chlorophyll molecule in a thylakoid. What useful step happens right away?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It warms the leaf to cook sugar" },
+      "isCorrect": false,
+      "misconception": "light-drives-reaction-by-heat",
+      "feedback": { "en": "Light does not power photosynthesis by warming the leaf. An absorbed photon of the right energy lifts one electron in chlorophyll to a higher rung." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It breaks CO2 apart directly" },
+      "isCorrect": false,
+      "feedback": { "en": "A photon caught by chlorophyll does not strike carbon dioxide directly. First it lifts one of chlorophyll's electrons up to a higher energy rung." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It melts the oily tail flat" },
+      "isCorrect": false,
+      "feedback": { "en": "The oily tail anchors chlorophyll inside the membrane rather than melting. The photon's energy lifts an electron in the chlorophyll ring up a rung." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It lifts an electron up a rung" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A red photon matches a gap between rungs in chlorophyll, so absorbing it immediately lifts one electron up to a higher energy rung."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

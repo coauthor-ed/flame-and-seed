@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0703-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "linear-colony-without-feedback-fails-camouflage",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In Kabir's simulation, removing the feedback loop makes a colony's glow rise slowly and steadily as bacteria multiply, never turning fully bright. Why is this steady climb worse for the squid than waiting in the dark until threshold?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A dim climb warms the seawater around the squid, drawing fish straight to the shadow." },
+      "isCorrect": false,
+      "feedback": { "en": "Bacteria making glow do not warn fish by warming seawater. The problem is that a weak half-glow spends fuel while still leaving a shadow below." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The colony spends fuel on a dim half-glow that still leaves a ragged, visible shadow." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bacteria need a sharp flip to divide, so a steady climb stops the colony from growing." },
+      "isCorrect": false,
+      "feedback": { "en": "Bacteria divide from food supplied by the squid, not from a sharp switch flip. The linear colony grows, yet its dim light fails to erase the squid's shadow." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bacteria can only coordinate a full glow by touching neighbours, not through a steady climb." },
+      "isCorrect": false,
+      "misconception": "quorum-needs-cell-contact",
+      "feedback": { "en": "Bacteria coordinate by reading leaked signal concentration, never by touching. Restoring the feedback loop brings back the sharp full glow." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Without positive feedback, the colony never flips to full brightness, so it wastes energy on a dim glow while the squid still casts a ragged, predator-visible shadow."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

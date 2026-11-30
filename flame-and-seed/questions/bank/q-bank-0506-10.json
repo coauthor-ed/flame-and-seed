@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0506-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "glycolysis-runs-without-air",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Yeast sits in a sealed jar with all the air pumped out. Can its cells still run glycolysis?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes; it uses no oxygen" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "No; yeast needs air to live" },
+      "isCorrect": false,
+      "feedback": { "en": "Yeast lives on in sealed sugar water; that is how dough and toddy ferment. Glycolysis uses no air at any step." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only inside its power plants" },
+      "isCorrect": false,
+      "misconception": "glycolysis-in-mitochondria",
+      "feedback": { "en": "Glycolysis runs in the cytosol, the open room outside the organelles. It does not need the power plant at all." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No; splitting sugar needs air" },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": { "en": "None of the ten steps takes in oxygen. The pipeline counts out its ATP, NADH and pyruvate without it." },
+      "whatIf": { "text": { "en": "Suppose splitting sugar needed oxygen. Then yeast in a sealed lump of dough, once its little air is used up, could get no ATP from sugar and would stop. That does not happen: sealed dough goes on rising for hours, because the yeast keeps splitting sugar." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Not one of the ten steps takes in oxygen, and they all run in the cytosol." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every living cell needs oxygen to get any energy at all." },
+      "feedback": { "en": "Some energy comes without oxygen. Glycolysis makes two ATP, and none of its steps uses oxygen." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A little oxygen always stays behind in the jar." },
+      "feedback": { "en": "Even with every trace of oxygen gone, the pipeline would run, because no step uses it." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Glycolysis runs in the cytosol and none of its steps uses oxygen. So yeast in an airless jar can still split sugar and make a little ATP."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

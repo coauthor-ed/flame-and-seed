@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0808-21",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "boiled-seed-fails-via-unfolded-proteins",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A boiled moong seed has the same atoms and DNA sequence as a live one. Why does it fail Ledger lines?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat turned carbon into salt" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling does not change one kind of atom into another. The seed still holds the same atoms, but its folded tools have lost their shape." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Vital spark blew out in water" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "No spark was ever measured in the seed. Boiling keeps every atom in the seed; what it wrecks is the folded shape of its proteins." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Boiled seeds lost some organs" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "The boiled seed still has its coat, embryo, and stored food. What is lost is the working shape of its proteins, not a body part." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Boiling unfolded its proteins" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Boiling keeps every atom and the DNA sequence but unfolds the proteins that did the work of the seed. Without their folded shapes, the burning, repair, and sensing lines all fail."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

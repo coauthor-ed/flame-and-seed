@@ -1,0 +1,101 @@
+{
+ "lesson": "04-07-03",
+ "kind": "biochemistry (L04)",
+ "name": "HairpinOpener",
+ "motif": "hairpin",
+ "lighting": "day",
+ "question": "Can a strand bend back and pair with itself?",
+ "hook": "A long strand of beads lifts in the middle and folds back on itself. Short rungs join the two halves.",
+ "alt": "A school playground at noon, a plain low concrete bench top, a skipping rope coiled at the far left.",
+ "aria": "Opening film. A long strand of beads lies flat. Its middle lifts and the strand folds back on itself like a hairpin. Short rungs appear between the two halves. Kabir rests his chin in his hands. The question appears: Can a strand bend back and pair with itself?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school playground at noon, a plain painted wall with a hopscotch pattern of plain tiles on the ground at the far right, bright sun. A plain low concrete bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, wall yellow, sky blue, noon white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a long strand of beads lies flat"
+  ],
+  [
+   1.5,
+   "the middle lifts and bends back"
+  ],
+  [
+   3.4,
+   "the two halves lie side by side"
+  ],
+  [
+   3.8,
+   "short rungs appear between facing beads"
+  ],
+  [
+   4.8,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    394
+   ],
+   {
+    "t0": 5.8,
+    "r": 140,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a strand of 24 small beads (r 9, alternating water and warm tones) lying along y 500 from x 380 to 960; from 1.5 s the middle lifts and bends back on itself into a hairpin by 3.4 s, the two halves lying side by side about 50 px apart; from 3.8 to 5.5 s thin rungs (lite lines) appear one by one between facing beads",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   454,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   460,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 4
+}

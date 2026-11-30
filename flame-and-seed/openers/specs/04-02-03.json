@@ -1,0 +1,227 @@
+{
+ "lesson": "04-02-03",
+ "kind": "chemistry (L04)",
+ "name": "FuelRaceOpener",
+ "motif": "heat-race",
+ "lighting": "dusk",
+ "question": "Which fuel gives the most heat per gram?",
+ "hook": "Three cups of water sit over three equal heaps of fuel. One cup starts to bubble first.",
+ "alt": "A school science club room at dusk, a plain brick workbench under a window of orange sky.",
+ "aria": "Opening film. Three steel cups of water stand on a rack over three small fires, over a heap of wax, one of sugar and one of charcoal. Bubbles start in all three. Ajji holds up a finger. The question appears: Which fuel gives the most heat per gram?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school science club room at dusk, a window with an orange sky on the left, a plain wooden cupboard at the far right. A plain brick workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: brick red, dusk orange, steel grey, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "three fires light under three cups"
+  ],
+  [
+   3.0,
+   "bubbles start in the first cup"
+  ],
+  [
+   3.4,
+   "the second"
+  ],
+  [
+   3.8,
+   "the third"
+  ],
+  [
+   5.0,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "heat",
+   [
+    480,
+    556
+   ],
+   {
+    "w": 150,
+    "n": 5,
+    "h": 80,
+    "t0": 0.8,
+    "light": 160
+   }
+  ],
+  [
+   "heat",
+   [
+    672,
+    556
+   ],
+   {
+    "w": 150,
+    "n": 5,
+    "h": 80,
+    "t0": 1.0,
+    "light": 160
+   }
+  ],
+  [
+   "heat",
+   [
+    864,
+    556
+   ],
+   {
+    "w": 150,
+    "n": 5,
+    "h": 80,
+    "t0": 1.2,
+    "light": 160
+   }
+  ],
+  [
+   "vessel",
+   "cup-1",
+   [
+    480,
+    478
+   ],
+   {
+    "w": 130,
+    "h": 100,
+    "level": 0.8,
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "cup-2",
+   [
+    672,
+    478
+   ],
+   {
+    "w": 130,
+    "h": 100,
+    "level": 0.8,
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "cup-3",
+   [
+    864,
+    478
+   ],
+   {
+    "w": 130,
+    "h": 100,
+    "level": 0.8,
+    "tone": "water"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    480,
+    470
+   ],
+   {
+    "t0": 3.0,
+    "dur": 2.5,
+    "n": 8,
+    "rise": 70,
+    "w": 80
+   }
+  ],
+  [
+   "bubbles",
+   [
+    672,
+    470
+   ],
+   {
+    "t0": 3.4,
+    "dur": 2.5,
+    "n": 8,
+    "rise": 70,
+    "w": 80
+   }
+  ],
+  [
+   "bubbles",
+   [
+    864,
+    470
+   ],
+   {
+    "t0": 3.8,
+    "dur": 2.5,
+    "n": 8,
+    "rise": 70,
+    "w": 80
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    404
+   ],
+   {
+    "t0": 5.6,
+    "r": 160,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a thin steel rack bar at y 478 from x 390 to 954 with two short legs to the surface at each end; under each cup, on the surface, a small heap: white wax shavings at x 480, gold sugar at 672, black charcoal at 864 (lite, gold, dark tones)",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   444,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 4
+}

@@ -1,0 +1,119 @@
+{
+ "lesson": "09-01-03",
+ "kind": "biology (L05)",
+ "name": "TornPageOpener",
+ "motif": "unfold-page",
+ "lighting": "night",
+ "question": "Is a flame alive by the seven signs?",
+ "hook": "A folded page opens to seven lines and a tick against each.",
+ "alt": "A dim room at evening, a low wooden ledge across the wall.",
+ "aria": "Opening film. On the evening ledge a small diya burns. Beside it a folded page opens out to seven short lines, and a gold tick appears against each one, one after another. The flame flares. Ajji holds the page up. The question appears: Is a flame alive by the seven signs?",
+ "backdropFrom": "media/L07-02-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian home room at evening, a plain dusky blue wall, a small window at the far right showing a deep violet sky, a folded cloth on a stool at the far left. A plain low wooden ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dusky blue, deep violet, dark honey wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [
+  "prop-diya"
+ ],
+ "beats": [
+  [
+   0.4,
+   "a diya and a folded paper"
+  ],
+  [
+   1.4,
+   "the page unfolds"
+  ],
+  [
+   2.0,
+   "seven lines, a tick against each"
+  ],
+  [
+   4.8,
+   "Ajji slides in, holding it up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "flame",
+   [
+    480,
+    630
+   ],
+   {
+    "t0": 0.4,
+    "h": 80
+   }
+  ],
+  [
+   "ring",
+   [
+    800,
+    478
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a folded paper (lite, 90 wide) at [800,500] that unfolds at 1.4 s into a page 220 wide with seven short lines (glass tone) and a gold tick against each appearing at 0.35 s intervals from 2.0 s to 4.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.7
+  ],
+  [
+   0.4,
+   0.7
+  ],
+  [
+   1.0,
+   0.45
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "handTuned": "the diya burns; a folded page standing beside it opens to seven lines, a gold tick lands against each, and the flame flares"
+}

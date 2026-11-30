@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0602-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "promoter-shape-grip-finds-gene-start",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A human genome has three billion letters. How does RNA polymerase land at the start of the right gene?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its pocket fits the promoter" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It counts bases from one end" },
+      "isCorrect": false,
+      "feedback": { "en": "RNA polymerase does not count bases down the chromosome. It feels for the shaped promoter sequence right before a gene." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It reads straight from one end" },
+      "isCorrect": false,
+      "feedback": { "en": "Starting at one end would copy the long stretches between genes instead of individual genes. The enzyme lands where a promoter fits its pocket." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA pulls it straight to genes" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA does not pull enzymes from afar. RNA polymerase binds when its pocket meets the matching shape of a promoter." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "explanation": {
+    "en": "Just before each gene sits a short DNA sequence called a promoter. RNA polymerase's pocket fits that shape and grips it to start copying."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

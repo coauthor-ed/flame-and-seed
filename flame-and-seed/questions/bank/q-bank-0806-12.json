@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-0806-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "way-of-life-tree-vs-dna-descent-tree",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Compare a tree built from looks and way of life against a tree built from DNA distances. Fill in where each tree places each animal and whether chordates stay together."
+  },
+  "columns": [
+    {
+      "id": "looks",
+      "label": { "en": "Way-of-life tree" },
+      "note": { "en": "Sorts by swimming, flying, and outer shape." }
+    },
+    {
+      "id": "dna",
+      "label": { "en": "DNA-descent tree" },
+      "note": { "en": "Sorts by shared ancestry and gene distances." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Where does a whale land?" },
+      "outcomes": ["fish", "mammals"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Where does a bat land?" },
+      "outcomes": ["winged", "mammals"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Does an octopus land beside vertebrates because of its camera eye?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Do animals with an embryonic rod (chordates) sit together?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "fish", "text": { "en": "With sharks and fish" } },
+    { "id": "winged", "text": { "en": "With birds and moths" } },
+    { "id": "mammals", "text": { "en": "Inside mammals" } },
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "looks": { "r1": "fish", "r2": "winged", "r3": "yes", "r4": "yes" },
+    "dna": { "r1": "mammals", "r2": "mammals", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "looks": { "en": "Sorting by swimming, flying, or eye shape groups whales with fish, bats with birds and moths, and camera-eyed octopuses near vertebrates, though both trees still keep chordates together." },
+    "dna": { "en": "DNA places whales beside hippos, bats inside mammals, and octopuses on their distant invertebrate branch, while agreeing with inherited features on big groups like chordates." }
+  },
+  "explanation": {
+    "en": "Looks and DNA agree on deep inherited groups like chordates, but disagree wherever similar ways of life shaped unrelated animals alike."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

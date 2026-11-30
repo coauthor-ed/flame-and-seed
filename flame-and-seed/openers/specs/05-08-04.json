@@ -1,0 +1,159 @@
+{
+ "lesson": "05-08-04",
+ "kind": "biology (L05)",
+ "name": "PasteurOpener",
+ "motif": "two-flasks",
+ "lighting": "night",
+ "question": "What does yeast do when you take away air?",
+ "hook": "One flask is open to the air, one is sealed; only the sealed one froths hard.",
+ "alt": "An old library study at dusk, a plain wooden desk with a green lamp at the far left.",
+ "aria": "Opening film. Two flasks of grape juice and yeast stand in the hall at night. The left one is open to the air and bubbles gently. The right one is stoppered, its gas escaping through a bent tube into a glass of water, and it froths hard. A gold gauge beside each flask shows the sugar left: the sealed flask's gauge falls much faster. Kabir rests his chin in his hands. The question appears: What does yeast do when you take away air?",
+ "backdropFrom": "media/L04-08-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet old Indian library study at dusk, tall plain bookshelves with unlabelled spines at the back, a green-shaded lamp glowing at the far left. A plain wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, lamp green, dusk blue, paper cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two flasks of grape juice"
+  ],
+  [
+   1.0,
+   "the open one bubbles gently"
+  ],
+  [
+   2.4,
+   "the sealed one froths hard"
+  ],
+  [
+   4.8,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "open",
+   [
+    520,
+    520
+   ],
+   {
+    "w": 150,
+    "h": 180,
+    "level": 0.7,
+    "tone": "warm"
+   }
+  ],
+  [
+   "vessel",
+   "sealed",
+   [
+    824,
+    520
+   ],
+   {
+    "w": 150,
+    "h": 180,
+    "level": 0.7,
+    "tone": "warm"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    520,
+    458
+   ],
+   {
+    "t0": 1.0,
+    "dur": 3.4,
+    "n": 5,
+    "r": 7,
+    "rise": 90,
+    "w": 90,
+    "tone": "lite"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    824,
+    458
+   ],
+   {
+    "t0": 2.4,
+    "dur": 3.0,
+    "n": 18,
+    "r": 7,
+    "rise": 90,
+    "w": 90,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    368
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a glass stopper (lite) on the right flask and a gold level mark on each flask; from 2.4 s the right flask mark falls faster than the left",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   398,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   403,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

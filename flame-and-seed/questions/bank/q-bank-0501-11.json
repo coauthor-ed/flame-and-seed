@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0501-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "no-boss-shape-and-bumping-organise",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A worn-out protein ends up inside the acid bag while new proteins go elsewhere. What directs each molecule to its spot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The nucleus sends out orders" },
+      "isCorrect": false,
+      "misconception": "nucleus-is-cell-boss",
+      "feedback": {
+        "en": "The nucleus holds the DNA tape; it does not send orders or steer molecules. Nobody is in charge inside a cell."
+      },
+      "probe": {
+        "en": "In the cell tour, when you probed the kernel and the acid bag, what decided which molecule got taken apart where?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Random bumps sort by shape" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water steers waste to the bag" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water molecules bump blindly in all directions; they do not sort waste from new proteins or aim waste toward the acid bag."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Power plants pull old parts in" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Power plants burn sugar to recharge ATP; they do not pull worn-out proteins across the cell."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Molecules bounce blindly everywhere, and the nucleus tracks them to release only the fitting ones."
+      },
+      "feedback": {
+        "en": "The nucleus does not track or release bouncing molecules. Molecules drift freely, and whichever one fits a cutter's shape reacts there."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Worn-out proteins stick to any surface they bump into, so they happen to build up inside the acid bag."
+      },
+      "feedback": {
+        "en": "Molecules do not stick to any random surface; a protein that does not fit a cutter passes right by."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Molecules drift by random bumping, and only molecules whose shape fits a cutter are taken apart."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Nobody directs traffic inside a cell. Molecules move constantly by random bumping, and matching shape decides which ones stick and react in each room."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,99 @@
+{
+ "lesson": "06-02-02",
+ "kind": "biology (L05)",
+ "name": "StartHereOpener",
+ "motif": "start-sign",
+ "lighting": "dusk",
+ "question": "How does the copyist find where to begin?",
+ "hook": "A long tape runs by; a small marker glows and a gold bar clamps on.",
+ "alt": "A quiet lane in the evening, a high stone step across the width.",
+ "aria": "Opening film. At dusk a long tape of coloured letters lies along the street. A gold clamp slides along it from the left. One short stretch of the tape starts to glow, and the clamp stops right there and grips. Then it moves on to the right, and a thin copy of the letters peels up behind it. Kabir peers at it. The question appears: How does the copyist find where to begin?",
+ "backdropFrom": "media/L03-03-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian lane at evening, a whitewashed wall with a small arched doorway on the left, a lamp post at the far right. A plain high stone step runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, stone grey, lamp yellow, dusk blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a long tape of letters"
+  ],
+  [
+   1.6,
+   "one short stretch glows"
+  ],
+  [
+   2.6,
+   "the clamp grips it"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    700,
+    508
+   ],
+   {
+    "t0": 5.8,
+    "r": 180,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a tape of 28 small letter boxes (lite) at y 440 from x 340 to x 1000; boxes 12 to 16 glow gold from 1.6 s; a gold clamp (a small rounded bar) slides in from the left between 0.6 and 2.6 s and stops on the glowing boxes",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 88,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0704-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "permanent-leaf-plume-halves-growth",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In a simulation, Plant A is chewed once, and its alarm plume never disperses. Why does untouched Plant B grow half as much?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Plume blocks all sun from B" },
+      "isCorrect": false,
+      "feedback": { "en": "The airborne signal is a sparse chemical trace, not a dark cloud. It slows B's growth by triggering costly defence making." },
+      "whatIf": { "text": { "en": "Suppose the plume harmed B only by shading its leaves from sunlight. Then removing B's receptors would still leave B growing half as much under the plume, yet deafened B never switches defences on." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Plume poisons B's chlorophyll" },
+      "isCorrect": false,
+      "feedback": { "en": "Plant A's volatile molecules do not poison chlorophyll. They flip B's defence relay, diverting sugar and energy away from growth." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "B shuts off photosynthesis" },
+      "isCorrect": false,
+      "feedback": { "en": "Plant B keeps making sugar in its leaves, yet spends so much of its budget on bitter defence chemicals that growth falls by half." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "B wastes energy staying armed" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Once B's defence genes flip on, a plant has no way to turn them off even if the plume fades." },
+      "feedback": { "en": "In real air, once the plume blows away, B turns its defence genes down again. B stayed armed here only because the plume never dispersed." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "B wastes energy staying armed because its receptors mistake the lingering plume for bugs chewing B." },
+      "feedback": { "en": "B's receptors are tuned specifically to a neighbour's airborne alarm plume, not caterpillars chewing B itself. The problem is that the alarm never fades." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A plume that never fades keeps B's receptors firing, so B keeps making costly bitter defences." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Without wind dispersing the plume, plant B keeps reading an ongoing alarm all week and spends energy building bitter defences instead of new leaves and stems."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

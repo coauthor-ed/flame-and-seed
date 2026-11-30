@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0502-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "plasmolysis-shrinks-skin-not-fence",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A firm plant leaf cell is dropped into strong salt water. What happens inside the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell fence dissolves away" },
+      "isCorrect": false,
+      "feedback": { "en": "The rigid cellulose fence does not dissolve in salt water. It holds its outer shape while the inner cell loses water." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water rushes in and bursts it" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Strong salt water outside is more concentrated than inside the cell, so water leaves the cell by osmosis instead of entering." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fence stops any water loss" },
+      "isCorrect": false,
+      "misconception": "cell-wall-controls-entry",
+      "feedback": { "en": "Water passes straight through the cellulose fence, so the fence cannot stop water leaving into strong salt water." },
+      "probe": { "en": "In Lesson 1 and Lesson 4, what happened when water and dissolved particles met the outer cellulose fence in the sim?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Skin shrinks away from fence" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Saltier water outside pulls water out of the bilayer bag, while the rigid fence holds its shape." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Salt crystals cross the fence and break down the oily tails so the bag collapses." },
+      "feedback": { "en": "Salt does not break down the lipid bilayer. Water moves out by osmosis toward the saltier outside, shrinking the inner bag." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water channels pump extra salt into the space between the fence and skin to push the inner bag inward." },
+      "feedback": { "en": "Water channels let only water pass downhill, never salt. The inner bag shrinks because water leaves by osmosis into the saltier solution outside." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Because strong salt water outside is more concentrated, water leaves the cell through the bilayer by osmosis. The rigid cellulose fence keeps its frame while the inner lipid skin shrinks away from it."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

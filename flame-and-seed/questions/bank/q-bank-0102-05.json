@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0102-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "one-fall-lifts-another",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ajji sits on one end of a seesaw and Kabir rises on the other end. What paid for Kabir's climb?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ajji's side coming down" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The post under the middle" },
+      "isCorrect": false,
+      "feedback": { "en": "The middle post only holds the plank so it can tilt. It does not fall, so it cannot supply energy for the climb." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Spring inside the plank" },
+      "isCorrect": false,
+      "feedback": { "en": "A wooden seesaw plank does not start out wound up or bent. Without someone pushing the other end down, Kabir stays on the ground." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing; going up is free" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Nothing climbs on its own for free. For Kabir to gain height, something else had to come down." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "On the Hill, nothing goes uphill on its own. Ajji's end coming down did work through the plank to lift Kabir's end up."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

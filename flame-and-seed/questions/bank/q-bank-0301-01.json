@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0301-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "open-vs-sealed-fizz-mass",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Nimbu juice and baking soda fizz in an open bottle, and the balance reading drops. Why did the reading fall?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Soda vanished into the foam" },
+      "isCorrect": false,
+      "feedback": { "en": "No atoms vanished in the foam. The same atoms stayed around, only joined into new molecules." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Gas weighs nothing once formed" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Carbon dioxide gas has real mass. When the bottle is sealed, the gas stays inside and the balance does not move." },
+      "probe": { "en": "When the same fizz ran inside a sealed bottle, did the balance reading drop as the gas formed?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Gas escaped, taking its mass" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Trapped air leaked out of soda" },
+      "isCorrect": false,
+      "misconception": "products-hiding-inside-reactants",
+      "feedback": { "en": "The gas was not hiding in the powder before the fizz. It formed when soda and nimbu atoms re-gripped, and then carried its mass out." },
+      "whatIf": { "text": { "en": "Suppose the fizzing gas were only trapped air hiding inside baking soda. Then dropping soda into plain water would fizz just as hard. That does not happen: plain water gives only a slow bubble or two." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "In an open bottle, the bubbles carry away the gas while the balance loses the weight of the heat too." },
+      "feedback": { "en": "Heat has no mass, so losing heat cannot drop the balance reading. Only the escaping gas carried mass away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Carbon dioxide has mass, so the reading falls when that gas leaves the open bottle." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Gas leaves the open bottle and takes mass with it only because foam always destroys some of the soda." },
+      "feedback": { "en": "Nothing is destroyed in a reaction. Every atom is still there; the reading drops only because the gas atoms flew out of the bottle." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Carbon dioxide gas has mass just like solids and liquids. In an open bottle that gas leaves into the room, so the balance reading drops by the mass of the gas that escaped."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

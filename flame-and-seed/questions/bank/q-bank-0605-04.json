@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-0605-04",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "nuclear-pore-traffic-rules",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Sort each molecule by how it crosses or stays behind the double nuclear wall."
+  },
+  "categories": [
+    { "id": "free", "label": { "en": "Passes pores freely" } },
+    { "id": "escort", "label": { "en": "Escorted by a carrier" } },
+    { "id": "blocked", "label": { "en": "Kept on its own side" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Water molecules moving between the room and workshop" }, "correctCategoryId": "free" },
+    { "id": "chip-2", "text": { "en": "Small dissolved ions drifting across the double wall" }, "correctCategoryId": "free" },
+    { "id": "chip-3", "text": { "en": "A large copyist protein carrying its short flag tag" }, "correctCategoryId": "escort" },
+    { "id": "chip-4", "text": { "en": "A finished mRNA message heading out to ribosomes" }, "correctCategoryId": "escort" },
+    { "id": "chip-5", "text": { "en": "A large workshop protein lacking any entry tag" }, "correctCategoryId": "blocked" },
+    { "id": "chip-6", "text": { "en": "The cell's master DNA strands inside the room" }, "correctCategoryId": "blocked" }
+  ],
+  "explanation": {
+    "en": "Small molecules like water and ions slip through nuclear pores freely. Large tagged proteins and finished mRNA need a carrier to escort them, while untagged large proteins and DNA never cross."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

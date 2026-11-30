@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0309-27",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "boiled-seed-molecular-structure",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A live seed and a boiled seed hold the same mass, fuel, and air, yet only the live seed runs. What changed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Special life elements vanished" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Element tests show live and boiled seeds contain the exact same list of elements. Boiling does not remove or destroy any element." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "An unseen vital spark went out" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "A vital spark is only a label and cannot explain why brief boiling delays sprouting while five minutes stops it. A physical change happened inside." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Visible parts inside broke off" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "Under a lens, a boiled seed keeps the same coat, halves, and tiny shoot. Boiling damages something much smaller than visible parts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its molecular structure broke" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Live and boiled seeds share the same elements, fuel, and visible parts, and no vital spark exists. Boiling disrupts how the seed's molecules are arranged, breaking the internal load that runs its reactions."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

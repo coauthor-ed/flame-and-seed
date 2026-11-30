@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0701-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "relay-step-count-multiplies-output",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A relay has one-to-many amplification at each step. What happens when a cell changes the chain from two steps to six?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fewer enzymes turn on at the end" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding more one-to-many steps multiplies the active molecules further, switching on far more enzymes at the end." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The blood messenger gets copied" },
+      "isCorrect": false,
+      "feedback": { "en": "The outer messenger count stays fixed. Only the proteins inside the cell multiply at each step." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Far more glucose exits the cell" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Just six glucose beads come out" },
+      "isCorrect": false,
+      "feedback": { "en": "Six steps do not mean six molecules. Because each step activates many of the next, six steps multiply the final output hugely." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each step in the relay turns on many molecules of the next step. Stretching a one-to-many chain from two steps to six multiplies the final glucose output."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

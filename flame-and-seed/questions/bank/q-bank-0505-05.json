@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0505-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "osmotic-danger-of-high-blood-glucose",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "After a sweet meal, why is it dangerous for extra glucose to stay dissolved in blood instead of being stored as glycogen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells burn all sugar right away" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cells only burn what they need at the moment. The real danger of high dissolved blood sugar is osmotic water loss from cells."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cells pull water from the blood" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": {
+        "en": "Osmosis moves water toward the side with more dissolved solute, not away from it. High blood glucose draws water out of cells."
+      },
+      "probe": {
+        "en": "In the cucumber-in-salt-water test, which way did water move across the membrane, and why?"
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Blood sugar halts all breathing" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Extra blood glucose does not block breathing. It upsets water balance across cell membranes by osmosis."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Blood pulls water out of cells" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Extra dissolved sugar draws water out of cells by osmosis toward the higher-solute side."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Cells actively pump water out into the blood whenever sugar rises, to dilute the glucose."
+      },
+      "feedback": {
+        "en": "Cells do not pump water out. Osmosis is passive random motion through the membrane toward the side with more dissolved sugar."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Dissolved glucose breaks cell membranes open directly, letting water leak out into blood."
+      },
+      "feedback": {
+        "en": "Glucose does not break cell membranes. Water crosses intact semi-permeable membranes by osmosis when solute stays high outside."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Thousands of free glucose molecules dissolved in blood pull water out of cells by osmosis. Linking them into large branched glycogen chains packs the sugar away without drawing water."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

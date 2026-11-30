@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0801-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "how-dna-polymerase-detects-and-fixes-a-wrong-pair",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "DNA polymerase copies three billion letters with very few errors. How does the enzyme prevent mistakes as it builds?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It feels a bulge and clips it" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It never adds a wrong letter" },
+      "isCorrect": false,
+      "misconception": "dna-copying-is-exact",
+      "feedback": { "en": "DNA polymerase actually picks the wrong nucleotide about once in a hundred thousand letters. Proofreading catches ninety-nine of every hundred slips." },
+      "probe": { "en": "DNA polymerase picks a wrong letter about once in a hundred thousand bases. If it never added a wrong letter, what would proofreading do?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It reads the whole gene first" },
+      "isCorrect": false,
+      "feedback": { "en": "The polymerase checks one base pair at a time as it adds each nucleotide, not by reading an entire gene beforehand." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It asks the repair patrol first" },
+      "isCorrect": false,
+      "feedback": { "en": "The repair patrol checks the finished helix after copying. During copying, DNA polymerase itself proofreads each new pair." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A wrong base pair makes the pair bulge, so the enzyme melts the whole strand down." },
+      "feedback": { "en": "The enzyme does not melt the whole strand down. It simply backs up one step, clips out only the wrong nucleotide, and tries again." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only a matching A-T or G-C pair has the right width; a wrong pair bulges, so the enzyme backs up." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Only a matching pair has the right width, so the enzyme checks a dictionary in the nucleus before clipping." },
+      "feedback": { "en": "There is no dictionary in the nucleus. DNA polymerase detects a mismatch physically by feeling the bulge when a pair has the wrong width." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Only A-T and G-C pairs have the matching width of a normal helix. When DNA polymerase adds a wrong base, it feels the bulge, backs up one step, clips out the wrong nucleotide, and tries again."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

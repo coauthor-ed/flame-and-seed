@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0606-21",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "boiled-seed-has-intact-tape-unfolded-readers",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "A boiled moong seed still carries its DNA letter for letter. Why does it fail the Ledger's 'reads it' test?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Boiling broke every peptide link" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Boiling heat is not strong enough to snap covalent peptide bonds along a protein chain. It breaks the weak pulls holding each protein's folded shape, so the readers unfold." },
+      "probe": { "en": "When an enzyme is denatured by heat, which links break to unfold its shape, and what happens to the peptide chain itself?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Heat blew out its vital spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "There is no separate vital spark that vanishes at death. Boiling kills the seed because heat physically unfolds the protein and RNA readers needed to read its DNA." },
+      "whatIf": { "text": { "en": "Suppose death were just a missing vital spark with no physical change inside. Then a boiled seed's protein readers would still keep their folded shapes ready to work, yet the Ledger test shows boiling unfolds its readers while leaving its DNA letter for letter." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Boiling unfolded its readers" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Heat sealed every nuclear pore" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling does not seal nuclear pores shut while keeping enzymes working. The seed stops reading because heat unfolds its protein copyists and ribosomes so they lose their active shapes." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat undid the weak pulls holding the reader shapes, without snapping peptide bonds or the DNA tape." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heat unfolded the readers by snapping the covalent peptide bonds along every protein chain." },
+      "feedback": { "en": "Covalent peptide bonds hold during boiling. Denaturing unfolds a protein by breaking the weaker side-chain pulls that hold its 3D fold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Boiling unfolded the readers because heat permanently destroyed the atoms inside each protein." },
+      "feedback": { "en": "Atoms are not destroyed by boiling water. The same atoms remain, but the protein chains unfold and lose the shape they need to work." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A boiled moong seed keeps its DNA tape letter for letter, but boiling undoes the weak pulls holding its protein and RNA readers in shape. With its readers unfolded, it cannot read the tape or build new readers."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

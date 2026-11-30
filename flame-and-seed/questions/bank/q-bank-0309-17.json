@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0309-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "same-zinc-motor-vs-bare-wire",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Equal zinc dissolves in two matching cells: one turns a fan motor, and one has a bare wire across it. What differs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bare wire stops current flowing" },
+      "isCorrect": false,
+      "misconception": "no-load-means-no-current",
+      "feedback": { "en": "A bare wire lets electrons rush across even faster than a motor does. The zinc still dissolves, and the wire grows hot." },
+      "probe": { "en": "When Kabir clipped a bare wire across the zinc-copper cell in the Lens, what did the zinc strip and the thermometer show?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fan motor creates extra energy" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "A motor cannot create energy out of nothing. Both cells get the same total energy from the same mass of zinc." },
+      "whatIf": { "text": { "en": "Suppose a motor could create extra energy beyond the zinc's drop. Then the same mass of zinc would give out more energy than its free-energy fall. That does not happen: in the Lens, the work done plus the heat made still comes only from the same zinc falling." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fan motor turns all into work" },
+      "isCorrect": false,
+      "feedback": { "en": "No real motor turns every bit of the drop into work. Part of the energy still warms the motor, the wire, and the liquid." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bare wire turns all into heat" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With no motor in the circuit, the wire heats up by making brand-new energy." },
+      "feedback": { "en": "A wire cannot create energy. All of the heat comes from the zinc-copper redox drop, not from new energy made by the wire." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without a load to catch part of the electron fall as work, the entire redox drop leaves as heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With a bare wire, the metal strip runs a hotter type of chemical reaction that makes only heat instead of electrons." },
+      "feedback": { "en": "Both setups run the exact same zinc-copper reaction and send electrons through the wire. Only the absence of a load changes where the energy goes." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Equal masses of zinc give the same total energy drop in both cells. The motor catches part of that drop as work, while the bare wire has no load so all of the drop becomes heat."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

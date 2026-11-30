@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-10-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-10-02/blk-l05-10-02-s01.md",
+  "image": {
+    "src": "media/L05-10-02/blk-l05-10-02-s01.jpg",
+    "alt": "A white ring with three yellow-and-lavender discs sitting on it and six small red-and-black molecules spaced around its edge, four pale tan shapes joined by curved yellow arrows inside the ring, and a large pointing hand at the right."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

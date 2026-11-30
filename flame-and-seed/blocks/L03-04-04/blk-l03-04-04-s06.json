@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-04-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-04-04/blk-l03-04-04-s06.md",
+  "image": {
+    "src": "media/L03-04-04/blk-l03-04-04-s06.jpg",
+    "alt": "A spoon of sugar stirred into a glass of lemon water, vanishing in swirls, a boy peering into the glass."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-stirs-a": {
+        "x": 0.156,
+        "y": 0.056,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "where-does-it": {
+        "x": 0.04,
+        "y": 0.4,
+        "w": 0.6,
+        "h": 0.6
+      },
+      "you-asked-that": {
+        "x": 0.1,
+        "y": 0.05,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0304-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "specific-heat-capacity-vs-amount",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A full kettle and a single cup both hold plain water. How does the cup's specific heat capacity compare with the kettle's?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lower: less water to warm up" },
+      "isCorrect": false,
+      "misconception": "specific-heat-changes-with-amount",
+      "feedback": { "en": "The cup has a smaller total heat capacity because it holds fewer grams, yet specific heat capacity is the energy for one single gram of water, which stays the same." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same: it is per gram of water" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Higher: a small cup boils fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling faster means the smaller cup needs less total heat to reach 100 degrees, not that each gram of water needs more energy per degree." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Same: all liquids match water" },
+      "isCorrect": false,
+      "feedback": { "en": "Water's specific heat capacity stays the same across a cup and a kettle, yet different liquids have very different values: water's is about twice oil's." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Specific heat capacity is the energy needed to warm one gram of a substance by one degree. Changing the amount changes total heat capacity, not the value per gram."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

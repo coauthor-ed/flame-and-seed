@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0802-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "particles-preserve-hidden-recessives-for-selection",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Under Mendel's particle rule, a recessive version hides inside hybrids without showing. Why does that help a population over long times?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hybrids hide weak traits forever" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Recessive versions do not stay hidden forever. When two hybrids cross, the hidden version reappears unchanged in one child in four."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hybrids erase recessive copies" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hybrids carry the recessive factor intact without erasing it. That is why a hidden version can reappear generations later."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hidden factors persist intact" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Selection turns them dominant" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Selection cannot turn a recessive factor into a dominant one. Instead, intact recessive copies stay in the population and reappear when two meet."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Because Mendel's factors pass whole, a recessive version can hide inside hybrids without decaying, spread quietly, and reappear intact for selection to act on later."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

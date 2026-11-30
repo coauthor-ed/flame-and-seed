@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0202-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-carbon-builds-chains-branches",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Hydrogen joins to only one partner, so a chain stops at once. Why can carbon keep building long chains and branches?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Rigid sticks weld carbons" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "Bonds are shared electron clouds, not solid sticks. Carbon builds chains because each carbon forms four strong shared bonds, leaving open spots for more atoms." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra lone pairs link the ends" },
+      "isCorrect": false,
+      "feedback": { "en": "A carbon atom with four single bonds uses all four outer electrons and has no lone pairs left. It links onward through its remaining shared bonds." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Four bonds leave free spots" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon steals extra electrons" },
+      "isCorrect": false,
+      "feedback": { "en": "Two carbon atoms pull equally on electrons, so they share pairs instead of stealing them. Carbon chains grow by sharing electrons across four strong bonds." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each carbon makes four strong shared bonds. Even after joining to one or two other carbons, it still has open bond spots left to extend the chain, branch out, or close into a ring."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

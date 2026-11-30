@@ -1,0 +1,38 @@
+{
+  "id": "blk-l05-10-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-10-04/blk-l05-10-04-s01.md",
+  "image": {
+    "src": "media/L05-10-04/blk-l05-10-04-s01.jpg",
+    "alt": "A tall sealed glass jar on a table with a small green plant, a snail and a little water inside, and a desk lamp shining on it."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "nothing-gets-in": {
+        "x": 0.04,
+        "y": 0.12,
+        "w": 0.8,
+        "h": 0.8
+      },
+      "the-snail-will": {
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.4,
+        "h": 0.4
+      },
+      "snail-eats-a-leaf": {
+        "x": 0.3,
+        "y": 0.25,
+        "w": 0.55,
+        "h": 0.55
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

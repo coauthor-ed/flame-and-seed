@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0503-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-fuse-bilayer-world",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In Kabir's world, a macrophage's outer bilayer wraps smoothly around a bacterium, but the two meeting edges refuse to fuse closed. What happens to the bacterium and the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Wrapped proteins seal the bacterium in, so the outer bilayer stays unbroken." },
+      "isCorrect": false,
+      "feedback": { "en": "Grip proteins hold the bacterium only while the bilayer wraps. Without edge fusion, no closed bubble can seal it in or mend the outer wall." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water pushes the oily tails apart, so the open gap widens until the cell bursts." },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively push oily tails apart; hydrogen-bonded water normally squeezes oily tails together to seal edges. Here the edges just sit open and the cell leaks." },
+      "whatIf": { "text": { "en": "Suppose water pushed oily tails apart when edges met. Then a phospholipid bilayer could never seal holes on its own. That does not happen: in water, two-tail sheets squeeze shut into closed bubbles automatically." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra lipids rush into the open seam, so the cell surface grows wider instead." },
+      "isCorrect": false,
+      "feedback": { "en": "No extra lipids rush in to plug an unfused seam. Without edge fusion, the open gap stays open and the cell loses its contents." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The bacterium slides out through the open gap, and the cell's sheet leaks." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Any gap in the outer wall lets bacteria escape, because water molecules actively push the oily lipid tails apart." },
+      "feedback": { "en": "Water pulls on other water molecules rather than pushing oil away; in real cells, that squeeze is what makes bilayer edges fuse." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The gripping proteins immediately detach from the bacterium whenever two bilayer edges touch without fusing." },
+      "feedback": { "en": "The failure happens because the two bilayer edges do not join to close the bubble or seal the outer wall, leaving a physical gap." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without edge fusion, no closed bubble forms to hold the bacterium, leaving an open hole in the outer bilayer." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A bilayer must fuse its meeting edges to pinch off a closed room and keep the outer sheet sealed. When edges cannot fuse, the bacterium slips back out and the cell leaks through the open rips."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

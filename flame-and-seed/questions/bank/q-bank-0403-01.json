@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0403-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "hydroxyl-h-bonds-let-spirit-mix",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Lamp spirit (two carbons, one O-H) mixes into water, while kerosene (long chain, no O-H) floats. Why do they behave differently?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Short chain and polar O-H mix" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water pushes the kerosene away" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not repel kerosene. Water molecules pull strongly on each other with hydrogen bonds, squeezing nonpolar kerosene out while pulling spirit's polar O-H in." },
+      "probe": { "en": "In the Crowd, when oil and water separated into layers, what was happening between the water molecules themselves?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One O-H alone beats any length" },
+      "isCorrect": false,
+      "misconception": "polar-group-beats-any-tail",
+      "feedback": { "en": "One hydroxyl group does not dissolve every chain. On a long-chain alcohol, the oily hydrocarbon tail outweighs that single polar spot, so it still floats on water." },
+      "whatIf": { "text": { "en": "Suppose one hydroxyl group made any carbon chain dissolve in water. Then a long-chain alcohol would mix with water just like lamp spirit. That does not happen: on the bench, the long-chain alcohol's oily tail outweighs its one polar spot and it floats." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Short chains mix without O-H" },
+      "isCorrect": false,
+      "feedback": { "en": "A short carbon chain by itself is still nonpolar. Without a polar group to form hydrogen bonds with water, a hydrocarbon chain cannot mix in." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Spirit's polar O-H forms hydrogen bonds with water, and its short chain does not outweigh it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Spirit's short chain and O-H give off a hydrogen ion, turning the spirit into water." },
+      "feedback": { "en": "A hydroxyl group does not release a hydrogen ion, and mixing does not turn spirit into water. Only a carboxyl releases a hydrogen ion." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The oxygen in spirit's O-H group forms permanent covalent bonds with the water molecules right when they touch." },
+      "feedback": { "en": "Lamp spirit and water attract by weaker hydrogen bonds between molecules, not new covalent bonds. No new compound forms when they mix." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Lamp spirit carries a polar hydroxyl (O-H) group on a short two-carbon chain, so it forms hydrogen bonds with water and mixes completely. Kerosene is a long nonpolar hydrocarbon with no polar group, so water pulls on water and squeezes kerosene out."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

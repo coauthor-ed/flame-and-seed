@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0604-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-one-slot-fails-to-keep-chain",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir tries running a ribosome with just one tRNA slot instead of three. Why cannot it build a protein chain?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nowhere to hand the chain from" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "One slot cannot check pairing" },
+      "isCorrect": false,
+      "feedback": { "en": "In the one-slot simulation, a tRNA still arrives and pairs with the codon. The failure happens when trying to keep the chain while the next bead arrives." },
+      "probe": { "en": "In the one-slot ribosome simulation, what happened right after a charged tRNA arrived at that single slot?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stop codons fill the only slot" },
+      "isCorrect": false,
+      "feedback": { "en": "Even on codons for ordinary amino acids, a one-slot ribosome cannot grow a chain because each single bead is released alone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One slot cannot hold mRNA tape" },
+      "isCorrect": false,
+      "feedback": { "en": "The mRNA still sits on the small subunit. A chain fails to grow because there is no second slot to hold the previous bead while receiving the next." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With only one slot, the small subunit has nowhere to pass the chain onto a charging enzyme." },
+      "feedback": { "en": "Charging enzymes do not sit at the ribosome to receive the chain. The chain is handed from the middle tRNA to the new bead on the right-hand tRNA." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Joining two beads needs one slot holding the chain while a second slot receives the next tRNA." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Because one slot ejects the mRNA after each codon, the chain has no previous bead left to hand onto." },
+      "feedback": { "en": "The ribosome stays clamped onto the mRNA until a stop codon arrives. What leaves is each tRNA, which forces every single bead to be released alone." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Building a chain takes three slots: one to receive the incoming tRNA, one to hold the chain so far, and one to let the empty tRNA leave. With one slot, there is nowhere to hold the chain while the next bead arrives."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

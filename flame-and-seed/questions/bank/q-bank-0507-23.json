@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-23",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "fat-atoms-conserved-energy-is-not-stuff",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Someone claims ten kilograms of lost body fat turned completely into energy. What actually happened to the fat's carbon and hydrogen atoms?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They vanished as pure heat" },
+      "isCorrect": false,
+      "misconception": "fat-turns-into-energy",
+      "feedback": { "en": "Energy is not stuff, and atoms cannot vanish into heat. The energy fell during the reaction, while every atom stayed and left as gas and water." },
+      "whatIf": { "text": { "en": "Suppose fat atoms actually turned into heat energy and disappeared. Then the scale balance over a month would miss ten kilograms of mass and no carbon dioxide would reach the blood. That does not happen: the mass balance closes to the gram." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They left as CO2 and water" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "They stayed behind as ash" },
+      "isCorrect": false,
+      "feedback": { "en": "Cells do not pile up solid ash from burned fat; every carbon exits as carbon dioxide gas and every hydrogen exits as water." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They got destroyed by burning" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning rearranges atoms rather than destroying them. Mass is conserved through every step of respiration." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Burning rearranges fat atoms with oxygen into gas and water, conserving mass." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every fat atom turns into CO2 and water only after its mass turns into heat energy." },
+      "feedback": { "en": "Mass never turns into heat energy here; the atoms themselves remain intact inside carbon dioxide and water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Fat cells convert carbon atoms into water and hydrogen atoms into CO2." },
+      "feedback": { "en": "That swaps the atoms: carbon leaves as carbon dioxide, and hydrogen ends up on oxygen as water." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Energy was released as electrons fell down the mitochondrial chain, while every carbon and hydrogen atom of the fat was conserved and exited the body as carbon dioxide and water."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

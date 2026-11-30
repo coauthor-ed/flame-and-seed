@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0504-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pepsin-born-asleep-with-tail",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Pepsin is built with an extra bead tail folded over its active site. Why does that tail exist in stomach cells?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "To let it cut inside the cell" },
+      "isCorrect": false,
+      "feedback": { "en": "An active protein-cutter inside a stomach cell would chew up the cell's own proteins. The tail blocks the active site until stomach acid removes it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "To help it work at neutral pH" },
+      "isCorrect": false,
+      "feedback": { "en": "Pepsin does nothing at neutral pH 7 and works best near pH 2. The tail keeps its pocket covered until acid cuts the tail off." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "To bind glucose and ATP first" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose and ATP are substrates for hexokinase, not pepsin. Pepsin cuts proteins, and its extra tail keeps it asleep until acid removes it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "To keep it asleep until acid" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The stomach's own cells are built of protein, so pepsin is made asleep with an extra bead tail blocking its active site. Only after it enters stomach acid is that tail cut off to wake it."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

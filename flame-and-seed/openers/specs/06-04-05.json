@@ -1,0 +1,103 @@
+{
+ "lesson": "06-04-05",
+ "kind": "biology (L05)",
+ "name": "JamRibosomeOpener",
+ "motif": "wrong-bead",
+ "lighting": "day",
+ "question": "What breaks a ribosome, and what only some?",
+ "hook": "A wrong bead, a missing letter, and a small spanner each stop the machine.",
+ "alt": "A chemist's shop in the afternoon, a plain wooden counter with glass-fronted cupboards behind.",
+ "aria": "Opening film. Over the pharmacy counter a machine runs along a letter tape, adding gold beads to a chain. A wrong red bead joins. Then one letter drops out of the tape, and the beads made after it come out grey. Then a small spanner drops into the machine and it stops dead. Kabir stands with his hands on his hips. The question appears: What breaks a ribosome, and what only some?",
+ "backdropFrom": "media/L04-03-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian chemist's shop in the afternoon, glass-fronted wooden cupboards of plain unlabelled bottles on the back wall, warm light from a front window. A plain wooden shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, glass green, cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-hips"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a machine builds a chain"
+  ],
+  [
+   2.6,
+   "a wrong bead joins"
+  ],
+  [
+   3.2,
+   "a letter drops out, nonsense"
+  ],
+  [
+   4,
+   "a spanner drops in, stop"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands on hips"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    373
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-hips",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a machine (lite two halves) at [672,420] on a thread; three gold beads join the chain below it at 1.0, 1.6 and 2.2 s; a wrong-tone bead (flame) joins at 2.6 s; the chain turns grey from 3.2 s after a letter box drops out of the thread; at 4.0 s a spanner (glass tone) drops into the machine and it stops",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   393,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   398,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -27,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

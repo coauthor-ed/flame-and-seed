@@ -1,0 +1,20 @@
+{
+  "id": "les-01-05-06",
+  "lessonId": "les-01-05-06",
+  "type": "lesson",
+  "title": {
+    "en": "The missing cards"
+  },
+  "blocks": [
+    { "blockRef": "blocks/L01-05-06/blk-l01-05-06-s00-open.json" },
+    { "blockRef": "blocks/L01-05-06/blk-l01-05-06-s01-play.json" },
+    { "blockRef": "blocks/L01-05-06/blk-l01-05-06-s02-close.json" }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0808-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "thar-dryness-stalls-decomposer-microbes",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In the Thar desert, dead stems dry out intact instead of rotting quickly into soil. What stalls the decomposers there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lack of water stalls microbes" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Desert plants hold zero carbon" },
+      "isCorrect": false,
+      "feedback": { "en": "Desert stems are built of carbon-rich plant molecules just like forest stems. Decomposers leave them intact because the sand is too dry." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sand destroys all nitrogen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Air above desert sand still holds plenty of nitrogen gas. What decomposers lack in the Thar is liquid water to stay active." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Spines kill all soil bacteria" },
+      "isCorrect": false,
+      "feedback": { "en": "Spines deter thirsty animals from eating stems, not microbes from rotting them. Without moisture, bacteria and fungi barely work." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Decomposer fungi and bacteria need moisture to grow and break down dead tissue. In the dry Thar desert, dead stems lose water before microbes can rot them."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

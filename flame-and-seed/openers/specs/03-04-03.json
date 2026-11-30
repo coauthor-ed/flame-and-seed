@@ -1,0 +1,108 @@
+{
+  "lesson": "03-04-03",
+  "name": "MatchBondOpener",
+  "kind": "DET",
+  "motif": "strike",
+  "lighting": "dusk",
+  "question": "Why must breaking a bond cost something?",
+  "hook": "A match is struck, and only then does the burner light.",
+  "alt": "A roadside tea stall at dawn, a plain steel counter.",
+  "aria": "Opening film. A match is struck beside a steel counter. For a moment nothing happens, then a steady blue ring of flame lights. Kabir leans in to see. The question appears: Why must breaking a bond cost something?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian roadside tea stall at dawn, a hanging lamp and a dark kettle shelf on the back wall at the far left, a blue-grey morning sky. A plain steel counter top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, dawn blue, lamp amber, warm brown. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-kneel-look"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a match, unlit"
+    ],
+    [
+      1.5,
+      "it is struck"
+    ],
+    [
+      3.0,
+      "the burner lights"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-matchstick-lit",
+      [
+        560,
+        500
+      ],
+      {
+        "h": 170
+      }
+    ],
+    [
+      "ring",
+      [
+        820,
+        418
+      ],
+      {
+        "t0": 3.0,
+        "r": 110,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-kneel-look",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a ring of small blue flames at [820,540] that appears at 3.0 s after the match touches it at 2.8 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      388,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      388,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.2
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -52
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-10-07-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-10-07/blk-l05-10-07-s00-open.md",
+  "image": {
+    "src": "media/slow-fire/bg-A.jpg",
+    "alt": "Ajji's courtyard at night: stone steps under the stars, a clay pot of fresh soil and a small diya on the floor."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

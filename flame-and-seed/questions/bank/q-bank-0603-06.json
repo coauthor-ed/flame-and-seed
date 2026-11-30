@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0603-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "natural-mrna-too-mixed-to-crack",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Natural cell mRNAs were easy to collect before 1961. Why could they not crack the codon table in a test tube?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell mRNA lacks A, U, G, and C" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Natural mRNA is made of the same four letters A, U, G, and C. The trouble was that nearly all sixty-four codons appeared mixed together."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Mixed codons hide each pairing" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Test tubes reject natural RNA" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The bacterial test tube reads natural mRNA and builds long protein chains from it, but too many codons and beads are mixed to tell which pairs with which."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Natural mRNA builds zero chains" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Natural mRNA builds long chains of many amino acids in the tube. Without simple repeating mRNAs, researchers could not match any one codon to its bead."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Natural mRNA messages are hundreds of codons long and mix nearly all sixty-four codons. Simple made-to-order patterns were needed to isolate and match individual codons."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

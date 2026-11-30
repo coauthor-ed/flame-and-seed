@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0401-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "two-facts-make-carbon-builder",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Why can carbon build huge chains, branches, and rings without falling apart in the middle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Six bonds from all six electrons" },
+      "isCorrect": false,
+      "misconception": "valency-equals-electrons",
+      "feedback": { "en": "Carbon has six electrons in all, but two sit in the inner shell. Only its four outer electrons form bonds, giving four bonds per carbon." },
+      "whatIf": { "text": { "en": "Suppose carbon formed six bonds using all six of its electrons. Then methane would hold six hydrogens around one carbon atom. That does not happen: methane always holds four hydrogens because only carbon's four outer electrons form bonds." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Flat bonds pointing in a cross" },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Carbon's four bonds do not lie flat in a cross. They point toward four corners in three dimensions, letting chains bend into branches and rings." },
+      "probe": { "en": "When four balloons were tied together at one knot earlier in the course, how did they spread out around the centre instead of lying flat on paper?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rigid sticks locking every atom" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "A covalent bond is a shared pair of electrons, not a solid stick. What holds long chains together is how strongly carbon shares electrons with carbon." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Four ways and strong C-C bonds" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Four directions allow chains, branches, and rings, while strong C-C bonds prevent weak middle links." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every bond carbon forms is an ionic pull that locks atoms into a solid crystal." },
+      "feedback": { "en": "Carbon links to carbon and hydrogen by sharing electron pairs in covalent bonds, not by forming ionic crystals." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Carbon has four outer electrons, so every C-C bond is unbreakable." },
+      "feedback": { "en": "Carbon-carbon bonds are strong enough to hold long chains at room temperature, not unbreakable. Burning breaks them when forming new bonds pays back more energy." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Carbon builds big molecules for two reasons: its four bonds point in four directions to form chains, branches, and rings, and its bond to itself is strong enough to leave no weak middle link."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0407-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "au-and-gc-have-same-width",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A-U pairs have two hydrogen bonds and G-C pairs have three. How do their widths across the two chains compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "G-C is wider, with three bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "Three hydrogen bonds make G-C hold more tightly, not sit wider. Both pairs have one two-ring base and one one-ring base, so both have the exact same width." },
+      "whatIf": { "text": { "en": "Suppose G-C were wider than A-U because it has three hydrogen bonds. Then a chain with mixed G-C and A-U pairs would have uneven widths along the chain. That does not happen: both pairs measure the exact same width." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A-U is wider, with two big bases" },
+      "isCorrect": false,
+      "misconception": "like-sized-bases-pair",
+      "feedback": { "en": "Only A has two rings; U has one ring, just like C. Every valid pair is one big base with one small base, never two big ones." },
+      "probe": { "en": "How many rings does U carry compared with A, and what does the bench read for the width of each valid pair?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both match, one big plus small" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both vary, changing every spot" },
+      "isCorrect": false,
+      "feedback": { "en": "Valid pairs keep a steady width regardless of sequence, because each rung pairs one two-ring base (A or G) with one one-ring base (U or C)." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Three hydrogen bonds pull G and C closer until they match the width of a longer A-U bond." },
+      "feedback": { "en": "Extra hydrogen bonds do not compress a wider pair down to size. Both pairs share the same width because each puts one two-ring base with one one-ring base." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every valid pair contains two single-ring bases, so both pairs measure the exact same width." },
+      "feedback": { "en": "A and G each have two rings, while C and U have one. A real pair is always one big base plus one small base, never two small ones." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each valid pair puts one two-ring base with one one-ring base, giving equal width." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A and G are big two-ring bases, while U and C are small one-ring bases. Because every valid pair joins one big base with one small base, A-U and G-C span the exact same width."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

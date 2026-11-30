@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0604-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "twenty-enzymes-for-61-codons",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sixty-one codons name amino acids, yet a cell needs only twenty charging enzymes. How can twenty enzymes cover all tRNAs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each reads every tRNA anticodon" },
+      "isCorrect": false,
+      "feedback": { "en": "An enzyme does not read every codon or anticodon on a message. Its pocket fits the shared shape of every tRNA for one amino acid." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each handles one bead's tRNAs" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only twenty codons use a tRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "All sixty-one amino-acid codons are read by tRNAs. Several tRNAs with different anticodons carry the same amino acid." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One enzyme loads several beads" },
+      "isCorrect": false,
+      "feedback": { "en": "Each charging enzyme has a pocket sized for just one specific amino acid, so twenty enzymes match the twenty amino acids." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "There are twenty charging enzymes, one for each amino acid. Every enzyme recognizes the shared shape of all tRNAs belonging to its amino acid, whatever their anticodon."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

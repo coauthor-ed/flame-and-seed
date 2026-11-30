@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0103-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "electrons-nearly-massless",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Kabir adds two electrons to an atom and says it is now much heavier. What is wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Electrons have no mass at all" },
+      "isCorrect": false,
+      "feedback": { "en": "Electrons do have a tiny mass, about one two-thousandth of a proton. Saying they have none at all goes too far." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra electrons take mass away" },
+      "isCorrect": false,
+      "feedback": { "en": "Negative charge does not mean negative mass. Adding electrons adds a tiny bit of mass, not less, but each electron weighs only about one two-thousandth of a proton." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Electrons weigh almost nothing" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing; electrons hold the mass" },
+      "isCorrect": false,
+      "misconception": "atom-mass-from-electrons",
+      "feedback": { "en": "Electrons hold almost none of an atom's mass. Each electron weighs about one two-thousandth of a proton, so nearly all the mass sits in the nucleus." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "An electron weighs about one two-thousandth of a proton, so adding electrons barely changes an atom's mass. Nearly all of an atom's mass comes from the protons and neutrons in its nucleus."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

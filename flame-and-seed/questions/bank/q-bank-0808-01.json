@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0808-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "burned-oil-carbon-returns-as-co2",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A mustard seed oil lamp burns down to an empty bowl. Where did the carbon atoms from that oil go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Into the air as carbon dioxide" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Destroyed into pure heat energy" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning never destroys atoms. The carbon from the oil joins oxygen and leaves into the air as carbon dioxide gas." },
+      "probe": { "en": "When a candle burned inside a sealed jar on a balance earlier, what happened to the total mass before and after?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Turned into new oxygen atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Reactions change molecules, never the atoms themselves. Carbon atoms stay carbon atoms inside carbon dioxide." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Absorbed back into the clay bowl" },
+      "isCorrect": false,
+      "feedback": { "en": "Oil burns at the tip of the wick and turns into gases that rise into the air, rather than soaking into the bowl." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Atoms are conserved in burning, so carbon leaves as carbon dioxide gas." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Carbon leaves into air because the wick pulls liquid oil up." },
+      "feedback": { "en": "The wick lifts liquid oil to the flame, but burning is what turns that carbon into carbon dioxide gas." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Burning pushes carbon into air once heat breaks every atom into smaller bits." },
+      "feedback": { "en": "Heat never breaks carbon atoms apart. Each carbon atom stays intact and joins oxygen to form carbon dioxide." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Atoms are never made or lost in burning. Each carbon atom from the oil joins oxygen and enters the air as carbon dioxide gas."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

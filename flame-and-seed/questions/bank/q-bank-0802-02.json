@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0802-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "f1-hybrids-show-one-pure-version-only",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Mendel crosses a pure purple-flowered pea with a pure white-flowered pea. What do all the first-generation hybrids look like?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All pale pink from mixing both" },
+      "isCorrect": false,
+      "misconception": "traits-blend-like-paint",
+      "feedback": { "en": "Mendel's seven pea traits never blended into an in-between shade. Every hybrid showed only one parent's pure version." },
+      "whatIf": { "text": { "en": "Suppose crossing purple and white pure lines blended them into pale pink hybrids. Then crossing those hybrids could never bring pure white back, yet Mendel's crosses restored the hidden version in one grandchild in four." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Half purple and half pure white" },
+      "isCorrect": false,
+      "feedback": { "en": "Crossing two contrasting pure lines does not split the children half and half; all first-generation hybrids show the same version." },
+      "probe": { "en": "When Mendel crossed pure tall peas with pure short peas, how many of the first-generation children turned out short?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "All purple with no white mix" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Three purple to one pure white" },
+      "isCorrect": false,
+      "feedback": { "en": "The three-to-one split appears in the grandchildren when hybrids are crossed, not in the first-generation hybrids themselves." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "All hybrids show purple because two pure lines show just one version." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "All hybrids look purple because purple petals always grow faster in gardens." },
+      "feedback": { "en": "It is not about growth speed. Across all seven pea traits, one version always showed in every hybrid while the other stayed hidden." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Crossing two pure lines makes purple hybrids because it permanently erases the white version." },
+      "feedback": { "en": "The white version is not erased; it is only hidden. When those purple hybrids are crossed, white flowers return in one grandchild in four." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Across all seven pea traits, crossing two pure lines gives hybrids that all show just one parent's version without blending. Purple shows in the first generation, while white stays hidden until the grandchildren."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

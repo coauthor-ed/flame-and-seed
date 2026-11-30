@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0604-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "large-subunit-rna-makes-peptide-bond",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A ribosome is built from folded RNA with proteins tucked outside. Which part forms the peptide bond between amino acids?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The small subunit's proteins" },
+      "isCorrect": false,
+      "feedback": { "en": "The small subunit holds the mRNA and checks codon-anticodon pairing; it does not join amino acids together." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The large subunit's own RNA" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The ribosome's outer proteins" },
+      "isCorrect": false,
+      "feedback": { "en": "Atomic mapping showed that proteins are tucked around the outside, while the joining reaction itself is carried out by RNA." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The mRNA message strand itself" },
+      "isCorrect": false,
+      "feedback": { "en": "The mRNA supplies only the codon sequence to be read. It sits in the small subunit and never forms peptide bonds." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Both subunits of the ribosome are mostly folded RNA, with proteins tucked on the outside. The peptide bond joining every protein chain is catalysed by the large subunit's own RNA."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

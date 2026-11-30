@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0502-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "glucose-hydroxyls-resist-oily-core",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Water crosses a bare bilayer slowly, while glucose barely crosses at all. What keeps glucose out of the oily middle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Full electrical charge on sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is uncharged, not an ion. Its problem in the oily core is its larger size and the many hydroxyl groups that hydrogen-bond to water." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Large size and many hydroxyls" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Electric push from fatty tails" },
+      "isCorrect": false,
+      "feedback": { "en": "Oily tails do not repel sugar electrically. Glucose stays out because it is large and its hydroxyls cling strongly to water by hydrogen bonds." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Physical blocking by outer heads" },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphate heads do not form a solid barrier; water and alcohol slip past them. The oily tail core stops large, hydroxyl-rich glucose." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Glucose is uncharged, yet it is larger than water and crowded with hydroxyl groups. Those hydroxyls hydrogen-bond strongly to water, so glucose stays out of the oily core."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

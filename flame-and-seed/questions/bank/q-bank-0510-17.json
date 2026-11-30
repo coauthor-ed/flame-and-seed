@@ -1,0 +1,80 @@
+{
+  "id": "q-bank-0510-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "no-co2-jar-stalls-in-full-light",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A plant and snail sit in full sunlight inside a jar with carbon dioxide removed. Why can the plant make no sugar?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Soil food ran out in the jar" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Plants do not pull sugar from soil. Nearly every carbon atom in new plant sugar enters from carbon dioxide in the air."
+      },
+      "probe": {
+        "en": "In the five-year willow tree test and the Calvin carbon count, where did the carbon atoms in new plant sugar actually come from?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Light warms leaves via CO2" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sunlight still hits the leaves and drives the light reactions directly. The trouble is that RuBisCO has no carbon dioxide to attach."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "RuBisCO lacks carbon to fix" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Leaves lose chlorophyll at once" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Removing carbon dioxide does not remove chlorophyll from leaves. Sunlight still hits the green discs and fills ATP and NADPH, yet RuBisCO has no carbon dioxide to attach."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Bright sunlight unfolds RuBisCO whenever carbon dioxide leaves the jar, so the enzyme loses its pocket."
+      },
+      "feedback": {
+        "en": "RuBisCO keeps its folded shape in bright sunlight. It simply has no carbon dioxide molecule entering its pocket to attach."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Sunlight fills ATP and NADPH in the leaf, yet without carbon dioxide, RuBisCO has no carbon to attach."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Thylakoid discs stop receiving soil minerals when carbon dioxide leaves, so RuBisCO runs short of carbon to bind."
+      },
+      "feedback": {
+        "en": "Thylakoid discs do not use soil minerals to supply carbon to RuBisCO. Carbon enters the cycle straight from carbon dioxide in the air."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Even in full sunlight, the Calvin cycle cannot build sugar without carbon dioxide from the air. RuBisCO has nothing to attach to its five-carbon acceptor, so sugar-making stops."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

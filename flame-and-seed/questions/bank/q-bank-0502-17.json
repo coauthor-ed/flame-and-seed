@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0502-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "salt-without-sugar-cannot-enter-fast",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In the ORS sim, drinking salt water without sugar brings almost no salt or water into blood. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cholera blocks all water gates" },
+      "isCorrect": false,
+      "feedback": { "en": "Water channels stay open; cholera jams a chloride channel open rather than blocking water gates. Without sugar, sodium cannot enter fast for water to follow." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Carrier flips only with sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Salt is lighter than gut sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Particle weight does not stop sodium entry. Charged sodium cannot cross the bare bilayer, and the gut-side carrier needs both sodium and glucose to flip." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Blood pumps push salt to gut" },
+      "isCorrect": false,
+      "feedback": { "en": "The blood-side sodium-potassium pump pushes sodium out of the gut cell toward the blood, not from the blood into the gut." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The bare bilayer blocks charged sodium ions, and the gut-side sodium-glucose carrier flips only when both sodium and glucose sit in its pocket. Without sugar, almost no sodium enters and water stays in the gut."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

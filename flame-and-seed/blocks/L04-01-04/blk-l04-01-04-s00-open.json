@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-01-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-01-04/blk-l04-01-04-s00-open.md",
+  "image": {
+    "src": "media/L04-01-04/open-bg.jpg",
+    "alt": "A classroom in the afternoon, a big plain green blackboard behind a long wooden teacher's desk."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-01-04/SkeletonOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

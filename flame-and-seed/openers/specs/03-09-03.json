@@ -1,0 +1,143 @@
+{
+  "lesson": "03-09-03",
+  "name": "TwoBeakersOpener",
+  "kind": "DET",
+  "motif": "two-beakers",
+  "lighting": "day",
+  "question": "Why did Daniell need two beakers?",
+  "hook": "Two glasses joined by a wire and a wet strip.",
+  "alt": "A museum display shelf in daylight, a plain wooden shelf.",
+  "aria": "Opening film. Two glasses stand side by side with a wire joining two metal strips and a wet strip joining the water. A small signal runs along the wire. Ajji points. The question appears: Why did Daniell need two beakers?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian museum gallery in daylight, a plain glass case at the far right, pale walls and a skylight above. A plain wooden display shelf runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wall cream, wood brown, glass blue, skylight white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-point-explain"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "two glasses of liquid"
+    ],
+    [
+      1.5,
+      "a wire and a wet strip join them"
+    ],
+    [
+      2.5,
+      "a signal runs along the wire"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "left",
+      [
+        520,
+        600
+      ],
+      {
+        "w": 170,
+        "h": 200,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "vessel",
+      "right",
+      [
+        830,
+        600
+      ],
+      {
+        "w": 170,
+        "h": 200,
+        "level": 0.7,
+        "tone": "leaf"
+      }
+    ],
+    [
+      "zip",
+      "wire",
+      [
+        520,
+        378
+      ],
+      [
+        830,
+        378
+      ],
+      {
+        "t0": 2.5,
+        "dur": 1.5,
+        "bend": -90,
+        "tone": "gold"
+      }
+    ],
+    [
+      "ring",
+      [
+        830,
+        428
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "ajji-point-explain",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 48
+}

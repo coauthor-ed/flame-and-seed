@@ -1,0 +1,20 @@
+{
+  "id": "blk-l07-05-06-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-05-06/blk-l07-05-06-s00-open.md",
+  "image": {
+    "src": "media/L07-05-06/open-bg.jpg",
+    "alt": "A bathroom with white tiled walls, a plain tiled shelf across the width."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L07-05-06/ThermostatOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

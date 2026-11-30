@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-0304-12",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "exo-vs-endo-process-sort",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each card describes a process from earlier lessons. Sort each process by whether it is exothermic or endothermic."
+  },
+  "categories": [
+    {
+      "id": "exothermic",
+      "label": { "en": "Exothermic: gives out heat (enthalpy goes down)" }
+    },
+    {
+      "id": "endothermic",
+      "label": { "en": "Endothermic: takes in heat (enthalpy goes up)" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "Methane gas and oxygen reacting to form carbon dioxide and water" },
+      "correctCategoryId": "exothermic"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "A battery splitting liquid water into hydrogen and oxygen gas" },
+      "correctCategoryId": "endothermic"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "An iron nail rusting to orange iron oxide in damp air" },
+      "correctCategoryId": "exothermic"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "Solid ice cubes turning into liquid water at zero degrees" },
+      "correctCategoryId": "endothermic"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "A sprouting moong seed turning sugar and oxygen into carbon dioxide and water" },
+      "correctCategoryId": "exothermic"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "Baking soda and nimbu juice fizzing together in a glass" },
+      "correctCategoryId": "endothermic"
+    }
+  ],
+  "explanation": {
+    "en": "Burning methane, rusting iron, and a sprouting seed all end lower on the energy hill and give out heat (exothermic). Splitting water, melting ice, and the baking soda fizz all end higher and take in energy from their surroundings or a battery (endothermic)."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

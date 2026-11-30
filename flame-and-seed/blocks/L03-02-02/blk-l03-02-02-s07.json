@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-02-02-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-02-02/blk-l03-02-02-s07.md",
+  "image": {
+    "src": "media/L03-02-02/blk-l03-02-02-s07.jpg",
+    "alt": "A single laddoo on a scale next to a tiny Earth, with a boy's eyes going wide at the blackboard."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-has-already": {
+        "x": 0,
+        "y": 0.122,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "how-much-would": {
+        "x": 0.442,
+        "y": 0.172,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "he-starts-to": {
+        "x": 0.231,
+        "y": 0.065,
+        "w": 0.769,
+        "h": 0.769
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

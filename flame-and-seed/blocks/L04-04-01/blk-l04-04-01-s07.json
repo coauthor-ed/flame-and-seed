@@ -1,0 +1,44 @@
+{
+  "id": "blk-l04-04-01-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-04-01/blk-l04-04-01-s07.md",
+  "image": {
+    "src": "media/L04-04-01/blk-l04-04-01-s07.jpg",
+    "alt": "A glucose ring of six black spheres with five hydroxyl groups, opening and closing like a bracelet clasp, with a water molecule beside it."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-roti-s": {
+        "x": 0.093,
+        "y": 0.043,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "you-already-know": {
+        "x": 0.375,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "water": {
+        "x": 0.47,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "same-here-says": {
+        "x": 0.083,
+        "y": 0.083,
+        "w": 0.833,
+        "h": 0.833
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

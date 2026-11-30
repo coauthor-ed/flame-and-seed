@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0506-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "electrons-go-to-a-carrier-first",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A spoon of sugar burns in a flame. The same amount of sugar is used up by a muscle cell. In both, carbon atoms lose electrons. Where do those electrons go first in the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nowhere: the cell runs a different reaction, where carbon keeps them." },
+      "isCorrect": false,
+      "misconception": "respiration-unlike-burning",
+      "feedback": { "en": "The cell ends with the same carbon dioxide and water as the flame, so its carbons lose the same electrons. What differs is where the electrons go first." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Straight to oxygen, just as in the flame, only more slowly." },
+      "isCorrect": false,
+      "misconception": "electrons-go-straight-to-oxygen",
+      "feedback": { "en": "Carbon handing electrons straight to oxygen is one big drop, mostly heat. In the cell the carbons hand them to a carrier, NAD+, instead." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Into ATP, which keeps them ready for the next job the cell does." },
+      "isCorrect": false,
+      "misconception": "nadh-is-like-atp",
+      "feedback": { "en": "ATP holds no electrons from glucose. The electrons ride in NADH, and ATP is made later, as they go down the staircase." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Into a carrier, which hands them on to the staircase of steps." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Both end in carbon dioxide and water, but the cell passes the electrons through NADH, so the fall comes in small steps." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "There is no flame in a cell, so its carbons cannot lose electrons." },
+      "feedback": { "en": "No flame is needed. A carbon's score goes up when it is stripped in the cell, so it has lost its electrons." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen cannot get inside a muscle cell." },
+      "feedback": { "en": "Oxygen does reach the cell; it is the last holder of the electrons. It is just not the first." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The flame and the cell strip the same electrons from carbon. In the flame they go straight to oxygen in one drop; in the cell they go into NAD+ first and are passed down in steps."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

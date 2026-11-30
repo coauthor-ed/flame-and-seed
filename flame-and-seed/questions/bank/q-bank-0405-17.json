@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0405-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "buried-charge-swap-breaks-fold",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Inside a three-hundred-bead cutter, one buried oily bead changes to a minus bead. How does that single swap affect the cutter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing changes in the cutter" },
+      "isCorrect": false,
+      "misconception": "one-swap-too-small-to-matter",
+      "feedback": { "en": "Even one bead out of three hundred matters when it sits in the buried core. A lone charged bead cannot stay buried among oily side chains." },
+      "probe": { "en": "In a folded protein in water, where do oily side chains sit and where do charged side chains sit lowest on the Hill? What happens if a charged bead lands in the wrong place?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The fold breaks and pocket fails" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its fold holds but turns sticky" },
+      "isCorrect": false,
+      "feedback": { "en": "Keeping the fold while turning sticky happens when a surface minus bead becomes oily, not when a buried oily bead becomes charged." },
+      "whatIf": { "text": { "en": "Suppose replacing a buried oily bead with a minus bead left the fold intact and only made the surface sticky. Then a lone charge would sit stably inside the oily core without pulling the chain apart. That does not happen: a buried charge has no water or opposite charge nearby, so it sits high on the Hill and pulls the fold apart." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only nearby side chains shift" },
+      "isCorrect": false,
+      "feedback": { "en": "The change does not stay local. Because a lone charge inside an oily core sits high on the Hill, the whole chain comes apart and loses its pocket." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A lone charge buried among oily beads has no water or opposite charge nearby, so the chain comes apart." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Swapping any single amino acid anywhere in a protein always breaks its folded shape." },
+      "feedback": { "en": "Not every swap breaks a fold. Replacing a surface polar bead with another polar bead leaves the fold and pocket unchanged." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A minus bead breaks the covalent peptide bonds beside it along the backbone, making the whole chain snap into pieces." },
+      "feedback": { "en": "Swapping in a minus bead does not snap any covalent peptide bond. The chain comes apart because a lone buried charge sits high on the Hill with no water or opposite charge nearby." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A charged bead cannot stay buried on its own inside an oily core with no water or opposite charge nearby. The chain comes apart to move the charge out, breaking the fold and destroying the working pocket."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

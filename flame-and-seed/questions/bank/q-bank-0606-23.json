@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0606-23",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "dna-is-passive-tape-rna-protein-work",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does the Ledger say a machine made from the tape reads messages, instead of saying DNA builds the cell directly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "DNA directly pumps cell ions" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "Protein pumps move ions across membranes, not DNA. DNA stays in the nucleus as a passive sequence tape while RNA and protein machines do the cell's work." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "DNA only stores sequence order" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "RNA works without any sequence" },
+      "isCorrect": false,
+      "feedback": { "en": "Both mRNA messages and RNA machines depend on exact sequences copied from DNA. The distinction is that DNA is passive storage, while RNA and protein machines act." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ribosomes build DNA directly" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes read mRNA messages to build protein chains, not DNA. DNA is copied by DNA-copying enzymes, and mRNA is copied by RNA polymerase." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "DNA is a passive storage tape that holds the sequence order for RNAs and proteins. Machines made from that tape, such as RNA ribosomes and protein enzymes, read messages and build every cell part."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

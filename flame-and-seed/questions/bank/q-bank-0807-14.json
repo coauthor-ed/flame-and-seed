@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0807-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "antibiotics-affect-mitochondrial-bacterial-ribosomes",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Certain antibiotics made to stop bacterial protein-making also upset human mitochondria. What shared bacterial feature explains this side effect?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bacterial ribosomes inside them" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Human nuclei lack any barrier" },
+      "isCorrect": false,
+      "feedback": { "en": "Antibiotics that target bacterial ribosomes act on mitochondrial ribosomes because mitochondria descended from bacteria, not because of the nucleus." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mitochondria have cell walls too" },
+      "isCorrect": false,
+      "feedback": { "en": "Mitochondria have two membranes rather than rigid bacterial cell walls, and these antibiotics target protein-making ribosomes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Drugs attack all cell membranes" },
+      "isCorrect": false,
+      "feedback": { "en": "These drugs specifically jam bacterial-shaped ribosomes, which mitochondria still carry from their free-living ancestors." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Mitochondria still carry ribosomes shaped like a bacterium's rather than a host cell's nuclear ribosomes. That bacterial ancestry explains why drugs aimed at bacterial ribosomes can also upset mitochondria."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

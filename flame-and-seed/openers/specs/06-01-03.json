@@ -1,0 +1,103 @@
+{
+ "lesson": "06-01-03",
+ "kind": "biology (L05)",
+ "name": "SpoolsOpener",
+ "motif": "wind-thread",
+ "lighting": "day",
+ "question": "How can two metres of thread fit a speck?",
+ "hook": "A long thread is wound on spools, then coiled, and fits in a tiny box.",
+ "alt": "A tailor's shop in the morning, a plain wooden cutting table, spools of plain thread on the back wall.",
+ "aria": "Opening film. A long warm thread lies across the table beside a tiny box. The thread winds onto six small spools, one after another. The spools gather into a tight coil, and the coil drops into the tiny box. The lid closes. Kabir works with busy hands. The question appears: How can two metres of thread fit a speck?",
+ "backdropFrom": "media/L04-05-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian tailor's shop in the morning, a back wall of pegboard with spools of plain thread at the far left, a sewing machine shape at the far right, soft light. A plain wooden cutting table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, thread white, indigo, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-busy"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a long thread beside a tiny box"
+  ],
+  [
+   1,
+   "it winds onto small spools"
+  ],
+  [
+   3.4,
+   "the spools coil into a rope"
+  ],
+  [
+   4,
+   "the rope folds into the box"
+  ],
+  [
+   4.6,
+   "Kabir slides in, hands busy"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    388
+   ],
+   {
+    "t0": 5.8,
+    "r": 170,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-busy",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a long warm thread across the table (x 380 to x 960 at y 530); from 1.0 s it winds onto six small round spools (lite) that gather into a coiled rope by 3.4 s, and from 4.0 s the coil folds into a small square box (glass tone) at [880,500]",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   428,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   433,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -12,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

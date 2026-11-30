@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0203-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "straight-water-keeps-polar-bonds",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Suppose a water molecule is pulled straight to 180 degrees. What is true about its two individual O-H bonds now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Still polar, so whole is polar" },
+      "isCorrect": false,
+      "misconception": "polar-bonds-always-polar-molecule",
+      "feedback": { "en": "Polar bonds alone do not make a polar molecule. At 180 degrees the two opposite bond pulls cancel out, leaving no charged side overall." },
+      "probe": { "en": "If the two equal O-H bond pulls point in exact opposite directions at 180 degrees, what happens when you add them together?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Still polar, but pulls cancel" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Turn non-polar: O stops pulling" },
+      "isCorrect": false,
+      "feedback": { "en": "Straightening the angle does not change how hard oxygen pulls electrons compared with hydrogen, so each O-H bond stays polar." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Turn ionic: H loses electrons" },
+      "isCorrect": false,
+      "feedback": { "en": "Pulling the bonds straight keeps the electrons shared between oxygen and hydrogen; it does not turn the atoms into separate ions." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each O-H bond stays polar because water has two hydrogens, and any pair of identical polar bonds always cancels out." },
+      "feedback": { "en": "Two identical polar bonds do not always cancel: in real bent water they add up. They cancel here only because the 180-degree line points them directly opposite." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen still pulls harder than hydrogen in each bond, and the 180-degree line aims the two equal pulls opposite." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Changing the shape keeps each bond polar, and straight molecules cancel pulls only when oxygen is the middle atom." },
+      "feedback": { "en": "Which element sits in the middle is not the rule: carbon dioxide is straight with carbon in the middle, and its two opposite C-O pulls cancel for the same shape reason." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Straightening water does not change how hard oxygen pulls on shared electrons, so each O-H bond stays polar. Because the two equal pulls now point in exact opposite directions at 180 degrees, they cancel out and leave the whole molecule non-polar."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

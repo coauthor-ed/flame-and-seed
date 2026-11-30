@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-04-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-04-04/blk-l01-04-04-s01.md",
+  "image": {
+    "src": "media/L01-04-04/blk-l01-04-04-s01.jpg",
+    "alt": "A boy at dawn surrounded by failed attempts to make sugar water conduct: a sludge of undissolved sugar, a warm pan, a stirring spoon, and a dark LED."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "he-has-added": {
+        "x": 0.402,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "the-led-has": {
+        "x": 0.5,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "it-is-broken": {
+        "x": 0.138,
+        "y": 0.068,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0305-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "real-world-vs-warm-holds-more-gas-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare our real world with Kabir's swapped world, where warmth holds more gas. Sugar behaves the same in both worlds. For each change, predict whether more or less solute stays dissolved in each world."
+  },
+  "columns": [
+    {
+      "id": "real-world",
+      "label": { "en": "Real world" },
+      "note": { "en": "What actually happens in our world." }
+    },
+    {
+      "id": "kabir-world",
+      "label": { "en": "Kabir's swapped world" },
+      "note": { "en": "Same as our world for sugar, except warming holds more gas." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Warming a glass of water that has an undissolved sugar pile at the bottom." },
+      "outcomes": ["more-dissolves", "less-dissolves"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Chilling a fizzy drink bottle in the fridge before opening it." },
+      "outcomes": ["more-dissolves", "less-dissolves"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warming a pan of tap water that holds dissolved air on a stove." },
+      "outcomes": ["more-dissolves", "less-dissolves"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Cooling hot, saturated sugar syrup back down to room temperature." },
+      "outcomes": ["more-dissolves", "less-dissolves"]
+    }
+  ],
+  "outcomes": [
+    { "id": "more-dissolves", "text": { "en": "More stays dissolved" } },
+    { "id": "less-dissolves", "text": { "en": "Less stays dissolved" } }
+  ],
+  "answers": {
+    "real-world": { "r1": "more-dissolves", "r2": "more-dissolves", "r3": "less-dissolves", "r4": "less-dissolves" },
+    "kabir-world": { "r1": "more-dissolves", "r2": "less-dissolves", "r3": "more-dissolves", "r4": "less-dissolves" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "real-world": { "en": "In the real world, warming water dissolves more sugar while cooling brings sugar out. Gases go the opposite way: cold drinks keep more gas, and warmed tap water gives up dissolved air." },
+    "kabir-world": { "en": "In Kabir's world, sugar behaves the same way, so both sugar tests match our world. Only the gas tests split the worlds: chilling makes a fizzy drink lose gas, and warming tap water holds more air." }
+  },
+  "explanation": {
+    "en": "Both worlds agree on sugar because warming dissolves more sugar in each. Only gas tests, like chilling a fizzy drink or warming tap water, split the two worlds."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

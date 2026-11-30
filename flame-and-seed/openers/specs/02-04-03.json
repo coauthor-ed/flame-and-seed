@@ -1,0 +1,112 @@
+{
+ "lesson": "02-04-03",
+ "name": "MatkaOpener",
+ "kind": "POE",
+ "motif": "seep",
+ "lighting": "day",
+ "question": "How does a leaking pot cool its water?",
+ "hook": "A clay pot sweats from every pore and its water stays cool.",
+ "alt": "A cool hallway in the afternoon, a low stand beside a doorway.",
+ "aria": "Opening film. A clay pot sits on a low stand in a cool hallway. Beads of water seep out of its skin, one after another, slide a little and dry away into the air. Kabir cups his hands toward it. The question appears: How does a leaking pot cool its water?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home hallway in soft afternoon shade, a doorway with bright light outside on the right, a plain red-oxide floor and cream wall. A plain low wooden stand top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: red-oxide, cream, shade blue, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-cupped"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a clay pot on its stand"
+  ],
+  [
+   1.2,
+   "beads of water seep out of its skin, one by one"
+  ],
+  [
+   3.0,
+   "the beads slide and dry away"
+  ],
+  [
+   4.5,
+   "Kabir slides in, hands cupped"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "steam",
+   [
+    831,
+    330
+   ],
+   {
+    "t0": 2.6,
+    "t1": 5.4,
+    "n": 4,
+    "rise": 100,
+    "w": 150,
+    "a": 0.25
+   }
+  ],
+  [
+   "ring",
+   [
+    831,
+    420
+   ],
+   {
+    "t0": 3.2,
+    "r": 130,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-cupped",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.4
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   880,
+   410,
+   1.35
+  ],
+  [
+   6.5,
+   880,
+   416,
+   1.35
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: a round clay pot on the low stand; beads of water seep out of its skin one by one (1.2 to 3.9 s), slide a little and dry away",
+ "shifted": -45
+}

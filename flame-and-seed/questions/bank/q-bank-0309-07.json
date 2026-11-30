@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0309-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "different-liquids-create-voltage-gap",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Two identical zinc strips read zero volts in one liquid, yet give a small voltage in two linked different liquids. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Two separate jars make voltage" },
+      "isCorrect": false,
+      "feedback": { "en": "Two linked jars holding the same liquid still read zero volts with identical zinc strips. Splitting the container creates no voltage without a chemical difference." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Unequal solutions build a push" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra liquid stores new current" },
+      "isCorrect": false,
+      "misconception": "battery-is-store-of-current",
+      "feedback": { "en": "Liquids do not carry a pre-packed store of current. Current flows only when a chemical difference between the two halves creates a push." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Longer wire creates the voltage" },
+      "isCorrect": false,
+      "feedback": { "en": "Wire only carries charge and never creates voltage. The small reading appears because the two linked liquids are chemically different." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A battery needs a difference between its two halves, and that difference does not have to come from using two different metals. Even with identical zinc strips, two chemically different liquids create a difference and produce a small voltage."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

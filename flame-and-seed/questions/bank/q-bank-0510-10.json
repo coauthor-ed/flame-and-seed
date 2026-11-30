@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-0510-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "label-in-acceptor-proves-cycle",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In Calvin's test, radioactive carbon showed up in three-carbon pieces first, then in the five-carbon acceptor. What did that prove?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All carbon leaves as glucose" },
+      "isCorrect": false,
+      "misconception": "calvin-exports-all-carbon",
+      "feedback": {
+        "en": "If all fixed carbon left as glucose, the radioactive label would never show up inside the five-carbon acceptor."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose all fixed carbon left the cycle as glucose without returning. Then the radioactive label would appear only in exported sugar. That does not happen: after three-carbon pieces, the label appears inside the five-carbon acceptor itself."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "RuBisCO acts only after starch" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "RuBisCO acted first, placing the label into three-carbon pieces before it reached the acceptor or starch."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The reaction runs backwards" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The label moved forward step by step from the three-carbon piece, to G3P, and round the wheel to rebuild the acceptor."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon rebuilds the acceptor" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Labelled carbon jumped straight from the air onto new acceptors without passing through three-carbon pieces."
+      },
+      "feedback": {
+        "en": "The label appeared first in the three-carbon piece, showing it went through RuBisCO's split before rebuilding the acceptor."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Labelled carbon moved from early three-carbon pieces round the wheel into the rebuilt five-carbon acceptor."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Finished starch broke down into labelled pieces and flowed backward to rebuild the five-carbon acceptors."
+      },
+      "feedback": {
+        "en": "Starch was labelled much later than the five-carbon acceptor, so the acceptor could not have been rebuilt from starch."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Seeing labelled carbon appear in three-carbon pieces first and then inside the five-carbon acceptor proved that fixed carbon goes round the wheel to rebuild the starting acceptor."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

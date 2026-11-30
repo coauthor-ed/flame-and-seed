@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0502-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "atp-pays-for-uphill-pump",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "The sodium-potassium pump moves sodium out to where sodium is already ten times more crowded. What powers this move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Downhill sodium leak pulls it" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium is ten times more crowded outside, so its downhill leak flows inward. A downhill leak inward cannot drive sodium out uphill." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Breaking ATP drives the flip" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Channels push ions without ATP" },
+      "isCorrect": false,
+      "misconception": "channels-push-uphill",
+      "feedback": { "en": "Channels are passive roads, not pumps. They only let ions move downhill from crowded to scarce, never uphill." },
+      "probe": { "en": "In the channel and carrier lesson, with no ATP, which direction could ions or glucose move through a gate?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pump makes energy on its own" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "A pump cannot make energy from nothing. Every uphill pump cycle must be paid for by a bigger energy drop from ATP." },
+      "whatIf": { "text": { "en": "Suppose the pump could make energy on its own with no energy source paying a bigger drop. Then a cell could hold its ion battery with zero fuel. That does not happen: cutting ATP makes the gradient collapse in minutes." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "ATP molecules dissolve into the oily middle of the wall and push sodium ions out by electric repulsion." },
+      "feedback": { "en": "ATP does not enter the oily tails or repel sodium directly. The pump takes a phosphate from ATP to flip its shape and move three sodium out." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Breaking one ATP pays for the protein flip that lifts sodium from scarce to crowded." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "One ATP coin opens a passive gate once so sodium drifts out on its own." },
+      "feedback": { "en": "Opening a passive channel lets sodium flow downhill inward, not outward. Moving sodium uphill takes ATP on every pump cycle." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The sodium-potassium pump takes a phosphate from one ATP to flip and move three sodium out and two potassium in uphill. Without ATP, the ion gradients leak away in minutes."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "blk-l01-02-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-02-01/blk-l01-02-01-s06.md",
+  "image": {
+    "src": "media/L01-02-01/blk-l01-02-01-s06.jpg",
+    "alt": "A marble resting on the first hump of a wavy track, a dashed arc tracing the path over the next hump, and, at the lower left, a hand held up towards a small glowing light."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-a-marble": {
+        "x": 0.042,
+        "y": 0.122,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "can-one-marble": {
+        "x": 0.15,
+        "y": 0.15,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

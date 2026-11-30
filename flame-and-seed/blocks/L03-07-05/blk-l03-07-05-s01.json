@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-07-05-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-07-05/blk-l03-07-05-s01.md",
+  "image": {
+    "src": "media/L03-07-05/blk-l03-07-05-s01.jpg",
+    "alt": "A grandmother reading a thick medical book, a narrow safe band drawn on a dial, and a boy holding two empty glasses of lemon water."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "less-than-one": {
+        "x": 0.302,
+        "y": 0.072,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "kabir-drank-two": {
+        "x": 0.375,
+        "y": 0.238,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "so-why-are": {
+        "x": 0,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

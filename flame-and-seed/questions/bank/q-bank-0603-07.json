@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-0603-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "repeating-triplet-three-homopolymers",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Khorana feeds a repeating triplet mRNA, GGUGGUGGU, into the test tube. Instead of one mixed protein, three pure single-bead chains come out, two of them shorter. Why does one mRNA make three pure chains?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The three letters G, G, and U each name one separate amino acid, making three different chains." },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One letter cannot name an amino acid; codons are three letters long. Starting at spot 1, 2, or 3 gives three different repeating triplets."
+      },
+      "probe": {
+        "en": "How many mRNA letters are needed to form one codon, and what happens if reading starts at the first, second, or third letter?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The test-tube machine breaks the mRNA into three pieces and reads only the first codon of each." },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The strip stays whole while different machines start at different spots along it. Each starting spot reads one repeating codon all the way to the end."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Three starting spots read GGU, GUG, or UGG repeatedly; two later starts run off the end sooner." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Three separate reading machines each accept only one letter of the triplet, sorting pure chains." },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every reader reads three-letter codons, not single letters. Three pure chains form because starting one or two letters late shifts the triplet to GUG or UGG."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Shifting the start by one or two letters locks each run onto GGU, GUG, or UGG until the strip ends early." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because GGU, GUG, and UGG each bind only one bead, the machine cuts the strip into three pieces." },
+      "feedback": {
+        "en": "The strip is not cut. One intact repeating strip simply gives three different reading starts, and starting past letter one leaves fewer triplets before the end."
+      }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Once a run starts on GGU, the machine skips every UGG and GUG triplet, leaving two chains with fewer repeats." },
+      "feedback": {
+        "en": "The machine reads every consecutive three letters without skipping. Later starts produce shorter chains simply because fewer complete triplets remain before the end of the strip."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A repeating triplet strip has three ways to group threes: starting at letter 1 gives GGU repeats, letter 2 gives GUG repeats, and letter 3 gives UGG repeats. The two later starts hit the end of the strip with fewer full codons."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

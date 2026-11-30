@@ -1,0 +1,139 @@
+{
+ "lesson": "05-07-06",
+ "kind": "biology (L05)",
+ "name": "FatGoneOpener",
+ "motif": "lighter-pan",
+ "lighting": "day",
+ "question": "Where did the ten kilograms of fat go?",
+ "hook": "Lumps on a scale pan vanish into puffs of breath and drops of water.",
+ "alt": "A small shop counter in daylight, plain wooden top, shelves of tins behind.",
+ "aria": "Opening film. A heap of pale lumps sits on the left pan of a balance, level with the weights on the right pan. One by one the lumps shrink away, and with each a grey puff and a few small drops of water rise into the air. The left pan swings up, nearly empty. Kabir shrugs. The question appears: Where did the ten kilograms of fat go?",
+ "backdropFrom": "media/L03-02-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian corner shop in warm daylight, seen from the customer's side. Behind the counter, wooden shelves of plain round steel tins and glass jars of lentils and rice, all unlabelled, softly simple. A plain wooden shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: honey wood, steel grey, soft cream wall, warm daylight. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a heap of lumps on the left pan, level"
+  ],
+  [
+   3.0,
+   "the heap shrinks"
+  ],
+  [
+   3.6,
+   "a puff rises into the air"
+  ],
+  [
+   4.8,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "weigh",
+   [
+    672,
+    490
+   ],
+   {
+    "w": 420,
+    "left": [
+     [
+      0.6,
+      6
+     ],
+     [
+      3.0,
+      6
+     ],
+     [
+      4.8,
+      2
+     ]
+    ],
+    "right": 6,
+    "full": 6,
+    "tone": "lite"
+   }
+  ],
+  [
+   "gust",
+   [
+    760,
+    258
+   ],
+   {
+    "t0": 3.6,
+    "dur": 1.4,
+    "span": 400,
+    "spread": 120,
+    "n": 4
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    268
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   348,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   353,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -62,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

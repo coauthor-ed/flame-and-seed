@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0508-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "ethanol-fermentation-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order the four causal steps of ethanol fermentation in yeast, from splitting glucose to restarting glycolysis. Set aside the two cards that do not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "The two-carbon piece left takes electrons from NADH, forming ethanol." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glycolysis splits glucose into two pyruvates, filling NAD+ to NADH and making two ATP." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Empty NAD+ returns to step six so glycolysis can split the next glucose." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Each three-carbon pyruvate loses one carbon as carbon dioxide gas, making bubbles." }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Turning the two-carbon piece into ethanol presses extra ATP coins directly." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Pyruvate enters the mitochondrial matrix to join a four-carbon acceptor." }
+    }
+  ],
+  "explanation": {
+    "en": "Glycolysis breaks glucose to pyruvate while filling NAD+ and making two ATP. Pyruvate then drops one carbon as carbon dioxide, the two-carbon piece takes electrons from NADH to form ethanol, and the emptied NAD+ keeps glycolysis running. The ethanol step makes no ATP of its own, and pyruvate does not enter the mitochondrial Krebs cycle during fermentation."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

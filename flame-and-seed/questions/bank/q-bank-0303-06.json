@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0303-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "swap-oxygen-to-chlorine-midburn",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Sodium is burning in oxygen. Halfway through, you shut off oxygen and pipe in chlorine. Why does sodium keep burning?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sodium burns in empty space too" },
+      "isCorrect": false,
+      "misconception": "oxidation-without-reduction",
+      "feedback": { "en": "Sodium cannot lose electrons into nothing. When you run sodium in an empty jar with no gas, the burning stops." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Chlorine takes electrons too" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Chlorine holds hidden oxygen" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Chlorine is its own element and contains no oxygen. It keeps sodium burning because chlorine atoms can take sodium's outer electrons themselves." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The hot jar alone keeps it lit" },
+      "isCorrect": false,
+      "feedback": { "en": "Heat alone is not enough without an electron-taker. If you pump out the gas and leave sodium in nothing, the flame dies." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Sodium only needs a partner that takes its outer electron. Oxygen and chlorine do the same electron-taking job, so swapping oxygen for chlorine keeps the burning going."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

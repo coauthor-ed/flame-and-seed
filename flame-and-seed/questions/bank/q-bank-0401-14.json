@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0401-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "double-line-in-skeleton-meaning",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A skeleton drawing shows two parallel lines between two corners. What does that second line do to those carbons?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Adds a hidden carbon between" },
+      "isCorrect": false,
+      "feedback": { "en": "Only corners and ends stand for carbon atoms. Two parallel lines show a double bond between the two corners already there, not an extra carbon." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Leaves four hydrogens on both" },
+      "isCorrect": false,
+      "misconception": "carbon-always-holds-four-hydrogens",
+      "feedback": { "en": "Each carbon can form only four bonds in total. Spending two bonds on its carbon neighbour leaves each of those carbons with one fewer hydrogen than in a single-bond chain." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Joins them with solid sticks" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "Lines in a skeleton drawing stand for shared pairs of electrons, not solid sticks. Two parallel lines mean the two carbons share two electron pairs." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Spends another bond on each" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Two parallel lines mark a double bond, where the two carbons share two pairs of electrons. Because each carbon spends an extra bond on its neighbour, each carries one fewer hydrogen."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

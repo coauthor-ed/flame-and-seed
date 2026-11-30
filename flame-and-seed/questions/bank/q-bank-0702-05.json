@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0702-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "above-threshold-pokes-give-identical-peak-height",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An above-threshold poke makes a spike reaching plus forty millivolts. If you poke twice as hard, how high does each spike peak?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Half as high before fading out" },
+      "isCorrect": false,
+      "feedback": { "en": "An action potential does not fade as it travels. Each spot along the cable refires the full flip on its own stored gradient." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Still plus forty millivolts" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Twice as tall, near plus eighty" },
+      "isCorrect": false,
+      "misconception": "stronger-stimulus-makes-bigger-spike",
+      "feedback": { "en": "Action potentials are all or none: once threshold is passed, every spike peaks at the same height, and stronger pokes fire more spikes per second." },
+      "probe": { "en": "In the cable simulation, how did the spikes from a much harder poke compare with the first travelling wave?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Zero, because sodium gates jam" },
+      "isCorrect": false,
+      "feedback": { "en": "A harder poke still crosses threshold and opens sodium gates cleanly. It triggers more spikes per second, not jammed channels." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every wave reaches the same height because the poke itself pushes the sodium ions inward." },
+      "feedback": { "en": "The poke only nudges voltage past threshold. Sodium floods inward on the cell's own stored gradient, not from the force of the poke." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each spot fires on its stored gradient because sodium gates open fully past threshold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Voltage stops at plus forty because potassium gates shut before it rises." },
+      "feedback": { "en": "Potassium gates open slightly after sodium gates to bring the voltage back down, not to cap the rise before it starts." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "An action potential is all or none: once voltage crosses minus fifty-five millivolts, sodium gates snap open and each spot flips to plus forty on its own stored battery. A harder poke fires more waves per second, not taller waves."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

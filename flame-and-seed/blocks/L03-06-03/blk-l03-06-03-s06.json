@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-06-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-06-03/blk-l03-06-03-s06.md",
+  "image": {
+    "src": "media/L03-06-03/blk-l03-06-03-s06.jpg",
+    "alt": "A seed sitting beside a track where every hump has been lowered, a lamp beside a track with a high hump, and two doorways between rooms."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-it-burns": {
+        "x": 0.372,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "that-is-the": {
+        "x": 0.15,
+        "y": 0.1,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

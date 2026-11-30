@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0202-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "three-bond-flat-carbon-no-inside",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Imagine a world where carbon makes only three bonds, all locked in one flat plane. Which structure becomes possible only when carbon has its real fourth bond pointing out of that plane?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hollow 3D shapes with inside and outside." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Branched chains or closed rings of carbon atoms." },
+      "isCorrect": false,
+      "feedback": { "en": "Three bonds per carbon are already enough to split into branches or loop back into a closed ring, all flat on one sheet. The fourth bond out of the plane is what adds height and depth." },
+      "probe": { "en": "On a flat sheet of paper, can you already draw a branched tree or a closed ring? What kind of shape can a flat sheet never enclose?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Double bonds sharing two pairs between two carbons." },
+      "isCorrect": false,
+      "feedback": { "en": "A double bond needs only two of carbon's bond spots, so three-bond carbon could still form double bonds. What flat three-bond carbon lacks is a direction out of the plane." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Evenly shared electron pairs between two carbons." },
+      "isCorrect": false,
+      "feedback": { "en": "Equal sharing comes from two carbon atoms pulling equally on their shared electrons, not from having a fourth bond. Three-bond carbons would still share pairs evenly." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Four tetrahedral bonds point out of any single plane, letting carbon fold around a space." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Three flat bonds can only link into straight chains, so only four bonds let carbon bend around a space." },
+      "feedback": { "en": "Three bonds in a flat plane can already branch and loop into flat rings, not just straight lines. The fourth bond is needed to step out of the flat plane into 3D." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Adding a fourth bond turns every angle to 90 degrees, which lets carbon atoms stack into hollow boxes." },
+      "feedback": { "en": "Four bonds around carbon sit at about 109 degrees in a tetrahedron, not at 90 degrees. That 3D angle lets carbon chains bend out of a plane and enclose space." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Three bonds in one plane can still make flat chains, branches and rings, just like drawings on paper. Carbon's fourth bond points out of the plane at 109 degrees, which lets molecules fold in 3D with an inside and an outside."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

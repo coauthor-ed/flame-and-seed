@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0808-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "air-nitrogen-requires-fixation-for-plants",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Air already holds plenty of nitrogen gas. How can nitrogen from that air enter a moong plant?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Leaves breathe N2 straight in" },
+      "isCorrect": false,
+      "misconception": "plants-take-n2-from-air",
+      "feedback": { "en": "Leaves take in carbon dioxide, but they cannot use nitrogen gas as it is. Its atoms are held too tightly until bacteria or lightning break them into usable forms." },
+      "probe": { "en": "If leaves could take nitrogen gas straight from air the way they take carbon dioxide, why would legumes host rhizobia bacteria in their roots?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Beetles carry N2 down to roots" },
+      "isCorrect": false,
+      "feedback": { "en": "Beetles do not move nitrogen gas into soil. Nitrogen gas first has to be fixed into usable forms, and a beetle cannot do that." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rain washes pure N2 into sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Rain does not turn nitrogen gas into sugar. Sugar comes from carbon dioxide and water inside leaves." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rhizobia or lightning fix it" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Rhizobia and lightning fix N2 since roots turn rainwater into ammonia." },
+      "feedback": { "en": "Roots do not make ammonia from rainwater. Rhizobia bacteria and lightning are the ones that turn nitrogen gas into usable forms." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Nitrogen from air needs lightning or root microbes since snails exhale ammonia into wet soil." },
+      "feedback": { "en": "Snails do not breathe out ammonia that fixes nitrogen gas. Fixing is done by bacteria and by lightning, not by animals breathing." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Plants cannot use air nitrogen gas until rhizobia or lightning fix it into usable forms." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Nitrogen gas is a very stable molecule that plants cannot use. Rhizobia in root nodules and lightning fix some of it into forms such as ammonia and nitrates."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

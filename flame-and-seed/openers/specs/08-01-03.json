@@ -1,0 +1,107 @@
+{
+ "lesson": "08-01-03",
+ "kind": "biology (L08)",
+ "name": "DanceOpener",
+ "motif": "grow(2)",
+ "lighting": "night",
+ "question": "How does each new cell get one of everything?",
+ "hook": "One cell, four coloured threads; it becomes two cells, each with all four.",
+ "alt": "A study table at night under a desk lamp, an empty table top.",
+ "aria": "Opening film. A large round cell floats above Ajji's table holding four coloured threads. Each thread doubles, the copies line up across the middle, and the cell pinches into two. Each new cell has one thread of every colour. Ajji points. The question appears: How does each new cell get one of everything?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet study corner at night. A dark blue wall, a desk lamp with a round shade standing at the far left throwing a warm pool of light, a small shelf of books with plain spines high on the right. A plain dark wooden study table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep navy, warm lamp gold, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "one cell with four threads"
+  ],
+  [
+   1.4,
+   "Ajji slides in, pointing"
+  ],
+  [
+   2.0,
+   "each thread doubles"
+  ],
+  [
+   3.2,
+   "the pairs line up across the middle"
+  ],
+  [
+   4.6,
+   "the cell pinches into two"
+  ],
+  [
+   5.8,
+   "each daughter holds one of each colour"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    330
+   ],
+   {
+    "r": 150,
+    "splits": [
+     4.6
+    ],
+    "threads": 4,
+    "gap": 2.6,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 1.4,
+    "h": 0.42
+   }
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.35
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   2.0,
+   672,
+   360,
+   1.15
+  ],
+  [
+   6.5,
+   672,
+   360,
+   1.15
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10
+}

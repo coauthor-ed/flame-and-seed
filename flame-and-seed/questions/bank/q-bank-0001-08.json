@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0001-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "dahi-starter-is-life-from-life",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Ajji stirs a spoon of yesterday's dahi into warm milk. What does the spoon bring?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sourness that thickens milk" },
+      "isCorrect": false,
+      "feedback": { "en": "Dahi does not set just from a sour taste. It is another case of life from life: living microbes from yesterday's pot grow in the warm milk." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No microbes, or milk would spoil" },
+      "isCorrect": false,
+      "misconception": "all-microbes-are-harmful",
+      "feedback": { "en": "Not every microbe spoils food or causes harm. The microbes in yesterday's dahi are living things that turn warm milk into fresh dahi instead of spoiling it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nothing; milk sets by itself" },
+      "isCorrect": false,
+      "misconception": "life-from-nonlife",
+      "feedback": { "en": "Plain warm milk does not turn into dahi on its own. Ajji adds yesterday's dahi so living things from the old pot can start the new one." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Living things that make dahi" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Making dahi is an everyday example of life from life. The spoon of yesterday's dahi carries living microbes into the warm milk, and they turn it into new dahi."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

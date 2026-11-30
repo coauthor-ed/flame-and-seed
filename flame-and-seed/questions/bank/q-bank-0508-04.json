@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0508-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "warmth-speeds-collisions-fermentation-makes-zero-atp",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "One bowl of idli batter sits in a warm kitchen and doubles overnight, while an identical bowl inside a fridge stays flat. Why does the warm bowl rise faster, and does the bucket-emptying step itself add extra ATP?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fermentation itself makes extra ATP in warmth, while cold microbes stop running glycolysis without oxygen from air." },
+      "isCorrect": false,
+      "misconception": "fermentation-makes-atp-itself",
+      "feedback": { "en": "Fermentation makes zero ATP at any temperature; it only returns NAD+ so glycolysis can keep making two ATP per glucose." },
+      "probe": { "en": "In the Lens inside a batter microbe, how many ATP coins appeared at the step where NADH handed electrons to pyruvate?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Warm microbes break sugar into extra pathway steps, creating more total energy from the exact same glucose." },
+      "isCorrect": false,
+      "misconception": "steps-make-more-energy",
+      "feedback": { "en": "Temperature changes reaction speed, not the number of steps or the total energy inside a glucose molecule." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fermentation makes zero ATP and only returns NAD+ for glycolysis, while warmth speeds collisions and enzymes." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Refrigeration kills all batter microbes permanently, while warmth mainly helps salt dissolve into the batter." },
+      "isCorrect": false,
+      "feedback": { "en": "Cooling slows molecular collisions and enzyme activity rather than killing microbes outright, and warmth speeds enzyme reactions directly." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Higher temperature speeds molecular collisions nearer enzymes' best range, while emptying NADH only recycles NAD+." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Emptying NADH heats the batter up on its own, and that extra warmth speeds up gas bubbles without making extra ATP." },
+      "feedback": { "en": "The warm kitchen supplies the higher temperature, not NADH emptying; warmth speeds collisions and enzymes so microbes ferment faster." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warm kitchen air feeds more oxygen into the batter, letting glycolysis and fermentation run faster without making extra ATP." },
+      "feedback": { "en": "Fermentation runs without oxygen; warmth speeds it up because molecules collide more often and enzymes work nearer their best temperature." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The bucket-emptying step of fermentation produces zero ATP and only restores empty NAD+ so glycolysis keeps making two ATP per glucose. Warmth makes the batter rise faster because higher temperature speeds collisions and enzyme action."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

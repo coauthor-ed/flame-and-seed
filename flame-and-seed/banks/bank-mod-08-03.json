@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-08-03",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VIII.3 Meiosis - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0803-01.json", "type": "mcq-single@2", "topicId": "mitosis-gametes-double-count-each-generation", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-03-01.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-02.json", "type": "mcq-single@2", "topicId": "homologous-pair-same-genes-different-spellings", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-03-01.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-03.json", "type": "mcq-single@2", "topicId": "mendel-first-law-is-pair-separation", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-03-01.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-04.json", "type": "mcq-single@2", "topicId": "count-alone-gametes-fail-unless-one-per-pair", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-03-01.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-05.json", "type": "mcq-single@2", "topicId": "one-copy-two-divisions-yields-four-halved-gametes", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-03-02.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-06.json", "type": "mcq-single@2", "topicId": "independent-lineup-mixes-grandparent-chromosomes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-03-02.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-07.json", "type": "mcq-single@2", "topicId": "crossing-over-frees-useful-allele-from-harmful-neighbour", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-03-02.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-08.json", "type": "sequence-order@1", "topicId": "meiosis-causal-sequence-copy-swap-pairs-copies", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-08-03-02.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-09.json", "type": "mcq-single@2", "topicId": "independent-assortment-requires-different-pairs", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-03-03.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-10.json", "type": "mcq-single@2", "topicId": "three-to-one-needs-pair-separation-not-count-alone", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-03-03.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-11.json", "type": "mcq-single@2", "topicId": "fertilisation-restores-pairs-mitosis-builds-embryo", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-03-03.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-12.json", "type": "predict-grid@1", "topicId": "two-genes-different-pairs-vs-close-vs-far-on-same-pair", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-08-03-03.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-13.json", "type": "mcq-single@2", "topicId": "sperm-carries-x-or-y-mother-gives-only-x", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-03-04.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-14.json", "type": "mcq-single@2", "topicId": "y-has-male-switch-x-carries-shared-essential-genes", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-03-04.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-15.json", "type": "mcq-single@2", "topicId": "nondisjunction-pair-imbalance-even-if-total-count-matches", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-08-03-04.json", "chapterId": "flame-and-seed/mod-08-03"},
+    {"ref": "questions/bank/q-bank-0803-16.json", "type": "mcq-single@2", "topicId": "meiosis-checkpoint-loss-reaches-every-cell", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-03-04.json", "chapterId": "flame-and-seed/mod-08-03"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

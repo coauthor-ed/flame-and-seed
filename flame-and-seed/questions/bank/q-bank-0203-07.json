@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0203-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "ammonia-polar-from-pyramid-shape",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Ammonia has three polar N-H bonds. Nitrogen's lone pair pushes them into a pyramid instead of a flat triangle. What follows?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pyramid pulls cancel to zero" },
+      "isCorrect": false,
+      "feedback": { "en": "Three equal arrows cancel only in a flat triangle. In a pyramid, all three N-H arrows lean toward the nitrogen peak, so they add into a net pull instead of cancelling." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pulls add into a polar whole" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Lone pair cancels the three H" },
+      "isCorrect": false,
+      "feedback": { "en": "Nitrogen's lone pair is negative itself and sits at the peak of the pyramid, pointing the same way as the three bond pulls toward nitrogen. It adds to the negative side rather than cancelling it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Shape erases the bond charges" },
+      "isCorrect": false,
+      "feedback": { "en": "Shape never erases the partial charges inside individual bonds. It decides only whether the bond arrows cancel each other or combine into a net pull." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Because nitrogen's lone pair pushes the three polar N-H bonds into a pyramid, all three bond arrows point partly toward the nitrogen peak. They add together instead of cancelling, making ammonia a polar molecule."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

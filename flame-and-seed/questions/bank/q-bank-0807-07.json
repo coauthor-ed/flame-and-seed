@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0807-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "germ-free-mice-show-gut-microbes-help",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir keeps mice in a sterile bubble with zero microbes, expecting super-healthy mice. What actually happens to those mice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Germ-free mice grow super strong" },
+      "isCorrect": false,
+      "misconception": "all-microbes-are-harmful",
+      "feedback": { "en": "Sterile does not mean healthier. Without gut microbes, mice miss vitamins, digest less food, and overreact to harmless microbes." },
+      "whatIf": { "text": { "en": "Suppose all microbes were harmful and sterile mice were healthiest. Then germ-free mice would have stronger digestion and calmer immunity, yet they lack microbe-made vitamins and overreact to harmless microbes." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They grow twice as big and fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Without gut bacteria to help break down food and supply vitamins, germ-free mice do poorly rather than growing larger." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They stop needing oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Mice still need oxygen for cellular respiration in their own cells regardless of gut microbes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They lack vitamins and overreact" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without gut microbes to block stomach acid, sterile mice cannot absorb food or water." },
+      "feedback": { "en": "Mice absorb food and water with their own gut lining; gut microbes supply vitamins, aid digestion, and train immunity." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Living with zero microbes weakens mice because mammalian guts need bacteria to carry oxygen." },
+      "feedback": { "en": "Red blood cells carry oxygen to gut cells; sterile mice miss microbe-made vitamins and immune training." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Gut microbes supply vitamins, aid digestion, and train immune cells not to overreact." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Most gut microbes are mutualists or commensals. Germ-free mice need extra vitamins, digest some foods poorly, and have untrained immune defences that overreact to ordinary microbes."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

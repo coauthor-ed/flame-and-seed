@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-0510-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dark-jar-snail-dies-first-co2-buildup",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A plant and snail sit sealed in total darkness. Why does the snail die sooner than the plant in that jar?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Plant runs Calvin cycle at night" },
+      "isCorrect": false,
+      "misconception": "calvin-cycle-runs-at-night",
+      "feedback": {
+        "en": "In total darkness, light reactions stop and the Calvin cycle stalls within a minute. Neither the plant nor the snail gets new sugar or oxygen."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the plant kept running the Calvin cycle in total darkness. Then it would keep taking in carbon dioxide and making new sugar instead of losing mass. That does not happen: in the dark jar, carbon dioxide rises and the plant burns its own store."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Snail eats all the food day one" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "What kills the snail first in the sealed dark jar is the rising carbon dioxide making the air go bad, not running out of food on day one."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Plant cells use no oxygen at all" },
+      "isCorrect": false,
+      "misconception": "plants-do-not-respire",
+      "feedback": {
+        "en": "Plant cells respire in the dark too, using oxygen and releasing carbon dioxide, so the plant also dies later once the air goes bad and its store runs down."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Snail breathes fast as CO2 rises" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Both respire and add carbon dioxide to the sealed jar, and the snail has the higher breathing rate."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The snail breathes faster as carbon dioxide rises, because plant roots pump carbon dioxide out to poison animals."
+      },
+      "feedback": {
+        "en": "Plants do not poison animals on purpose. Both the plant and the snail release carbon dioxide from cellular respiration in the dark."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Carbon dioxide rises only from the snail's fast breathing, while the plant stays asleep and uses no oxygen."
+      },
+      "feedback": {
+        "en": "The plant does not sleep without breathing. In the dark, both the plant and the snail consume oxygen and add carbon dioxide to the jar."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In total darkness, both the plant and the snail respire, dropping oxygen and adding carbon dioxide that cannot escape the sealed jar. The snail respires harder, so rising carbon dioxide kills it before the plant."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0807-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "removing-mitochondria-collapses-atp-to-fermentation",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A plant without rhizobia grows pale; a cell without mitochondria dies or stalls. Why is losing mitochondria far more severe?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells lose all their nuclear DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Nuclear DNA stays in the nucleus; the collapse happens because the cell loses its main ATP power plant." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fermentation yields zero ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "Fermentation still yields two ATP per glucose, which is far too little to run a plant or animal cell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only two ATP remain per sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Glycolysis cannot split sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Glycolysis still runs in the cytosol and splits glucose, yet without mitochondria it yields only two ATP per glucose." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Without mitochondria, a cell falls back on fermentation, which yields only two ATP per glucose instead of roughly thirty. Complex plant and animal life cannot run on that tiny energy supply."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,157 @@
+{
+ "lesson": "06-02-03",
+ "kind": "biology (L05)",
+ "name": "CopiesWearOpener",
+ "motif": "fading-copies",
+ "lighting": "day",
+ "question": "Why is a copy that wears out good?",
+ "hook": "Copies of one recipe are handed out and fade one after another.",
+ "alt": "A roadside sherbet stall in the afternoon, a plain stall counter under a canopy.",
+ "aria": "Opening film. A gold-edged master card stands on the stall counter. Copy cards fly from it to the far end of the counter, one after another. Each copy wears away and fades a little after it lands. After the fourth copy no more are sent, and soon none are left. The master card stays whole. Ajji folds her arms. The question appears: Why is a copy that wears out good?",
+ "backdropFrom": "media/L03-08-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian roadside sherbet stall in the afternoon, a striped canopy on top and a row of empty steel glasses on a shelf at the far right. A plain wooden stall counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: canopy red, steel, wood brown, hot afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a master card stays"
+  ],
+  [
+   0.8,
+   "a copy is handed out"
+  ],
+  [
+   2,
+   "the first copy fades"
+  ],
+  [
+   2.8,
+   "a new copy comes"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "c1",
+   [
+    520,
+    374
+   ],
+   [
+    900,
+    374
+   ],
+   {
+    "t0": 0.8,
+    "dur": 1.2,
+    "tone": "lite",
+    "bend": -30
+   }
+  ],
+  [
+   "zip",
+   "c2",
+   [
+    520,
+    374
+   ],
+   [
+    900,
+    374
+   ],
+   {
+    "t0": 1.8,
+    "dur": 1.2,
+    "tone": "lite",
+    "bend": -30
+   }
+  ],
+  [
+   "zip",
+   "c3",
+   [
+    520,
+    374
+   ],
+   [
+    900,
+    374
+   ],
+   {
+    "t0": 2.8,
+    "dur": 1.2,
+    "tone": "lite",
+    "bend": -30
+   }
+  ],
+  [
+   "ring",
+   [
+    700,
+    344
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a master card (gold) at [480,440] that stays whole; each copy card (lite) fades to nothing in about 1.5 s after it lands at [900,440]; a stack of fading copies is never more than three",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   374,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   379,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -56,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

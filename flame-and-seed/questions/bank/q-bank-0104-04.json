@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0104-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nimbu-pani-needs-moving-charge",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Distilled water and mustard oil leave the LED dark, while nimbu pani makes it glow. What must nimbu pani hold?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Thinner liquid than oil" },
+      "isCorrect": false,
+      "feedback": { "en": "Distilled water is much thinner than mustard oil, yet distilled water left the LED completely dark. Being runny does not carry current." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Purer water than tap water" },
+      "isCorrect": false,
+      "feedback": { "en": "Pure distilled water did not light the LED at all. Tap water glowed faintly only because of dissolved minerals, not purity." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sour juice that makes heat" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt water is not sour and does not heat up on its own, yet it made the LED glow even brighter than nimbu pani." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Charge that can move" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A current is charge on the move. Distilled water and oil have no moving charge, so nimbu pani lights the LED because something dissolved in it supplies charge that can move."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

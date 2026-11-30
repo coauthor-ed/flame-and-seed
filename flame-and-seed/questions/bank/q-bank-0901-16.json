@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0901-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dry-paused-loop-vs-heat-unfolded-broken-loop",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "In a kitchen, a packet of dry yeast and a jar of roasted peanuts both sit completely still for a year. When tipped into warm sugar water, the yeast bubbles and multiplies while the peanuts only soak. How does the closed-loop model explain the difference?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water builds fresh yeast DNA and enzymes from scratch because dry powder held no loop parts." },
+      "isCorrect": false,
+      "feedback": { "en": "Water cannot build DNA or enzymes out of nowhere. Dry yeast restarted only because its wall, folded enzymes, and tape were already intact and paused." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Roasted peanuts are simply dormant like dry yeast and only need another week of soaking to sprout." },
+      "isCorrect": false,
+      "feedback": { "en": "Roasting heats a peanut far past its enzymes' limit, unfolding its proteins permanently. Even weeks of soaking cannot refold broken machines." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dry yeast kept every loop part intact and paused, while roasting unfolded the peanuts' proteins." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Warm sugar water restarts only single-celled microbes, whereas plant seeds need soil minerals first." },
+      "isCorrect": false,
+      "feedback": { "en": "Unroasted moong seeds sprout in plain water on wet cloth with no soil minerals needed. The roasted peanuts failed because heat broke their loop." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "explanation": {
+    "en": "Dry yeast is a paused loop with every arrow intact and ready to restart in water, whereas roasted peanuts are a broken loop whose proteins unfolded during heating."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

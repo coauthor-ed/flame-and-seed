@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0504-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pepsin-ph2-vs-amylase-ph7",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Pepsin works in stomach acid at pH 2, while amylase works in saliva at pH 7. Which liquid has more hydrogen ions?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Saliva bath at pH 7" },
+      "isCorrect": false,
+      "misconception": "higher-ph-means-more-acid",
+      "feedback": { "en": "A higher pH number means fewer hydrogen ions, not more. Saliva at pH 7 is neutral, while stomach acid at pH 2 holds far more hydrogen ions." },
+      "probe": { "en": "In Book 3's acid-base lesson, how did the pH number and the hydrogen ion count each change when you added pure water to dilute lemon juice?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stomach bath at pH 2" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Equal H+ in both baths" },
+      "isCorrect": false,
+      "feedback": { "en": "Different pH values mean different hydrogen ion concentrations. A pH 2 bath holds far more hydrogen ions than a neutral pH 7 bath." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Zero H+ in either bath" },
+      "isCorrect": false,
+      "feedback": { "en": "Both baths hold hydrogen ions, and acids hold many more. That higher hydrogen ion count is why stomach acid sits down at pH 2." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Lower pH numbers mean more hydrogen ions, so pH 2 holds far more H+ than pH 7." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Lower pH numbers happen because pepsin releases hydrogen ions each time it cuts protein." },
+      "feedback": { "en": "Pepsin does not create stomach acid. The stomach lining supplies the acid, and a lower pH directly means higher hydrogen ion concentration." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Stomach acid has more hydrogen ions because amylase uses up all the H+ ions inside neutral saliva." },
+      "feedback": { "en": "Amylase does not consume hydrogen ions in saliva. Stomach acid has more hydrogen ions because a lower pH number directly means a higher H+ concentration." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "On the pH scale, lower numbers mean higher hydrogen ion concentration. Stomach acid at pH 2 holds far more hydrogen ions than neutral saliva at pH 7."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

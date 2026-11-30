@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0508-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "fermentation-dumps-electrons-onto-pyruvate",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Inside an air-free batter, there is no staircase to empty NADH. Where do fermenting microbes dump NADH's electrons?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Onto pyruvate or a piece of it" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Into water around the microbe" },
+      "isCorrect": false,
+      "misconception": "electrons-dump-anywhere",
+      "feedback": { "en": "NADH cannot simply drop electrons into water. It needs a puller molecule such as pyruvate or a piece made from pyruvate." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nowhere, as NADH empties itself" },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "NADH never lets go of its electrons on its own; without something to accept them, glycolysis jams at step six." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Onto ATP coins made in step ten" },
+      "isCorrect": false,
+      "feedback": { "en": "ATP carries energy for cell work, not dumped electrons from NADH. Fermentation passes electrons onto pyruvate or a piece of it." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Without oxygen and the mitochondrial chain, fermenting microbes hand NADH's electrons to pyruvate or a piece of pyruvate, turning it into waste while returning empty NAD+."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "why-boiled-seed-control-needed",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Suppose Ajji had burned only the live moong seed and the diya oil, leaving out the boiled seed. What wrong claim would look tempting from that two-sample test alone?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nitrogen or ash metals make the seed alive" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Live seeds contain no carbon or hydrogen at all" },
+      "isCorrect": false,
+      "feedback": { "en": "Burning the live seed gave off carbon dioxide and water vapour, which already proved the live seed holds carbon and hydrogen." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Burning destroys every atom inside the diya oil" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning rearranges atoms into gases rather than destroying them. The readout still reported carbon, hydrogen and oxygen from the oil." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The live seed and the oil hold identical elements" },
+      "isCorrect": false,
+      "feedback": { "en": "Comparing the live seed and the oil already showed extra nitrogen, phosphorus, sulphur and trace metals in the seed, not an identical list." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Without the boiled seed, the extra nitrogen, phosphorus, sulphur and trace metals in the live seed might look like what makes it alive. Burning the dead boiled seed showed it holds those exact same elements, ruling out that claim."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

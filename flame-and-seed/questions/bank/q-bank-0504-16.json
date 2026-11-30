@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0504-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "cell-without-hexokinase-starves",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In Kabir's world, a cell deletes hexokinase from its open room so it can save one ATP coin on every glucose. Sitting in a rich sugar bath, what happens to the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Glucose enters and walks back out through its carrier once levels match, so the cell starves in sugar." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose enters through the carrier and burns faster without tagging, because saving a coin leaves extra energy." },
+      "isCorrect": false,
+      "feedback": { "en": "Tagging glucose with phosphate is the very first step of burning sugar. Without hexokinase, the cell cannot keep or burn the glucose." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Glucose cannot enter the carrier at all, because hexokinase normally pulls sugar through the outer membrane." },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose still enters freely through its membrane carrier from the rich bath. Without hexokinase to charge it, nothing stops it from walking straight back out." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Glucose stays trapped inside because its neutral ring cannot cross the membrane carrier back into the bath." },
+      "isCorrect": false,
+      "feedback": { "en": "Neutral glucose crosses the carrier in both directions. Only phosphate-tagged, charged glucose is trapped inside the cell." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Without hexokinase, glucose enters through its carrier and walks straight back out once inside matches outside. Because the cell neither traps nor begins burning the sugar, it starves even in a rich sugar bath."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

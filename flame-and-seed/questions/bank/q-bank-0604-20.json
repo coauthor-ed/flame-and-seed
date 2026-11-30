@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0604-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "three-ribosome-sabotages-grid",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Three situations at the ribosome: a mischarged tRNA, a bacterium treated with an antibiotic wedge, and a human cell cytosol with that same antibiotic. Predict what happens in each case."
+  },
+  "columns": [
+    {
+      "id": "mischarged",
+      "label": { "en": "Mischarged tRNA in a cell" },
+      "note": { "en": "A lysine tRNA is loaded with alanine instead." }
+    },
+    {
+      "id": "bact-abx",
+      "label": { "en": "Bacterium with antibiotic" },
+      "note": { "en": "A bacterial ribosome meets the jamming drug." }
+    },
+    {
+      "id": "human-abx",
+      "label": { "en": "Human cytosol with antibiotic" },
+      "note": { "en": "A human cytosol ribosome meets the same drug." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "The ribosome keeps walking down the mRNA and joins beads." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Wrong amino acids get built into the finished chain." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The drug physically jams a slot on the ribosome." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Translation finishes with the right amino acids." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "mischarged": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" },
+    "bact-abx": { "r1": "no", "r2": "no", "r3": "yes", "r4": "no" },
+    "human-abx": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "mischarged": { "en": "The ribosome checks only codon against anticodon, never the amino acid on the hook. So it keeps walking and builds alanine where lysine belonged, giving a faulty chain." },
+    "bact-abx": { "en": "The antibiotic wedges into the smaller bacterial ribosome's slot and halts translation completely, so no chain is finished." },
+    "human-abx": { "en": "Because human cell ribosomes fold slightly differently, the antibiotic cannot fit their slots. Translation runs normally and finishes with the right amino acids." }
+  },
+  "explanation": {
+    "en": "Mischarged tRNAs slip past the ribosome's anticodon check and corrupt the chain; an antibiotic stops bacterial translation by jamming its differently folded slot while leaving human cytosol ribosomes free to finish accurately."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

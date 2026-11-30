@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0506-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "full-nad-jams-with-fuel-left",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Every NAD+ in a cell is full, yet glucose and ATP are both plentiful. What happens to glycolysis?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Runs on; there is fuel" },
+      "isCorrect": false,
+      "misconception": "pathway-stops-only-without-fuel",
+      "feedback": { "en": "Fuel is not the only need. The step that strips a carbon must put its electrons into an empty NAD+, and there are none." },
+      "probe": { "en": "Think of the step where a carbon is stripped from each piece. Where do the electrons it takes off have to go?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stuck at the filling step" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "NADH empties itself out" },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "A full NADH stays full until something takes its electrons. On its own, it just waits." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "ATP is made from the NADH" },
+      "isCorrect": false,
+      "misconception": "nadh-is-like-atp",
+      "feedback": { "en": "NADH carries electrons, not phosphate tags. Glycolysis makes its ATP in steps that come after the filling step, so those stop too." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The carbon-stripping step must hand its electrons to an empty NAD+." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Glucose is the only thing glycolysis needs." },
+      "feedback": { "en": "It also needs coins to invest and empty NAD+ to fill. Without empty NAD+, the earning half cannot run." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Full NADH turns into ATP by itself." },
+      "feedback": { "en": "NADH stays full until something empties it. It never becomes ATP." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "With no empty NAD+, the filling step must wait and the pieces pile up. The ATP-making steps come after it, so ATP stops even though fuel is plentiful."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

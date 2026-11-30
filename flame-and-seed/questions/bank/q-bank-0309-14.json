@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0309-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "recharge-always-costs-more-than-output",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Ajji recharges the inverter battery fully, then discharges it completely during a power cut. How do energy in and energy out compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More came out than went in" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "A battery cannot create energy from nothing. You can never get more electrical energy out of a discharge than you put in during charging." },
+      "whatIf": { "text": { "en": "Suppose a battery delivered more energy than went into charging it. Then wiring the inverter's output back to its own input would power the house forever on nothing. That does not happen: energy cannot be created from nowhere, and real batteries lose heat both ways." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "More went in than came out" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both amounts are exactly equal" },
+      "isCorrect": false,
+      "misconception": "recharge-returns-all-energy",
+      "feedback": { "en": "No real battery gives back every joule put in. A lead-acid battery returns about four-fifths because some energy turns into heat in the plates and wires each way." },
+      "probe": { "en": "During both charging and discharging through real plates and wires, what else besides stored chemical energy or useful electrical work is produced each way?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Energy vanished inside the wire" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never vanishes. The difference between energy in and energy out leaves as warmth in the plates and wires, so total energy is conserved." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Some energy turns into heat in the plates and wires during both charging and discharging, so less comes back out." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Part of the input energy simply disappears forever while sitting in the acid." },
+      "feedback": { "en": "Energy is never destroyed; the missing share leaves as heat in the plates and wires rather than vanishing." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Charging uses a higher voltage, so the battery permanently destroys the extra joules it takes in." },
+      "feedback": { "en": "A higher charging voltage pushes the reaction uphill; the extra energy goes into heat losses, not vanishing." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every recharge and discharge warms the battery's plates and wires, so some energy leaves as heat each way. Because of those losses, energy put into charging is always greater than the useful electrical energy returned."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

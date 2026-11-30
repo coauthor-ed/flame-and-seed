@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0302-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "relative-atomic-mass-has-no-unit",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "On the board, Ajji lists relative atomic masses as carbon 12, oxygen 16 and iron 56, with no unit beside any number. Kabir asks whether she forgot to write grams after each one. Who is right about the missing unit?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ajji: each number is a ratio comparing one atom's mass to a standard." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Kabir: a single carbon atom really weighs 12 grams on a shop balance." },
+      "isCorrect": false,
+      "feedback": { "en": "No single atom can weigh 12 grams; you would need an enormous number of carbon atoms to reach 12 grams on a scale. The 12 only compares carbon's mass to the standard." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Kabir: grams belong after each number because every atom has real mass." },
+      "isCorrect": false,
+      "feedback": { "en": "Every atom does have real mass, yet relative atomic mass is not a weight in grams. It is a ratio comparing one atom's mass to the standard, so there is no unit." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ajji: no unit is needed because the number only counts an atom's protons." },
+      "isCorrect": false,
+      "feedback": { "en": "Relative atomic mass is not just a proton count: carbon has 6 protons, not 12, and both protons and neutrons add mass. There is no unit because it is a ratio of masses." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Relative atomic mass compares an atom's mass to one twelfth of a carbon-12 atom, which is very close to one hydrogen atom. Because it is a ratio of two masses, it has no unit."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

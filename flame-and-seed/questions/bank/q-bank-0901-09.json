@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0901-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "seven-signs-are-downstream-symptoms-not-cause",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A closed living loop eats, grows, and copies. Does Ajji's seven-signs checklist settle what is alive and what is not?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: every living thing passes" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "A mule cannot copy itself and a dry seed sits idle for years, yet both are alive. Meanwhile a candle flame passes all seven signs." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: only living loops show all" },
+      "isCorrect": false,
+      "feedback": { "en": "A candle flame takes in fuel and air, releases heat, grows, moves, and lights new flames, even though it has no wall, steps, or tape." },
+      "whatIf": { "text": { "en": "Suppose only living loops showed all seven signs. Then a candle flame could never take in fuel, use air, grow, move, and multiply. It does all of them, yet has no wall, no steps, and no tape." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: flame passes, mule fails" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: only animals show all seven" },
+      "isCorrect": false,
+      "feedback": { "en": "Plants, fungi, and bacteria also show those signs when running, and sterile animals like mules miss reproduction. The list describes symptoms, not the underlying cause." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A flame passes every sign and a mule fails one, because mules lack carbon atoms and flames have them." },
+      "feedback": { "en": "Mules and flames both contain carbon. The checklist fails because the seven signs are outward symptoms, not the closed loop." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Seven signs fail on flames and mules because checklists work only for green plants." },
+      "feedback": { "en": "Checklists fail across kingdoms: a flame passes the list, while a mule and a dry seed miss items even though their loops exist." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Checklist traits are downstream symptoms that a flame mimics while a mule and dry seed break." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The seven signs are downstream symptoms of a running loop, not its cause. A flame mimics them without a loop, while a mule and a dry seed miss signs despite having cell loops."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

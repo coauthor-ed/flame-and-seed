@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0804-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "all-halfway-world-has-no-dominance-yet-is-not-blending",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In Kabir's all-halfway world, every hybrid is intermediate in a 1:2:1 ratio. What happens when two hybrids cross?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both extremes return unchanged" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only middle types appear forever" },
+      "isCorrect": false,
+      "misconception": "traits-blend-like-paint",
+      "feedback": { "en": "Hybrids carry two distinct alleles, not blended paint. Crossing two hybrids yields a quarter each of both pure extremes alongside half intermediates." },
+      "whatIf": { "text": { "en": "Suppose two halfway hybrids stayed pure intermediate forever. Then the extremes would vanish, yet crossing two hybrids returns a quarter each of both pure forms." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A 3:1 dominant split appears" },
+      "isCorrect": false,
+      "feedback": { "en": "When hybrids are intermediate, there is no dominance to group two genotypes together. The offspring still separate into a 1:2:1 phenotype split." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Alleles average out to grey" },
+      "isCorrect": false,
+      "misconception": "traits-blend-like-paint",
+      "feedback": { "en": "Only proteins meet in the cell to give a middle phenotype. The alleles themselves pass whole into gametes without averaging." },
+      "probe": { "en": "In Module VIII.2's paint vs particle test, what happened to the range of shades in the particle world compared to the paint world?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two halfway hybrids make a quarter each of both pure genotypes, so alleles stay whole." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Two halfway hybrids split only because new mutations rebuild lost pure alleles every round." },
+      "feedback": { "en": "Pure alleles were never lost in the hybrid. Meiosis separates the intact alleles already sitting on the homologous pair." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pure extremes return whenever halfway hybrids lose their blended middle trait inside pollen." },
+      "feedback": { "en": "Traits are not blended inside pollen. Each gamete carries one intact allele, and fertilisation recombines them in a 1:2:1 ratio." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Even without dominance, alleles pass whole like particles. Crossing two intermediate hybrids gives a 1:2:1 split where one quarter match each original pure extreme."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

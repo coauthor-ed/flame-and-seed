@@ -1,0 +1,124 @@
+{
+ "lesson": "04-07-01",
+ "kind": "biochemistry (L04)",
+ "name": "SpineOpener",
+ "motif": "snap-row",
+ "lighting": "dusk",
+ "question": "How do the letters join into one long tape?",
+ "hook": "Small pieces slide in one by one and click into a long row. A drop of water falls at each click.",
+ "alt": "A railway platform at dawn, a plain concrete platform edge, a dark train window at the far left.",
+ "aria": "Opening film. Small pieces slide in from the right one by one and click into a long row. A drop of water falls at each click. Ajji watches. The question appears: How do the letters join into one long tape?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian railway platform at dawn, a dark train carriage window at the far left, a soft grey-blue sky. A plain concrete platform edge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, dawn blue, signal red, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   1.0,
+   "the first piece slides in"
+  ],
+  [
+   2.0,
+   "the second clicks on; a drop falls"
+  ],
+  [
+   3.0,
+   "the third"
+  ],
+  [
+   4.0,
+   "the fourth"
+  ],
+  [
+   4.5,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "drops",
+   [
+    672,
+    628
+   ],
+   {
+    "times": [
+     2.2,
+     3.2,
+     4.2
+    ],
+    "xs": [
+     -40,
+     40,
+     120
+    ],
+    "from": 140,
+    "r": 7,
+    "tone": "water",
+    "stay": false
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    506
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: four small units (each a warm five-sided ring with a round flame-tone bead) slide in one by one from the right at 1.0, 2.0, 3.0 and 4.0 s and click into a long row along y 470 from x 500 to 800",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 76
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0705-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "gut-lining-carriers-need-pumps-for-uphill",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Suppose a gut's epithelial lining loses ATP so its pumps stop, while its glucose carriers stay intact. Can it still pull scarce glucose uphill?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, carriers push it uphill" },
+      "isCorrect": false,
+      "misconception": "channels-push-uphill",
+      "feedback": { "en": "Passive carriers only let molecules drift from crowded to scarce. Moving scarce glucose uphill into a fuller cell requires ATP pumps." },
+      "whatIf": { "text": { "en": "Suppose ordinary carriers could push glucose uphill without ATP. Then switching off ATP pumps in a cell would never halt uphill transport, yet without ATP only downhill drift remains." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, bare lipids let it cross" },
+      "isCorrect": false,
+      "feedback": { "en": "Bare lipid membranes block glucose altogether, and even if it could cross passively, diffusion never moves scarce glucose uphill." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No, carriers only go downhill" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No, nerve nets block absorption" },
+      "isCorrect": false,
+      "feedback": { "en": "The nerve net times muscle squeezes and does not block epithelial carriers. Uphill glucose absorption fails because ATP pumps are stopped." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Passive carriers only let glucose move downhill, while uphill transport needs ATP pumps." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Passive carriers stop moving uphill because epithelial cells have no lipid walls." },
+      "feedback": { "en": "Epithelial cells do have lipid membranes holding those carriers and pumps. Carriers fail to go uphill because they cannot spend ATP." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Passive carriers cannot move scarce glucose uphill because gut muscle stops squeezing food." },
+      "feedback": { "en": "Muscle squeezes push food along the tube, not glucose across a cell membrane. Uphill transport across the lining stops when ATP pumps stop." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Passive carriers only let glucose cross downhill from higher to lower concentration. Pulling scarce glucose uphill into epithelial cells stops once ATP-powered pumps shut down."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0406-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "glucose-to-atp-keeps-some-as-heat",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A seed breaks one glucose fall of about ninety coins into small steps to recharge ATP. Roughly where does that energy go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All ninety to ATP, none to heat" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": { "en": "No living cell catches a food's full energy as ATP. Breaking glucose into small steps catches about thirty coins as ATP, and the other sixty leave as heat." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Thirty to ATP, sixty to heat" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Thirty to ATP, sixty vanishes" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never vanishes during chemical steps. The uncaptured sixty coins' worth turns into heat and warms the seed." },
+      "whatIf": { "text": { "en": "Suppose sixty coins' worth of energy simply vanished during the steps. Then energy would disappear every time a seed recharged its till, breaking conservation of energy. That never happens: just like on the rough marble track in Book 1, the uncaptured energy shows up as warmth." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Thirty to ATP, sixty into ADP" },
+      "isCorrect": false,
+      "feedback": { "en": "Spent ADP sits at a lower energy state and cannot store the leftover sixty coins. The share not captured in recharging ATP leaves the seed as heat." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The seed burns two-thirds of every glucose in a small flame first, turning sixty coins into heat." },
+      "feedback": { "en": "A live seed has no flame. It splits the glucose fall into small steps, and heat comes out because each coupled step loses part of its fall." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sixty coins turn into heat because the seed stops breaking glucose halfway through the fall." },
+      "feedback": { "en": "The seed completes the full glucose fall. Heat is released because no coupled step can catch all of its fall as ATP." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sixty coins leave as heat because no coupled step can catch all of its fall as ATP." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Out of one glucose fall worth about ninety coins, a seed catches roughly thirty as ATP coins. Because every coupled step loses part of its fall, the remaining sixty coins' worth leaves as heat."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "blk-l02-01-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-01-01/blk-l02-01-01-s01.md",
+  "image": {
+    "src": "media/L02-01-01/blk-l02-01-01-s01.jpg",
+    "alt": "A boy with a hammer at a chopping board: a copper square dented but whole, a chunk of rock salt shattered into tiny cubes."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "on-the-chopping": {
+        "x": 0.193,
+        "y": 0.286,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "hit-them-she": {
+        "x": 0.322,
+        "y": 0.022,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "kabir-hits-the": {
+        "x": 0.072,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "he-hits-the": {
+        "x": 0.422,
+        "y": 0.442,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "same-hammer-says": {
+        "x": 0.115,
+        "y": 0.015,
+        "w": 0.769,
+        "h": 0.769
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

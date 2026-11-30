@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0705-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pruning-tip-wakes-side-buds",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A gardener pinches off the top growing tip of a tulsi stalk. What happens to the side buds below?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The whole plant stops growing" },
+      "isCorrect": false,
+      "misconception": "pinching-tip-stops-growth",
+      "feedback": { "en": "Pinching the tip does not stop the plant from growing. Without the tip's hormone flowing down, the sleeping side buds wake up and sprout branches." },
+      "probe": { "en": "When the growing tip was still on the stalk, what effect did its downward hormone have on the side buds below?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Side buds wake and branch out" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Side buds turn into flowers" },
+      "isCorrect": false,
+      "feedback": { "en": "Pinching off the growing tip releases side buds to grow into leafy branches, not flowers. The tip had been sending a hormone that kept them asleep." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The roots stop taking water" },
+      "isCorrect": false,
+      "feedback": { "en": "Roots keep pulling water upward through xylem. Removing the top tip stops a downward sleep hormone, which lets side buds start growing." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pinching the tip sends a new waking signal down from the cut to start buds." },
+      "feedback": { "en": "The cut does not send a new waking signal. Instead, pinching removes the source of the downward hormone that was keeping the side buds asleep." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pinching the tip stops the downward sleep hormone, so side buds wake up and grow." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Removing the tip forces roots to pump extra water straight up into the side buds so they branch." },
+      "feedback": { "en": "Water supply is not what kept the side buds quiet. A hormone from the tip kept them asleep until the tip was pinched off." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The tip meristem makes a hormone that flows down the stem and keeps side buds asleep. Pinching off the tip stops that signal, so the side buds wake within days and grow into branches."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

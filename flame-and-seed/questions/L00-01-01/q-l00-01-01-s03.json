@@ -1,0 +1,62 @@
+{
+  "id": "q-l00-01-01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir's rule is \"Alive things grow.\" The Lens tests it against all eight cards. How many cards break his rule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Four cards, and both sides of the test. The flame, the salt crystal and the monsoon cloud grow, and not one of them is alive. The moong seed is alive, and in the dabba it does not grow at all."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One \u2014 the mule. A mule grows from a foal to an adult like any horse."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One card is enough to break a rule, but it is not the only one. What a mule cannot do is have babies, which breaks a different rule, not this one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Two \u2014 the flame and the salt crystal."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Keep going: the monsoon cloud grows for hours before it rains, and it is not alive either. That is a third."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None. They all grow, so the rule holds."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A rule has to put every card where you put it. This one does not: three cards grow and are not alive, and one is alive and does not grow."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A rule is broken by any card that does the thing and is not alive, or is alive and does not do the thing. Three cards grow and are not alive: the flame, the salt crystal, the monsoon cloud. One card is alive and does not grow at all: the moong seed in the dabba. Kabir's rule fails from both sides at once, which is harder to argue with than any one awkward card."
+  },
+  "hints": [],
+  "tags": [
+    "mod-00-01"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

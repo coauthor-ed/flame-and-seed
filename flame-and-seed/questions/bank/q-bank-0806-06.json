@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0806-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "protist-drawer-was-catch-all-not-one-family",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In the old five-kingdom scheme, single-celled eukaryotes sat in one drawer. Why did biologists call that drawer a catch-all?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They were too tiny to study" },
+      "isCorrect": false,
+      "feedback": { "en": "Microscopes and gene tapes let biologists study them closely; the problem was that they sit on many separate branches." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All were closer to bacteria" },
+      "isCorrect": false,
+      "feedback": { "en": "Single-celled eukaryotes have a nucleus and sit in Eukarya, not with bacteria." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Single cells never share DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Every cell carries DNA, and comparing DNA sequences shows how different those single-celled lineages really are." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They do not form one family" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The old single-celled eukaryote kingdom collected unrelated lineages just because each was one cell with a nucleus, not because they formed one branch."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

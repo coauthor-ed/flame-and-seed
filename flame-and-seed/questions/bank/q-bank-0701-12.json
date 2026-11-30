@@ -1,0 +1,40 @@
+{
+  "id": "q-bank-0701-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "glucagon-shares-camp-relay-with-adrenaline",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "Mid-morning before lunch, your pancreas releases glucagon; during a sudden fright, your adrenal gland releases adrenaline. Why do both hormones make the liver release glucose into the blood even though they come from different glands?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Their liver receptors switch on the same cyclic AMP relay to free stored sugar." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each hormone crosses the liver cell membrane to clip stored glucose beads off glycogen directly." },
+      "feedback": { "en": "Neither hormone enters the liver cell or clips glycogen itself. Both stay on outer receptors and trigger the cyclic AMP relay inside." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Glucagon turns into adrenaline in the blood, so the liver receives the exact same molecule." },
+      "feedback": { "en": "Glucagon and adrenaline stay separate molecules from separate glands. They share the same intracellular relay inside the liver." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both hormones drain glucose in muscles first, forcing the liver to dump sugar in response." },
+      "feedback": { "en": "Glucagon acts directly on liver receptors to trigger sugar release, not by draining muscle sugar first." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Glucagon from the pancreas and adrenaline from the adrenal gland fit their own outer liver receptors, and both receptors switch on the same cyclic AMP relay to release glucose."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,109 @@
+{
+ "lesson": "04-07-02",
+ "kind": "biochemistry (L04)",
+ "name": "PairsOpener",
+ "motif": "fit-cards",
+ "lighting": "day",
+ "question": "Which of the four letters fit together?",
+ "hook": "Four cards lie in a row. Two slide together and click. The other two click as well.",
+ "alt": "A locksmith's shop at noon, a plain steel workbench, rows of plain keys hanging on a board at the back left.",
+ "aria": "Opening film. Four cards lie in a row. Two of them slide together and click. Then the other two slide together and click. Kabir peers at them. The question appears: Which of the four letters fit together?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian locksmith's shop at noon, a plain board of hanging keys on the back wall at the left, a bright doorway on the right. A plain steel workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, brass yellow, cream, doorway white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   1.0,
+   "four cards in a row"
+  ],
+  [
+   3.0,
+   "the first two slide together and click"
+  ],
+  [
+   4.8,
+   "the other two click together"
+  ],
+  [
+   5.0,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    560,
+    428
+   ],
+   {
+    "t0": 3.4,
+    "r": 110,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    784,
+    428
+   ],
+   {
+    "t0": 5.2,
+    "r": 110,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: four rounded cards (110 x 150; water, leaf, warm, flame tones), each with a small notch on its side edge, lie in a row at y 440; the first two (x 520 and 640) slide together and click at 3.0 s; the other two (x 700 and 820) at 4.8 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   438,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   444,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -12
+}

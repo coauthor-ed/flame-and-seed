@@ -1,0 +1,20 @@
+{
+  "id": "blk-l06-05-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-05-02/blk-l06-05-02-s00-open.md",
+  "image": {
+    "src": "media/L02-02-02/open-bg.jpg",
+    "alt": "An art room in daylight, a plain table under a bright window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L06-05-02/SpliceEditorOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

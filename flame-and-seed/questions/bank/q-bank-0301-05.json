@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0301-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "front-vs-inside-numbers-role",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In the balanced equation 2 H2 + O2 gives 2 H2O, what does the front 2 before H2O tell you?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each water holds two oxygens" },
+      "isCorrect": false,
+      "feedback": { "en": "The little numbers inside a formula count atoms in one molecule. One H2O still has only one oxygen atom." },
+      "probe": { "en": "In H2O, where is the 2 written, and what changes when you add a second water molecule?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each drop holds only two atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "One water molecule already has three atoms: two hydrogen and one oxygen. A single drop holds trillions of molecules." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two grams of water are formed" },
+      "isCorrect": false,
+      "feedback": { "en": "Equations count molecules and atoms, not grams. Front numbers tell you how many whole molecules take part." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Two whole H2O molecules form" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Front numbers count whole molecules, while inside numbers name the atoms in one molecule." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Front numbers count molecules, because balancing doubles every right-hand formula." },
+      "feedback": { "en": "Balancing does not always put a 2 in front of every product. Front numbers are chosen only to match each element's atom count." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Front numbers count whole water molecules, since two grams of gas always turn into two molecules." },
+      "feedback": { "en": "Gram amounts do not equal molecule counts. The front 2 comes from matching four hydrogens and two oxygens on both pans." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A number written in front of a formula counts whole molecules. The front 2 in 2 H2O means two separate water molecules, each still made of two hydrogen atoms and one oxygen atom."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

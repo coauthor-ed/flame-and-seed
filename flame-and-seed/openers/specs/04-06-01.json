@@ -1,0 +1,126 @@
+{
+ "lesson": "04-06-01",
+ "kind": "biochemistry (L04)",
+ "name": "PhosphorusOpener",
+ "motif": "spark-to-seed",
+ "lighting": "day",
+ "question": "What is phosphorus doing inside a seed?",
+ "hook": "A match flares. A spark jumps to a seed, and a small gold coin pops out of it.",
+ "alt": "A farm supply store in the morning, a plain concrete counter, sacks of plain beige fertiliser stacked on the left.",
+ "aria": "Opening film. A match burns bright on a counter. A spark jumps across to a dry seed and a small gold coin pops out of it. Kabir peers at the match. The question appears: What is phosphorus doing inside a seed?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian farm supply store in the morning, a stack of plain beige sacks on the left, a doorway with green fields outside on the right. A plain concrete counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, sack beige, leaf green, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer-matchstick"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a match flares up"
+  ],
+  [
+   3.0,
+   "a spark jumps to the seed"
+  ],
+  [
+   4.0,
+   "a gold coin pops out of the seed"
+  ],
+  [
+   4.5,
+   "Kabir slides in, peering at the match"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-matchstick-lit",
+   [
+    560,
+    456
+   ],
+   {
+    "h": 150
+   }
+  ],
+  [
+   "zip",
+   "spark",
+   [
+    600,
+    344
+   ],
+   [
+    880,
+    414
+   ],
+   {
+    "t0": 3.0,
+    "dur": 0.9,
+    "bend": -90,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    880,
+    404
+   ],
+   {
+    "t0": 4.2,
+    "r": 120,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer-matchstick",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a dry seed (warm oval 90 x 60, one dark dot) at [880,530]; when the spark arrives at 4.0 s a gold coin (disc r 18) pops out of its top and settles beside it",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   354,
+   1.25
+  ],
+  [
+   6.5,
+   700,
+   360,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -96
+}

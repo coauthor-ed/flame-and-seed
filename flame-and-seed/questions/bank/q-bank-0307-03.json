@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0307-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "indicator-colour-from-electron-sharing",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A drop of red-cabbage dye shifts from purple to green in baking-soda water. What changed inside each dye molecule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Losing H+ shifted its electrons" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Splitting up formed new elements" },
+      "isCorrect": false,
+      "feedback": { "en": "Chemical mixing never turns one element into another. The dye keeps the same atoms and only loses a hydrogen ion." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Baking soda coated it in green" },
+      "isCorrect": false,
+      "feedback": { "en": "Baking soda water is clear and colourless, so it has no green paint to coat onto the dye. The colour shift comes from the dye molecule itself." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Warming up altered its pigment" },
+      "isCorrect": false,
+      "feedback": { "en": "The dye turns green even in cool baking-soda water, and turns pink in cool nimbu juice. The colour responds to H+ ions, not heat." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "An indicator molecule shares its electrons differently after it gains or loses a hydrogen ion, and that shift in electron sharing changes the colour you see. Baking soda is a base, so it pulls H+ off the cabbage dye without forming new elements."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

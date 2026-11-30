@@ -1,0 +1,103 @@
+{
+ "lesson": "08-03-02",
+ "kind": "biology (L05)",
+ "name": "ShuffleOpener",
+ "motif": "shuffle-cards",
+ "lighting": "dusk",
+ "question": "How many gametes can twenty-three pairs make?",
+ "hook": "Three pairs make eight different cards, and twenty-three pairs make millions.",
+ "alt": "A dining room low table in the evening, a plain wooden table top.",
+ "aria": "Opening film. On the table stand three pairs of sticks, green, orange and blue, each pair one plain stick and one striped. Each pair parts. Eight cards appear above, each taking one stick of every colour, and no two cards are alike. Then the space above fills with hundreds of tiny gold dots, far too many to count. Kabir watches. The question appears: How many gametes can twenty-three pairs make?",
+ "backdropFrom": "media/L03-07-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian dining room in the evening, a warm lamp glowing at the far left, a curtain on the back wall. A plain wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, curtain orange, lamp yellow, evening blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "three pairs of sticks"
+  ],
+  [
+   1.4,
+   "each pair splits"
+  ],
+  [
+   2.6,
+   "eight different cards"
+  ],
+  [
+   4.0,
+   "a wash of dots, too many to count"
+  ],
+  [
+   4.8,
+   "Kabir slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    428
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: three pairs of coloured sticks (leaf, warm, water) at y 520; at 1.4 s each pair splits into two halves; at 2.6 s eight little cards in a 4 x 2 grid appear above with different colour mixes; at 4.0 s a wash of hundreds of tiny dots (gold) covers the frame",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 28,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

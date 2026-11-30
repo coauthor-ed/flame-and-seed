@@ -1,0 +1,131 @@
+{
+ "lesson": "06-02-01",
+ "kind": "biology (L05)",
+ "name": "MasterBookOpener",
+ "motif": "copy-page",
+ "lighting": "day",
+ "question": "What molecule is the page you copy out?",
+ "hook": "A heavy book stays chained to the desk while a thin page is copied out.",
+ "alt": "An old college library, a plain wooden reading desk across the width, tall bookshelves behind.",
+ "aria": "Opening film. A heavy open book lies on the library desk, chained to a ring at the desk. A short stretch of its letters glows, and the same letters appear one by one on a thin page beside it. The page lifts off and floats away. The book stays chained to the desk. Ajji watches. The question appears: What molecule is the page you copy out?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old college library in the afternoon, tall plain bookshelves behind, a window of soft light at the far left, a heavy reading lamp. A plain wooden library desk runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: oak brown, parchment, soft window gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [
+  "prop-notebook-open"
+ ],
+ "beats": [
+  [
+   0.5,
+   "a heavy book chained to the desk"
+  ],
+  [
+   1.2,
+   "a recipe is copied onto a thin page"
+  ],
+  [
+   3,
+   "the page floats out"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-notebook-open",
+   [
+    672,
+    520
+   ],
+   {
+    "h": 130
+   }
+  ],
+  [
+   "zip",
+   "page",
+   [
+    672,
+    408
+   ],
+   [
+    1000,
+    298
+   ],
+   {
+    "t0": 3,
+    "dur": 1.4,
+    "tone": "lite",
+    "bend": -60
+   }
+  ],
+  [
+   "ring",
+   [
+    900,
+    348
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a thin chain (glass tone) across the book from the left end of the desk; from 1.2 to 2.8 s a short line of warm letters is written on a thin lite page beside the book",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   398,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   403,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "prop-notebook-open"
+ ],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

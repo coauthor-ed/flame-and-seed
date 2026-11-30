@@ -1,0 +1,143 @@
+{
+ "lesson": "02-03-03",
+ "name": "CoinOpener",
+ "kind": "POE",
+ "motif": "stack-drops",
+ "lighting": "day",
+ "question": "Why do water drops hold together so tightly?",
+ "hook": "Drops pile onto a coin and make a tall, tight dome.",
+ "alt": "A school desk by a window on a rainy morning, a plain desk top.",
+ "aria": "Opening film. A coin lies on a desk. Drops of water fall onto it one by one and pile up into a tall round dome that does not spill. Kabir looks through a lens. The question appears: Why do water drops hold together so tightly?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian classroom on a rainy morning, a window with grey rain and wet green leaves outside on the left, an empty blackboard with no marks on the back wall at the far right. A plain wide wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: grey-blue, rain green, wood brown, soft white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-lens"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a coin on the desk"
+  ],
+  [
+   1.2,
+   "first drop"
+  ],
+  [
+   2.2,
+   "second drop"
+  ],
+  [
+   3.2,
+   "third drop, a dome stands"
+  ],
+  [
+   4.2,
+   "Kabir slides in with the lens"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "drops",
+   [
+    672,
+    600
+   ],
+   {
+    "times": [
+     1.2,
+     2.2
+    ],
+    "xs": [
+     -26,
+     12
+    ],
+    "from": 250,
+    "tone": "water",
+    "r": 16,
+    "stay": false
+   }
+  ],
+  [
+   "drops",
+   [
+    672,
+    578
+   ],
+   {
+    "times": [
+     3.2,
+     4.0
+    ],
+    "xs": [
+     -8,
+     22
+    ],
+    "from": 250,
+    "tone": "water",
+    "r": 16,
+    "stay": false
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    585
+   ],
+   {
+    "t0": 4.3,
+    "r": 80,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-lens",
+   "right",
+   {
+    "t": 4.2,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   466,
+   1.4
+  ],
+  [
+   6.5,
+   672,
+   470,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.1
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: a one-rupee coin lying on the desk, and the dome of water that grows on it, drop by drop",
+ "shifted": 40
+}

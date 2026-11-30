@@ -1,0 +1,138 @@
+{
+ "lesson": "08-05-03",
+ "kind": "biology (L05)",
+ "name": "SuperbugOpener",
+ "motif": "survivors",
+ "lighting": "day",
+ "question": "Can you stop bacteria from becoming resistant?",
+ "hook": "A drop of medicine wipes out most cells and two tough ones start again.",
+ "alt": "A bright modern laboratory, a long plain white bench across the width.",
+ "aria": "Opening film. On the lab bench one bacterium doubles into a heap of eight; two of them are orange. A red drop of medicine lands: the green ones go grey and vanish. The two orange ones divide again and again until the heap is back, all orange. A second drop lands and nothing happens. Kabir is startled. The question appears: Can you stop bacteria from becoming resistant?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright modern laboratory wall in pale blue-grey with a tall window of white daylight at the far left. A plain wall shelf at the right holding empty clear flasks. In the foreground a long white laboratory bench, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with plain grey cupboard doors. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: clean white, pale blue, steel grey, soft green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-startled"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a small crowd of cells"
+  ],
+  [
+   3.4,
+   "a drop of medicine lands"
+  ],
+  [
+   3.8,
+   "most turn grey"
+  ],
+  [
+   4.4,
+   "two tough ones divide again"
+  ],
+  [
+   4.8,
+   "Kabir slides in, startled"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    478
+   ],
+   {
+    "r": 70,
+    "splits": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "drops",
+   [
+    672,
+    478
+   ],
+   {
+    "times": [
+     3.4
+    ],
+    "xs": [
+     0
+    ],
+    "from": 200,
+    "r": 12,
+    "tone": "flame",
+    "stay": false
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    478
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-startled",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: from 3.6 s most of the crowd turns grey (glass tone) and fades; two warm cells stay bright and at 4.4 s each divides again",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 78,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

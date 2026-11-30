@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0408-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "antiparallel-is-chemistry-not-convention",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "If both DNA strands run five-prime to three-prime in the same direction, what happens when they meet?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Base edges miss and cannot zip" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Base pairs still fit as normal" },
+      "isCorrect": false,
+      "misconception": "antiparallel-not-needed",
+      "feedback": { "en": "Base pairing is not just letter matching; parallel strands tilt the bases at the wrong angle so edge givers and takers cannot line up." },
+      "probe": { "en": "When both direction arrows point the same way on the Lens, what happens to the angle where the base edge groups meet?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only G-C pairs manage to close" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither A-T nor G-C can align its edge groups when both backbones run the same way, so no hydrogen bond forms on any rung." },
+      "whatIf": { "text": { "en": "Suppose G-C pairs could still close when both strands ran parallel. Then a G-C rich DNA stretch would zip up with parallel rails. That does not happen: neither A-T nor G-C can line up its edge givers and takers, so zero hydrogen bonds form." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Covalent rungs lock rails tight" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "Paired bases across the two strands are held by hydrogen bonds, not shared-electron covalent bonds, and no bonds form when strands run parallel." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Parallel backbones force every deoxyribose sugar to lose a phosphate before the bases can approach one another." },
+      "feedback": { "en": "The backbones stay chemically intact; the problem is the angle at which the base edges meet." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Same-way strands tilt the bases at the wrong angle, so givers and takers cannot line up." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Running both strands in the same direction makes every base face outward away from the centre of the helix." },
+      "feedback": { "en": "The bases still face inward toward each other, yet their tilted angles prevent edge givers and takers from meeting." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Antiparallel orientation is required by geometry, not convention. When both strands run in the same direction, the base edge angles miss and no hydrogen bonds form."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

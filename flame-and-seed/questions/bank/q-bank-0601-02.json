@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0601-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "heat-survival-rules-out-folded-protein",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Griffith killed smooth bacteria with heat before mixing them with rough cells. What did surviving that heat rule out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Any four-letter tape molecule" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "DNA has four letters and keeps its sequence intact after heat-killing. Surviving heat pointed toward such a molecule instead of ruling it out."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Any chemical inside dead cells" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No enzymes work in a dead cell, so the transforming carrier had to be a heat-proof chemical from inside those dead cells."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A carrier relying on a fold" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "A molecule smaller than cells" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A molecule is always far smaller than a cell, and heat-killing ruled out folded proteins, not small molecules."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The heat that killed the smooth bacteria unfolded their proteins. Whatever carried the coat recipe did not depend on a protein fold."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

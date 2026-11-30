@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0704-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "new-food-ignored-under-permanent-trail",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "With evaporation at zero, food moves. A few ants find the new food and lay drops, yet the colony starves. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "New food sits too far to smell" },
+      "isCorrect": false,
+      "feedback": { "en": "A few ants do reach the new food, as the stem says. The trouble is that most ants keep following the older, stronger trail." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Old trail stays at full power" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Scouts get lost before the nest" },
+      "isCorrect": false,
+      "feedback": { "en": "The scouts do reach the nest and lay a new trail, yet their few fresh drops cannot beat an old trail that never fades." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Queen forbids switching trails" },
+      "isCorrect": false,
+      "feedback": { "en": "No ant directs workers to a route. Ants switch paths only when an empty old trail evaporates away." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Because zero evaporation never erases the old trail, the route to bare floor stays stronger than the scouts' new trail, trapping most ants on empty ground."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

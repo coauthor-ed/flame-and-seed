@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0605-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "one-letter-splice-error-causes-frameshift",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A splicing machine cuts an intron out just one letter too early. How does that single-letter error affect the protein?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every later codon shifts frame" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only one amino acid changes" },
+      "isCorrect": false,
+      "misconception": "frameshift-changes-one-codon",
+      "feedback": { "en": "Ribosomes read letters in threes with no spacing marks between codons. Missing or adding one letter shifts every triplet from that point onward." },
+      "probe": { "en": "Once the ribosome starts at AUG, how does it decide where each next codon begins and ends?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only the front cap drops off" },
+      "isCorrect": false,
+      "feedback": { "en": "The front cap sits at the start of the mRNA, far from the intron join. Cutting an intron one letter early shifts the triplet frame after the join." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every exon still reads normally" },
+      "isCorrect": false,
+      "feedback": { "en": "Cutting one letter early shifts every triplet boundary after the join, turning all downstream amino acids wrong and usually hitting an early stop codon." },
+      "whatIf": { "text": { "en": "Suppose every exon still read normally after a one-letter-early splice cut. Then shifting the triplet boundaries by one letter would keep the same amino acids, yet every bead after the join changes and hits an early stop." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One missing letter shifts all downstream triplets because ribosomes read in groups of four." },
+      "feedback": { "en": "Ribosomes read in groups of three letters (codons), not four. One off-target letter shifts every three-letter group after it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Since ribosomes read threes with no markers, one off-target cut shifts all later codons." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Cutting one letter early shifts all later codons because the tail of A's falls off." },
+      "feedback": { "en": "The tail of A's sits at the back end and stays intact; the frame shifts because one letter is lost right at the exon join." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because ribosomes read mRNA in continuous groups of three letters without punctuation, a splice cut even one letter off target causes a frameshift. Every amino acid after the join is changed and the chain typically ends early at a new stop codon."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

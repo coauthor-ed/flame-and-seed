@@ -1,0 +1,101 @@
+{
+ "lesson": "09-01-02",
+ "kind": "biology (L05)",
+ "name": "BreakLoopOpener",
+ "motif": "break-loop",
+ "lighting": "day",
+ "question": "What happens when one part of the loop breaks?",
+ "hook": "A bead runs round a ring of stations until one cracks and the beads pile up.",
+ "alt": "A clear-sky verandah after the rains, a plain tiled ledge across the width.",
+ "aria": "Opening film. Above the verandah ledge a ring of six green stations stands, joined by a track, with one gold bead running round it. One station cracks. The bead stops at the crack, two more beads pile up behind it, and the stations past the crack fade to grey. Kabir cups his hands. The question appears: What happens when one part of the loop breaks?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A hard, deep blue sky after the rains, perfectly clear. A whitewashed verandah wall with plain pillars, a wide open view to a few green palm tops beyond the parapet, an empty wooden shelf at the far left. In the foreground a low tiled verandah ledge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of terracotta tiles in neat rows. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: hard blue, whitewash, terracotta, palm green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-cupped"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a ring of six stations"
+  ],
+  [
+   0.8,
+   "a bead runs round it"
+  ],
+  [
+   2.4,
+   "one station cracks"
+  ],
+  [
+   3.0,
+   "beads pile up behind it"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands cupped"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    492
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-cupped",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a ring of six round stations (leaf, r 24) at [672,400] with radius 130 and a gold bead running round it from 0.8 s; at 2.4 s one station cracks (flame, jagged) and the bead stops there; two more beads arrive and pile up behind it",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "handTuned": "a ring of six stations; a gold bead laps it, one station cracks, the beads pile up behind the crack and the stations past it go grey"
+}

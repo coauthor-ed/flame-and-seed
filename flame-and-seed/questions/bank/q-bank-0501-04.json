@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-0501-04",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "bilayer-self-assembly-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Phospholipids form a closed cell bubble in water. Put the four causal steps in order, first to last, and set aside any card that does not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Two-tailed molecules pack tail-to-tail in a flat bilayer sheet, freeing ordered water."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Phospholipids carry two oily tails and one charged phosphate head."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sheet curls until its exposed oily edges meet and seal into a bubble."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Water forms tidy shells around exposed oily tails."
+      }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": {
+        "en": "Water molecules actively push the oily tails away by electric repulsion."
+      }
+    },
+    {
+      "id": "f",
+      "text": {
+        "en": "Helper proteins stitch neighbouring lipid tails together with covalent bonds."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Each phospholipid has two oily tails and one charged head. Water forms tidy shells around exposed tails, so the molecules pack tail-to-tail into a bilayer sheet. The sheet then curls to seal its edges, freeing that water. Water does not repel oil electrically, and no helper proteins stitch the lipids together."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

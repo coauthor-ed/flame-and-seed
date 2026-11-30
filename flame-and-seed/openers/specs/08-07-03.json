@@ -1,0 +1,103 @@
+{
+ "lesson": "08-07-03",
+ "kind": "biology (L05)",
+ "name": "RedQueenOpener",
+ "motif": "key-lock-chase",
+ "lighting": "dusk",
+ "question": "Can the host ever pull ahead of its parasite?",
+ "hook": "A lock changes shape and then the key changes to fit again, over and over.",
+ "alt": "A village playground at evening, a low stone platform across the width.",
+ "aria": "Opening film. On the platform a red key, the parasite, slides into a green lock, the host: the key's three colour teeth match the lock's three slots. The lock changes its colours and the key is pushed out. The key changes to match and slides back in. Again and again the lock changes and the key catches up, and each round both creep a step to the right. Kabir watches. The question appears: Can the host ever pull ahead of its parasite?",
+ "backdropFrom": "media/L03-03-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village playground at evening, a banyan tree on the left and a plain mud wall behind, a pair of low goalposts at the far right. A plain low stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: earth brown, banyan green, evening orange, dusk blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a key and a lock"
+  ],
+  [
+   1.6,
+   "the lock changes"
+  ],
+  [
+   2.6,
+   "the key changes and fits"
+  ],
+  [
+   3.6,
+   "the lock changes again"
+  ],
+  [
+   4.8,
+   "Kabir slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    478
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a key (flame) at [500,480] and a lock (leaf) at [640,480]; the lock changes shape at 1.6 s, the key changes shape and fits at 2.6 s, the lock changes again at 3.6 s; the pair drifts right by 80 px at each change",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 78,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

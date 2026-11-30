@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0704-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "airborne-moth-pheromone-receptor-sensitivity",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A moth finds a mate across kilometres of night air where only a few pheromone molecules arrive. How does that work?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sharp eyes spot mates far away" },
+      "isCorrect": false,
+      "feedback": { "en": "Moths cannot see a mate kilometres away in the dark. They track airborne chemical signals by smell." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Receptors catch tiny amounts" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Moths follow scent on tree bark" },
+      "isCorrect": false,
+      "feedback": { "en": "Unlike ants on a floor, a mate-seeking moth reads pheromone drifting through open air, not drops wiped onto bark." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Night winds blow moths together" },
+      "isCorrect": false,
+      "feedback": { "en": "Wind alone would scatter moths randomly. A moth detects faint pheromone traces and steers toward the stronger source." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Moths have receptors so sensitive that a few airborne pheromone molecules suffice to trigger a response and guide them toward a mate kilometres away."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "les-05-10-07",
+  "lessonId": "les-05-10-07",
+  "type": "lesson",
+  "title": {
+    "en": "The slow fire"
+  },
+  "blocks": [
+    { "blockRef": "blocks/L05-10-07/blk-l05-10-07-s00-open.json" },
+    { "blockRef": "blocks/L05-10-07/blk-l05-10-07-s01-play.json" },
+    { "blockRef": "blocks/L05-10-07/blk-l05-10-07-s02-close.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-30" }
+}

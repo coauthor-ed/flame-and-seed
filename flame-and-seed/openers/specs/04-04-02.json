@@ -1,0 +1,167 @@
+{
+ "lesson": "04-04-02",
+ "kind": "chemistry (L04)",
+ "name": "ThreeSugarsOpener",
+ "motif": "join-pairs",
+ "lighting": "day",
+ "question": "How can the same two rings make three sugars?",
+ "hook": "Three jars of sugar stand in a row. Over each, two small rings join in a different way.",
+ "alt": "A sweet shop in the morning, a plain marble counter with trays of round cream sweets at the far right.",
+ "aria": "Opening film. Three jars of sugar stand on a counter. Over each jar two small rings drift together and join, each pair in a different way. Ajji points. The question appears: How can the same two rings make three sugars?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian sweet shop in the morning, a wall of plain cream tiles, trays of plain round cream-coloured sweets on a shelf at the far right. A plain marble counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: marble white, saffron, cream, tile blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "three jars in a row"
+  ],
+  [
+   1.5,
+   "two rings join end to end over the first jar"
+  ],
+  [
+   3.0,
+   "two rings join top to top over the second"
+  ],
+  [
+   4.5,
+   "two rings join at a corner over the third"
+  ],
+  [
+   5.0,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "jar-1",
+   [
+    480,
+    520
+   ],
+   {
+    "w": 100,
+    "h": 130,
+    "level": 0.8,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "jar-2",
+   [
+    672,
+    520
+   ],
+   {
+    "w": 100,
+    "h": 130,
+    "level": 0.8,
+    "tone": "warm"
+   }
+  ],
+  [
+   "vessel",
+   "jar-3",
+   [
+    864,
+    520
+   ],
+   {
+    "w": 100,
+    "h": 130,
+    "level": 0.8,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    480,
+    348
+   ],
+   {
+    "t0": 2.2,
+    "r": 90,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    348
+   ],
+   {
+    "t0": 3.7,
+    "r": 90,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    864,
+    348
+   ],
+   {
+    "t0": 5.2,
+    "r": 90,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: over each jar two small round rings (r 20, leaf and water tones) drift together and join with a short bar at 1.8, 3.3 and 4.8 s: over jar 1 end to end, over jar 2 top to top, over jar 3 at a corner",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   388,
+   1.1
+  ],
+  [
+   6.5,
+   672,
+   394,
+   1.1
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -32
+}

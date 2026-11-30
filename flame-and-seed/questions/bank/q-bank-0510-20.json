@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-0510-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "three-sabotages-compared-grid",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Three ways of cutting the photosynthesis loop are tested side by side. For each setup, predict whether each outcome happens."
+  },
+  "columns": [
+    {
+      "id": "dark-jar",
+      "label": { "en": "Dark jar" },
+      "note": { "en": "A plant and snail sealed in a jar with the lamp switched off." }
+    },
+    {
+      "id": "no-co2-jar",
+      "label": { "en": "No-CO2 jar" },
+      "note": { "en": "A plant and snail sealed in full light with carbon dioxide scrubbed out." }
+    },
+    {
+      "id": "earth-off",
+      "label": { "en": "Earth switched off" },
+      "note": { "en": "Earth with every green cell switched off at noon." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Light hits working chloroplasts and fills ATP and NADPH" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Living cells keep respiring and spending stored sugar" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen in the air lasts thousands of years" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Carbon dioxide is present, yet sugar-making fails" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "dark-jar": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" },
+    "no-co2-jar": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" },
+    "earth-off": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "dark-jar": {
+      "en": "Without light, the thylakoid discs stop and no sugar is made even though carbon dioxide is present. Both the plant and snail keep respiring and spending stored sugar, while the small jar's air cannot last thousands of years."
+    },
+    "no-co2-jar": {
+      "en": "In full light, working chloroplasts fill ATP and NADPH pools, yet carbon dioxide is missing so RuBisCO cannot fix carbon. The plant and snail keep respiring inside the small jar, whose air cannot last thousands of years."
+    },
+    "earth-off": {
+      "en": "With every green cell switched off, chloroplasts stop and sugar-making fails even though carbon dioxide is in the air. Living cells keep respiring, eating the world's stored food within five years while the atmosphere's oxygen bank lasts thousands of years."
+    }
+  },
+  "explanation": {
+    "en": "Cutting light, carbon dioxide, or green cells breaks photosynthesis in different ways while respiration keeps running. On Earth, food is a shallow five-year store while the atmosphere's oxygen bank lasts thousands of years, so food runs out long before air."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

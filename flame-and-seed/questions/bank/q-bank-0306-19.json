@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0306-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "le-chatelier-rates-partly-undo-push",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A reversible reaction sits at equilibrium in a sealed flask. Kabir adds a burst of reactant, and the mix shifts to make more product until it settles again. Why did the split shift, and did it undo all of Kabir's push?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A restoring force pushed back until every single extra reactant molecule Kabir added was turned into product." },
+      "isCorrect": false,
+      "feedback": { "en": "Le Chatelier's principle is not a force, and a shift only partly undoes the push. Some of the added reactant still remains when the two rates match again." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A hidden restoring force pushed back on the extra reactant, undoing only part of Kabir's push before fading out." },
+      "isCorrect": false,
+      "feedback": { "en": "There is no restoring force that pushes back and fades out. The shift happens only because crowding reactants raises the forward crossing rate until both rates match again." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Crowding reactants raised the forward crossing rate until every extra reactant molecule Kabir added was used up." },
+      "isCorrect": false,
+      "feedback": { "en": "Raising the forward rate does shift the mix toward products, yet as products build up the reverse rate catches up before all the added reactant is used up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Crowding reactants raised the forward crossing rate until both rates matched again, undoing only part of the push." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Adding reactant crowds the reactant side, raising the forward crossing rate until products build up enough for the reverse rate to catch up. Because it is only matching rates, the shift partly undoes the push and never all of it."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

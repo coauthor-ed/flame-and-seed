@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0204-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "sinking-ice-pond-freezes-bottom-up",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Imagine a world where water packs tighter when it freezes, just like ghee and wax. How does a deep Himalayan lake freeze through winter, and what happens to its fish?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Floating ice still caps the top first, keeping liquid water underneath safe for the fish." },
+      "isCorrect": false,
+      "feedback": { "en": "If solid ice packed tighter than liquid water, it would be denser and sink, not float. No floating lid could stay at the surface to shelter the water below." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Coldness sinks down to the lake bed first, freezing the bottom water before the top cools." },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a heavy substance that sinks to the floor. Freezing still begins at the cold surface air, and the dense ice formed there drops to the bottom." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Surface ice keeps sinking, so the lake freezes from the bottom up and traps the fish." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only the shallow banks freeze over, because sunken ice melts right back in the deep water." },
+      "isCorrect": false,
+      "feedback": { "en": "Because no floating lid blocks the cold winter air, the open surface keeps losing heat and making more sinking ice until the whole lake freezes solid." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "When solid ice is denser than liquid water, every layer frozen at the chilly surface sinks to the lake floor. With no floating lid to block the winter air, the lake freezes from the bottom up, fish and all."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

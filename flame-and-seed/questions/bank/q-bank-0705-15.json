@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0705-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "animal-stem-cells-scattered-woken-by-damage",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "How do an animal's stem cells differ from a plant's meristems in where they sit and what wakes them up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "At body tips, woken by drought" },
+      "isCorrect": false,
+      "feedback": { "en": "Growing tips belong to plants, not animals. An animal keeps its stem cells scattered across tissues, and signals from damaged neighbours wake them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "At wound sites, woken by tips" },
+      "isCorrect": false,
+      "feedback": { "en": "Animal stem cells do not wait at wound sites beforehand or listen to tip hormones. They are scattered through many tissues and wake when local damage sends signals." },
+      "probe": { "en": "In the animal panel of the simulation, where were the dividing reserve cells sitting before and after the skin was wounded?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Scattered, woken by damage" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Scattered, woken by lost DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Stem cells do not lose DNA when waking up. They hold the full tape with several pages closed, and damage signals tell them to divide and fill the missing job." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Stem cells sit scattered across tissues, woken by damage because they lack any DNA switches." },
+      "feedback": { "en": "Stem cells do have DNA switches; their pages are simply closed, not locked, so damage signals can wake them to divide and specialise." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Damaged neighbours release signals that wake scattered stem cells by melting their cell walls." },
+      "feedback": { "en": "Animal cells have no cell walls to melt. Neighbouring damage sends chemical signals that wake nearby stem cells to divide and replace lost cells." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Stem cells sit scattered across tissues, kept quiet until damage signals wake them." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Unlike a plant, which keeps meristems at its growing tips, an animal keeps stem cells scattered through many tissues. Signals from damaged neighbours wake nearby stem cells to divide and replace the missing cells."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

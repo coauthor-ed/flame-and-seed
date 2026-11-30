@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0701-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "adrenaline-to-glucose-relay-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order the four steps that turn a startle into glucose release from the liver, first to last, and set aside the two decoys."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "The membrane enzyme snips ATP into many cyclic AMP rings inside the cell" } },
+    { "id": "b", "text": { "en": "A gland above the kidneys releases adrenaline into the blood during a startle" } },
+    { "id": "c", "text": { "en": "Cyclic AMP triggers a phosphate-adding cascade that switches on phosphorylase to free glucose" } },
+    { "id": "d", "text": { "en": "Adrenaline binds an outer liver receptor, bending its inner end to switch on a membrane enzyme" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Adrenaline crosses the cell membrane and directly clips glucose off glycogen" } },
+    { "id": "f", "text": { "en": "Cyclic AMP travels through the blood to switch on the gland above the kidneys" } }
+  ],
+  "explanation": {
+    "en": "First the adrenal gland releases adrenaline into the blood, which binds an outer liver receptor to switch on a membrane enzyme. That enzyme clips ATP into cyclic AMP rings, launching a phosphate cascade that turns on glycogen phosphorylase to release glucose. Adrenaline never crosses the membrane to clip glycogen directly, and cyclic AMP acts inside target cells rather than signalling the gland through blood."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

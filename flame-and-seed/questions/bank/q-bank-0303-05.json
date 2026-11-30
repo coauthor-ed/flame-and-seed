@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0303-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sodium-in-chlorine-is-oxidation",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Sodium bursts into yellow flame in pure chlorine gas, forming white salt. Why do chemists still call this oxidation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It is not: no oxygen is there" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Oxidation no longer means only joining with oxygen. Sodium gave up its outer electron in chlorine, just as it does in oxygen." },
+      "probe": { "en": "In the cut-away of sodium in oxygen and in chlorine, what happened to sodium's outer electron both times?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Trace air oxygen burned it" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "The jar holds pure chlorine gas with no oxygen inside, and the product is white sodium chloride salt, not an oxide." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Any yellow flame is oxidation" },
+      "isCorrect": false,
+      "feedback": { "en": "Flame colour comes from sodium itself, not from whether oxidation happened. What makes it oxidation is that sodium lost electrons." },
+      "whatIf": { "text": { "en": "Suppose any yellow flame meant oxidation regardless of electrons. Then heating kitchen salt in a flame for a yellow glow would oxidise sodium all over again. It does not: kitchen salt already holds sodium ions, and no electrons change hands." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Each sodium lost an electron" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sodium lost an electron only because the flame's heat shook that outer electron loose into empty space." },
+      "feedback": { "en": "Heat alone does not oxidise sodium: heated in an empty jar with no gas, sodium stops burning. Chlorine had to take the electron." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each sodium atom lost an electron to hidden oxygen atoms that pure chlorine gas always carries mixed inside it." },
+      "feedback": { "en": "Pure chlorine gas contains no oxygen atoms. Chlorine atoms themselves take sodium's outer electron to form chloride ions." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxidation means losing electrons, and chlorine took each sodium atom's outer electron just as oxygen does." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Chemists widened oxidation to mean losing electrons. In pure chlorine, each sodium atom loses its outer electron to chlorine, the exact same loss that happens in oxygen."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

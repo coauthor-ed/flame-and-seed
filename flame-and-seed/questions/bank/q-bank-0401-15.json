@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0401-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-letters-appear-in-skeletons",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Chemists leave C and H off a skeleton drawing, yet they write letters like O or OH. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Letters mark non-carbon atoms" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Corners hold no atoms at all" },
+      "isCorrect": false,
+      "feedback": { "en": "Every corner and end without a letter is a carbon atom with its hidden hydrogens. Letters are needed only where an atom is not carbon." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only lettered atoms are bonded" },
+      "isCorrect": false,
+      "feedback": { "en": "All the hidden carbons and hydrogens are covalently bonded too. Chemists skip writing C and H to keep drawings clean and quick to read." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen breaks the bond count" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon still forms exactly four bonds even when bonded to oxygen or OH. The letter simply tells you that spot is not a carbon." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In skeleton shorthand, every corner and end without a letter is carbon with enough hydrogens to make four bonds. Chemists write a letter whenever an atom is not carbon, along with hydrogens attached to it."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

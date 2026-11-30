@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0403-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "micelle-squeezed-by-water-cohesion",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In plain water, soap molecules form tiny balls with oily tails inside and charged heads outside. What drives them into that shape?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water actively repels the tails" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively push oil away. Water molecules pull so strongly on each other with hydrogen bonds that nonpolar tails get squeezed together in the middle." },
+      "probe": { "en": "Remember oil and water in the Crowd: how did water molecules behave toward each other when oil droplets gathered into a layer?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water pulls tightly on itself" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tails link covalently together" },
+      "isCorrect": false,
+      "feedback": { "en": "Soap tails do not form covalent bonds with each other inside a micelle. They stay loose enough to slip apart and burrow into grease when you stir." },
+      "whatIf": { "text": { "en": "Suppose soap tails linked together with permanent covalent bonds inside a micelle. Then stirring in a grease drop could not let those tails separate and burrow into the grease. That does not happen: the tails are only squeezed together by water and readily slip into grease when stirred." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Tails pull harder than water" },
+      "isCorrect": false,
+      "feedback": { "en": "Nonpolar tails have only weak dispersion pulls, far weaker than water's hydrogen bonds. Tails gather inside because water pulls tightly on itself and squeezes them together." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water pulls tightly on itself with hydrogen bonds, squeezing nonpolar tails together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water pulls tightly on itself and turns the soap's oily tails into solid wax inside balls." },
+      "feedback": { "en": "Water does not change the oily tails chemically into wax. It simply squeezes the unchanged tails into the middle of the micelle." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water pulls tightly on itself because each neutral water molecule carries a full ionic charge." },
+      "feedback": { "en": "Water molecules are neutral polar molecules, not ions. They pull tightly on each other through hydrogen bonds, not ionic bonds." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Water molecules pull so strongly on each other through hydrogen bonds that they squeeze soap's nonpolar tails together into the middle. The charged heads sit among water on the outside, forming a micelle automatically from those pulls."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

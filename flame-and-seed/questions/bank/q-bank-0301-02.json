@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0301-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nail-copper-sulphate-mass-shift",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "An iron nail in blue copper sulphate turns pink and gains 0.2 g, yet the whole beaker keeps its mass. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat from reacting added 0.2 g" },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat has no mass and cannot add grams to the nail. If new mass had arrived, the whole beaker would have got heavier." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nail gained what liquid lost" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pink coat only changed look" },
+      "isCorrect": false,
+      "feedback": { "en": "A simple change in look could not make the nail 0.2 g heavier. Copper atoms from the liquid settled onto the nail." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Air oxygen joined the wet nail" },
+      "isCorrect": false,
+      "feedback": { "en": "If oxygen from the air had added 0.2 g to the nail, the whole beaker would weigh 0.2 g more. Instead, the beaker's mass stayed fixed because copper came from the liquid." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Iron entered the solution while copper settled onto the nail, shifting 0.2 g from the liquid to the nail. Because the nail gained exactly the 0.2 g the liquid lost, the total mass stayed fixed."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

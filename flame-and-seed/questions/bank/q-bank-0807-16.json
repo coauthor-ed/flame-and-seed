@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0807-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "endosymbiosis-order-for-plant-cells",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Order the four events from earliest to latest that gave plant cells mitochondria and chloroplasts. Set aside the two cards that did not happen."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "The captive supplies ATP coins for a safe home and moves most genes to the nucleus, becoming a mitochondrion." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Free-living purple bacteria and blue-green bacteria live independently." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Later, one line of mitochondrion-bearing cells swallows a photosynthesising cyanobacterium, giving chloroplasts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "An ancient host cell swallows a purple bacterium in a membrane bubble without digesting it." }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "A plant cell first swallows a cyanobacterium to build chloroplasts, and animal cells later lose them to make mitochondria." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Inside the host cytoplasm, the nucleus pinches off a DNA loop to build a brand-new mitochondrion from scratch." }
+    }
+  ],
+  "explanation": {
+    "en": "Free-living purple and blue-green bacteria existed first. An ancient host swallowed a purple bacterium in a membrane bubble and kept it as a mitochondrion, and later one line of those mitochondrion-bearing cells swallowed a cyanobacterium to gain chloroplasts."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

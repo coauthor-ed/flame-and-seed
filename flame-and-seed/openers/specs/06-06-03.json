@@ -1,0 +1,103 @@
+{
+ "lesson": "06-06-03",
+ "kind": "biology (L05)",
+ "name": "TwoInputsOpener",
+ "motif": "two-signs",
+ "lighting": "dusk",
+ "question": "What decides whether the lactose gene turns on?",
+ "hook": "Two signs, glucose and lactose, decide whether one lamp turns on.",
+ "alt": "A roadside dhaba at dawn, a plain steel counter, rope beds in front.",
+ "aria": "Opening film. Two round signs on posts stand on the slab, a warm one for glucose and a white one for lactose, each wired to one lamp above. Both signs come on, and the lamp stays dark. Then the warm glucose sign goes out, and the lamp lights. Ajji holds up a finger. The question appears: What decides whether the lactose gene turns on?",
+ "backdropFrom": "media/L04-05-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian roadside dhaba at dawn, a soft blue-grey sky, a rope bed and a tree at the far left. A plain steel counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, dawn blue, rope tan, warm gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two signs and a lamp"
+  ],
+  [
+   0.8,
+   "both signs on, the lamp stays dark"
+  ],
+  [
+   2.6,
+   "glucose runs out"
+  ],
+  [
+   3.2,
+   "the lamp lights"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    360
+   ],
+   {
+    "t0": 5.8,
+    "r": 180,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two small round signs (warm = glucose, lite = lactose) at [560,500] and [790,500], and a lamp (gold, r 34) at [672,330]; both signs on at 0.8 s and the lamp dark; the warm sign fades at 2.6 s, the lamp lights at 3.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   400,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   405,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -20,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

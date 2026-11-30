@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-03-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-02/blk-l02-03-02-s06.md",
+  "image": {
+    "src": "media/L02-03-02/blk-l02-03-02-s06.jpg",
+    "alt": "A tall dome of water standing on a one-rupee coin, drop after drop, while oil runs straight off a second coin."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-drops-water": {
+        "x": 0,
+        "y": 0.165,
+        "w": 0.769,
+        "h": 0.769
+      },
+      "now-oil-she": {
+        "x": 0.444,
+        "y": 0.342,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

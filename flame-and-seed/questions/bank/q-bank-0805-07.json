@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "shared-ancestor-not-from-chimps",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Human and chimp genes match in about 99 letters in 100. What best explains why they are so close?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Humans came from today's chimps" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Today's chimps are as far from the shared ancestor as we are. Both lines parted from that ancestor, and each changed in its own way." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A shared ancestor, not long ago" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Chimps are unfinished humans" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Evolution has no finish line. Chimps have been changing for just as long as we have since the two lines parted." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Similar food makes similar DNA" },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "What an animal eats in its life does not write its genes. Genes are copied from parent to child, all the way from a shared ancestor." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The longer since two lines parted, the more copying slips pile up between them. The human and chimp lines parted from a shared ancestor fairly recently, so few slips separate them."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

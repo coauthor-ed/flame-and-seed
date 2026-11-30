@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0406-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nucleotide-adds-tail-for-coin",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "An adenine nucleotide starts with one phosphate on its sugar. What changes when two more phosphates join onto that first one?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its base turns into a protein" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding phosphates leaves the adenine ring unchanged. Proteins are chains of amino acids, not nucleotides with extra phosphates." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Its ring loses all its nitrogen" },
+      "isCorrect": false,
+      "feedback": { "en": "The two new phosphates join onto the first phosphate on the sugar's other side. The nitrogen-bearing adenine ring stays intact." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It becomes a six-carbon sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "The sugar stays a five-carbon ring even after more phosphates join on. The added pieces add to the phosphate tail, not the sugar ring." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It gains a crowded energy tail" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Chaining two more phosphates onto the first puts three crowded negative phosphates on the adenine nucleotide. The base and five-carbon sugar stay the same, while the three-phosphate tail now stores a fall of energy."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

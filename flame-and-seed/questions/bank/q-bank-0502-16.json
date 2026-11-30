@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0502-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "plant-vs-animal-osmosis-grid",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Compare a plant cell and a red blood cell across four osmosis tests. Predict Yes or No for each cell in every row."
+  },
+  "columns": [
+    {
+      "id": "plant-cell",
+      "label": { "en": "Plant cell" },
+      "note": { "en": "Phospholipid bilayer plus rigid outer cellulose fence." }
+    },
+    {
+      "id": "blood-cell",
+      "label": { "en": "Red blood cell" },
+      "note": { "en": "Phospholipid bilayer only, with no outer fence." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "In pure water, water moves into the cell by osmosis." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "In pure water, the cell keeps swelling until it bursts." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "In strong salt water, a rigid outer frame holds shape while an inner skin pulls away." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Turning water channels off stops water from crossing the bilayer completely." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "plant-cell": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "no" },
+    "blood-cell": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "plant-cell": { "en": "In pure water, water enters until outward pressure against the cellulose fence balances osmosis, so the plant cell builds turgor instead of bursting. In strong salt water, water leaves and the inner bilayer skin shrinks away from the rigid fence." },
+    "blood-cell": { "en": "Without a cellulose fence, water entering in pure water swells the blood cell until it bursts. In strong salt water, the whole cell shrivels because there is no outer frame to stay behind." }
+  },
+  "explanation": {
+    "en": "Osmosis moves water by concentration in both cells, and water still crosses the bare bilayer slowly without channels. Only the plant cell's cellulose fence separates them: it prevents bursting in pure water and stays behind during plasmolysis."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

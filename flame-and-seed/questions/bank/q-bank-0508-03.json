@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0508-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "salt-slows-fermentation-by-osmosis",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Adding a heavy spoon of salt makes idli batter rise much more slowly overnight. How does the salt slow the microbes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Osmosis floods them with water" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Water moves from the purer side inside the microbes toward the saltier batter outside, so salt pulls water out rather than flooding them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Osmosis pulls water out of them" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Salt steals electrons from NAD+" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt does not pull electrons off NAD+; it slows microbes by drawing water out of their cells through osmosis." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Salt blocks oxygen from the air" },
+      "isCorrect": false,
+      "feedback": { "en": "Fermenting microbes make batter rise using glycolysis and fermentation without oxygen, so blocking oxygen does not slow them." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Extra salt in the batter lowers the water concentration outside the microbes, so osmosis draws water out of their cells and slows fermentation."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

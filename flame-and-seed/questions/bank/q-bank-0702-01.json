@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0702-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "resting-voltage-needs-leak-channels-not-bare-bilayer",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A neuron builds its resting voltage using potassium leak channels. What happens if all potassium leak channels are blocked?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Potassium crosses the bare oil" },
+      "isCorrect": false,
+      "misconception": "small-ions-cross-bare-bilayer",
+      "feedback": { "en": "Even tiny ions with water shells cannot slip through the oily middle of a lipid bilayer. They need protein channels to cross." },
+      "probe": { "en": "In the bilayer model from earlier in the course, what happened when small ions like sodium or potassium tried to enter the oily middle?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Electrons cross the membrane" },
+      "isCorrect": false,
+      "feedback": { "en": "Neurons carry charge across their membranes using dissolved ions through protein channels, not free electrons drifting like in a copper wire." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pumps reverse and push ions out" },
+      "isCorrect": false,
+      "feedback": { "en": "Pumps still spend ATP to move sodium out and potassium in. Blocking leak channels only removes potassium's downhill exit path." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Potassium stays trapped inside" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Potassium ions stay inside because the resting pump shuts down when leak channels close." },
+      "feedback": { "en": "Even if pumps stop or run, potassium stays inside without open channels because ions cannot cross the bare lipid bilayer." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Charged potassium stays inside because potassium ions are larger than glucose molecules." },
+      "feedback": { "en": "Potassium ions are tiny, not larger than glucose. They are blocked because their charge and water shell cannot enter oil." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Potassium cannot leave because its charge and water shells keep it out of the oily core." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Potassium ions carry charge and wear water shells, so the oily middle of the lipid bilayer blocks them. Without open potassium leak channels, potassium stays trapped inside and cannot build its resting voltage."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

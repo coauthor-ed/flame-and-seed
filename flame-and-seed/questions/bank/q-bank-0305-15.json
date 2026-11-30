@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0305-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "wide-holes-destroy-osmosis",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In the Lens tank, salt is heaped on the right side of a dividing wall. Kabir widens the holes in the wall so that wrapped salt ions can walk through just as easily as water. What happens to the liquid levels on the two sides?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water rushes faster into the right side, so the right level climbs even higher than before." },
+      "isCorrect": false,
+      "feedback": { "en": "With wide holes, salt does not stay trapped on the right. Salt ions diffuse into the left side until both sides match, so water has no net tilt toward the right." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both levels stay equal because salt spreads evenly across, so water stops piling up on one side." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Liquid climbs higher on the left side because free salt ions push water away from the right side." },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Salt never pushes water toward the pure side, and with wide holes salt simply spreads evenly across both sides. Equal saltiness on both sides leaves the levels flat." },
+      "whatIf": { "text": { "en": "Suppose salt pushed water toward the pure side. Then with narrow holes that block salt, the pure side would rise instead of the salty side. That does not happen: the salty side always rises." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The right level climbs twice as fast because both wrapped salt ions and water cross the wide holes." },
+      "isCorrect": false,
+      "feedback": { "en": "Osmosis requires a wall that passes water while blocking the solute. Letting both cross turns osmosis off and leaves only ordinary diffusion, so neither side climbs." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Wide holes remove all motion across the wall, so neither water nor salt molecules bother crossing any more." },
+      "feedback": { "en": "Particles never stop moving. Both water and salt cross the wide holes freely in both directions until both sides have the same mix." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Wider holes make water molecules stick to salt ions so tightly that every ion drags one water molecule back." },
+      "feedback": { "en": "Water shells surround salt ions even with narrow holes. The levels stay equal because both salt and water now diffuse evenly across the wall." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Osmosis needs a wall that blocks solute; when salt passes too, ordinary diffusion evens both sides." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Osmosis works only because a semi-permeable wall blocks the solute while passing water. Once the holes pass salt too, ordinary diffusion spreads salt evenly across both sides and the liquid levels stay equal."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

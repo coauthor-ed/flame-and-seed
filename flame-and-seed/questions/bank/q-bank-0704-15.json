@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0704-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "cell-signals-also-need-erasers",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "What happens if a cell saves ATP by making its cyclic AMP and mRNA copies permanent instead of erasing them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Switches stay stuck turned on" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cells run fine with less waste" },
+      "isCorrect": false,
+      "misconception": "signal-needs-no-eraser",
+      "feedback": { "en": "A permanent signal cannot say 'now'. Without enzymes erasing old cyclic AMP and mRNA, the cell cannot shut off responses when cues stop." },
+      "probe": { "en": "Suppose a cell stops making a protein by halting transcription. If old mRNA copies never break down, what keeps coming off the ribosomes?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "DNA stops all transcription" },
+      "isCorrect": false,
+      "feedback": { "en": "Permanent mRNA keeps ribosomes translating the old recipe long after needed, rather than stopping DNA transcription everywhere." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Signals travel twice as quickly" },
+      "isCorrect": false,
+      "feedback": { "en": "Making a signal permanent does not speed its travel; it keeps the signal active after the message should end." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without enzymes clearing old signals, switches stay locked on after the cue stops." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Permanent mRNA and cyclic AMP bind to DNA and block the cell from copying any other gene." },
+      "feedback": { "en": "Neither mRNA nor cyclic AMP plugs DNA in that way. The problem is that lingering copies keep triggering old responses that should have ended." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without signal breakdown, cyclic AMP and mRNA never stop arriving from outside the cell." },
+      "feedback": { "en": "Cyclic AMP and mRNA are made inside the cell, not sent from outside. Without erasers, the old internal copies simply stay active too long." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Cells cut cyclic AMP in seconds and chew up mRNA in minutes to an hour so responses can reset. Permanent copies lock switches on when conditions change."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

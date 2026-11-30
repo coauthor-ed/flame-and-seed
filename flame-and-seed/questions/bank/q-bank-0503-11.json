@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0503-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "exocytosis-exports-workshop-products",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A cell sends vesicles outward by exocytosis. Where are those outgoing vesicles packed, and what do they carry?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Workshop: hormones and new wall" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Acid bag: only broken-down waste" },
+      "isCorrect": false,
+      "misconception": "exocytosis-only-removes-waste",
+      "feedback": { "en": "The acid bag cuts swallowed cargo into reusable sugars, amino acids, and fatty acids for the cell. Exocytosis packs useful exports like hormones and fresh wall on the workshop floor." },
+      "probe": { "en": "In the cell trace, what happened to the sugars, amino acids, and fatty acids cut apart inside the lysosome?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Outer wall: swallowed bath drops" },
+      "isCorrect": false,
+      "feedback": { "en": "Swallowed bath drops come inward by endocytosis at the outer wall; outgoing exocytosis vesicles are packed inside on the workshop floor." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Channels: small ions for outside" },
+      "isCorrect": false,
+      "feedback": { "en": "Small ions cross through membrane channels one by one; exocytosis uses vesicles made on the workshop floor to ship larger loads and new membrane." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Outgoing vesicles form on the workshop floor because only the workshop has a lipid bilayer that can fuse with the outer membrane." },
+      "feedback": { "en": "Every room in the cell uses the same lipid bilayer, including the lysosome. Outgoing vesicles come from the workshop floor because that is where hormones and new wall are made." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The workshop floor packs hormones and fresh membrane into outgoing vesicles that fuse with the outer wall." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Workshop vesicles carry hormones and new wall outward to feed bacteria outside the cell." },
+      "feedback": { "en": "Cells export hormones as messages and add fresh membrane to keep their own outer surface steady, not to feed bacteria." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Outgoing vesicles are packed on the workshop floor with exports like hormones and pieces of fresh wall. When each vesicle fuses with the outer membrane, it spills its load outside and adds its wall to the surface."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0402-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "double-bond-locks-fixed-kink",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Two carbon chains carry the exact same formula, each with one double bond in the middle. In one molecule both halves bend to the same side as a fixed kink, while in the other they stretch across opposite sides. Why does ordinary room warmth not simply spin the bent chain into the straight one?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both chains are actually the same molecule, because any two chains with the same formula have one shape." },
+      "isCorrect": false,
+      "misconception": "same-formula-means-same-molecule",
+      "feedback": { "en": "Same formula does not guarantee the same shape or molecule. Because the double bond cannot spin, the kinked and straight chains stay distinct molecules." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Single and double bonds both freeze solid at room temperature, so no carbon-carbon bond can ever spin." },
+      "isCorrect": false,
+      "feedback": { "en": "Only the double bond locks rotation. Carbons joined by a single bond spin freely around the link at room temperature." },
+      "whatIf": { "text": { "en": "Suppose single carbon-carbon bonds also could not spin at room temperature. Then twisting a single-bond chain would lock it into a new molecule with a fixed bend. That does not happen: carbons joined by a single bond spin freely around the link." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two physical rods sit between the middle carbons, mechanically jamming the atoms from turning." },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "A double bond is two shared electron pairs, not two physical rods. Sharing two pairs between the same carbons prevents free rotation." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A double bond locks rotation around the link, so the groups attached to each side stay in place." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sharing two electron pairs locks the link, so ordinary room jiggle cannot spin it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A double bond turns the two middle carbons into charged ions that freeze into a rigid solid crystal." },
+      "feedback": { "en": "A double bond is two shared electron pairs in a covalent molecule, not charged ions in a crystal. Sharing two pairs itself prevents rotation." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A double bond packs extra atoms between the two middle carbons, making the chain too heavy to spin." },
+      "feedback": { "en": "No extra atoms sit in a double bond; both chains have the exact same formula. Sharing two electron pairs between those carbons locks the link." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Carbons joined by a single bond spin freely, whereas a double bond locks rotation. Whatever hangs off one side of a double bond stays on that side, giving a fixed kink that room warmth cannot smear out."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-0601-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "ordered-spooling-allows-selective-unwinding",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Two metres of loose DNA could be stuffed into a nucleus without spools. Why does a cell wind it in order?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "To unwind one gene at a time" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "So DNA can do all cell work" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": {
+        "en": "DNA does not cut, pump, or run cell reactions; proteins do the work. Spooling organizes the long thread so a cell can open one recipe at a time."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Because all letters are genes" },
+      "isCorrect": false,
+      "misconception": "all-dna-is-protein-recipes",
+      "feedback": {
+        "en": "Most human DNA lies between genes rather than inside recipes. Spools let the cell locate and unwind just the gene stretch it needs."
+      },
+      "probe": {
+        "en": "Out of six billion DNA letters in a human cell, how many stretches actually carry recipes for proteins or RNA tools?"
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "To keep all genes locked shut" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Locking genes shut forever would stop the cell from reading any recipe. Ordered winding lets the cell open one gene while keeping the rest packed."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose spools existed to keep DNA locked solid without unwinding. Then no gene could ever be opened to copy a protein recipe, yet a cell unwinds one gene at a time while leaving the rest packed."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Unwinding a single gene requires ordered spools, because random tangles destroy the DNA letters inside the nucleus."
+      },
+      "feedback": {
+        "en": "Random tangles do not erase the DNA letters; they jam access so the cell cannot find or copy a gene's start."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Ordered winding keeps neighbouring stretches separate, so the cell can open one gene without tangling the rest."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Winding onto spools lets DNA fold into an enzyme that cuts its own knots free whenever a gene is read."
+      },
+      "feedback": {
+        "en": "DNA does not fold into enzymes to cut itself free; protein spools and cell machinery organize and open each stretch."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Ordered winding on protein spools packs two metres of DNA into a tiny nucleus while still letting the cell unwind and read one gene at a time."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

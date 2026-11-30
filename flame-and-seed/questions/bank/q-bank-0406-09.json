@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0406-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "body-remakes-weight-by-recycling-adp",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Every day your body spends about its own weight in ATP on cell jobs. How do your cells supply all that ATP?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They recharge the same ADP" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They build fresh ATP each time" },
+      "isCorrect": false,
+      "misconception": "atp-is-used-up-not-recycled",
+      "feedback": { "en": "Spending ATP does not destroy the molecule. It leaves intact ADP and phosphate, which the cell recharges over and over instead of building fresh molecules from scratch." },
+      "probe": { "en": "In Ajji's inverter comparison, when the home battery runs down and gets charged again, what happens to the battery itself?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They keep a huge ATP reserve" },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": { "en": "Cells hold only a few seconds' worth of ATP at once, never a full day's weight. Starch and fat hold the long-term store while ATP is rapidly recycled." },
+      "whatIf": { "text": { "en": "Suppose cells kept a huge reserve of ATP on hand. Then switching the charger off in the till sim would let jobs keep running for hours. That does not happen: every job stops within seconds once the charger is turned off." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They take ready ATP from food" },
+      "isCorrect": false,
+      "feedback": { "en": "Food provides the bigger downhill fall that powers the charger, not ready-made piles of ATP. Your cells recharge their own small till of ADP all day." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Spending ATP traps ADP inside the cell membrane, so cells recharge it only because waste cannot exit." },
+      "feedback": { "en": "Cells do not recharge ADP just because it stays inside. They reuse it because pushing one phosphate back onto ADP turns over the same small pool all day." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Cells recharge the same ADP because pushing a free phosphate back on costs no energy at all." },
+      "feedback": { "en": "Recharging ADP always goes uphill and costs more energy than ATP paid out. A bigger downhill fall from food powers the charger." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Cells reuse intact ADP and free phosphate, cycling a small till over and over all day." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Cells keep only a few seconds' worth of ATP at any moment. Because spending ATP leaves intact ADP and free phosphate, cells recharge the exact same small pool over and over, adding up to your body weight each day."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,111 @@
+{
+  "lesson": "01-02-04",
+  "name": "SnapOpener",
+  "kind": "builder (BLD)",
+  "motif": "snap-back",
+  "lighting": "night",
+  "question": "Pull two charges apart. Where is the energy kept?",
+  "hook": "Two charges pulled apart snap back together like a rubber band.",
+  "alt": "A dining table at night under a single hanging bulb, the room dark around it.",
+  "aria": "Opening film. Two glowing balls, one plus and one minus in colour, sit together over the table. They are pulled apart slowly, as if on a stretched band, and then let go. They snap back together with a flash. Kabir counts on his fingers. The question appears: Pull two charges apart. Where is the energy kept?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian dining room at night, one bare bulb hanging on a wire at the top centre, a dark green wall, a steel water jug on a shelf at the far right. A plain long dark wooden dining table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep green, warm bulb yellow, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-count-fingers"
+  ],
+  "beats": [
+    [
+      0.4,
+      "two charges side by side, touching"
+    ],
+    [
+      1.0,
+      "they are pulled apart, slowly, a stretched band between them"
+    ],
+    [
+      3.4,
+      "held far apart; the band thrums"
+    ],
+    [
+      3.8,
+      "let go: they snap together"
+    ],
+    [
+      4.0,
+      "a ring flash where they meet"
+    ],
+    [
+      4.6,
+      "Kabir slides in, counting on his fingers"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        448
+      ],
+      {
+        "t0": 4.0,
+        "r": 130,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-count-fingers",
+      "left",
+      {
+        "t": 4.6,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: two balls (warm tone and water tone, no signs drawn) at [672 -/+ d, 430], d keys [[1,30],[3.4,260],[3.8,260],[4.0,30]], a thin band between them that thins as it stretches",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      0.8,
+      672,
+      438,
+      1.25
+    ],
+    [
+      3.6,
+      672,
+      419,
+      1.1
+    ],
+    [
+      4.1,
+      672,
+      448,
+      1.4
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.45
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 18
+}

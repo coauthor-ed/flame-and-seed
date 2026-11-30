@@ -1,0 +1,108 @@
+{
+  "lesson": "03-01-04",
+  "name": "LiarOpener",
+  "kind": "DET",
+  "motif": "wrong-flip",
+  "lighting": "day",
+  "question": "Which equation is lying?",
+  "hook": "Ten slips on a bench, three of them flip to red.",
+  "alt": "A long bench in a government school yard at noon, a plain bench top.",
+  "aria": "Opening film. Ten blank slips lie in two rows. Three of them flip over one by one and show a red mark. Kabir stands with his hands on his hips. The question appears: Which equation is lying?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school yard at noon, a neem tree and a plain wall behind, a bicycle stand at the far right. A plain long wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: neem green, wall cream, dust brown, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-hands-hips"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "ten slips in two rows"
+    ],
+    [
+      2.0,
+      "the first flips and turns red"
+    ],
+    [
+      3.0,
+      "the second and third flip"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        672,
+        588
+      ],
+      {
+        "h": 90
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        486
+      ],
+      {
+        "t0": 3.2,
+        "r": 100,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-hands-hips",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: ten blank cards in two rows on the surface; three of them flip and show a red mark at 2.0 s, 2.6 s and 3.2 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      476,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      476,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 36
+}

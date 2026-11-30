@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0309-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "seed-staying-warm-implies-internal-load",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A sprouting moong seed uses sugar and oxygen, the same fuel and oxidant as a burning flame. Yet the seed stays only gently warm and grows instead of cooking itself. What does this show about what happens inside the seed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Living seeds run a different reaction from burning, releasing almost no total energy at all." },
+      "isCorrect": false,
+      "misconception": "respiration-unlike-burning",
+      "feedback": { "en": "The seed uses the same sugar-plus-oxygen reaction with the same total energy drop as burning. It stays gentle because part of the fall does work instead of all becoming heat." },
+      "probe": { "en": "In the Lens, when the zinc-copper cell ran the same reaction through a bare wire versus a motor, what changed about the heat made?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The seed only runs a slow short circuit, turning every bit of its sugar drop into gentle heat." },
+      "isCorrect": false,
+      "feedback": { "en": "A slow short circuit still turns all of its energy drop into heat and does zero work. Because the sprouting seed grows and builds new tissue, part of the drop must be caught as work." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "An internal load catches part of the electron fall as work before the rest leaves as heat." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Missing heat energy simply disappears inside the seed instead of turning into work or warmth." },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never vanishes. Every bit of the redox drop must leave as either useful work or heat, so the share that did not heat the seed must be doing work." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A living seed must contain tiny copper wires that carry its redox current." },
+      "feedback": { "en": "A load does not have to be a copper wire. Any mechanism that couples part of the electron fall to useful work acts as a load." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "An internal load holds back the sugar-oxygen drop so the seed releases less total energy per gram than a flame." },
+      "feedback": { "en": "A load changes how the drop splits between work and heat, never the total energy drop per gram of sugar." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Because the seed grows and does work from the same sugar-oxygen drop while staying gently warm, a load must catch part of the fall." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The seed runs the same sugar-and-oxygen drop as a flame, yet uses part of that fall to grow and do work while staying gently warm. That shows an internal load catches part of the fall as work before the rest leaves as heat."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0104-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dry-salt-ions-stuck",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Ajji dips both wires from a live battery into a cup of dry kitchen salt with no water. What happens to the LED?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lights up: dry salt holds ions" },
+      "isCorrect": false,
+      "feedback": { "en": "Dry salt really is made of charged sodium and chlorine atoms, but they are locked in place in the solid crystals. Without water to let them move, no current can flow." },
+      "whatIf": { "text": { "en": "Suppose ions locked in dry salt could carry current without moving. Then a lump of dry salt would light the LED with no water needed. That does not happen: removing the water from a salt-water circuit turns the LED dark, because a current needs charge that can move." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lights up: salt grains touch" },
+      "isCorrect": false,
+      "feedback": { "en": "Grains touching the wires do not carry current unless charge inside them can travel. In solid salt, the ions are stuck and cannot drift between the wires." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stays dark: ions cannot move" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stays dark: dry salt has none" },
+      "isCorrect": false,
+      "feedback": { "en": "In dry salt, each sodium atom has already lost an electron and each chlorine atom has gained one, so the ions are already there. They simply stay locked in place until water shakes them apart." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The ions in dry salt are frozen because the battery voltage is too weak to melt the salt." },
+      "feedback": { "en": "A battery does not need to melt salt to make salt water conduct. Water lets the ions move by shaking them apart at room temperature." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Solid salt grains have air gaps between them, so electrons cannot jump across the dry cup." },
+      "feedback": { "en": "Even in salt water, free electrons never jump through the salt. Current across salt needs mobile ions, and solid salt holds its ions locked in place." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Dry salt holds ions, yet without water to free them they stay locked and cannot drift." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A current needs charge that can move. Dry kitchen salt is made of ions, but without water to separate them they are stuck in place, so the LED stays dark."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

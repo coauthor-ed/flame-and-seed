@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0105-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-swap-te-and-i",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Tellurium weighs slightly more than iodine, yet Mendeleev put tellurium before iodine in his table. Why did he break his own mass rule for those two cards?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Strict mass is always the true rule, so breaking it for those cards was wrong" },
+      "isCorrect": false,
+      "misconception": "mass-orders-the-table",
+      "feedback": { "en": "Putting iodine before tellurium by mass drops iodine into the oxygen family and tellurium into the fluorine family, where neither fits. Mass was almost the right order, not the exact rule." },
+      "whatIf": { "text": { "en": "Suppose strict atomic mass were always the true rule for families. Then iodine (126.9) would sit before tellurium (127.6) and behave like oxygen and sulphur, while tellurium would behave like chlorine. That does not happen: iodine acts like chlorine and bromine, so mass alone cannot be the exact rule." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A copying slip on the train put the heavier tellurium card in the earlier box" },
+      "isCorrect": false,
+      "feedback": { "en": "The swap was deliberate, not a slip. Mendeleev saw that iodine acts like chlorine and bromine, and tellurium acts like oxygen and sulphur, so he trusted the families over mass." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Strict mass order put both cards into families whose behaviour did not match" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "He already knew iodine held more protons, because Rutherford had counted them" },
+      "isCorrect": false,
+      "feedback": { "en": "Nobody knew what a proton was in 1869; Mendeleev died before protons were discovered. He swapped the cards purely because of how tellurium and iodine behaved." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Atomic mass never matches element families anywhere in the table, so Mendeleev had to swap most cards." },
+      "feedback": { "en": "Mass actually matched the families for almost all 63 elements. Tellurium and iodine stood out precisely because mass worked nearly everywhere else." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Iodine acts like chlorine, not sulphur, so mass order put both cards in the wrong column." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Strict mass order stops working for every heavy element above mass 100, so he had to swap them." },
+      "feedback": { "en": "Atomic mass still put almost all heavy elements into the right families. Tellurium and iodine were a rare pair where mass order clashed with chemical behaviour." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Strict mass order placed iodine (126.9) in the oxygen family and tellurium (127.6) in the fluorine family, where neither element fits. Mendeleev swapped them so each landed in the family it actually behaves like, showing that something deeper than mass orders the table."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

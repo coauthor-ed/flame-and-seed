@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0202-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-repulsion-random-shapes",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Suppose electron pairs around an atom stopped repelling each other completely. You inspect ten molecules, each with one carbon atom holding four shared electron pairs. What would you see?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Flat crosses form on all ten, because four shared pairs always lie flat in one plane." },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Four pairs do not lie in a flat cross even with repulsion, and without repulsion nothing keeps them in one plane at all." },
+      "whatIf": { "text": { "en": "Suppose four shared electron pairs always lay flat in one plane. Then four pairs around carbon would form a flat 90-degree cross instead of lifting into three dimensions. They do not: four real pairs spread into a 3D pyramid at about 109 degrees." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rigid sticks keep all ten identical, so every molecule still holds the exact same shape." },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "A covalent bond is a blurry shared electron cloud, not a rigid stick. Without repulsion between clouds, nothing locks the bonds at fixed angles." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neat cubes form on all ten, because atoms always pack themselves at right angles." },
+      "isCorrect": false,
+      "feedback": { "en": "Right angles do not appear on their own. Without repulsion between negative clouds, the pairs pile up or cross through each other instead of lining up neatly." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Random shapes show up on each one, because the clouds pile up or drift anywhere." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without repulsion, the positive nucleus can no longer hold the four pairs around carbon, so they fall off randomly." },
+      "feedback": { "en": "The positive nucleus still attracts negative electrons. What is missing is repulsion between pairs, so the clouds stay around carbon but drift into random shapes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without like charges pushing apart, nothing fixes the angles, so each cloud stays wherever a nudge leaves it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without repulsion, carbon randomly gains or loses extra electrons in each molecule, giving every one a different count." },
+      "feedback": { "en": "Each molecule still has four shared pairs around carbon. The shapes vary because nothing pushes those four clouds into fixed directions." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Every molecule of the same kind shares one fixed shape only because like-charge repulsion pushes its electron clouds into the furthest arrangement. Turn off repulsion, and the clouds drift wherever the last nudge leaves them."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0704-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "bidirectional-sugar-for-minerals-trade",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A tree's roots have white fungal threads packed with carriers. What does the fungus hand the tree in return for sugar?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Extra starch from dark soil" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Plants make their own sugar and starch in leaves, not from soil. The tree gives sugar to the fungus, not the other way round." },
+      "probe": { "en": "Where does a green plant actually make its sugar, and what happened to the fungus when the tree gave no sugar in the simulation?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Soil phosphorus and nitrogen" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oxygen gas from air pockets" },
+      "isCorrect": false,
+      "feedback": { "en": "Mycorrhizal fungi trade soil minerals like phosphorus and nitrogen for leaf sugar, rather than pumping oxygen gas into roots." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sunlight trapped underground" },
+      "isCorrect": false,
+      "feedback": { "en": "Underground threads receive no sunlight to trap. The fungus grows using sugar made by sunlit leaves above ground." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Bare roots cannot absorb water on their own, so fungal threads bring phosphorus and nitrogen." },
+      "feedback": { "en": "Tree roots can absorb water by themselves. Fungal threads help mainly because they are far finer than root hairs and reach more soil minerals." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Finer fungal threads mine scarce soil minerals and trade them for the tree's leaf sugar." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Fungal threads act as green food-makers underground, creating new phosphorus and nitrogen atoms." },
+      "feedback": { "en": "Fungi have no chlorophyll and cannot make new atoms. They mine existing phosphorus and nitrogen from soil in exchange for leaf sugar." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In a mycorrhiza partnership, the tree sends sugar from its leaves to the fungus, and the fine fungal threads mine soil phosphorus and nitrogen for the tree."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l01-02-03-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-02-03/blk-l01-02-03-s00-open.md",
+  "image": {
+    "src": "media/L01-02-03/open-bg.jpg",
+    "alt": "A grey afternoon in a bedroom during a power cut, a desk under a window with rain clouds."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L01-02-03/CombOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T01:54:31.257Z"
+  }
+}

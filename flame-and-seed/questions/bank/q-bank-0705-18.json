@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0705-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "head-only-meristem-cannot-mend-tail",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Why can an animal with dividing reserves only at its head tip not mend a cut on its tail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Head tips have no stop signals" },
+      "isCorrect": false,
+      "feedback": { "en": "Stop signals are not the missing piece here. The tail wound cannot heal because damage signals act locally and there are no nearby dividing reserves." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tail cells hold no body DNA" },
+      "isCorrect": false,
+      "misconception": "different-cells-different-dna",
+      "feedback": { "en": "Every tail cell carries the whole DNA tape, just with non-tail pages closed. The tail fails to mend because no stem cells sit near the wound to respond." },
+      "probe": { "en": "From Gurdon's frog experiment earlier, what genes do specialised body cells carry compared with the fertilised egg?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Reserves must sit near damage" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Damage signals block division" },
+      "isCorrect": false,
+      "feedback": { "en": "Damage signals wake nearby stem cells to divide rather than blocking them. The cut stays unmended because no dividing reserves sit near the tail." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Reserves must sit near damage because head tip cells hold no DNA for tail tissues." },
+      "feedback": { "en": "Head tip cells carry the exact same DNA tape as tail cells. Reserves belong near damage because wound signals act locally around the cut." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Damage signals act locally around a cut, so only nearby stem cells wake to mend it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Damage signals fade quickly, and tail muscles have no way to receive signals from blood." },
+      "feedback": { "en": "Tail tissues do receive blood signals. The cut stays unmended because wound repair relies on local damage signals waking nearby stem cells." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Damage signals act locally near a wound, so an animal keeps stem cells scattered where injuries may happen. Reserves stuck at the head tip never hear a cut on the tail."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,130 @@
+{
+  "lesson": "03-09-01",
+  "name": "InverterOpener",
+  "kind": "POE",
+  "motif": "dead-spark",
+  "lighting": "night",
+  "question": "Where did the electrons go inside the battery?",
+  "hook": "A dead light, a battery, and a signal along the wire.",
+  "alt": "A cupboard under the stairs at dusk, a plain concrete shelf.",
+  "aria": "Opening film. The lights are off. A heavy battery sits on a shelf. A small bright signal runs along its wire from one plate to the other and a small lamp glows. Kabir stands watching. The question appears: Where did the electrons go inside the battery?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A dim Indian stairwell cupboard at dusk, a concrete stair above on the left, a plain wall behind, a dusty window at the far right. A plain concrete shelf runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, dusk blue, dust brown, small lamp yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-stand-watch"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a battery on the shelf"
+    ],
+    [
+      1.5,
+      "the lights are out"
+    ],
+    [
+      2.5,
+      "a signal runs along the wire"
+    ],
+    [
+      4.0,
+      "the lamp glows"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-led-battery",
+      [
+        672,
+        560
+      ],
+      {
+        "h": 150
+      }
+    ],
+    [
+      "zip",
+      "wire",
+      [
+        560,
+        488
+      ],
+      [
+        790,
+        488
+      ],
+      {
+        "t0": 2.5,
+        "dur": 1.2,
+        "bend": -30,
+        "tone": "gold"
+      }
+    ],
+    [
+      "ring",
+      [
+        790,
+        478
+      ],
+      {
+        "t0": 4.0,
+        "r": 90,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-stand-watch",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      448,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.55
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 8
+}

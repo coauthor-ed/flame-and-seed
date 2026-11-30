@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0401-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "three-bond-world-breaks-skeletons",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Kabir flips a dial so carbon forms only three bonds instead of four, while keeping the exact same six-carbon zigzag skeleton drawn on the board. What happens to the meaning of that skeleton in Kabir's three-bond world?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The zigzag stops working altogether, because skeleton drawings need four bonds lying flat like a cross." },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Four bonds around carbon point in three dimensions, not flat like a cross. Switching to three bonds is what actually flattens each carbon into a triangle." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "End carbons disappear from the drawing, because three-bond carbons can no longer link into a six-carbon chain." },
+      "isCorrect": false,
+      "feedback": { "en": "A three-bond carbon can still bond to two carbon neighbours to make a six-carbon chain. What changes is how many leftover bonds hold hydrogen and the chain's 3D shape." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hidden hydrogens fall at every corner, because each carbon loses a bond and flattens into a triangle." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hidden hydrogens stay the same at every corner, because every carbon still holds four hydrogens anyway." },
+      "isCorrect": false,
+      "misconception": "carbon-always-holds-four-hydrogens",
+      "feedback": { "en": "Each carbon fills only its allowed bond total, not a fixed four hydrogens. With three bonds per carbon, ends hold two hydrogens and middle carbons hold only one." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Skeleton shorthand relies on every carbon forming exactly four bonds. With only three bonds, every corner carries one fewer hydrogen and each carbon turns into a flat triangle, flattening the whole chain."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

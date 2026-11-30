@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0702-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "pumps-spend-atp-to-maintain-gradient-against-leaks",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Open leak channels constantly drain a resting neuron's ion gradients. How does the neuron keep its resting battery charged?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells make fresh ions from ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "ATP does not turn into sodium or potassium ions. Pumps spend ATP energy to push existing ions back uphill." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pumps use ATP to rebuild them" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Channels push ions uphill alone" },
+      "isCorrect": false,
+      "misconception": "channels-push-uphill",
+      "feedback": { "en": "Leak channels only let ions drift downhill from crowded to scarce. Moving ions back uphill takes pumps spending ATP." },
+      "whatIf": { "text": { "en": "Suppose leak channels could push ions uphill on their own without ATP. Then switching pumps off would leave the resting voltage steady at minus seventy, yet turning pumps off makes the voltage drain toward zero." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "ATP charges the oily bilayer" },
+      "isCorrect": false,
+      "feedback": { "en": "The lipid bilayer carries no charge of its own. The stored voltage comes from ion gradients maintained by ATP-spending pumps." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "ATP is spent because leak channels let ions drift downhill and pumps push them back." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pumps rebuild leaking gradients because leak channels only open when ATP binds." },
+      "feedback": { "en": "Leak channels stay open without ATP. Pumps spend ATP because ions keep drifting downhill through those always-open leaks." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Open leak channels still allow drift, because the oily bilayer itself burns ATP at rest." },
+      "feedback": { "en": "The lipid bilayer uses no ATP. Pumps embedded in the membrane spend ATP to keep pushing sodium out and potassium in." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Leak channels stay open at rest, letting potassium drift out and sodium drift in. Ion pumps must continually spend ATP to push those ions back uphill and keep the resting battery charged."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

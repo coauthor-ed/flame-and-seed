@@ -1,0 +1,124 @@
+{
+ "lesson": "02-03-01",
+ "kind": "physics-ish (L02), has a picture",
+ "name": "GheeOpener",
+ "motif": "drop",
+ "lighting": "day",
+ "question": "Why do the ghee beads never mix in?",
+ "hook": "Three drops of ghee land on the dal, and stay drops.",
+ "alt": "A kitchen counter at lunchtime, an empty steel surface under a window.",
+ "aria": "Opening film. Drops of golden ghee fall one by one into a wide bowl of dal. Each lands, ripples and stays a separate bead floating on top. Kabir rests his chin in his hands and watches. The question appears: Why do the ghee beads never mix in?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home kitchen at lunchtime, a window with soft green leaves outside on the left, a small steel rack of plates and a pressure cooker at the far right of the back wall. A plain grey stone kitchen counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm cream walls, grey stone, steel, leaf green, noon light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "the bowl of dal is there"
+  ],
+  [
+   1.2,
+   "first drop lands and stays a bead"
+  ],
+  [
+   2.2,
+   "second drop"
+  ],
+  [
+   3.2,
+   "third drop"
+  ],
+  [
+   4.0,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   5.0,
+   "the beads drift and never spread"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "bowl",
+   [
+    700,
+    350
+   ],
+   {
+    "w": 440,
+    "deep": 75,
+    "tone": "gold"
+   }
+  ],
+  [
+   "drops",
+   [
+    700,
+    350
+   ],
+   {
+    "times": [
+     1.2,
+     2.2,
+     3.2
+    ],
+    "xs": [
+     -90,
+     40,
+     120
+    ],
+    "tone": "warm",
+    "r": 15
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.0,
+    "h": 0.4
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   340,
+   1.45
+  ],
+  [
+   6.0,
+   700,
+   340,
+   1.55
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "needsCutouts": [],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10
+}

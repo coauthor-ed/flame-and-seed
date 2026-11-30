@@ -1,0 +1,120 @@
+{
+ "lesson": "07-02-02",
+ "kind": "biology (L05)",
+ "name": "WaveOpener",
+ "motif": "domino-wave",
+ "lighting": "day",
+ "question": "How does a wave run along a nerve?",
+ "hook": "A row of tiles lifts one after another and the wave runs along the row.",
+ "alt": "An empty cricket stadium stand at golden hour, a plain low railing ledge across the width.",
+ "aria": "Opening film. On the ledge of the empty stand a long row of small tiles stands in a line. A spark touches the first tile. It lifts up and turns green, then the next, then the next, and a wave runs the whole length of the row. Every tile moves only once and rests grey for a moment after. Ajji points. The question appears: How does a wave run along a nerve?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A warm golden-hour sky with a few thin clouds. Behind, the empty curved stone tiers of a cricket stadium stand in soft rows with plain empty seats, and a tall plain floodlight mast at the far left. In the foreground a low painted railing ledge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with plain vertical bars in cream and green. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: golden hour orange, stadium grey, seat green, cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a row of tiles"
+  ],
+  [
+   1,
+   "the first tile lifts"
+  ],
+  [
+   2,
+   "the wave runs along"
+  ],
+  [
+   4,
+   "it reaches the end"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "spark",
+   [
+    380,
+    478
+   ],
+   [
+    960,
+    478
+   ],
+   {
+    "t0": 1,
+    "dur": 3,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    438
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a row of sixteen small tiles (lite, 22 wide, 50 tall) standing at y 530 from x 380 to x 960; from 1.0 s each tile lifts to 90 tall (leaf tone) in turn, left to right, 0.18 s apart, then settles back",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 18,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

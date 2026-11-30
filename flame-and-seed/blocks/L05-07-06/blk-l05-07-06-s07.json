@@ -1,0 +1,26 @@
+{
+  "id": "blk-l05-07-06-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-07-06/blk-l05-07-06-s07.md",
+  "image": {
+    "src": "media/L05-07-06/blk-l05-07-06-s07.jpg",
+    "alt": "A completed picture of fat leaving the body as breath, exhaled carbon dioxide carrying away the mass, the full power chain shown end to end."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "all-of-that": {
+        "x": 0.188,
+        "y": 0.375,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

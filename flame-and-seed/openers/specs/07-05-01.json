@@ -1,0 +1,155 @@
+{
+ "lesson": "07-05-01",
+ "kind": "biology (L05)",
+ "name": "WhyBigOpener",
+ "motif": "heap-to-body",
+ "lighting": "day",
+ "question": "What turns a heap of cells into a body?",
+ "hook": "A heap of cells becomes a body only when signals link it.",
+ "alt": "A shady courtyard in the morning, a plain stone washing platform.",
+ "aria": "Opening film. On the stone platform one cell divides again and again into a shapeless heap of sixteen, all alike. Gold signals pass between them. Then the heap arranges itself into a neat body: an outer layer of green cells round a core of orange ones. Kabir shrugs. The question appears: What turns a heap of cells into a body?",
+ "backdropFrom": "media/L03-05-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian shady courtyard in the morning, a charpai bed at the far left, a green creeper on the wall behind. A plain stone washing platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, creeper green, rope brown, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "one cell"
+  ],
+  [
+   1,
+   "it divides into a heap"
+  ],
+  [
+   3.4,
+   "a shapeless heap"
+  ],
+  [
+   4,
+   "signals pass between the cells"
+  ],
+  [
+   4.8,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    443
+   ],
+   {
+    "r": 60,
+    "splits": [
+     1,
+     2.2,
+     3.4
+    ],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "zip",
+   "s1",
+   [
+    600,
+    413
+   ],
+   [
+    760,
+    413
+   ],
+   {
+    "t0": 4,
+    "dur": 0.6,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "s2",
+   [
+    610,
+    483
+   ],
+   [
+    740,
+    483
+   ],
+   {
+    "t0": 4.4,
+    "dur": 0.6,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    423
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   453,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   458,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 23,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

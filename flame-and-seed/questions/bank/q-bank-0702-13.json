@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0702-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "chemical-messenger-crosses-synapse-via-exocytosis",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "An action potential reaches a sensory neuron's tip at a synapse. How does the message cross the gap to the next cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Vesicles spit a chemical out" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Electrons spark across the gap" },
+      "isCorrect": false,
+      "misconception": "nerve-carries-electrons-like-wire",
+      "feedback": { "en": "An electrical wave stops at the neuron tip. A synapse relies on a chemical messenger diffusing across the gap instead." },
+      "probe": { "en": "In the synapse simulation, what happened to the motor neuron when the sensory tip's vesicles were emptied?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Exocytosis dumps cell waste out" },
+      "isCorrect": false,
+      "misconception": "exocytosis-only-removes-waste",
+      "feedback": { "en": "Exocytosis does not only remove rubbish. At a synapse, vesicles fuse with the tip membrane to release a neurotransmitter that bridges the gap." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Calcium ions carry the wave over" },
+      "isCorrect": false,
+      "feedback": { "en": "Calcium enters the sensory tip to trigger vesicle fusion, rather than carrying the signal across to the next cell." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Tip vesicles spit a chemical because the arriving wave pushes calcium across." },
+      "feedback": { "en": "Calcium enters the sensory tip to make vesicles fuse; the neurotransmitter crosses the gap, not calcium carrying the wave." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Arriving voltage opens calcium gates, making vesicles fuse and release the hormone adrenaline." },
+      "feedback": { "en": "Calcium gates do trigger vesicle fusion, but neurons release neurotransmitter into the narrow synapse, not adrenaline into blood." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Calcium entry makes tip vesicles fuse by exocytosis to release neurotransmitter." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "An electrical wave cannot jump a synaptic gap. Instead, calcium enters the tip and triggers exocytosis so vesicles spit neurotransmitter across to receptors on the next cell."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

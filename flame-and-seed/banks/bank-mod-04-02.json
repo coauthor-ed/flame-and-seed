@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-04-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "IV.2 Hydrocarbons - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0402-01.json", "type": "mcq-single@2", "topicId": "what-makes-a-molecule-an-alkane", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-04-02-01.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-02.json", "type": "mcq-single@2", "topicId": "why-cylinder-gas-is-liquid-inside", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-04-02-01.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-03.json", "type": "mcq-single@2", "topicId": "why-fuels-boil-over-a-range", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-02-01.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-04.json", "type": "predict-grid@1", "topicId": "real-world-vs-methane-stickiness-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-04-02-01.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-05.json", "type": "mcq-single@2", "topicId": "isomers-differ-in-properties", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-04-02-02.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-06.json", "type": "mcq-single@2", "topicId": "why-c2h4-needs-double-bond", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-02-02.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-07.json", "type": "mcq-single@2", "topicId": "double-bond-locks-fixed-kink", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-04-02-02.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-08.json", "type": "match-categorize@1", "topicId": "same-molecule-vs-isomer-vs-different-formula", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 125, "practice": "weekly", "afterLesson": "lessons/les-04-02-02.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-09.json", "type": "mcq-single@2", "topicId": "why-wax-beats-charcoal-per-gram", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-04-02-03.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-10.json", "type": "mcq-single@2", "topicId": "why-fat-holds-twice-energy-of-sugar", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-02-03.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-11.json", "type": "mcq-single@2", "topicId": "why-hydrocarbons-are-oily", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-02-03.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-12.json", "type": "mcq-single@2", "topicId": "methane-longest-fall-on-scoreboard", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-04-02-03.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-13.json", "type": "mcq-single@2", "topicId": "why-co2-cannot-burn", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-04-02-04.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-14.json", "type": "mcq-single@2", "topicId": "water-sand-rust-bottom-of-hill", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-02-04.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-15.json", "type": "mcq-single@2", "topicId": "pushing-co2-back-up-costs-energy", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-04-02-04.json", "chapterId": "flame-and-seed/mod-04-02"},
+    {"ref": "questions/bank/q-bank-0402-16.json", "type": "sequence-order@1", "topicId": "carbon-scoreboard-longest-to-zero-fall-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-04-02-04.json", "chapterId": "flame-and-seed/mod-04-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

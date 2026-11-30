@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0901-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "sterile-worker-bee-shows-honest-boundary-like-mule",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A sterile worker bee feeds, flies, and repairs cells, yet never lays eggs. Does this disprove the closed-loop model of life?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: one missed sign refutes it" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "The closed-loop model is not a rigid seven-signs checklist. It names the arrows running inside the bee's cells and marks honestly that lineage stops." },
+      "probe": { "en": "Think of Ajji's mule card: how did the closed-loop model handle a living animal that leaves no offspring?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: non-breeders are not alive" },
+      "isCorrect": false,
+      "feedback": { "en": "A worker bee's cells maintain walls, catch energy, and rebuild proteins every minute. Calling it non-living fails the basic test, just like calling a mule dead." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: exceptions never touch rules" },
+      "isCorrect": false,
+      "misconception": "one-exception-does-not-count",
+      "feedback": { "en": "Science does not shrug off exceptions. The loop model succeeds because it predicts exactly where the bee's cell arrows run and where the lineage arrow stops." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: cells run but lineage stops" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every cell in the bee runs full energy loops, and the model names exactly which arrow stops." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Worker bees keep running cell loops, stopping reproduction only because insects lack DNA." },
+      "feedback": { "en": "Every cell in a worker bee carries DNA and ribosomes to repair proteins. Its lineage stops because it is sterile, not because it lacks DNA." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Lineage stops while cells run, because worker bees burn sugar with a vital spark rather than enzymes." },
+      "feedback": { "en": "Worker bees use the same protein enzymes and ATP staircase as other cells. The model stays honest by naming which arrow stops at the organism level." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Like Ajji's mule, a sterile worker bee runs full closed loops inside every cell while its own lineage stops. The closed-loop model is honest at boundary cases rather than pretending a single checklist settles them."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

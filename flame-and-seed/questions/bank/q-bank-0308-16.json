@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0308-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "shared-molecule-coupling-in-seed",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A diya flame and a sprouting moong seed both run strongly downhill reactions. Yet the diya only warms the air, while the seed builds new uphill molecules. Inside a living seed, what takes the place of Ajji's waterwheel?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tiny spinning wheels inside each cell that push uphill reactions forward with zero heat lost." },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": { "en": "Living cells do not use spinning waterwheels, and nothing in nature couples with zero heat lost. Every coupled lift still wastes part of its fall as heat." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No connection at all, because downhill heat released nearby automatically lifts uphill reactions." },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "Proximity is not coupling. Without a link, a downhill reaction only makes heat, just like a diya flame or a tap running into an empty sink." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two reactions sharing a molecule so a larger downhill fall pays for an uphill lift." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "A special life-spark inside the seed that runs uphill reactions without needing any downhill fall." },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "There is no special life-spark that bypasses energy rules. A seed builds uphill molecules only by coupling every uphill step to a larger downhill fall." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Inside a living seed, two reactions share a molecule so a bigger downhill fall pays for a smaller uphill lift. Without that shared link, a downhill drop becomes a flame that only makes heat."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

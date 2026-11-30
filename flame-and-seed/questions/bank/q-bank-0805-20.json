@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0805-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "selection-cannot-invent",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Beetles in a field all lack any gene for resisting a spray, and no new slip gives one. Farmers spray for twenty years. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Spraying builds it up in time" },
+      "isCorrect": false,
+      "misconception": "selection-creates-traits",
+      "feedback": { "en": "Spraying only removes beetles. With no resistant beetle to keep, there is nothing for selection to build on." },
+      "probe": { "en": "When the climate changed, what happened to the finches that were all identical? What was missing for selection to work on?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The beetles get used to it" },
+      "isCorrect": false,
+      "misconception": "body-becomes-resistant",
+      "feedback": { "en": "Even if one beetle's body coped a little better, that is not passed on. What a body gains in its life never reaches its eggs." },
+      "whatIf": { "text": { "en": "Suppose a beetle that got used to the spray passed that on. Then each new generation would start out tougher than the last. That does not happen: what a body gains in life is not inherited, as Weismann's mice showed." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They keep dying; nothing to sort" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "They evolve it, since they must" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Need does not make a gene. The identical finches did not evolve when the climate changed; they all died." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Selection can only sort the variants that are already there." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Strong pressure makes new genes appear." },
+      "feedback": { "en": "Pressure only sorts. With no variant to favour, the identical finches all died when the climate shifted." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bodies toughen up and pass it on." },
+      "feedback": { "en": "Changes in a body's life are not inherited. Weismann's mice were still born with full tails." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Selection sorts; it never invents. With no resistant variant to favour, the spray keeps killing and there is nothing to sort."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

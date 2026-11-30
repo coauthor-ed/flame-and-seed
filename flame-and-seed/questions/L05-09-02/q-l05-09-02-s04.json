@@ -1,0 +1,62 @@
+{
+  "id": "q-l05-09-02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir asks why a leaf \"does not just absorb every colour and be black, since black absorbs the most\". Set that question aside; it returns in three lessons. For now: a photon of green light hits a chlorophyll. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It most likely passes by or bounces off. Green's energy matches no gap between chlorophyll's rungs, so this chlorophyll lifts no electron. Green photons that get out of the leaf are the ones you see."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is absorbed and lifts an electron a little way."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Electrons take whole rungs or nothing, so there is no little way. A photon that fits no rung lifts no electron in this chlorophyll. A whole leaf still keeps about three green photons in four, because they bounce around inside it, but it sends back more green than any other colour, which is why it looks green."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is absorbed and turned into heat."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A leaf does warm in the sun, but one chlorophyll seldom catches a green photon at all: green fits none of its rungs. More green leaves a leaf than any other colour, which is why it looks green."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is absorbed and lifts two electrons half way."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One photon lifts one electron one whole rung. There is no half."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A photon is a packet. A lift happens only when its energy equals a gap. Chlorophyll's gaps are red-sized and blue-sized. Green matches neither, so one chlorophyll seldom catches it, and a leaf sends back more green than any other colour."
+  },
+  "hints": [],
+  "tags": [
+    "mod-05-09"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

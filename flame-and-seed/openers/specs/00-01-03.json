@@ -1,0 +1,124 @@
+{
+ "lesson": "00-01-03",
+ "kind": "prologue",
+ "name": "SeedRaceOpener",
+ "motif": "two-bowls",
+ "lighting": "day",
+ "question": "Why did boiling stop the seeds?",
+ "hook": "Two bowls of soaked seeds sit side by side and only one grows a white tip.",
+ "alt": "A sunlit kitchen windowsill, a plain stone sill across the width.",
+ "aria": "Opening film. On the windowsill two bowls of soaked seeds stand side by side. The right bowl still steams: those seeds were boiled. In the left bowl tiny white root tips poke out and grow. The right bowl stays still. Kabir rests his chin in his hands. The question appears: Why did boiling stop the seeds?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright sunlit window with a plain white frame and pale curtains tied back, white daylight streaming in. A cream wall below the window and a small plain empty plant stand at the far right. In the foreground a deep stone windowsill, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of pale grey stone with a thin darker lip. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: daylight white, pale stone, cream, soft green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [
+  "prop-moong-bowl",
+  "prop-moong-bowl"
+ ],
+ "beats": [
+  [
+   0.4,
+   "two bowls of soaked seeds"
+  ],
+  [
+   1.5,
+   "a white tip pokes out of the left bowl"
+  ],
+  [
+   4.0,
+   "the right bowl stays still"
+  ],
+  [
+   4.8,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-moong-bowl",
+   [
+    560,
+    556
+   ],
+   {
+    "h": 110
+   }
+  ],
+  [
+   "prop",
+   "prop-moong-bowl",
+   [
+    784,
+    556
+   ],
+   {
+    "h": 110
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    404
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small white root tip (lite) pokes out of the left bowl at [560,470] at 1.5 s and grows 40 px tall by 4.0 s; the right bowl at [784,470] shows a slow soft swell of the seeds only",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   454,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   459,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "prop-moong-bowl"
+ ],
+ "duration": 10,
+ "handTuned": "two bowls of soaked moong; the right one still steams (boiled); white root tips poke out of the left bowl only"
+}

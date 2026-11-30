@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-03-03-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-03/blk-l02-03-03-s07.md",
+  "image": {
+    "src": "media/L02-03-03/blk-l02-03-03-s07.jpg",
+    "alt": "Three kinds of pull between molecules drawn as three ropes of different thickness, with a bent water molecule on a screen and a lone-pair switch."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "water-s-hydrogen": {
+        "x": 0,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "kabir-is-looking": {
+        "x": 0.272,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

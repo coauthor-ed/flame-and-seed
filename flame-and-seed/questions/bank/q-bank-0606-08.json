@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0606-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "lac-induction-causal-sequence",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order the four steps that switch the lac operon on when lactose enters the bath, from first to last, and set aside the two decoys."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "The bent repressor loses its grip and lets go of the DNA site" } },
+    { "id": "b", "text": { "en": "Lactose enters the cell and some turns into allolactose" } },
+    { "id": "c", "text": { "en": "The copyist moves forward and copies all three genes onto one mRNA" } },
+    { "id": "d", "text": { "en": "Allolactose bumps into the repressor's second pocket and bends it" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "The bacterium senses milk sugar and tells its promoter to start" } },
+    { "id": "f", "text": { "en": "The repressor stays gripped to DNA and carries lactose to ribosomes" } }
+  ],
+  "explanation": {
+    "en": "Allolactose forms from incoming lactose, bumps into the repressor's second pocket, and bends it off the DNA so the copyist can move forward and copy all three genes. Neither decoy happens: the cell does not sense or command its promoter, and the repressor never carries lactose to ribosomes."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

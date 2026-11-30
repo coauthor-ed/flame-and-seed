@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0508-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "enzyme-speed-cap-explains-unlimited-o2-fermentation",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In Kabir's unlimited-oxygen world, blood delivers endless oxygen to leg muscles instantly. Yet during an all-out ten-second sprint, the runner's calves still produce a little lactate. Why does fermentation still run when oxygen is unlimited?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Muscle cells run out of glucose quickly, and fermentation is the only pathway that can make ATP without any sugar." },
+      "isCorrect": false,
+      "feedback": { "en": "Glycolysis and fermentation both need glucose as their fuel; no respiration pathway makes ATP without fuel. Peak sprint demand overflows into fermentation because the short pipeline is faster." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Muscle cells keep making lactate even with oxygen because NAD+ is used up like fuel and cannot be reused." },
+      "isCorrect": false,
+      "misconception": "nad-used-up",
+      "feedback": { "en": "NAD+ is a reusable carrier, not a spent fuel. In the powerhouse, the electron transport chain empties NADH back into NAD+ whenever its enzymes can keep pace." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Without fermentation, NADH from glycolysis would still empty on its own, yet muscle prefers making lactate." },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "Full NADH never drops its electrons on its own; it needs a puller such as pyruvate or the powerhouse chain. Muscle ferments at peak sprint speed because the powerhouse enzymes hit their speed cap." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Powerhouse enzymes turn over slower than the short pipeline, so peak sprint demand still overflows into lactate." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Even when oxygen is plentiful, the powerhouse is capped by how fast its enzymes turn over. During an all-out sprint, glycolysis runs faster than the powerhouse can empty NADH, so excess pyruvate takes the electrons as lactate."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

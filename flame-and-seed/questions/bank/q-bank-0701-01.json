@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0701-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "signal-crosses-wall-via-receptor-bend",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A blood messenger fits a liver cell receptor on the outside. How does its message get inside the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The messenger enters the cell" },
+      "isCorrect": false,
+      "misconception": "signal-must-enter-cell",
+      "feedback": { "en": "The messenger stays outside the cell membrane. Its fit bends the receptor, passing the message in without crossing." },
+      "probe": { "en": "In the liver cell simulation, where did the blood messenger stop, and what carried the message inside?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The bent receptor shifts inside" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The receptor punches a tiny hole" },
+      "isCorrect": false,
+      "feedback": { "en": "No hole opens in the membrane. The receptor spans the membrane and changes shape on its inner face when bent." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The cell pulls the membrane in" },
+      "isCorrect": false,
+      "feedback": { "en": "The membrane stays intact in place. Only the receptor protein changes shape to free a G protein inside." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The inner face changes across the membrane because binding bends the receptor's outer fold." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The bent receptor shifts its inner face because the blood messenger punches a hole beside it." },
+      "feedback": { "en": "No hole is punched in the membrane. The receptor protein spans the membrane and changes shape when touched." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Shifting its inner end passes the signal because liver cells hold no enzymes inside." },
+      "feedback": { "en": "Liver cells are full of enzymes inside, including the sugar-bank enzymes that the relay switches on." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The blood messenger never crosses the liver cell membrane. Fitting the outer receptor bends its fold, changing its inner shape to free a G protein inside."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

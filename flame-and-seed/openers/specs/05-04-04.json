@@ -1,0 +1,183 @@
+{
+ "lesson": "05-04-04",
+ "kind": "biology (L05)",
+ "name": "GalleryOpener",
+ "motif": "three-jars",
+ "lighting": "night",
+ "question": "Which of the three hidden enzymes is which?",
+ "hook": "A dropper gives three covered jars one drop each, and each jar reacts in its own way.",
+ "alt": "An old laboratory bench at dusk, a plain bench top.",
+ "aria": "Opening film. Three jars stand on a table at night, each with a blank card. A dropper gives each jar one gold drop. The first jar fizzes. The second jar turns from blue to gold. The thick orange jelly in the third runs thin and sinks. Ajji holds up a finger. The question appears: Which of the three hidden enzymes is which?",
+ "backdropFrom": "media/L03-03-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian laboratory at dusk, dark wooden cupboards on the back wall at the far left, a single window with a purple sky. A plain dark wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, dusk purple, glass green, warm lamp yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "three jars with blank cards"
+  ],
+  [
+   1.4,
+   "the first fizzes"
+  ],
+  [
+   2.8,
+   "the second changes colour"
+  ],
+  [
+   4.2,
+   "the third falls"
+  ],
+  [
+   5.0,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "a",
+   [
+    470,
+    580
+   ],
+   {
+    "w": 120,
+    "h": 140,
+    "level": 0.6,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "b",
+   [
+    672,
+    580
+   ],
+   {
+    "w": 120,
+    "h": 140,
+    "level": [
+     [
+      0.5,
+      0.6
+     ],
+     [
+      2.8,
+      0.6
+     ]
+    ],
+    "tone": "warm"
+   }
+  ],
+  [
+   "vessel",
+   "c",
+   [
+    874,
+    580
+   ],
+   {
+    "w": 120,
+    "h": 140,
+    "level": [
+     [
+      0.5,
+      0.6
+     ],
+     [
+      4.0,
+      0.6
+     ],
+     [
+      4.8,
+      0.3
+     ]
+    ],
+    "tone": "leaf"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    470,
+    528
+   ],
+   {
+    "t0": 1.4,
+    "dur": 1.4,
+    "n": 8,
+    "r": 7,
+    "rise": 90,
+    "w": 70,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    408
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a blank card (lite) hangs over each jar; a gold probe tip touches jar a at 1.4 s, jar b at 2.8 s (its liquid turns from warm to gold) and jar c at 4.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   458,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 28,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

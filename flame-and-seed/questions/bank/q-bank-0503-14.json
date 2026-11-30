@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0503-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nerve-signals-via-exocytosis",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A toxin cuts the proteins that let vesicles fuse with a nerve ending's outer membrane. Why does the muscle stay still?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell waste stays in the nerve" },
+      "isCorrect": false,
+      "misconception": "exocytosis-only-removes-waste",
+      "feedback": { "en": "Exocytosis does not only remove rubbish. A nerve uses outgoing vesicles to send chemical messages across to the muscle." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Signal bubbles cannot exit" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Muscle channels get cut open" },
+      "isCorrect": false,
+      "feedback": { "en": "The toxin cuts vesicle-fusion proteins at the nerve ending, not ion channels on the muscle. The muscle stays still because no signal reaches it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nerve wall swells too thick" },
+      "isCorrect": false,
+      "feedback": { "en": "Blocking exocytosis shrinks the outer membrane instead of swelling it. The muscle stays still because the nerve cannot release its signal vesicles." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Every message a nerve sends to a muscle travels out in a vesicle that must fuse with the nerve's outer membrane. Cutting the fusion proteins traps those signal vesicles inside, so the muscle receives no order to move."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

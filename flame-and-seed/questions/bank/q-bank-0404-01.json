@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0404-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "saliva-cutter-snips-starch-into-maltose",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Chewing plain roti turns it sweet, yet stirring roti in warm water does not. What does saliva do that water cannot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It adds its own sweet sugar" },
+      "isCorrect": false,
+      "misconception": "unsweet-food-has-no-sugar",
+      "feedback": { "en": "Plain saliva is not sweet on its own. The sweetness comes from the roti's starch once saliva breaks its long chains into short pairs." },
+      "probe": { "en": "If sweetness came from saliva itself rather than the roti, what would plain saliva taste like before you took a bite?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It snips the chain into pairs" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It dissolves the long chain" },
+      "isCorrect": false,
+      "feedback": { "en": "Dissolving or wetting an uncut starch chain still leaves it far too long for your tongue's sweet detectors to taste. Sweetness appears only when saliva's cutter snips the chain into short maltose pairs." },
+      "whatIf": { "text": { "en": "Suppose dissolving the uncut starch chain were enough to taste sweet. Then a whole long starch chain could trigger your tongue's sweet detectors without being cut. That does not happen: an uncut chain is too long for your tongue to taste, so sweetness rises only when saliva's cutter snips off short maltose pairs." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It pulls oxygens off the chain" },
+      "isCorrect": false,
+      "feedback": { "en": "Pulling oxygens off glucose leaves petrol-like hexane, which has no sweetness at all. Saliva keeps the sugar rings intact and snips the links between them." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Saliva's warmth and rubbing tear the long starch chain into short sweet pairs." },
+      "feedback": { "en": "Warm water and stirring had warmth and movement, yet could not cut the chain. Saliva snips starch because it carries a shaped cutter, not just warmth or rubbing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Saliva carries a cutter that snips long starch chains into sweet two-glucose maltose pairs." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Saliva breaks open every six-carbon glucose ring in the plain roti, releasing sweet two-ring sugar pairs." },
+      "feedback": { "en": "Breaking glucose rings apart would destroy the sugar. Saliva snips the links between intact glucose rings to free maltose pairs." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Plain roti is already made of thousands of glucose rings joined in chains too long for your tongue to taste. Saliva carries a cutter that snips those chains into sweet maltose pairs, which warm water alone cannot do."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

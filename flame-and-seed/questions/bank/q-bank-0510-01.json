@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0510-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "six-carbon-product-unstable",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "RuBisCO joins carbon dioxide to a five-carbon sugar. Why does the six-carbon molecule disappear right away?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It is unstable and splits" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It exits at once as starch" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Starch is a long chain of glucose built much later. The six-carbon molecule breaks apart right away into two three-carbon pieces."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oxygen tears off one carbon" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oxygen does not attack the six-carbon product. Even in air with carbon dioxide alone, the six-carbon molecule splits immediately into two three-carbon pieces."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Enzymes consume it for fuel" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Calvin cycle builds molecules uphill rather than burning them. The six-carbon molecule simply splits in half because it is too unstable to hold together."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Joining carbon dioxide to the five-carbon acceptor makes an unstable six-carbon sugar. It splits right away into two three-carbon pieces."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

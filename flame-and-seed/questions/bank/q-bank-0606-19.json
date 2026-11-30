@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0606-19",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "switch-mutations-drive-variation-without-changing-proteins",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two related plants share identical enzyme sequences, yet one makes a pigment in petals and the other does not. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A switch sequence changed" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Petal cells lost the gene" },
+      "isCorrect": false,
+      "misconception": "different-cells-different-dna",
+      "feedback": { "en": "Specialised plant cells keep the full DNA tape rather than throwing unused genes away. A difference in petal pigment comes from whether the gene is switched on or off." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A pore blocked pigment mRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Nuclear pores export finished mRNAs by their cap and export escort, not by colour gene. A switch sequence decides whether that pigment mRNA is copied at all." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soil food made the colour" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Plants build their sugars from carbon dioxide and water, and they build petal pigments using their own enzymes. Whether a petal makes pigment depends on its gene switches." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Living things can differ in traits even with identical protein recipes. A mutation in a DNA switch sequence turns the pigment gene on in one plant's petals and leaves it silent in the other."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

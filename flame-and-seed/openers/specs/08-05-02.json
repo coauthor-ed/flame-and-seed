@@ -1,0 +1,107 @@
+{
+ "lesson": "08-05-02",
+ "kind": "biology (L05)",
+ "name": "BuildCaseOpener",
+ "motif": "four-drawers",
+ "lighting": "day",
+ "question": "What evidence do the four drawers hold?",
+ "hook": "Four drawers drop open on a bone, rock layers, a pigeon and two strips of letters.",
+ "alt": "A museum display shelf in daylight, a plain wooden shelf.",
+ "aria": "Opening film. On the museum shelf stands a cabinet of four closed drawers. One by one their fronts drop open: a bone, layers of rock with a shell in them, a pigeon, and two strips of letters that match except for one box. Kabir counts on his fingers. The question appears: What evidence do the four drawers hold?",
+ "backdropFrom": "media/L03-09-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian museum gallery in daylight, a plain glass case at the far right, pale walls and a skylight above. A plain wooden display shelf runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wall cream, wood brown, glass blue, skylight white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "four closed drawers"
+  ],
+  [
+   1.2,
+   "the first slides open on a bone"
+  ],
+  [
+   2.2,
+   "rock layers"
+  ],
+  [
+   3.2,
+   "a pigeon"
+  ],
+  [
+   4.0,
+   "a ladder of letters"
+  ],
+  [
+   4.8,
+   "Kabir slides in, counting"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: four drawers (warm fronts, glass tone) in a 2 x 2 at [672,400], 150 wide each; they slide open at 1.2, 2.2, 3.2 and 4.0 s showing a bone (lite), a stack of three rock bars (leaf), a round bird (warm) and a ladder of letter boxes (gold)",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

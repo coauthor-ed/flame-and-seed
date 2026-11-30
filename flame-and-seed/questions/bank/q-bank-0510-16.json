@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-0510-16",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "gas-loop-net-exchange-rule",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each card shows an organism in a setting. Sort each card by the net gas exchange happening there."
+  },
+  "categories": [
+    {
+      "id": "photo-wins",
+      "label": {
+        "en": "Photosynthesis outpaces respiration: net oxygen released, carbon dioxide taken in"
+      }
+    },
+    {
+      "id": "resp-only",
+      "label": {
+        "en": "Respiration runs alone: oxygen taken in, carbon dioxide released"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "A green mango leaf in bright midday sunshine" },
+      "correctCategoryId": "photo-wins"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "A mango root growing deep in dark soil" },
+      "correctCategoryId": "resp-only"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "A green water plant in a sunlit jar at noon" },
+      "correctCategoryId": "photo-wins"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "A green potted plant inside a dark cupboard at midnight" },
+      "correctCategoryId": "resp-only"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "A healthy green moss mat under a bright lamp" },
+      "correctCategoryId": "photo-wins"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "A garden snail crawling on damp soil in daylight" },
+      "correctCategoryId": "resp-only"
+    },
+    {
+      "id": "chip-7",
+      "text": { "en": "A young green shoot growing outdoors at noon" },
+      "correctCategoryId": "photo-wins"
+    },
+    {
+      "id": "chip-8",
+      "text": { "en": "A sprouting moong seed underground before leaves open" },
+      "correctCategoryId": "resp-only"
+    }
+  ],
+  "explanation": {
+    "en": "Every living cell respires continuously, taking in oxygen and releasing carbon dioxide. Only green cells in bright light also photosynthesise fast enough to outpace respiration, releasing net oxygen and taking in carbon dioxide."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

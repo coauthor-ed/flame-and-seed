@@ -1,0 +1,172 @@
+{
+  "lesson": "01-05-02",
+  "name": "ShellFillOpener",
+  "kind": "builder (BLD)",
+  "motif": "fill-shells",
+  "lighting": "day",
+  "question": "Why are lithium, sodium and potassium all fizzy?",
+  "hook": "Three atoms fill up, shell by shell, and each ends with one lonely outer electron.",
+  "alt": "A living room wall with a big plain blank board, a low shelf across.",
+  "aria": "Opening film. Three atoms of different sizes sit side by side. Electrons drop into their rings, filling the inner rings first. Each atom ends with one lonely electron in its outer ring, and those three light up together. Kabir counts on his fingers. The question appears: Why are lithium, sodium and potassium all fizzy?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room in soft afternoon light, a large plain blank cream board hanging on a sage green wall, a tall brass lamp at the far left, a window with a curtain at the far right. A plain low wooden shelf top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sage green, cream, brass, soft afternoon. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-count-fingers"
+  ],
+  "beats": [
+    [
+      0.4,
+      "three atoms: small, medium, large rings"
+    ],
+    [
+      1.0,
+      "electrons drop in, inner rings first"
+    ],
+    [
+      3.8,
+      "each has one electron alone in its outer ring"
+    ],
+    [
+      4.4,
+      "the three outer electrons light together"
+    ],
+    [
+      5.0,
+      "Kabir slides in, counting"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        460,
+        360
+      ],
+      {
+        "t0": 0.4,
+        "r": 70,
+        "tone": "lite"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        360
+      ],
+      {
+        "t0": 0.6,
+        "r": 105,
+        "tone": "lite"
+      }
+    ],
+    [
+      "ring",
+      [
+        904,
+        360
+      ],
+      {
+        "t0": 0.8,
+        "r": 140,
+        "tone": "lite"
+      }
+    ],
+    [
+      "drops",
+      [
+        672,
+        360
+      ],
+      {
+        "times": [
+          1.0,
+          1.3,
+          1.6,
+          1.9,
+          2.2,
+          2.5,
+          2.8,
+          3.1,
+          3.4
+        ],
+        "xs": [
+          -212,
+          -212,
+          0,
+          0,
+          0,
+          232,
+          232,
+          232,
+          232
+        ],
+        "from": 160,
+        "r": 8,
+        "tone": "water",
+        "stay": true
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        360
+      ],
+      {
+        "t0": 4.4,
+        "r": 340,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-count-fingers",
+      "right",
+      {
+        "t": 5.0,
+        "h": 0.4
+      }
+    ]
+  ],
+  "draw": "one small draw layer: each atom as a nucleus with 2-3 shell rings; electrons settle on ring positions (inner first), the single outer electron of each pulses gold from 4.4 s. Replaces the drops if those cannot land on ring positions.",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      360,
+      1.15
+    ],
+    [
+      6.4,
+      672,
+      360,
+      1.2
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 0
+}

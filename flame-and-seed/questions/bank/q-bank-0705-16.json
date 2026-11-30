@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0705-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "apical-pruning-branching-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order the four events that turn a pruned tulsi stalk into a branched bush, from first to last. Set aside any card that does not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Side buds along the stem wake from dormancy and begin dividing." } },
+    { "id": "b", "text": { "en": "Removing the tip meristem cuts off the source of the downward hormone." } },
+    { "id": "c", "text": { "en": "New side shoots grow outward, each forming its own tip meristem." } },
+    { "id": "d", "text": { "en": "The hormone fades along the stem, so buds are no longer held asleep." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Side buds rewrite their DNA to invent brand-new flower genes." } },
+    { "id": "f", "text": { "en": "Root tips send a waking hormone upward to seal the pinched wound." } }
+  ],
+  "explanation": {
+    "en": "Pinching off the tip meristem cuts off the downward hormone, so it fades along the stem and no longer holds the buds asleep. Side buds then wake and grow into new branches, each forming its own tip meristem. Side buds do not rewrite DNA, and root tips do not send a waking hormone to seal the cut."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

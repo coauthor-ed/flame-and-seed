@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-04-05-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-04-05/blk-l06-04-05-s06.md",
+  "image": {
+    "src": "media/L06-04-05/blk-l06-04-05-s06.jpg",
+    "alt": "A ribosome working with a wrongly loaded adaptor molecule it never checks, a bead chain breaking where a letter is missing, and a wedge-shaped molecule jammed into one of two ribosomes and not the other."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "every-ribosome-we": {
+        "x": 0,
+        "y": 0.256,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "everything-about-where": {
+        "x": 0.444,
+        "y": 0.052,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

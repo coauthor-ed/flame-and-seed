@@ -1,0 +1,44 @@
+{
+  "id": "blk-l00-01-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L00-01-01/blk-l00-01-01-s01.md",
+  "image": {
+    "src": "media/L00-01-01/blk-l00-01-01-s01.jpg",
+    "alt": "A single brass oil-lamp flame in a dark verandah during a monsoon night, an eight-year-old boy staring at it while rain streaks past the doorway."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "then-the-power": {
+        "x": 0.33,
+        "y": 0.24,
+        "w": 0.62,
+        "h": 0.62
+      },
+      "kabir-your-eight": {
+        "x": 0.18,
+        "y": 0.3,
+        "w": 0.66,
+        "h": 0.66
+      },
+      "say-kabir-think": {
+        "x": 0.08,
+        "y": 0.33,
+        "w": 0.55,
+        "h": 0.55
+      }
+    }
+  },
+  "mediaStep": 0,
+  "simulationStep": 5,
+  "simulation": {
+    "src": "simulations/L00-01-01/DiyaClaimsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

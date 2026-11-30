@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0104-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "splitting-water-is-uphill",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "A student sets up two upside-down tubes over baking-soda water, but forgets to connect the battery overnight. What collects by morning?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both tubes fill very slowly" },
+      "isCorrect": false,
+      "feedback": { "en": "Waiting overnight does not slowly split water. Even after a whole year with no battery connected, both tubes stay completely empty." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only hydrogen forms very slowly" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither hydrogen nor oxygen forms without a battery. Water does not come apart by itself, even slowly." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Room heat slowly splits water" },
+      "isCorrect": false,
+      "feedback": { "en": "Room warmth does not split water into hydrogen and oxygen. Pushing water uphill into two gases requires work from a battery." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither tube collects any gas" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Hydrogen and oxygen sit higher on the Hill than water does, so splitting water is uphill. Without the battery doing the work to push it uphill, no bubbles form at all."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

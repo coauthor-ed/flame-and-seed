@@ -1,0 +1,185 @@
+{
+ "lesson": "05-08-03",
+ "kind": "biology (L05)",
+ "name": "StopwatchOpener",
+ "motif": "fast-vs-many",
+ "lighting": "day",
+ "question": "Which way to make coins wins a sprint?",
+ "hook": "A short line makes a few coins fast; a long line makes many more, slowly.",
+ "alt": "A school playground at noon, a plain low concrete bench top, a skipping rope coiled at the far left.",
+ "aria": "Opening film. A stopwatch stands on the bench under two lanes. On the top lane bead after bead zips through a short run, and each pays out two gold coins at once: the top stack climbs fast. On the bottom lane one bead crawls through a long row of stations, then pays out a long stream of coins, and its stack ends far taller. Ajji holds up the stopwatch. The question appears: Which way to make coins wins a sprint?",
+ "backdropFrom": "media/L04-07-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school playground at noon, a plain painted wall with a hopscotch pattern of plain tiles on the ground at the far right, bright sun. A plain low concrete bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, wall yellow, sky blue, noon white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [
+  "prop-stopwatch"
+ ],
+ "beats": [
+  [
+   0.5,
+   "a stopwatch on the bench"
+  ],
+  [
+   1.0,
+   "coins flash out fast on the top line"
+  ],
+  [
+   1.0,
+   "and slowly on the bottom line"
+  ],
+  [
+   4.8,
+   "Ajji slides in, holding up the stopwatch"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-stopwatch",
+   [
+    672,
+    556
+   ],
+   {
+    "h": 130
+   }
+  ],
+  [
+   "zip",
+   "f1",
+   [
+    420,
+    314
+   ],
+   [
+    900,
+    314
+   ],
+   {
+    "t0": 1.0,
+    "dur": 0.4,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "f2",
+   [
+    420,
+    314
+   ],
+   [
+    900,
+    314
+   ],
+   {
+    "t0": 1.7,
+    "dur": 0.4,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "f3",
+   [
+    420,
+    314
+   ],
+   [
+    900,
+    314
+   ],
+   {
+    "t0": 2.4,
+    "dur": 0.4,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "s1",
+   [
+    420,
+    414
+   ],
+   [
+    900,
+    414
+   ],
+   {
+    "t0": 1.0,
+    "dur": 3.8,
+    "tone": "leaf",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    364
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   424,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   429,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "prop-stopwatch"
+ ],
+ "duration": 10,
+ "shifted": 4,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

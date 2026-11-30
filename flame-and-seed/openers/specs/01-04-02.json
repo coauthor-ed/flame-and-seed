@@ -1,0 +1,207 @@
+{
+  "lesson": "01-04-02",
+  "name": "CarrierOpener",
+  "kind": "run the machine (RUN)",
+  "motif": "carriers",
+  "lighting": "day",
+  "question": "What really moves in the wire and the water?",
+  "hook": "The same lit LED, two kinds of travellers: one in the wire, one in the glass.",
+  "alt": "A sunny study desk by a window in the late morning, a plain desk top across.",
+  "aria": "Opening film. A battery, an LED and a glass of salt water are wired in a loop on a sunny desk. Small quick sparks run along the wire, and bigger slow blobs drift through the water, some one way, some the other. The LED glows. Kabir looks through his lens. The question appears: What really moves in the wire and the water?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian study corner in late morning, a big window with sunlight and a mango tree outside on the left, a pin board with plain blank cards on the right of the back wall. A plain light wooden study desk runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sunny yellow, leaf green, light wood, cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-lens"
+  ],
+  "props": [
+    "prop-led-battery"
+  ],
+  "needsCutouts": [
+    "prop-led-battery"
+  ],
+  "beats": [
+    [
+      0.4,
+      "battery, LED and a glass of salt water wired in a loop"
+    ],
+    [
+      1.0,
+      "quick sparks run along the wire"
+    ],
+    [
+      2.4,
+      "slow blobs drift both ways through the water"
+    ],
+    [
+      4.4,
+      "the LED glows steady; ring"
+    ],
+    [
+      5.0,
+      "Kabir slides in with his lens"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-led-battery",
+      [
+        520,
+        595
+      ],
+      {
+        "h": 140
+      }
+    ],
+    [
+      "vessel",
+      "salt",
+      [
+        830,
+        595
+      ],
+      {
+        "w": 130,
+        "h": 150,
+        "tone": "water",
+        "level": 0.75
+      }
+    ],
+    [
+      "zip",
+      "w1",
+      [
+        560,
+        473
+      ],
+      [
+        800,
+        473
+      ],
+      {
+        "t0": 1.0,
+        "dur": 0.6,
+        "bend": -40,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "w2",
+      [
+        560,
+        473
+      ],
+      [
+        800,
+        473
+      ],
+      {
+        "t0": 1.8,
+        "dur": 0.6,
+        "bend": -40,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "ion-a",
+      [
+        790,
+        543
+      ],
+      [
+        870,
+        543
+      ],
+      {
+        "t0": 2.4,
+        "dur": 1.8,
+        "bend": 0,
+        "tone": "flame"
+      }
+    ],
+    [
+      "zip",
+      "ion-b",
+      [
+        870,
+        513
+      ],
+      [
+        790,
+        513
+      ],
+      {
+        "t0": 2.6,
+        "dur": 1.8,
+        "bend": 0,
+        "tone": "leaf"
+      }
+    ],
+    [
+      "ring",
+      [
+        520,
+        483
+      ],
+      {
+        "t0": 4.4,
+        "r": 80,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-lens",
+      "left",
+      {
+        "t": 5.0,
+        "h": 0.44
+      }
+    ]
+  ],
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      690,
+      461,
+      1.25
+    ],
+    [
+      2.4,
+      830,
+      523,
+      1.6
+    ],
+    [
+      4.4,
+      690,
+      461,
+      1.25
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "shifted": 43
+}

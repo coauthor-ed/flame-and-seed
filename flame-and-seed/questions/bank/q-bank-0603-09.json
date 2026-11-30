@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0603-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "aug-sets-reading-frame-mid-tape",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A real mRNA has fifteen letters before its first AUG. Where does the cell's reader begin grouping threes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "At the first AUG codon" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "At the very first mRNA letter" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Letters before the first AUG are not read into the protein. The cell's reader looks for the start codon AUG to set where threes begin."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "At the codon right after AUG" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "AUG is both the start signal and the first codon itself, placing methionine as the first bead of the new chain."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "At any codon naming lysine" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Lysine codons like AAA or AAG are read once reading is underway, not used to start. AUG is the start codon that sets the grouping."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "AUG is the start codon: it tells the cell's reader where to begin, puts methionine in as the first bead, and locks in which three-letter groups follow."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

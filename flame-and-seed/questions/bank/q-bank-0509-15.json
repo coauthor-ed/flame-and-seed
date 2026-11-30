@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0509-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "leaky-thylakoid-uncouples-atp-from-lifts",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A chemical lets hydrogen ions leak freely out of thylakoid discs in light. What happens to ATP making?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "ATP rises as ions move faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Ions leaking through holes bypass the ATP synthase turbine. Only ions flowing through the turbine can press ADP and phosphate into ATP." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "ATP keeps running from electrons" },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "Falling electrons cannot make ATP directly. They must first fill the ion dam so ions spin the turbine, and leaks break that link." },
+      "whatIf": { "text": { "en": "Suppose falling electrons could power ATP directly without an ion dam. Then punching holes in the thylakoid disc would leave ATP running normally. That does not happen: a leaky disc still makes oxygen and NADPH, yet produces zero ATP." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "ATP stops without a filled dam" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "ATP rises as water splits faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Splitting water does not make ATP on its own. Without a closed disc to hold hydrogen ions, the turbine cannot spin." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Leaky membranes stop photons from lifting electrons, so no water splits and no ATP forms." },
+      "feedback": { "en": "Photons still lift electrons, water still splits, and NADPH still fills. ATP stops only because the ion dam drains before ions turn the turbine." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Ions escape through leaks instead of the turbine, so ATP synthase cannot spin." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Free hydrogen ions destroy ATP coins in the open space whenever they leak out." },
+      "feedback": { "en": "Hydrogen ions do not destroy ATP. When ions escape through leaks instead of flowing through ATP synthase, the turbine never spins to make ATP." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When ions leak through the membrane instead of flowing through ATP synthase, the turbine does not spin and ATP making stops. Both light lifts still run, so oxygen and NADPH continue to form."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

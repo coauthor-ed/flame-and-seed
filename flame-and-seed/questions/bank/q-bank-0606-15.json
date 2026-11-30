@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0606-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "multiple-enhancers-allow-context-control",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A single human gene often has several different enhancer sequences. What control does having multiple enhancers give the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It runs in several cell states" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It copies both strands together" },
+      "isCorrect": false,
+      "misconception": "both-strands-copied-together",
+      "feedback": { "en": "RNA polymerase always copies only one DNA strand of a gene into single-stranded mRNA. Enhancers set when and where that single strand gets copied." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra enhancers speed ribosomes" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes work in the cytosol after mRNA is exported and do not touch DNA enhancers. Enhancers control transcription rate in the nucleus." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Different cells store unique DNA" },
+      "isCorrect": false,
+      "misconception": "different-cells-different-dna",
+      "feedback": { "en": "Every cell type in the body carries the same DNA tape, enhancers included. Different cell types turn different enhancers on using their own transcription factors." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Each enhancer responds to a different set of transcription factors. Having several enhancers lets the same gene turn on in muscle, stay off in nerve, and switch back on in a wound."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

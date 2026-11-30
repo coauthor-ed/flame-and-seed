@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0509-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "thylakoid-stacks-pack-surface-area",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Inside a chloroplast, chlorophyll sits in stacks of flat thylakoid discs rather than one large hollow ball. What does stacking gain?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Less green light hitting discs" },
+      "isCorrect": false,
+      "feedback": { "en": "Stacking does not try to block green photons. Flat stacked discs pack far more membrane surface into a tiny chloroplast volume." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra room for soil minerals" },
+      "isCorrect": false,
+      "feedback": { "en": "Thylakoid stacks do not store soil minerals. They pack a large membrane area where chlorophyll molecules can sit and catch photons." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Much more membrane surface area" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Extra shade for each chlorophyll" },
+      "isCorrect": false,
+      "feedback": { "en": "Chlorophyll needs light rather than shade. Stacking flat discs folds a huge membrane surface into a small chloroplast so more chlorophyll fits." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Chlorophyll sits in the thylakoid membranes. Stacking flat discs packs a large membrane surface area into the tiny space of a chloroplast."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

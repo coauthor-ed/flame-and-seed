@@ -1,0 +1,20 @@
+{
+  "id": "blk-l01-02-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-02-01/blk-l01-02-01-s00-open.md",
+  "image": {
+    "src": "media/L01-02-01/open-bg.jpg",
+    "alt": "An indoor stair landing on a rainy day, a plain wooden floor and a rain-streaked window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L01-02-01/MarbleOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T01:54:31.257Z"
+  }
+}

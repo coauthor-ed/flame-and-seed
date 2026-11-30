@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0406-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "water-hydration-increases-drop",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When the end phosphate detaches with water switched off, the energy drop is much smaller. What role did water play?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water snapped a high-energy bond" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Breaking any chemical bond always costs energy rather than releasing it. Water widens the energy drop by forming a new bond and wrapping the separated charges, not by snapping a special bond." },
+      "probe": { "en": "On the Book 3 bond ledger, which column does breaking any chemical bond belong in, and which column actually pays out energy?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water wrapped the freed pieces" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water added extra charge inside" },
+      "isCorrect": false,
+      "feedback": { "en": "Water molecules are neutral overall, so they do not add extra charge to the chain. Their polar ends wrap around the separated negative charges and lower their energy." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water heated the phosphate tail" },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not heat the tail to supply energy. Instead, water molecules grip the freed charges and settle the separated pieces into a much lower energy state." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Polar water molecules wrap the freed pieces and donate extra energy stored inside water directly to the freed phosphate." },
+      "feedback": { "en": "Water does not donate energy from inside itself. Wrapping the freed negative charges simply lowers the final state, widening the fall." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water wraps the freed pieces only because water repels negative charges out of the chain." },
+      "feedback": { "en": "Water attracts and grips charged ions with its polar ends rather than repelling them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water fills the broken bond and wraps the freed negative charges, putting the separated pieces lower on the Hill." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "When the end phosphate detaches, water fills its bond and polar water molecules wrap around the freed negative charges. That lowers the energy of the separated pieces, making the overall drop much larger than without water."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

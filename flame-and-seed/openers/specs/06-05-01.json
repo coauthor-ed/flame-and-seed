@@ -1,0 +1,107 @@
+{
+ "lesson": "06-05-01",
+ "kind": "biology (L05)",
+ "name": "PoresOpener",
+ "motif": "gate-holes",
+ "lighting": "day",
+ "question": "How does a message get out through a wall?",
+ "hook": "A wall with holes lets small things pass and blocks large things that lack a tag.",
+ "alt": "A garden gate wall at morning, a plain stone wall top.",
+ "aria": "Opening film. In the garden stands a wall of round stones with three round holes in it. Small blue beads pass straight through the holes. A coiled letter tape, too big for a hole, rolls up to the lowest hole and stops. A gold tag clips onto it, the hole opens wider, and the coil slips through. Ajji points. The question appears: How does a message get out through a wall?",
+ "backdropFrom": "media/L03-03-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian front garden at morning, an iron gate with plain bars at the far right, green bushes on the left. A plain stone garden wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, leaf green, iron black, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a wall with holes"
+  ],
+  [
+   1,
+   "small beads pass straight through"
+  ],
+  [
+   2.4,
+   "a big bead stops"
+  ],
+  [
+   3.2,
+   "a tag clips on"
+  ],
+  [
+   3.8,
+   "it slips through"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a wall of round blocks (lite) at x 672 from y 280 to y 540 with three round holes; small water beads pass left to right through the holes at 1.0 and 1.5 s; a big warm bead stops at the lower hole at 2.4 s, a gold tag clips on at 3.2 s and it slips through at 3.8 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

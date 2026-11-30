@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-05-08",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.8 Life without air - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0508-01.json", "type": "mcq-single@2", "topicId": "fermentation-prevents-step-six-jam", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-08-01.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-02.json", "type": "mcq-single@2", "topicId": "fermentation-dumps-electrons-onto-pyruvate", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-08-01.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-03.json", "type": "mcq-single@2", "topicId": "salt-slows-fermentation-by-osmosis", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-08-01.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-04.json", "type": "mcq-single@2", "topicId": "warmth-speeds-collisions-fermentation-makes-zero-atp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-05-08-01.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-05.json", "type": "mcq-single@2", "topicId": "lactate-path-keeps-all-three-carbons", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-08-02.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-06.json", "type": "mcq-single@2", "topicId": "liver-rebuilds-glucose-from-lactate-not-ethanol", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-08-02.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-07.json", "type": "mcq-single@2", "topicId": "ethanol-still-holds-unspent-electrons", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-08-02.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-08.json", "type": "sequence-order@1", "topicId": "ethanol-fermentation-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-08-02.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-09.json", "type": "mcq-single@2", "topicId": "sprint-chooses-rate-over-yield", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-08-03.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-10.json", "type": "mcq-single@2", "topicId": "marathon-aerobic-sugar-efficiency", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-08-03.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-11.json", "type": "mcq-single@2", "topicId": "waterlogged-roots-ferment-and-die", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-08-03.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-12.json", "type": "mcq-single@2", "topicId": "enzyme-speed-cap-explains-unlimited-o2-fermentation", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-05-08-03.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-13.json", "type": "mcq-single@2", "topicId": "pasteur-effect-air-cuts-sugar-gulping", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-08-04.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-14.json", "type": "mcq-single@2", "topicId": "vinegar-spoilage-needs-air-and-second-microbe", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-08-04.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-15.json", "type": "mcq-single@2", "topicId": "oxygen-chain-beats-ethanol-path-for-nadh", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-08-04.json", "chapterId": "flame-and-seed/mod-05-08"},
+    {"ref": "questions/bank/q-bank-0508-16.json", "type": "predict-grid@1", "topicId": "pasteur-yeast-three-setups-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-05-08-04.json", "chapterId": "flame-and-seed/mod-05-08"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0203-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-ghee-beads-on-dal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Why does melted ghee gather into separate golden beads on hot dal instead of mixing in? Put the four steps in causal order, first to last, and set aside any card that does not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Opposite partial charges on neighbouring water molecules link up through strong hydrogen bonds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Separated oil molecules gather together into golden beads floating on the dal." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oxygen's lone pairs bend each water molecule, giving it a slightly negative side and a slightly positive side." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water molecules pull so tightly on each other that uncharged oil molecules, with only weak dispersion tugs, are squeezed out." }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Water molecules electrically repel oil molecules away from themselves." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Oil molecules hold each other tightly with strong hydrogen bonds so water cannot enter." }
+    }
+  ],
+  "explanation": {
+    "en": "Water's bent shape gives it charged sides, so water molecules pull strongly on each other through hydrogen bonds. Uncharged oil molecules have only weak dispersion tugs and cannot break into that grip, so they are squeezed out into golden beads. Water does not repel oil, and oil forms no hydrogen bonds."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

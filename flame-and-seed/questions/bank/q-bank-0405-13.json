@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0405-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "denaturation-keeps-sequence-loses-shape",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Clear egg white turns solid and cloudy in a hot pan. What happens to the peptide bonds along each chain?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They snap into loose amino acids" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Cooking does not snap the covalent peptide bonds along the backbone. Heat only shakes loose the weak pulls that held the folded shape." },
+      "probe": { "en": "In Book 2, why did boiling water take only 100 degrees while breaking carbon-carbon covalent bonds took about 3500 degrees? Compare the pulls holding a fold with peptide bonds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They melt away as the pan heats" },
+      "isCorrect": false,
+      "feedback": { "en": "Covalent peptide bonds do not melt at frying-pan temperatures. The chains stay whole and tangle into a solid mat as they unfold." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They stay linked as folds undo" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "They break hot and rejoin cool" },
+      "isCorrect": false,
+      "feedback": { "en": "Peptide bonds never break in the pan, and cooling does not restore the fold. Once unfolded chains tangle with neighbours, cooling leaves them locked." },
+      "whatIf": { "text": { "en": "Suppose heating broke peptide bonds and cooling rejoined them into the original folded protein. Then cooked egg white would turn clear and runny again once it cooled on a plate. That does not happen: cooled egg white stays solid and cloudy because its intact chains stay tangled." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat only breaks hydrogen bonds in water, which pulls the protein open while leaving every bond inside the protein untouched." },
+      "feedback": { "en": "Heat shakes loose weak pulls inside the protein itself, such as backbone hydrogen bonds and charge pairs, not just bonds in the surrounding water." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heat jiggle at cooking temperatures is strong enough to undo weak folding pulls, not strong covalent peptide bonds." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Peptide bonds cannot break at any temperature, so heating can only change a protein's outer shape." },
+      "feedback": { "en": "Covalent peptide bonds are strong enough to survive pan heat, but far higher heat or chemical reactions can still break them." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Heat adds jiggle that shakes loose the weak pulls holding a protein's fold, while the strong covalent peptide bonds along the backbone stay linked. The intact chains then tangle with neighbouring chains into a solid mat."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,126 @@
+{
+ "lesson": "05-01-05",
+ "kind": "biology (L05)",
+ "name": "MangoCellOpener",
+ "motif": "too-big",
+ "lighting": "day",
+ "question": "What breaks when a cell grows mango-big?",
+ "hook": "A cell swells to the size of a mango and its middle goes grey.",
+ "alt": "A village courtyard in mango season, a plain stone platform, a mango tree trunk at the far left.",
+ "aria": "Opening film. A small green cell sits on a stone slab beside a mango. Gold food dots come in through its skin and reach its middle. The cell swells until it is as big as the mango. The dots still go only a short way in, and the middle of the cell turns grey. Kabir stands with hands on hips. The question appears: What breaks when a cell grows mango-big?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A village courtyard in mango season at bright morning, the trunk of a big mango tree at the far left with a few plain green leaves along the top edge, a pale wall behind. A plain stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: mango green, warm stone, bright sky blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-hips"
+ ],
+ "props": [
+  "prop-mango"
+ ],
+ "beats": [
+  [
+   0.5,
+   "a small cell beside a mango"
+  ],
+  [
+   1.5,
+   "the cell swells"
+  ],
+  [
+   3.4,
+   "its centre goes grey"
+  ],
+  [
+   4.6,
+   "Kabir slides in, hands on hips"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-mango",
+   [
+    960,
+    600
+   ],
+   {
+    "h": 150
+   }
+  ],
+  [
+   "cells",
+   [
+    640,
+    428
+   ],
+   {
+    "r": 70,
+    "splits": [],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    640,
+    428
+   ],
+   {
+    "t0": 5.6,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-hips",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer over the cell: the cell grows from r 70 to r 190 between 1.5 and 4.2 s (scale the cells layer or draw a leaf ring), and a grey (glass tone) core fades in at its centre from 3.4 s while the rim stays leaf",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   419,
+   1.1
+  ],
+  [
+   6.5,
+   672,
+   419,
+   1.1
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "prop-mango"
+ ],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

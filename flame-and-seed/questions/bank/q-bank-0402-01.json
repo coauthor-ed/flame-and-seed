@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0402-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "what-makes-a-molecule-an-alkane",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "A molecule has only carbon and hydrogen with single bonds, joined in a closed ring. Why is it not an alkane?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Alkanes must contain oxygen" },
+      "isCorrect": false,
+      "feedback": { "en": "Alkanes are hydrocarbons, so they contain only carbon and hydrogen with no oxygen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Alkanes are open chains only" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rings always have double bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "A closed carbon ring can be built with single bonds alone, like a six-carbon ring, yet it still is not an alkane." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rings are not hydrocarbons" },
+      "isCorrect": false,
+      "feedback": { "en": "Any molecule made only of carbon and hydrogen is a hydrocarbon, whether its carbons form an open chain or a ring." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A hydrocarbon with only single bonds is an alkane only when its carbons form an open chain, straight or branched. Closing the ends into a ring puts it outside the alkane family."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0505-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "missing-debranching-enzyme-stalls-at-forks",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Suppose a muscle's debranching enzyme stops working while glycogen phosphorylase still works normally. What happens to glycogen withdrawal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It stops completely at once" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Phosphorylase still works normally on outer chain ends at first. It only stalls once each branch is clipped down near a fork."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stalls four beads from forks" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It runs faster with fewer steps" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Without the debranching enzyme to clear branch stubs, inner chains stay locked and withdrawal drops rather than speeding up."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It clips right through the forks" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Phosphorylase cannot fit up to or across a branch point on its own; it always stops four glucose beads away from each fork."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Glycogen phosphorylase clips beads from free ends until four beads remain before each fork. Without the debranching enzyme to move the stub and cut the branch link, withdrawal stalls at those four-bead stubs."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

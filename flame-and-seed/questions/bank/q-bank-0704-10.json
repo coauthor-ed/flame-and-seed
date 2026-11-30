@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0704-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-sugar-starves-fungus-and-tree-phosphorus-drops",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In the simulation, a fungus wraps a tree's roots, yet the tree gives no sugar. What happens to both partners?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both fail as phosphorus drops" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fungus feeds the tree from soil" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Soil fungi cannot make food from bare soil to feed a tree. They depend on sugar made by the tree's leaves." },
+      "whatIf": { "text": { "en": "Suppose the soil fungus could make its own food and feed the tree from soil. Then cutting off the tree's sugar supply would leave the fungus thriving, yet with no leaf sugar the fungus fails and the tree's phosphorus drops." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tree gains double the minerals" },
+      "isCorrect": false,
+      "feedback": { "en": "Without sugar from the tree, the fungus starves instead of mining extra minerals, so the tree's phosphorus supply falls too." },
+      "probe": { "en": "In the mycorrhiza simulation, when you set the tree's sugar gift to zero, what happened to the fungal threads and the tree's phosphorus readout?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both thrive without any trade" },
+      "isCorrect": false,
+      "feedback": { "en": "Each partner relies on the exchange in poor soil. Cutting off sugar harms the fungus first and soon starves the tree of phosphorus." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "If the tree keeps its sugar, the fungus drains stored phosphorus out of the roots, starving both." },
+      "feedback": { "en": "The fungus does not drain phosphorus out of the tree. Without leaf sugar, the fungus simply cannot grow or mine new soil minerals." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Stopping sugar halts water uptake in the roots, so both partners dry out and lose minerals." },
+      "feedback": { "en": "Tree roots still take in water on their own. Phosphorus falls because the starved fungus stops mining soil minerals." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without leaf sugar, the fungus cannot grow or mine soil minerals, so tree phosphorus drops." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The mycorrhiza deal is two-way: without sugar from the leaves, the fungus declines and stops mining soil phosphorus, so both the fungus and the tree suffer."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

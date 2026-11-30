@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0105-21",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "indirect-tests-prove-cards",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "No one can see a single atom, yet nine element cards each passed real bench tests. Should Ajji trust them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: books already print them" },
+      "isCorrect": false,
+      "feedback": { "en": "A printed book is not proof by itself. In science, a claim earns trust only when repeated tests check what it says." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: tests checked each claim" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: you must see atoms first" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "You do not need to see an atom to test it. Fixed gas ratios, flame colours and proton counts give repeated evidence about unseen atoms." },
+      "probe": { "en": "Nobody can see atoms in a stove flame or a water bowl. Still, could those two tests tell sodium and hydrogen apart every time?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: tests fit only one sample" },
+      "isCorrect": false,
+      "feedback": { "en": "Every sample of an element or compound gives the same result. Water splits 2 to 1 anywhere, and every sodium atom gives the same yellow flame." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Once a test fits a claim, no other idea could ever explain that same result." },
+      "feedback": { "en": "Two rival ideas can sometimes fit one result. Good tests separate rival ideas instead of only matching one." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Repeated tests like gas ratios and flame colours check unseen atoms." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "If a test runs cleanly one time, the card is proved without repeating it." },
+      "feedback": { "en": "One lucky run is not enough. Scientific tests must repeat the same result on every sample before a claim earns trust." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Atoms are too small to see, yet repeated tests like fixed water ratios, flame colours and proton counts still test every claim. A card earns trust when real measurements back it up."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

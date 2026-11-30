@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0201-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nitrogen-triple-bond-sharing",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A nitrogen atom has five outer electrons, and two nitrogen atoms pull equally. What holds them together in nitrogen gas?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Three shared electron pairs" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Three stiff rods holding them" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "A covalent bond is shared electrons, not physical sticks. Two nitrogen atoms pull equally and share three pairs of electrons." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A giant lattice of nitrogen" },
+      "isCorrect": false,
+      "feedback": { "en": "Nitrogen is a gas of separate two-atom molecules, not a solid lattice of ions. Equal pulls make a shared covalent bond." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One stolen pair of electrons" },
+      "isCorrect": false,
+      "feedback": { "en": "Two identical nitrogen atoms pull equally, so neither can steal electrons. Instead, they share three pairs so each reaches eight." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Each nitrogen atom has five outer electrons and both atoms pull equally, so neither can steal. They share three pairs of electrons in a triple bond, giving each atom a full outer shell of eight."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

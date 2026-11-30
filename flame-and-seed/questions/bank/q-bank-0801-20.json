@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0801-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "three-error-rates-in-goldilocks-compared",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "In the Goldilocks simulation, compare three copying error rates across steady and shifting worlds. Fill in what each error rate produces."
+  },
+  "columns": [
+    {
+      "id": "zero",
+      "label": { "en": "Zero errors" },
+      "note": { "en": "The copier never leaves a slip." }
+    },
+    {
+      "id": "tuned",
+      "label": { "en": "One in a billion" },
+      "note": { "en": "A few rare slips survive proofreading." }
+    },
+    {
+      "id": "sloppy",
+      "label": { "en": "One in a thousand" },
+      "note": { "en": "Many slips survive every copy." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Most copies build working proteins in a steady world" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "New DNA spellings appear over generations" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The population survives repeated shifts in its world" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Every offspring carries the exact same DNA tape as its parent" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "zero": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "tuned": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "no" },
+    "sloppy": { "r1": "no", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "zero": { "en": "With zero errors, every copy works in a steady world and matches its parent exactly. Without new spellings, the first shift wipes the population out." },
+    "tuned": { "en": "At a rare error rate, most proteins still work and a few new spellings give the population variants that can fit repeated shifts." },
+    "sloppy": { "en": "At one in a thousand, new spellings appear fast, but too many land in working proteins so the population breaks down even without a shift." }
+  },
+  "explanation": {
+    "en": "Life sits in the narrow band between perfection and sloppiness. Zero errors leaves a population unable to adapt, while too many errors break working proteins before any shift arrives."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

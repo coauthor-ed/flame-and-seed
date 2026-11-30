@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0302-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "adding-excess-makes-no-extra-product",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ajji's laddoo shelf runs out of ghee first, leaving extra besan and sugar. Kabir adds two more cups of besan. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More laddoos form right away" },
+      "isCorrect": false,
+      "misconception": "more-excess-makes-more-product",
+      "feedback": { "en": "Once ghee runs out, no new batch can start. Adding more besan only increases the unused besan left on the shelf." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same laddoos, more besan left" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Besan stops the ghee mixing" },
+      "isCorrect": false,
+      "feedback": { "en": "Extra besan does not block the ghee that was already used. The first batches still finish, and the extra besan simply sits unused." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Extra besan takes ghee's place" },
+      "isCorrect": false,
+      "feedback": { "en": "A fixed recipe cannot swap one ingredient for another. Without more ghee, no extra laddoos can be made." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Ghee is the limiting reagent, so it sets how many laddoos the shelf can make. Adding more of an excess ingredient like besan makes zero extra laddoos and only leaves more besan unused."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

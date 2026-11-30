@@ -1,0 +1,101 @@
+{
+ "lesson": "04-06-02",
+ "kind": "biochemistry (L04)",
+ "name": "NucleotideOpener",
+ "motif": "snap-three",
+ "lighting": "day",
+ "question": "Which three parts build one tape letter?",
+ "hook": "Three parts slide in from three sides and snap into one short piece.",
+ "alt": "A school activity room in the afternoon, a long wooden table, three plain open crates on a shelf at the back.",
+ "aria": "Opening film. Three different parts slide in from three sides: a five-sided ring, a round bead and a flat double ring. They snap together into one short piece. Ajji points. The question appears: Which three parts build one tape letter?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school activity room in the afternoon, three plain open wooden crates on a shelf on the back wall, bright window light. A plain long wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, cream, sky blue, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   1.2,
+   "a sugar ring slides in from the left"
+  ],
+  [
+   2.2,
+   "a round phosphate from the right"
+  ],
+  [
+   3.2,
+   "a flat base ring drops from above"
+  ],
+  [
+   4.4,
+   "all three snap into one row"
+  ],
+  [
+   5.0,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    394
+   ],
+   {
+    "t0": 4.5,
+    "r": 130,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a five-sided ring (warm, r 40) slides in from the left at 1.2 s, a round bead (flame, r 28) from the right at 2.2 s, and a flat pair of joined rings (leaf, one big one small) drops from above at 3.2 s; at 4.4 s they snap into one row at x 600, 672, 744, y 480 with short bars between",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   414,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   420,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -36
+}

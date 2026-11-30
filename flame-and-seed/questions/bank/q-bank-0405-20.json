@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0405-20",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "one-bead-swap-evidence-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "Swapping just one amino acid out of three hundred leaves a protein unaffected."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Swapping a buried oily bead for a different oily bead keeps the core packed and the fold working." },
+      "source": { "en": "Buried oily swap test" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Swapping a surface polar bead for a different polar bead leaves the fold, wet surface, and working pocket unchanged." },
+      "source": { "en": "Surface polar swap test" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Swapping a buried oily bead for a charged plus bead breaks the fold and destroys the working pocket." },
+      "source": { "en": "Buried core swap test" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Swapping a surface minus bead for an oily bead creates a sticky patch that stacks copies into stiff rods and bends red blood discs into sickles." },
+      "source": { "en": "Blood crowd panel test" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "A real drop of blood holds about a hundred quadrillion protein copies, far more than the ninety shown in the crowd panel." },
+      "source": { "en": "Blood drop scale" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim holds, because harmless buried-oily and surface-polar swaps show that changing one bead out of three hundred cannot harm a protein." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim fails, because a single swap can break the fold in the core or make copies clump when it puts oil on the surface." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim fails, because changing even one amino acid in any position always breaks a protein's fold and stops its pocket." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "The buried core charge swap and the blood crowd panel tests carry the case against the blanket claim. Without those two results, only the two harmless same-personality swaps would remain." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Two cards fit the claim: a buried oily-to-oily swap and a surface polar-to-polar swap keep the fold and pocket working. Two cards count against it: a buried oily-to-plus swap breaks the fold, and a surface minus-to-oily swap makes copies stack into stiff rods. The total number of copies in a drop of blood describes scale, not whether a single swap affects a protein."
+  },
+  "explanation": {
+    "en": "Whether one swap in three hundred changes a protein depends on where the bead sits and whether its personality changes. A surface polar swap does nothing, while a core charge swap breaks the fold and a surface oily patch causes clumping."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

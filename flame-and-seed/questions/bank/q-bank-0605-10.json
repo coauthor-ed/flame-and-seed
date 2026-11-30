@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0605-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nuclear-proteins-steer-exon-choice",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A leaf cell keeps exon 3 of a gene while a root cell skips it. What steers that splicing choice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nuclear proteins steer signs" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ribosomes pick exons outside" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes stay outside the nucleus and only read mRNA that has already been spliced and exported." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Random cutting picks the exons" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaf and root cells splice exon 3 consistently in opposite ways. Nuclear proteins actively hide or strengthen exon signs rather than cutting at random." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pores block exon 3 in roots" },
+      "isCorrect": false,
+      "feedback": { "en": "Pores only escort finished mRNA out of the nucleus; they do not cut or sort individual exons inside a message." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Proteins inside the nucleus can hide an exon's boundary sign or strengthen it. Because different cell types carry different nuclear proteins, leaf and root cells can splice the same gene in different ways."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

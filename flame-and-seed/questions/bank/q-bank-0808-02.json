@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0808-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "limestone-shell-enters-slow-rock-loop",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A shellfish builds carbon from seawater into its limestone shell. Why does that atom leave the fast living loop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It leaves the Earth completely" },
+      "isCorrect": false,
+      "feedback": { "en": "The carbon atom stays on Earth inside seabed rock until a volcano returns it to the air millions of years later." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Limestone locks it for ages" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Shells turn it into calcium" },
+      "isCorrect": false,
+      "feedback": { "en": "Atoms never change from one element into another. The carbon atom remains carbon locked inside limestone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sunlight breaks the atoms apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Atoms are never made or lost. Limestone simply holds the carbon atom in the slow rock loop." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Unlike sugar that eaters burn in days, limestone locks carbon in seabed rock for a hundred million years until volcanoes return it to the air."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

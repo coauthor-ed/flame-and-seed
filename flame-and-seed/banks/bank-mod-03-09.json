@@ -1,0 +1,45 @@
+{
+  "id": "bank-mod-03-09",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.9 The electron waterfall - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0309-01.json", "type": "mcq-single@2", "topicId": "split-redox-forces-electrons-through-wire", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-09-01.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-02.json", "type": "mcq-single@2", "topicId": "cell-needs-both-wire-and-liquid-ions", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-09-01.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-03.json", "type": "mcq-single@2", "topicId": "identical-metals-give-no-push", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-01.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-04.json", "type": "mcq-single@2", "topicId": "electron-path-vs-ion-path-in-cell", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-03-09-01.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-05.json", "type": "mcq-single@2", "topicId": "wider-ladder-gap-gives-higher-volts", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-09-02.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-06.json", "type": "mcq-single@2", "topicId": "pair-voltage-is-height-difference", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-02.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-07.json", "type": "mcq-single@2", "topicId": "different-liquids-create-voltage-gap", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-09-02.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-08.json", "type": "mcq-single@2", "topicId": "aluminium-oxide-coat-hides-reactivity", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-03-09-02.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-09.json", "type": "mcq-single@2", "topicId": "volts-steady-while-charge-and-energy-grow", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-09-03.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-10.json", "type": "mcq-single@2", "topicId": "daniell-electrode-mass-changes", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-03.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-11.json", "type": "mcq-single@2", "topicId": "removing-salt-bridge-stops-daniell-cell", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-09-03.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-12.json", "type": "sequence-order@1", "topicId": "daniell-cell-closed-loop-why-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-09-03.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-13.json", "type": "mcq-single@2", "topicId": "recharging-needs-bigger-outside-voltage", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-04.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-14.json", "type": "mcq-single@2", "topicId": "recharge-always-costs-more-than-output", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-09-04.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-15.json", "type": "mcq-single@2", "topicId": "salt-water-speeds-corrosion-ion-bridge", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-09-04.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-16.json", "type": "match-categorize@1", "topicId": "spontaneous-cell-vs-driven-electrolysis-sort", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-09-04.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-17.json", "type": "mcq-single@2", "topicId": "same-zinc-motor-vs-bare-wire", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-09-05.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-18.json", "type": "mcq-single@2", "topicId": "why-diya-flame-is-short-circuit", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-05.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-19.json", "type": "mcq-single@2", "topicId": "seed-staying-warm-implies-internal-load", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-03-09-05.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-20.json", "type": "predict-grid@1", "topicId": "motor-diya-seed-redox-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-03-09-05.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-21.json", "type": "mcq-single@2", "topicId": "series-jars-add-voltage-for-lamp", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-09-07.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-22.json", "type": "mcq-single@2", "topicId": "bigger-plates-give-more-current-same-volts", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-07.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-23.json", "type": "mcq-single@2", "topicId": "warm-jar-drains-sooner-same-total", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-09-07.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-24.json", "type": "mcq-single@2", "topicId": "monsoon-bench-radio-setup", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-03-09-07.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-25.json", "type": "mcq-single@2", "topicId": "burned-vs-eaten-peanut-same-energy", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-09-06.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-26.json", "type": "mcq-single@2", "topicId": "eaten-peanut-protein-nitrogen-path", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-09-06.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-27.json", "type": "mcq-single@2", "topicId": "boiled-seed-molecular-structure", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-09-06.json", "chapterId": "flame-and-seed/mod-03-09"},
+    {"ref": "questions/bank/q-bank-0309-28.json", "type": "evidence-board@1", "topicId": "living-thing-as-slow-flame-evidence-board", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-03-09-06.json", "chapterId": "flame-and-seed/mod-03-09"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,169 @@
+{
+ "lesson": "05-07-04",
+ "kind": "biology (L05)",
+ "name": "DamTurbineOpener",
+ "motif": "dam-wheel",
+ "lighting": "day",
+ "question": "Why does the dam turn the wheel better?",
+ "hook": "Water held behind a dam rushes out and spins the wheel fast.",
+ "alt": "A village stream at noon, a plain flat stone ledge on the bank, a small stone dam at the far left.",
+ "aria": "Opening film. By the stream a thin trickle falls on a water wheel, and it turns lazily. Beside it a stream pours into a tank behind a stone dam, and the water climbs higher and higher. Then a pipe at the foot of the dam opens: a hard jet of water hits the wheel and it spins fast. Ajji watches. The question appears: Why does the dam turn the wheel better?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A village stream at bright noon, a small stone dam at the far left, green reeds, a clear blue sky. A plain flat stone ledge on the bank runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stream blue, stone grey, reed green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a stream, and a wheel turning lazily"
+  ],
+  [
+   0.6,
+   "the stream fills a pond behind a dam"
+  ],
+  [
+   3.6,
+   "the pond pours out through one pipe"
+  ],
+  [
+   3.8,
+   "the wheel spins fast"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "pond",
+   [
+    520,
+    520
+   ],
+   {
+    "w": 240,
+    "h": 210,
+    "level": [
+     [
+      0.5,
+      0.2
+     ],
+     [
+      3.0,
+      0.95
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "in",
+   [
+    380,
+    248
+   ],
+   [
+    480,
+    348
+   ],
+   {
+    "on": [
+     [
+      0.6,
+      3.0
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "pour",
+   "out",
+   [
+    660,
+    418
+   ],
+   [
+    830,
+    498
+   ],
+   {
+    "on": [
+     [
+      3.6,
+      6.0
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    740,
+    348
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a wheel (warm rim, four spokes, r 60) at [880,470] that turns slowly from 0.5 s to 3.0 s and then fast from 3.6 s to 6.0 s while the pipe water falls on it",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   398,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   403,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

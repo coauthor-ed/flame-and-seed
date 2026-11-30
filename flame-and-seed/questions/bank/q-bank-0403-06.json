@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0403-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "glycerol-three-hydroxyls-set-three-tails",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does one glycerol molecule join with exactly three fatty acids to build a fat, instead of four or five?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon makes only three bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "Each carbon atom makes four bonds, not three. The limit of three tails comes from glycerol having three carbons that each carry one hydroxyl group." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glycerol has three hydroxyls" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Three tails fill up all space" },
+      "isCorrect": false,
+      "feedback": { "en": "Space is not what stops a fourth tail. Each ester link needs a hydroxyl group on glycerol, and glycerol only carries three hydroxyls." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water blocks a fourth linkage" },
+      "isCorrect": false,
+      "feedback": { "en": "The three water molecules leave as each ester forms and do not block anything. No fourth tail can join because glycerol has no fourth hydroxyl group." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each fatty acid's carboxyl group joins onto one hydroxyl group on glycerol by releasing a water molecule. Because glycerol has three carbons carrying three hydroxyls in total, it can hold exactly three fatty acid tails."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

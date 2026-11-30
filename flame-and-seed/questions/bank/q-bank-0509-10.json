@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0509-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "first-tower-hole-splits-water",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "After light lifts an electron from the first tower, an empty spot remains. How does the tower refill that spot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It pulls electrons out of CO2" },
+      "isCorrect": false,
+      "misconception": "photosynthesis-oxygen-from-co2",
+      "feedback": { "en": "The first tower does not touch carbon dioxide. Its empty spot pulls electrons straight out of water, releasing oxygen gas." },
+      "probe": { "en": "In the two-lifts simulation, which molecule sat right beside the first tower's hole and gave off oxygen bubbles when split?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It takes electrons back from ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "ATP does not carry electrons to refill the tower. The empty hole pulls tightly held electrons out of water molecules." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It tears electrons from water" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It makes brand-new electrons" },
+      "isCorrect": false,
+      "feedback": { "en": "Cells cannot create new electrons out of nothing. The first tower replaces its lost electron by tearing one from a nearby water molecule." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The empty hole pulls harder than oxygen, so it strips electrons from water." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Red photons split water directly, sending loose electrons straight into the tower." },
+      "feedback": { "en": "Photons lift electrons inside chlorophyll first. It is the empty hole left in the first tower, not a photon hitting water directly, that pulls electrons from water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Leaves hold plenty of water, and water easily gives electrons away without needing a strong puller." },
+      "feedback": { "en": "Water holds its electrons very tightly. Only because the first tower's hole pulls harder than oxygen can it tear electrons out of water." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Losing an electron turns the first tower's special pair into the strongest puller in the leaf, stronger than oxygen. It tears electrons from water, leaving behind hydrogen ions and oxygen gas."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

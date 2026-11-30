@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0201-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "ionic-lattice-vs-electron-sea",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Two solid models sit side by side: an ionic lattice like rock salt and an electron sea like copper. For each question, fill in what each model predicts."
+  },
+  "columns": [
+    {
+      "id": "ionic",
+      "label": { "en": "Ionic lattice (salt)" },
+      "note": { "en": "Alternating positive and negative ions locked in a checkerboard." }
+    },
+    {
+      "id": "metallic",
+      "label": { "en": "Electron sea (copper)" },
+      "note": { "en": "Positive ions sitting in a shared sea of loose electrons." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Does the solid shatter into pieces under a hammer?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Does the dry solid light an LED when wired to a battery?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Do like charges line up and repel when one row slides by one place?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Are its ions packed in neat repeating rows?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "ionic": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "yes" },
+    "metallic": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "ionic": { "en": "In an ionic lattice, positive and negative ions alternate in neat rows. Shifting one row puts like charges beside each other so the crystal splits, and in the dry solid the ions are locked in place and cannot drift to light an LED." },
+    "metallic": { "en": "In a metal, positive ions also sit in neat repeating rows, but a shared sea of loose electrons surrounds every ion. Sliding a row keeps the same sea around every ion, so the metal dents instead of shattering, and the loose sea drifts to light the LED." }
+  },
+  "explanation": {
+    "en": "Both solids pack their ions in neat repeating rows, so that question fits both models. Hammering and wiring the dry solid split the two models cleanly, because only a metal has a loose electron sea."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

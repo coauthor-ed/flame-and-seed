@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0509-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "too-many-photons-jam-and-damage",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In full midday sun, a leaf reflects some green light. Why can catching too many photons at once harm a leaf?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Photons make the leaf too heavy" },
+      "isCorrect": false,
+      "misconception": "light-gives-plant-mass",
+      "feedback": { "en": "Photons bring energy, not mass, so sunlight never weighs a leaf down. Excess photon energy jams the towers instead." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Jammed towers damage the leaf" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Too much sugar bursts the cell" },
+      "isCorrect": false,
+      "feedback": { "en": "The danger happens right at the light-catching towers, not from excess sugar. Unspent photon energy forms molecules that harm the leaf." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Blue photons freeze the towers" },
+      "isCorrect": false,
+      "feedback": { "en": "Blue photons lift electrons normally without freezing anything. Harm happens when too many photons flood the towers faster than electrons can move on." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "If photons arrive faster than the chlorophyll towers can pass lifted electrons on, the towers jam and excess energy makes molecules that damage the leaf. Reflecting some green light may help keep the flow steady."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

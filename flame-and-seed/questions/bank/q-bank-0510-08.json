@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-0510-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "g3p-starts-all-plant-molecules",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A growing moong seedling needs cellulose for new cell walls, starch for storage, and fats for new membranes, yet RuBisCO only builds three-carbon pieces. How does the leaf supply all of those different molecules from the Calvin cycle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The Calvin cycle builds only glucose; cellulose and fats must still be absorbed ready-made from soil around the roots."
+      },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Plants do not absorb cellulose or fats from soil. They assemble all their organic molecules starting from the three-carbon G3P exported by the Calvin cycle."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both three-carbon pieces made on each turn leave the cycle immediately to form walls and fats without rebuilding acceptors."
+      },
+      "isCorrect": false,
+      "misconception": "calvin-exports-all-carbon",
+      "feedback": {
+        "en": "If both pieces left on every turn, the acceptor pool would vanish in three turns. Five of every six pieces must stay to rebuild acceptors, leaving one G3P as profit."
+      },
+      "probe": {
+        "en": "In the carbon-count simulation, how many of every six three-carbon pieces had to return to rebuild the five-carbon acceptors?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Exported three-carbon G3P is the shared starting block used to build glucose, starch, cellulose, fats, and amino acids."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "RuBisCO uses separate pockets to attach carbon dioxide directly into cellulose fibres and membrane fats on the spot."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "RuBisCO only attaches carbon dioxide to the five-carbon acceptor. Downstream cell enzymes convert exported G3P into glucose, starch, cellulose, fats, and amino acids."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Exported G3P travels down to the soil, swaps its carbons for root minerals, and returns as starch, cellulose, and fats."
+      },
+      "feedback": {
+        "en": "G3P does not travel to the soil to pick up building blocks. Leaf and plant cells build starch, cellulose, and fats directly from G3P's carbon chains."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Plant cells rearrange and join exported G3P chains into sugars, starch, cellulose, fats, and amino acids."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Mitochondria break exported G3P straight into carbon dioxide first, then force those gases into walls and fats."
+      },
+      "feedback": {
+        "en": "Mitochondria burn sugar for ATP rather than turning carbon dioxide gas directly into cell walls. The cell's enzymes reshape G3P's carbon chains directly."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Three turns of the Calvin cycle export one three-carbon G3P while keeping the acceptors rebuilt. G3P is the universal starting block from which plants build glucose, sucrose, starch, cellulose, fats, and amino acids."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

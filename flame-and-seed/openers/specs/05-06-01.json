@@ -1,0 +1,141 @@
+{
+ "lesson": "05-06-01",
+ "kind": "biology (L05)",
+ "name": "StairsOpener",
+ "motif": "drop-vs-stairs",
+ "lighting": "dusk",
+ "question": "Why does food give coins, not just heat?",
+ "hook": "A ball falls in one drop and makes heat; another steps down a staircase and makes coins.",
+ "alt": "A school science club room at dusk, a plain brick workbench under a window of orange sky.",
+ "aria": "Opening film. On the left a diya burns. A gold ball falls in one straight drop beside it: a flash, a shimmer of heat rises, and nothing is left. On the right a second ball steps down a staircase of six steps. At every step a gold coin pops off, and the six coins pile up at the foot. Ajji watches. The question appears: Why does food give coins, not just heat?",
+ "backdropFrom": "media/L04-02-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school science club room at dusk, a window with an orange sky on the left, a plain wooden cupboard at the far right. A plain brick workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: brick red, dusk orange, steel grey, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [
+  "prop-diya"
+ ],
+ "beats": [
+  [
+   0.4,
+   "a diya burns"
+  ],
+  [
+   2.0,
+   "a ball falls in one drop, heat"
+  ],
+  [
+   2.4,
+   "another steps down six steps"
+  ],
+  [
+   3.0,
+   "a coin drops at each step"
+  ],
+  [
+   5.0,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-diya",
+   [
+    440,
+    556
+   ],
+   {
+    "h": 100
+   }
+  ],
+  [
+   "flame",
+   [
+    440,
+    516
+   ],
+   {
+    "t0": 0.4,
+    "h": 80
+   }
+  ],
+  [
+   "heat",
+   [
+    440,
+    556
+   ],
+   {
+    "w": 120,
+    "n": 6,
+    "h": 30,
+    "t0": 2.4,
+    "light": 120
+   }
+  ],
+  [
+   "ring",
+   [
+    790,
+    404
+   ],
+   {
+    "t0": 5.8,
+    "r": 160,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: at left a ball falls straight down once at 2.0 s from y 250 to y 520 with a heat shimmer on landing; at right a staircase of six steps (warm) from [700,300] to [960,520] and a ball that steps down it from 2.4 s to 5.0 s, a gold coin (r 7) dropping off at each step",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   414,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   419,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 4,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

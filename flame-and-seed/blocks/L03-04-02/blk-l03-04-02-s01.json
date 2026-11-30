@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-04-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-04-02/blk-l03-04-02-s01.md",
+  "image": {
+    "src": "media/L03-04-02/blk-l03-04-02-s01.jpg",
+    "alt": "An ice cube melting in a pan over a low flame while the thermometer stays at the same low mark minute after minute."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-ice-melts": {
+        "x": 0.188,
+        "y": 0.308,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "for-five-minutes": {
+        "x": 0,
+        "y": 0.126,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

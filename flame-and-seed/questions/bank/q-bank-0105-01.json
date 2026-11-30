@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0105-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-not-alphabetical",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why did Mendeleev sort element cards into repeating rows instead of alphabetical order?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "New rows align family columns" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Names differ in each language" },
+      "isCorrect": false,
+      "feedback": { "en": "Even within one language, alphabetical order scatters elements that react alike. Mendeleev built rows so elements in the same family sit in one column." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rows make cards faster to find" },
+      "isCorrect": false,
+      "feedback": { "en": "An alphabetical list is actually faster for looking up a name, like a dictionary. Mendeleev used rows so repeating chemical families would line up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Many elements had no names yet" },
+      "isCorrect": false,
+      "feedback": { "en": "All 63 elements in Mendeleev's deck already had names. He sorted them into rows to line up repeating families and spot empty gaps for missing elements." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Alphabetical order sorts only by spelling, which scatters elements that react alike. Mendeleev's rows line up repeating families in columns so the table predicts how elements behave."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

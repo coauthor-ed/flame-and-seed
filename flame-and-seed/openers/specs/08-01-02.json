@@ -1,0 +1,120 @@
+{
+ "lesson": "08-01-02",
+ "kind": "biology (L05)",
+ "name": "ProofreaderOpener",
+ "motif": "check-twice",
+ "lighting": "day",
+ "question": "How does the copier catch its own mistakes?",
+ "hook": "A copied strip grows letter by letter, and wrong letters are plucked out.",
+ "alt": "An old printing press room, a long plain wooden proofing table across the width.",
+ "aria": "Opening film. Over the proofing table a strip of coloured letter boxes is copied below it, box by box, each new box joined to the one above. A wrong box slips in and sits crooked. Gold tongs lift it out and the right box drops in. It happens again further along. Ajji holds up a finger. The question appears: How does the copier catch its own mistakes?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. An old printing press room with tall windows of pale light and a plain iron press shape at the far left. A wall of empty wooden type-case drawers behind in soft shadow, a plain lamp hanging in the middle. In the foreground a long wooden proofing table, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with plain panels and a lower shelf. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: ink blue, paper cream, oak brown, lamp gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a strip of letters"
+  ],
+  [
+   1.0,
+   "a copy grows beneath it"
+  ],
+  [
+   2.4,
+   "a wrong letter is plucked out"
+  ],
+  [
+   3.6,
+   "and again"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "copy",
+   [
+    420,
+    466
+   ],
+   [
+    900,
+    466
+   ],
+   {
+    "t0": 1.0,
+    "dur": 2.0,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    416
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a strip of ten letter boxes (lite) at y 400 and a second strip (leaf) growing below it at y 470 from 1.0 s, one box per 0.25 s; at 2.4 s one wrong box (flame) appears and a pair of gold tongs lifts it out and a right box replaces it; again at 3.6 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   436,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   441,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -4,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

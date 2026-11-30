@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0807-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "outer-mitochondrial-membrane-from-host-vesicle",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When an ancient host swallowed a bacterium without digesting it, why did the captive end up with two membranes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Host nucleus wrapped around it" },
+      "isCorrect": false,
+      "feedback": { "en": "The nucleus stayed separate in the cell. The outer membrane around the bacterium came from the host's outer boundary pinching inward." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two bacteria fused inside host" },
+      "isCorrect": false,
+      "feedback": { "en": "Only one bacterium was swallowed; its own membrane stayed inside a bubble pinched off from the host's outer membrane." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Host membrane pinched round it" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Entered bare with a double coat" },
+      "isCorrect": false,
+      "misconception": "endocytosis-dumps-into-cytosol",
+      "feedback": { "en": "Swallowing by endocytosis wraps cargo in a pinched pocket of host outer membrane rather than dumping it bare into open cytosol." },
+      "probe": { "en": "When a macrophage swallows a bacterium by endocytosis, does the bacterium float bare in open cytosol, or what wraps around it?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Swallowing left two membranes because the host nucleus wrapped its own wall around the bacterium." },
+      "feedback": { "en": "The outer membrane came from the host's outer cell membrane pinching around the captive, not from the nucleus." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The bacterium kept its own inner membrane inside a pocket pinched from the host cell." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Two membranes formed as two separate bacteria fused walls inside the open cytosol." },
+      "feedback": { "en": "One bacterium stayed inside a host membrane bubble; two bacteria did not fuse in bare cytosol." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When the ancient host swallowed a bacterium by endocytosis, a bubble of the host's outer membrane pinched round it. The captive kept its own inner membrane inside that host-made outer wrap."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

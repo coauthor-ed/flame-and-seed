@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0405-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "real-water-vs-no-squeeze-folding-grid",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Compare folding a protein chain in real water with folding it in Kabir's world. In Kabir's world, water does not squeeze oily beads together, while all other pulls still work. Predict each outcome in both worlds, and notice which tests separate them."
+  },
+  "columns": [
+    {
+      "id": "real-water",
+      "label": { "en": "Real water" },
+      "note": { "en": "Water pulls strongly on itself and squeezes oily side chains together." }
+    },
+    {
+      "id": "no-squeeze",
+      "label": { "en": "Kabir's no-squeeze world" },
+      "note": { "en": "Water does not squeeze oily side chains; charge pulls and backbone H-bonds still work." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "A plus bead and a minus bead can still pull toward each other when they come nearby." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oily side chains collapse together into a buried core away from water." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Backbone helices hold steady instead of flickering and unwinding." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Every copy of the same amino-acid sequence folds into the exact same shape." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "real-water": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "yes" },
+    "no-squeeze": { "r1": "yes", "r2": "no", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "real-water": { "en": "In real water, water molecules pull strongly on each other and squeeze oily side chains into a core. That first collapse holds the chain tight so backbone helices stay steady and charges pair. Every copy of the sequence then reaches the same fold." },
+    "no-squeeze": { "en": "Without water's squeeze, nearby plus and minus beads can still pair, but oily beads never gather into a core. Backbone helices flicker and unwind, so every copy ends in a different loose tangle instead of one steady shape." }
+  },
+  "explanation": {
+    "en": "Water pulling on itself is the main push that sculpts a protein's fold. Even with charge pulls and hydrogen bonds still switched on, turning off water's squeeze stops the chain from collapsing into one steady shape."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

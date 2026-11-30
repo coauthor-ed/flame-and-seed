@@ -1,0 +1,122 @@
+{
+  "lesson": "03-09-06",
+  "name": "PeanutOpener",
+  "kind": "DUEL",
+  "motif": "burn-peanut",
+  "lighting": "day",
+  "question": "What did you just do with that peanut?",
+  "hook": "One peanut burns under a cup and the other is eaten.",
+  "alt": "A school canteen bench at midday, a plain long bench top.",
+  "aria": "Opening film. A peanut burns on a pin under a cup of water and the water warms. Another peanut goes into Kabir's mouth. Kabir holds his hands out. The question appears: What did you just do with that peanut?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school canteen at midday, a plain serving hatch on the left, a row of empty steel plates on a shelf at the far right. A plain long wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: canteen green, wood brown, steel, midday gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-hands-cupped"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a cup of water on a stand"
+    ],
+    [
+      1.5,
+      "a peanut burns under it"
+    ],
+    [
+      3.5,
+      "the water has warmed"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "cup",
+      [
+        672,
+        600
+      ],
+      {
+        "w": 170,
+        "h": 150,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "flame",
+      [
+        850,
+        600
+      ],
+      {
+        "t0": 1.5,
+        "h": 90
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        468
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "warm"
+      }
+    ],
+    [
+      "cast",
+      "kabir-hands-cupped",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a small peanut on a pin at [850,540] that glows and burns from 1.5 s, and a thin thermometer bar in the cup that rises from 2.0 s to 3.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 48
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0306-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "one-way-door-runs-to-completion",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In Kabir's one-way door world, gas molecules can leave a fizzy drink into the space above, but the door never opens back into the water. What happens inside a freshly bottled drink sealed in this world?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All the dissolved gas leaves the water and never returns, so the drink goes completely flat while still sealed." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The drink settles at a fifty-fifty equilibrium between gas dissolved in the water and gas above the surface." },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-equal-amounts",
+      "feedback": { "en": "Equilibrium can form only when both directions run. With no reverse path back into the water, escaping gas is never replaced." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nothing leaves the water because a forward reaction cannot begin unless a reverse rate balances it." },
+      "isCorrect": false,
+      "feedback": { "en": "The forward escape does not wait for a reverse rate; it runs on its own. Without a return path, it simply runs all the way to the end." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Gas stays trapped in the liquid until warmed, because a one-way door stops all random motion." },
+      "isCorrect": false,
+      "feedback": { "en": "A one-way door blocks only the return into the water, not random motion or escape. Every gas molecule that leaves stays out." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Equilibrium exists only because a reaction runs both ways. With a one-way door, gas keeps escaping and never dissolves back, so the reaction runs to completion and the sealed drink goes flat."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

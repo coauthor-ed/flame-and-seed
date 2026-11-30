@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0405-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "backbone-h-bonds-make-helices-sheets",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Parts of a protein chain twist into helices or lie in side-by-side sheets. What holds those regular shapes together?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hydrogen bonds along backbone" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Covalent bonds across coils" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "Helices and sheets are held by hydrogen bonds between backbone groups, not by shared-electron covalent bonds. Covalent bonds run along the backbone itself." },
+      "probe": { "en": "In Book 2, how does a hydrogen bond between a hydrogen on one group and an oxygen on a nearby group differ from a shared-electron covalent bond?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sulphur bridges on all beads" },
+      "isCorrect": false,
+      "feedback": { "en": "Only cysteine beads can form a sulphur bridge, and most beads in a helix or sheet have no sulphur. Backbone hydrogen bonds hold those regular shapes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oily beads inside each turn" },
+      "isCorrect": false,
+      "feedback": { "en": "Water squeezing oily beads inward drives the overall collapse, but helices and sheets themselves are held by hydrogen bonds between backbone N-H and C=O groups." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each peptide bond's N-H forms a hydrogen bond to a nearby C=O along the chain's backbone." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Hydrogen bonds along the backbone are shared-electron links that weld every fourth bead into a spiral." },
+      "feedback": { "en": "Hydrogen bonds are weak charge pulls, not shared-electron covalent links. They hold helices and sheets steady only while many work together." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Backbone hydrogen bonds can only form when two cysteine beads sit four spots apart and share a hydrogen molecule." },
+      "feedback": { "en": "Every amino acid along the backbone carries the N-H and C=O groups that hydrogen-bond, not just cysteine. Cysteine forms covalent sulphur bridges instead." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Helices and sheets are held by hydrogen bonds between each peptide bond's N-H and a nearby C=O on the backbone. Reaching four beads along twists the chain into a helix, while side-by-side strips make a sheet."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

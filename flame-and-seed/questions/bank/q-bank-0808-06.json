@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0808-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "food-web-arrow-shows-energy-flow",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "In a garden food web diagram, an arrow points from a caterpillar to a sparrow. What does that arrow show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Caterpillars hunt small birds" },
+      "isCorrect": false,
+      "feedback": { "en": "The arrow starts at the organism that is eaten and points toward the eater. Sparrows eat caterpillars, not the reverse." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Energy passes to the sparrow" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Heat flows back to caterpillars" },
+      "isCorrect": false,
+      "feedback": { "en": "Heat spreads out into the surroundings and never flows back down the web. Arrows show food energy passing from eaten to eater." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both share the exact same food" },
+      "isCorrect": false,
+      "feedback": { "en": "An arrow links an organism that is eaten to the consumer that eats it, showing energy moving one step up the web." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Every arrow in a food web is drawn from the eaten organism to its eater, showing the one-way path of energy through the web."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

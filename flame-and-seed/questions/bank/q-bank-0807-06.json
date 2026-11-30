@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0807-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "commensal-can-shift-to-parasite-when-host-weak",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A skin microbe feeds only on dead flakes in a healthy person, yet harms a weak patient. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Relationship lines can shift" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Microbes are harmful by nature" },
+      "isCorrect": false,
+      "misconception": "all-microbes-are-harmful",
+      "feedback": { "en": "Most microbes on healthy skin and in the gut are harmless commensals or helpful mutualists, not constant threats." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Partner labels never can shift" },
+      "isCorrect": false,
+      "feedback": { "en": "The same microbe moved from a harmless commensal on healthy skin to a parasite in a weak host, so labels depend on state." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Host cells turned into germs" },
+      "isCorrect": false,
+      "feedback": { "en": "Human cells cannot turn into bacteria. The skin bacteria were already present as commensals before the host weakened." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Commensalism, parasitism, and mutualism are measured outcomes, not fixed badges. When a host weakens, a harmless commensal can cross the line and become a parasite."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

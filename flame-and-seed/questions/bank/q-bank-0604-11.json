@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0604-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-cells-lack-codon-markers",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a simulation, adding a marker letter between every two codons prevents frameshifts when a letter is deleted. Why do real cells avoid marker letters and use AUG to set an unmarked frame?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Without markers, deleting one letter alters only that single codon and leaves later beads intact." },
+      "isCorrect": false,
+      "misconception": "frameshift-changes-one-codon",
+      "feedback": { "en": "Without markers, the ribosome keeps reading in threes with no gap awareness, so one deleted letter shifts every downstream codon across the rest of the mRNA." },
+      "probe": { "en": "In an unmarked mRNA read three letters at a time, how does the ribosome group the remaining letters after one letter is deleted?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Markers fill a quarter of every mRNA, and a typo inside any marker scrambles the boundary." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Markers force each amino acid to carry sixty-one separate tRNAs, which crowds the cell." },
+      "isCorrect": false,
+      "feedback": { "en": "Marker letters sit between codons and do not increase the number of tRNAs needed. The real costs are the tape space they fill and the extra targets where typos break boundaries." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Markers would stop AUG from setting the reading start, so no protein could ever begin." },
+      "isCorrect": false,
+      "feedback": { "en": "Marker letters sit between codons and would not stop AUG from starting a protein. Real cells skip markers because they fill a quarter of every mRNA and fail if a marker mutates." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Markers fill a quarter of every mRNA and risk boundary errors, because cells cannot copy marker bases in DNA." },
+      "feedback": { "en": "Any base in an mRNA is copied straight from DNA, so DNA could hold marker letters too. The real problem is the quarter of the tape they fill and marker mutations breaking boundaries." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Extra marker letters stretch the tape and cause boundary errors, because each marker consumes one amino acid." },
+      "feedback": { "en": "Marker letters are skipped between codons and do not code for amino acids. Cells avoid them because they fill a quarter of every mRNA and still fail when a marker mutates." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Markers add one extra letter after every codon, and a mutation in any marker breaks that codon boundary." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Putting a marker between codons avoids frameshifts when a base is deleted, but the markers fill a quarter of every mRNA and create new spots where a typo scrambles codon boundaries. Using AUG once to set an unmarked reading frame keeps mRNAs compact."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

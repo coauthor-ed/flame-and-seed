@@ -1,0 +1,110 @@
+{
+ "lesson": "07-05-04",
+ "kind": "biology (L05)",
+ "name": "PruneTipOpener",
+ "motif": "pinch-tip",
+ "lighting": "day",
+ "question": "What wakes the sleeping side buds?",
+ "hook": "A thumbnail pinches off the tip and the side buds wake.",
+ "alt": "A winter-morning verandah ledge with soft mist, a plain stone ledge.",
+ "aria": "Opening film. A young plant stands in a pot on the misty verandah ledge. Small gold drops keep running down its stem from the growing tip, and two side buds sit closed. A finger and thumb pinch off the tip. The drops run out and no new ones come. Then the two side buds swell and open into tiny leaves. Ajji points. The question appears: What wakes the sleeping side buds?",
+ "backdropFrom": "media/L03-04-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian verandah on a misty winter morning, pale grey-blue light and soft white mist beyond the pillars, a woollen shawl on a chair at the far right. A plain stone ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: mist grey-blue, stone, wool orange, pale white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a young plant"
+  ],
+  [
+   2,
+   "the tip is pinched off"
+  ],
+  [
+   3.4,
+   "two side buds wake"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    672,
+    480
+   ],
+   {
+    "h": 240,
+    "droop": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    308
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: at 2.0 s the top bud of the plant pops off and fades away; at 3.4 s two small side buds swell on the stem and open into tiny leaves (leaf tone)",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   358,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   363,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -72,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-21",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "oxygen-adds-mass-to-fat-products",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Burning ten kilograms of body fat makes thirty-nine kilograms of carbon dioxide and water. Where did the extra mass come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water drunk, as air has no mass" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Gases do have mass. Drinking water did not supply the extra twenty-nine kilograms; oxygen gas breathed in from air joined the ten kilograms of fat." },
+      "probe": { "en": "In the earlier air-weighing experiment, when air was pumped into a sealed flask on a balance, what happened to the scale reading?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "New mass created by exercising" },
+      "isCorrect": false,
+      "feedback": { "en": "Exercise cannot create atoms from nothing. Every gram leaving as carbon dioxide and water was already in the fat or breathed in from air." },
+      "whatIf": { "text": { "en": "Suppose exercise created new kilograms of matter out of nothing. Then total mass inside a sealed room would rise during a run. That does not happen: Lavoisier's mass balance closes to the gram." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nitrogen gas breathed from air" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither carbon dioxide nor water contains nitrogen. It is oxygen gas from breathed air that joins the fat's carbon and hydrogen." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen breathed in from air" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Air is mostly oxygen, so every gas entering the lungs joins fat directly." },
+      "feedback": { "en": "Air is mostly nitrogen, and oxygen does not join fat directly in the lungs; it accepts electrons at the end of the chain inside cells." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen gas weighs more than solid fat, so adding a little triples the weight." },
+      "feedback": { "en": "Individual oxygen molecules are not heavier than whole fat molecules; burning ten kilograms of fat requires about twenty-nine kilograms of oxygen." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Mass is conserved, so burning fat joins oxygen atoms from the air." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Mass is conserved during respiration, so the thirty-nine kilograms of carbon dioxide and water (about twenty-eight of carbon dioxide and eleven of water) come from ten kilograms of fat plus about twenty-nine kilograms of breathed-in oxygen."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

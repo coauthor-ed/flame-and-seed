@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0703-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dawn-flush-and-flow-wash-signal-away",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "At dawn, the squid flushes most bacteria out of its pouch. Why does that reset keep the remaining cells dark all day?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Remaining cells lose the gene" },
+      "isCorrect": false,
+      "feedback": { "en": "The remaining bacteria keep their glow genes intact. They grow into a glowing colony again each night." },
+      "probe": { "en": "After the dawn flush, what do the few cells left in the pouch do as night comes, and do they still carry their glow genes?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Daylight breaks bacterial DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Daylight does not break the bacteria's DNA. Flushing lowers cell numbers so signal concentration stays below threshold." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Signal drops below threshold" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cells sense day and turn off" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Bacteria do not check the time of day and decide to rest. Without enough cells leaking signal, switches stay unbent." },
+      "whatIf": {
+        "text": { "en": "Suppose bacteria simply sensed daylight and chose to switch off. Then keeping cells in a dark flask with flow would leave them glowing, yet flow washes the signal away and keeps the cells dark." }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Flushing stops remaining cells from leaking signal until sunset comes." },
+      "feedback": { "en": "Remaining cells keep leaking signal all day, but with far fewer cells in the pouch, the concentration stays below threshold." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Daylight destroys leaked signal molecules faster than remaining cells can leak them." },
+      "feedback": { "en": "Daylight does not destroy the signal. The flush sweeps out most bacteria, leaving too few leaking cells to reach threshold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With most cells flushed out, too few cells remain to push signal past threshold." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Flushing out most bacteria drops the signal concentration below threshold, so the remaining cells stay dark until they multiply again by night."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

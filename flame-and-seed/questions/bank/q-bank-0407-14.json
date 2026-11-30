@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0407-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "information-vs-entropy-counting",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In Book 3, many possible arrangements meant high entropy. When you write one specific RNA message, what do many possible arrangements give?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Less information in the tape" },
+      "isCorrect": false,
+      "feedback": { "en": "A larger pool of possible arrangements means each specific choice rules out far more alternatives, so the written message carries more information, not less." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "More information per choice" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Zero difference from all-A" },
+      "isCorrect": false,
+      "feedback": { "en": "An all-A tape has only one arrangement per length, whereas four letters give millions of arrangements even on a short tape." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Higher entropy inside the tape" },
+      "isCorrect": false,
+      "feedback": { "en": "High entropy happens when a system spreads freely across many arrangements. Writing one specific tape chooses a single arrangement out of many, which is information." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Information is a single specific arrangement chosen out of many possible ones. The more arrangements were possible along the tape, the more information one chosen sequence carries."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

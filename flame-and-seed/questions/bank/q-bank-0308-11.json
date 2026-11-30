@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0308-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "midway-valleys-enable-buffers",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "For burning wood, the free-energy valley floor sits almost against the product wall, whereas for blood's carbonic-acid buffer it sits partway across. Kabir turns off midway valleys in the Lens so every reaction's floor sits at one wall or the other. What happens to blood's buffer in that world?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Blood pH locks tighter because every reaction freezes completely once it reaches a wall." },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "Equilibrium does not mean reactions freeze, and pushing the floor to a wall wipes out one partner instead of locking pH." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both sides still settle fifty-fifty because equilibrium always requires equal amounts of each side." },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-equal-amounts",
+      "feedback": { "en": "Equilibrium requires equal forward and reverse rates, not equal amounts. Different reactions have valley floors at very different places." },
+      "whatIf": { "text": { "en": "Suppose every valley floor had to sit at an exact fifty-fifty split. Then burning wood would stop halfway with half the wood unburnt. That does not happen: burning's floor sits almost against the product wall, while blood's buffer sits partway across." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The buffer fails because the weak acid empties out, leaving no reserve to hold blood pH." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing changes for blood pH because a buffer destroys extra acid instead of sitting at equilibrium." },
+      "isCorrect": false,
+      "misconception": "buffer-destroys-acid",
+      "feedback": { "en": "A buffer does not destroy acid; it holds a weak acid and its partner at equilibrium so hydrogen ions can be taken up or released as needed." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pushing a reaction to a wall stops all molecules from moving, which makes the buffer fail." },
+      "feedback": { "en": "Even near a wall, molecules keep colliding. The buffer fails because it needs both the weak acid and its partner present together, not because motion stops." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Working buffers always need an exact fifty-fifty split of ions, so emptying one side fails." },
+      "feedback": { "en": "Blood's buffer holds about twenty bicarbonate ions for every one carbonic acid molecule, not fifty-fifty. It needs a midway valley with both partners present, not equal amounts." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A midway valley keeps both the weak acid and its partner present together as a reserve." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Without midway valleys, every reaction runs all the way to one wall and nothing sits partway. Blood's weak acid then gives up all its hydrogen ions, leaving no reserve to hold pH steady."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

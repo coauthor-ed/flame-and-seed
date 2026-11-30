@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0705-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "two-way-thermostat-still-fails-living-ledger",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "An engineer adds a cold-water valve with its own metal strip to Kabir's geyser, opening when the water runs too hot. Heater and valve now hold sixty degrees from both sides. Does this two-way thermostat pass all six living Ledger tests?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, because pushing from both sides like insulin and glucagon is all that living cells do." },
+      "isCorrect": false,
+      "misconception": "thermostat-equals-living-sensor",
+      "feedback": { "en": "Holding a line from both sides is only part of the Ledger. Unlike a pancreas cell, a thermostat cannot build its own strips, mend wear, or copy itself." },
+      "probe": { "en": "In the Ledger comparison, which of the six readouts did the thermostat pass, and which three did only the pancreas cell pass?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, because any machine that senses heat, responds, and holds a steady line counts as alive." },
+      "isCorrect": false,
+      "misconception": "thermostat-equals-living-sensor",
+      "feedback": { "en": "Sensing, responding, and holding a line are only three of the six Ledger tests. A living cell also makes its own parts from DNA, mends wear, and copies itself." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No, because a metal strip only bends from air pressure like a candle flame in a draught." },
+      "isCorrect": false,
+      "feedback": { "en": "A bimetal strip really does sense heat and bend to flip a switch, unlike a flame blown by air. It still fails the Ledger because it cannot make, mend, or copy itself." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No, because it still cannot build its sensors from tape, mend parts, or copy itself." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two-way strips fail because pancreas cells copy themselves using metal sensors in the blood." },
+      "feedback": { "en": "Pancreas cells build protein receptors and relays from their DNA tape, not metal sensors. The thermostat fails because it cannot build, mend, or copy itself." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Adding a second strip only improves line-holding; it still lacks self-making and copying." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Adding a second strip still fails because living cells make sensors out of sugar, not protein." },
+      "feedback": { "en": "Cell sensors and relays are proteins built from the cell's DNA tape, not sugar. The two-way thermostat fails because it cannot make, mend, or copy its parts." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Upgrading a thermostat to push from both sides only improves line-holding. It still passes just sensing, responding, and holding a line, while failing the three living Ledger tests of self-making, self-mending, and copying."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

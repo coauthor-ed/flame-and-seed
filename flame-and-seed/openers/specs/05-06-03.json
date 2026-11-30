@@ -1,0 +1,127 @@
+{
+ "lesson": "05-06-03",
+ "kind": "biology (L05)",
+ "name": "PipelineOpener",
+ "motif": "ten-stations",
+ "lighting": "day",
+ "question": "How is glucose split without any oxygen?",
+ "hook": "A bead passes ten stations, two coins spent, four earned.",
+ "alt": "A school activity room in the afternoon, a long wooden table, three plain open crates on a shelf at the back.",
+ "aria": "Opening film. Ten small green stations stand in a row on the bench. A big gold bead rolls along them. Two gold coins waiting over the early stations drop in and are spent. Further along, four new coins pop out and pile up past the end. The bead leaves the last station as two smaller beads. Ajji leans in. The question appears: How is glucose split without any oxygen?",
+ "backdropFrom": "media/L04-06-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school activity room in the afternoon, three plain open wooden crates on a shelf on the back wall, bright window light. A plain long wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, cream, sky blue, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "ten stations in a row"
+  ],
+  [
+   1.0,
+   "a gold bead enters"
+  ],
+  [
+   1.8,
+   "two coins drop out"
+  ],
+  [
+   3.0,
+   "four coins appear"
+  ],
+  [
+   4.2,
+   "two small beads leave"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "run",
+   [
+    380,
+    404
+   ],
+   [
+    960,
+    404
+   ],
+   {
+    "t0": 1.0,
+    "dur": 3.0,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    404
+   ],
+   {
+    "t0": 5.8,
+    "r": 300,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: ten small stations (leaf, r 22) in a row at y 440 from x 380 to x 960; at the third station two gold coins (r 7) drop out at 1.8 s; at the seventh four gold coins appear above the row at 3.0 s; two small warm beads leave the end at 4.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   394,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   399,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": -36,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

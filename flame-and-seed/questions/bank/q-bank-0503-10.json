@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0503-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "vesicle-fuses-with-lysosome",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "How does a swallowed vesicle hand its cargo to the lysosome's acid cutters?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It pops bare into the open room" },
+      "isCorrect": false,
+      "misconception": "endocytosis-dumps-into-cytosol",
+      "feedback": { "en": "A swallowed vesicle never dumps its contents bare into the open room; it stays sealed until its membrane joins the lysosome." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It pumps cargo out via channels" },
+      "isCorrect": false,
+      "feedback": { "en": "Large cargo like bacteria or cholesterol packets cannot pass through tiny membrane channels." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It fuses directly with the bag" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It pushes cargo through pores" },
+      "isCorrect": false,
+      "feedback": { "en": "The vesicle does not push big cargo through pores; two bilayer bags join into one so the cutters can reach the cargo safely inside." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A swallowed vesicle travels to the lysosome and fuses directly with its membrane. That hands the cargo straight into the pH 5 acid bath without leaking cutters into the cell."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

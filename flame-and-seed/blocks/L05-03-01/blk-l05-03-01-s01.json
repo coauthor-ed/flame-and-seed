@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-03-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-03-01/blk-l05-03-01-s01.md",
+  "image": {
+    "src": "media/L05-03-01/blk-l05-03-01-s01.jpg",
+    "alt": "A grazed knee with reddened skin around it, and beside it a magnified patch of tissue. A round white blood cell is closing its wall round a dark rod bacterium lying in the tissue, not in a blood vessel."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "what-do-they": {
+        "x": 0.272,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "eat-every-bacterium": {
+        "x": 0,
+        "y": 0.056,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

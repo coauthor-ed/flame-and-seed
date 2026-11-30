@@ -1,0 +1,1 @@
+**Ledger line, written:** Flame - no sensing. Live seed - senses with receptors it made, relay by shape change, hold lines, and copy it all. Boiled seed - receptors unfolded. Verdict: the flame breaks "senses"; the thermostat breaks "makes its own sensor and copies itself". Still to show: the copying.

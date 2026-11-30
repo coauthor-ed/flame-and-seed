@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0603-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "overlapping-code-blocks-bead-sequences",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In an overlapping three-letter code, each word shares two letters with the next. Why are many proteins impossible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Letters appear only once on mRNA" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Letters can repeat on mRNA in any code. The trouble with overlap is that the last two letters of one word dictate the start of the next word."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Overlap skips every third bead" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Overlap still assigns a bead to each word, but sharing two letters locks which words can follow, blocking most bead-to-bead pairs."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each word limits the next bead" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Too few codons exist to begin" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Overlapping three-letter words still draw from sixty-four triplets. Most proteins fail because each codon restricts which codons can come next."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "When two adjacent codons share two letters, only four choices remain for the third letter of the next codon. Because each word limits what follows, most amino acid sequences cannot be written."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

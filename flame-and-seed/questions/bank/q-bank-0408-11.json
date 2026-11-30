@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0408-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "any-pair-world-breaks-chargaff-and-width",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In Kabir's any-pair world, any DNA base can pair across with any other base. Why does Chargaff's rule disappear in this world, and what else goes wrong along the double helix?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Base shares drift apart because covalent bonds between bases snap, so the two sugar-phosphate backbones fall apart completely." },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "Bases pair across the two strands through weak hydrogen bonds, not covalent bonds. Chargaff's rule disappears in the any-pair world because any base can pair with any other, not because covalent bonds snap." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A no longer equals T because big bases cannot join onto deoxyribose, so the sugar-phosphate backbones break into loose pieces." },
+      "isCorrect": false,
+      "feedback": { "en": "Each base joins onto its own sugar-phosphate backbone just fine. In the any-pair world, the helix still builds, yet base counts wander freely and the width bulges and pinches." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Base shares wander only because G and C weigh more than A and T, while the width along the double helix stays completely steady." },
+      "isCorrect": false,
+      "feedback": { "en": "Mass does not drive pairing. When any base pairs with any other, big faces big and small faces small at random, so the helix bulges and pinches and one strand cannot specify its partner." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Base shares wander freely because nothing forces A to face T, while the helix bulges and pinches and loses template copying." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Choosy pairing (A with T, G with C) forces Chargaff's equal counts, keeps one big base paired with one small base for steady width, and lets one strand act as a template for the other. In the any-pair world, all three fail together."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

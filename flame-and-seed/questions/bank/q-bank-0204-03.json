@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0204-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "ghee-straight-vs-oil-bent-chains",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Ghee and cooking oil sit side by side on the same kitchen shelf. Why is ghee a solid at room temperature while cooking oil stays a liquid?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ghee packs straight chains closely, adding weak tugs; oil's bent chains cannot." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ghee makes strong hydrogen bonds between its chains, while cooking oil makes none." },
+      "isCorrect": false,
+      "feedback": { "en": "A fat like ghee has no O-H bond, so it cannot make hydrogen bonds to itself. Both ghee and cooking oil rely only on dispersion forces." },
+      "probe": { "en": "Does a fat molecule like ghee have any O-H bonds to form hydrogen bonds with its neighbours, or only dispersion pulls?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ghee molecules are far heavier than oil molecules, so weight keeps ghee solid." },
+      "isCorrect": false,
+      "feedback": { "en": "Ghee and cooking oil chains are similar in weight. The real difference is shape: straight chains lie flat against each other, while bent ones cannot." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ghee molecules are hard tiny solids, while oil molecules are slippery liquid beads." },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "Hardness and slipperiness belong to the crowd, not to single molecules. Ghee itself turns into a liquid when warmed on a roti." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Straight ghee chains pack close together, so they cool down to a lower temperature than the oil beside them." },
+      "feedback": { "en": "Both jars sit on the same shelf at the same room temperature. Ghee stays solid because its stickiness is higher, not because it is colder." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Straight chains lie side by side along their length, letting many weak dispersion pulls add up to a solid hold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Straight ghee chains pack close enough to form ionic grips between them, whereas oil's bent chains stay too far apart." },
+      "feedback": { "en": "Ghee molecules are neutral chains, not charged ions. What adds up along their length is many weak dispersion tugs, not ionic pulls." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Both ghee and cooking oil rely on dispersion forces, but ghee's straight chains lie side by side so many weak tugs add up. A double bond bends cooking oil's chains so they cannot pack closely, leaving their total stickiness too weak to stay solid at room temperature."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0804-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "incomplete-dominance-returns-pure-types-in-f2",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A pure red snapdragon and pure white snapdragon give pink hybrids. What happens when two pink hybrids are crossed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All the grandchildren stay pink" },
+      "isCorrect": false,
+      "misconception": "traits-blend-like-paint",
+      "feedback": { "en": "Incomplete dominance is not blending. Red and white alleles stay whole in pink hybrids and come back as pure red and pure white grandchildren." },
+      "whatIf": { "text": { "en": "Suppose pink meant the red and white alleles had blended permanently into one pink recipe. Then crossing two pink snapdragons could never bring back red or white, yet a quarter come out red and a quarter white." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Red, pink, white show 1:2:1" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only pink and white come out" },
+      "isCorrect": false,
+      "feedback": { "en": "Each pink parent carries one red allele and one white allele. When two red alleles meet at fertilisation, pure red grandchildren return." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Red and white show 3 to 1" },
+      "isCorrect": false,
+      "feedback": { "en": "A 3 to 1 split needs one working copy to give full red. Here one copy makes half pigment, so the hybrids stay pink in the middle." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two pink parents produce red and white again because new mutations rebuild lost pigment genes." },
+      "feedback": { "en": "No mutation is needed. The red and white alleles never vanished inside the pink parent, so meiosis passes them on intact." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Intact red and white alleles separate in meiosis and pair up again in a 1:2:1 ratio." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Both alleles actually blended in the pink flower, yet random fertilisation restores 1:2:1." },
+      "feedback": { "en": "Blended recipes cannot unblend on fertilisation. The 1:2:1 ratio happens only because the two alleles stayed separate and intact." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Crossing two pink snapdragons gives 1 red : 2 pink : 1 white. Because the red and white alleles pass whole without blending, the pure red and white types return in the grandchildren."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

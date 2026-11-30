@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-03-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-03-04/blk-l03-03-04-s01.md",
+  "image": {
+    "src": "media/L03-03-04/blk-l03-03-04-s01.jpg",
+    "alt": "Three thieves lined up: a green chlorine sphere, a red oxygen sphere and a blue copper sphere, each clutching a stolen blue electron in a sack."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-is-listing": {
+        "x": 0,
+        "y": 0.143,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "what-do-you": {
+        "x": 0,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "a-thief": {
+        "x": 0.386,
+        "y": 0.386,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

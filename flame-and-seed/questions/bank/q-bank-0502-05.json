@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0502-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "oily-belt-anchors-protein-in-wall",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A channel protein sits steadily across the lipid bilayer instead of being squeezed out by water. What holds it there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "An oily middle belt on it" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "A polar coating all over it" },
+      "isCorrect": false,
+      "feedback": { "en": "If a protein were polar all over, water would squeeze it right out of the wall. It needs an oily belt where it meets the lipid tails." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Covalent bonds to lipid tails" },
+      "isCorrect": false,
+      "feedback": { "en": "The protein is not stitched to lipid tails by covalent bonds; its oily middle belt sits stably among the oily tails." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cellulose hooks from outside" },
+      "isCorrect": false,
+      "feedback": { "en": "Animal cells have no cellulose fence at all, yet their channels still stay in the bilayer thanks to an oily middle belt." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A channel protein stays in the bilayer because it has an oily belt around its middle that matches the lipid tails. A protein that is polar all over gets squeezed out by water."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

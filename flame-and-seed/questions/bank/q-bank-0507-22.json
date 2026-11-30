@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-22",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "labelled-o2-exits-as-water",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A runner breathes in labelled oxygen gas while burning fat. Where do almost all those labelled oxygen atoms first end up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "In water made at chain's end" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "In exhaled carbon dioxide gas" },
+      "isCorrect": false,
+      "misconception": "breathed-oxygen-becomes-co2",
+      "feedback": { "en": "The oxygen atoms in exhaled carbon dioxide come from the fat itself and from water added in the Krebs cycle, not from the oxygen gas breathed in." },
+      "probe": { "en": "At the bottom of the electron transport chain, which atoms joined with oxygen and electrons, and what molecule formed?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "In sweat as unused fat oil" },
+      "isCorrect": false,
+      "feedback": { "en": "Sweat does not carry unused fat oil or breathed oxygen gas out as fat; oxygen gas goes to the electron chain to form water." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "In new fat stored in tissues" },
+      "isCorrect": false,
+      "feedback": { "en": "When the runner burns fat, oxygen acts as the final electron puller and first becomes water rather than building new fat." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "At the chain's end, oxygen takes protons without taking any electrons." },
+      "feedback": { "en": "Oxygen must accept electrons from the last puller as well as hydrogen ions to form water." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Breathed oxygen mixes with cell water directly at the chain's end without reacting." },
+      "feedback": { "en": "Oxygen does not just dissolve into existing water; it reacts with electrons and hydrogen ions to form new water molecules." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen accepts electrons and hydrogen ions at the last puller, forming water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Breathed-in oxygen sits at the end of the electron chain, takes electrons and hydrogen ions, and first becomes water, while exhaled carbon dioxide gets its oxygens from fat and Krebs-cycle water."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

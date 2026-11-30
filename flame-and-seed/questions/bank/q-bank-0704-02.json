@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0704-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "evaporation-too-fast-blocks-trail",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In an ant colony, trail pheromone evaporates extremely fast. Why do the ants fail to build a steady trail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ants refuse to carry any food" },
+      "isCorrect": false,
+      "feedback": { "en": "Workers still collect food when they stumble onto it. Without a lasting scent path, others simply cannot find the same route." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Workers drop no scent returning" },
+      "isCorrect": false,
+      "feedback": { "en": "Each food-carrying ant still lays pheromone drops on the way home. Those drops just escape into the air too quickly." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Drops fade before others add" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Long routes hold all the drops" },
+      "isCorrect": false,
+      "feedback": { "en": "Fast evaporation clears drops everywhere, on short and long paths alike, before returning ants can reinforce any route." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "explanation": {
+    "en": "A steady trail needs fresh drops arriving faster than old ones evaporate. When evaporation is too fast, every drop fades before the next ant can follow and reinforce it."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0704-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "smudged-trail-proves-floor-signal",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Rohan wipes a damp cloth across a trail of ants on a kitchen counter. Ants stop at the gap and wander. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Floor scent was wiped off" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Airborne scent blew off path" },
+      "isCorrect": false,
+      "feedback": { "en": "Ants lay pheromone drops directly on the floor, not in the air. Wiping the counter removed the scent on that strip." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Queen ants halted the column" },
+      "isCorrect": false,
+      "feedback": { "en": "No ant gives orders to the column. Each ant simply follows the strongest trail smell right in front of it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Wiping blocked food tremors" },
+      "isCorrect": false,
+      "feedback": { "en": "The ants in this lesson follow a smell molecule that returning workers drop on the surface, and wiping removes that molecule." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Returning ants drop a pheromone molecule onto the floor for others to smell. Wiping across the counter breaks that chemical trail, so ants lose the path at the gap."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0507-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "coupling-electron-fall-to-proton-pumping",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Ten NADH buckets empty down the staircase of pullers, yet zero ATP coins are pressed by the pullers themselves. Instead, what uphill job are three of the pullers coupled to, and why can NADH not just drop electrons into matrix water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They pump hydrogen ions into the gap; NADH only hands electrons to stronger pullers, not water." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They push pyruvate back into the cytosol; NADH can drop electrons into water whenever the matrix fills up." },
+      "isCorrect": false,
+      "misconception": "electrons-dump-anywhere",
+      "feedback": { "en": "The pullers pump hydrogen ions across the inner wall, not pyruvate. NADH cannot dump electrons into water because water is a weaker puller than the chain." },
+      "whatIf": { "text": { "en": "Suppose NADH could drop its electrons into matrix water nearby. Then glycolysis and the Krebs cycle would keep running in water with no chain or oxygen, yet in earlier lessons NADH stayed full in water until a stronger puller took its electrons." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They rebuild glucose inside the gap; falling electrons lift ions nearby even without a physical link." },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "The pullers do not rebuild glucose, and a downhill fall cannot lift an uphill load by proximity alone. Each pumping block physically couples the electron fall to moving hydrogen ions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They pump water out into the cytosol; NADH lets go of its electrons by itself without a stronger puller." },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "Water is not pumped out by the chain, and NADH cannot release its electrons on its own. A stronger puller in the chain must pull the electrons away." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Three pullers pump hydrogen ions into the gap while oxygen meets NADH directly inside the matrix to accept electrons." },
+      "feedback": { "en": "NADH never meets oxygen face to face; it passes electrons to the first puller, which starts the chain down to oxygen." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Hydrogen ions are pumped into the gap automatically whenever electrons fall nearby, and water cannot take electrons from NADH." },
+      "feedback": { "en": "Proximity alone cannot power an uphill lift; each pumping complex must physically couple the electron fall to pushing hydrogen ions." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Three pullers couple each electron fall to lifting hydrogen ions uphill, and NADH needs a stronger puller than water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Three complexes in the chain physically couple each small electron fall to pumping hydrogen ions uphill from the matrix into the gap. NADH cannot drop electrons into matrix water because electrons only move to a stronger puller."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0602-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "no-promoters-yields-random-junk-mrna",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In Kabir's simulation without promoters, RNA polymerase still lands on DNA. What happens to the mRNA it makes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Real genes simply copy slower" },
+      "isCorrect": false,
+      "feedback": { "en": "The enzyme still moves at full speed, but without promoters it rarely hits the true start of any gene." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Every copy still spells protein" },
+      "isCorrect": false,
+      "misconception": "all-dna-is-protein-recipes",
+      "feedback": { "en": "Most DNA between genes carries no protein recipe at all, so random mRNAs spell useless junk instead of real proteins." },
+      "probe": { "en": "Think back to the human genome map: if the copyist lands at a random spot on a chromosome, what kinds of stretches take up most of the thread?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Random starts make junk mRNA" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every copy misses the U letter" },
+      "isCorrect": false,
+      "feedback": { "en": "Base-pairing rules do not change without promoters; RNA polymerase still puts U across from A, just along random DNA stretches." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without promoters, RNA polymerase makes junk because it reads both strands at once into a tangled double helix." },
+      "feedback": { "en": "The copyist still reads one strand at a time; the problem is landing in random places instead of gene starts." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Random landing makes junk because promoters are the amino acids that fold the finished protein." },
+      "feedback": { "en": "Promoters are short DNA sequences that the enzyme's pocket grips, not amino acids in the protein." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without promoters to mark gene starts, the copyist grabs random non-gene stretches and wrong strands." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Promoters mark where each gene starts. Without them, RNA polymerase lands at random along non-gene stretches and wrong strands, producing useless mRNA noise."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

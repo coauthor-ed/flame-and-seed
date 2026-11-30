@@ -1,0 +1,193 @@
+{
+ "lesson": "08-02-04",
+ "kind": "biology (L05)",
+ "name": "PaintOpener",
+ "motif": "blend-paint",
+ "lighting": "day",
+ "question": "What goes wrong if traits blend like paint?",
+ "hook": "Red and white pour together and make one pink that never splits again.",
+ "alt": "An art room in daylight, a plain table under a bright window.",
+ "aria": "Opening film. On the art table a jar of red paint and a jar of white paint pour into a middle jar, which turns pink. Then the pink is poured back into the two side jars. Both fill up pink: the red and the white never come back. Kabir shrugs. The question appears: What goes wrong if traits blend like paint?",
+ "backdropFrom": "media/L02-02-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school art room in bright daylight, a big window with green trees outside, shelves of coloured paper rolls on the back wall at the far right. A plain wide art table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: white, sky blue, leaf green, paper yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a red jar and a white jar"
+  ],
+  [
+   0.8,
+   "both pour into a third"
+  ],
+  [
+   3.0,
+   "the third jar is pink"
+  ],
+  [
+   4.8,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "red",
+   [
+    470,
+    551
+   ],
+   {
+    "w": 110,
+    "h": 130,
+    "level": 0.8,
+    "tone": "flame"
+   }
+  ],
+  [
+   "vessel",
+   "white",
+   [
+    874,
+    551
+   ],
+   {
+    "w": 110,
+    "h": 130,
+    "level": 0.8,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "mix",
+   [
+    672,
+    551
+   ],
+   {
+    "w": 110,
+    "h": 130,
+    "level": [
+     [
+      0.5,
+      0
+     ],
+     [
+      3.0,
+      0.9
+     ]
+    ],
+    "tone": "warm"
+   }
+  ],
+  [
+   "pour",
+   "r",
+   [
+    500,
+    389
+   ],
+   [
+    660,
+    469
+   ],
+   {
+    "on": [
+     [
+      0.8,
+      2.8
+     ]
+    ],
+    "tone": "flame",
+    "liquid": true
+   }
+  ],
+  [
+   "pour",
+   "w",
+   [
+    844,
+    389
+   ],
+   [
+    684,
+    469
+   ],
+   {
+    "on": [
+     [
+      0.8,
+      2.8
+     ]
+    ],
+    "tone": "lite",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    399
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   439,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   444,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -1,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

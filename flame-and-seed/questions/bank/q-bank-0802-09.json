@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0802-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "new-trait-combinations-in-f2-prove-independent-sorting",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Mendel crosses pure tall-round and pure short-wrinkled peas, then crosses their hybrids. What decides how height and shape pair in grandchildren?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Parent traits stay bundled up" },
+      "isCorrect": false,
+      "misconception": "traits-stay-bundled",
+      "feedback": {
+        "en": "If parent traits stayed bundled, tall would always travel with round. Mendel's garden produced tall-wrinkled and short-round grandchildren too."
+      },
+      "probe": {
+        "en": "In Kabir's bundled-peas simulation, how many tall-wrinkled plants appeared?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Copying slips make new pairs" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Tall-wrinkled and short-round grandchildren appear regularly in a 9:3:3:1 ratio, far too often to come from rare copying slips."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Blending mixes parent traits" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Height and shape do not blend into in-between traits. Each version stays intact and pairs separately with versions of the other trait."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Each trait sorts on its own" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Growing pure lines in different soil makes each trait sort on its own into the new seeds." },
+      "feedback": {
+        "en": "Soil does not sort factors into seeds. Independent sorting happens when each hybrid passes one factor for each trait at random."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A hybrid passes one height factor and one shape factor independently, making TR, Tr, tR, tr." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Random copying slips scramble factors every round, so each trait ends up sorting all on its own." },
+      "feedback": {
+        "en": "Copying slips are rare and cannot produce regular 9:3:3:1 counts. Separate pairs sort independently during normal seed formation."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A double hybrid passes its height factor and shape factor independently, producing TR, Tr, tR, and tr in equal numbers. That creates tall-wrinkled and short-round grandchildren alongside the parent pairs."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

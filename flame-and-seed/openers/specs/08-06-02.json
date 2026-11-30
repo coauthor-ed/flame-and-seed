@@ -1,0 +1,102 @@
+{
+ "lesson": "08-06-02",
+ "kind": "biology (L05)",
+ "name": "FileItOpener",
+ "motif": "nested-drawers",
+ "lighting": "day",
+ "question": "Which seven drawers hold a tiger?",
+ "hook": "A bead slides into a box, then a smaller box, down to the smallest.",
+ "alt": "A library card-catalogue wall, a plain wooden counter across the width.",
+ "aria": "Opening film. On the library counter a big box appears, then a smaller box inside it, and another, seven boxes in all, each a different colour. A small orange bead with dark stripes drops in from above and sinks through every box, each one lighting up gold as it passes, until it rests in the smallest. Kabir is busy with his hands. The question appears: Which seven drawers hold a tiger?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A tall wall of small plain wooden card-catalogue drawers in neat rows, each with a plain round brass pull and no labels. A warm hanging lamp in the middle and a tall window at the far right. In the foreground a long wooden library counter, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with plain panels. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: oak brown, brass gold, cream, soft green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-busy"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a big box"
+  ],
+  [
+   0.8,
+   "smaller boxes inside it, seven in all"
+  ],
+  [
+   3.0,
+   "a bead slides in"
+  ],
+  [
+   4.4,
+   "it reaches the smallest box"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands busy"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    368
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-busy",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: seven nested rounded boxes (lite outlines) centred on [672,400] from 300 wide down to 60 wide, appearing one by one from 0.8 s at 0.3 s intervals; a gold bead (r 9) enters the biggest at 3.0 s and slides into the smallest by 4.4 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   388,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   393,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

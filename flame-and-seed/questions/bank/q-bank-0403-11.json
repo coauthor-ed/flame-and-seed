@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0403-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "double-bond-cannot-rotate-keeps-kink",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Suppose carbon-carbon double bonds could suddenly spin freely like single bonds. What would happen to mustard oil at room temperature?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It boils: pulls vanish fully" },
+      "isCorrect": false,
+      "feedback": { "en": "Spinning double bonds does not destroy dispersion pulls. Straightened tails would touch along more of their length, making dispersion pulls stronger, not weaker." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It pours: molecules stay runny" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "Single oil molecules are not runny on their own. Mustard oil pours only because locked double-bond kinks keep tails apart; if the bonds could spin, the kinks would smear out." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It sets: tails straighten out" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It splits: chains fall apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Spinning around a bond does not break the chain apart, just as single bonds spin without breaking. Instead, the locked kinks disappear and the straightened tails pack solid." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A real double bond cannot turn, which keeps the cis kink locked in mustard oil's tails. If double bonds could spin freely, the kinks would smear out, the tails would straighten and pack closely, and mustard oil would set solid at room temperature."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

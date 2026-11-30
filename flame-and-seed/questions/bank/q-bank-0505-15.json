@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0505-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "motor-proteins-work-by-shape-change",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Cells also use ATP-driven walking proteins to haul vesicles and separate copied DNA. How does one ATP coin power those movements?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "By vibrating wildly with heat" },
+      "isCorrect": false,
+      "feedback": { "en": "Random heat jiggling goes in every direction and cannot step a protein steadily forward. An ATP coin drives a directed fold change." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "By pulling water via osmosis" },
+      "isCorrect": false,
+      "feedback": { "en": "Osmosis moves water across a membrane toward higher solute concentration. It does not walk a motor protein step by step along a track." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "By burning ATP like fuel flames" },
+      "isCorrect": false,
+      "feedback": { "en": "Cells do not burn ATP in flames or explosions. Binding and splitting ATP shifts the protein fold between specific shapes to step along." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "By changing a protein's shape" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Just like myosin, cellular walking proteins convert the chemical fall of ATP into a controlled change in protein shape. That shape change pushes the protein one step forward along its track."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

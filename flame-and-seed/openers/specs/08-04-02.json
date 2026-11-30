@@ -1,0 +1,99 @@
+{
+ "lesson": "08-04-02",
+ "kind": "biology (L05)",
+ "name": "WorkingBrokenOpener",
+ "motif": "fill-the-square",
+ "lighting": "day",
+ "question": "Which allele works and which is broken?",
+ "hook": "Three cards flip to show working and broken beads, and the flowers come out red, red and white.",
+ "alt": "A store room with a stone floor in daylight, steel shelves on the wall.",
+ "aria": "Opening film. On the store-room counter three cards flip over one by one. Each shows two beads: gold and gold, gold and grey, grey and grey. Over each card a flower rises: red, red, and white. Kabir peers at them. The question appears: Which allele works and which is broken?",
+ "backdropFrom": "media/L01-05-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian store room in plain daylight, grey steel shelves with plain sacks and tins on the back wall, a small high window at the top right. A plain smooth grey stone floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cool grey, steel blue, sack beige, daylight. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "six small cards"
+  ],
+  [
+   1.0,
+   "they flip one by one"
+  ],
+  [
+   3.5,
+   "each shows a working and a broken bead"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    368
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: six small cards (lite) in a 3 x 2 grid at [672,420], 90 wide; they flip one by one from 1.0 to 3.5 s; each shows a gold bead and a grey (glass tone) bead with a small leaf tick over one of them",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   398,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   403,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0308-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-heat-out-also-pushes-via-ways",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Free energy tracks both heat released and ways gained inside the system. Why does releasing heat also push a change forward?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only heat-out runs by itself" },
+      "isCorrect": false,
+      "misconception": "only-exothermic-runs-alone",
+      "feedback": { "en": "Changes that take in heat, like ice melting at +10 C, can also run by themselves. Giving heat out pushes forward because spreading that energy into the surroundings creates many ways there." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Released heat vanishes away" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never vanishes. Heat given out enters the surroundings, where sharing it among many molecules creates vastly more ways." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Warmth slows nearby particles" },
+      "isCorrect": false,
+      "feedback": { "en": "Giving heat to the surroundings makes surrounding molecules jiggle faster, not slower, which opens up far more ways to share that energy." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Heat spreads into room ways" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Giving heat to the room lets molecules share energy in far more ways, pushing forward." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Warm rooms always pull heat out of any object placed inside them, so heat spreads out." },
+      "feedback": { "en": "A warm room does not always pull heat out; ice on a warm counter actually takes heat in from the room." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Spreading heat into room ways only pushes forward when the system itself loses zero ways too." },
+      "feedback": { "en": "Heat spreading into the surroundings still pushes forward even if the system itself loses some ways, as long as the net free energy falls." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When a change gives out heat, that energy spreads into the surroundings where it can be shared in many ways. That outside gain in ways pushes the change forward alongside any gain in ways inside the system."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0506-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "living-seed-respires-in-steps",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A sprouting moong seed and a boiled moong seed are each given glucose. Which one releases its energy in small steps?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Neither: seeds do not respire" },
+      "isCorrect": false,
+      "misconception": "plants-do-not-respire",
+      "feedback": { "en": "A living seed respires day and night, like every living cell. That is how a sprout gets the energy to grow." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only the sprouting seed" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither: seeds have no lungs" },
+      "isCorrect": false,
+      "misconception": "respiration-is-breathing",
+      "feedback": { "en": "Lungs only move air. Respiration happens inside cells, and a seed's cells do it without lungs." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both: glucose is glucose" },
+      "isCorrect": false,
+      "feedback": { "en": "The glucose is the same, but the steps are made by enzymes. Boiling unfolded the boiled seed's enzymes, so its glucose just sits there." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The sprouting seed's enzymes form the staircase that breaks glucose down in small steps. Boiling unfolded the other seed's enzymes, so it has no steps at all."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

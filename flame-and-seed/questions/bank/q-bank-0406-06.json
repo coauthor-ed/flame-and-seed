@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0406-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "base-edge-groups-hydrogen-bond",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Each nucleotide base has small groups sticking off its edge in a set pattern. What link can those edge groups form?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Covalent bonds to other rings" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "The edge groups do not share electron pairs across separate rings. They form much weaker hydrogen bonds with matching polar groups." },
+      "probe": { "en": "In Book 2, how did the pull between an N-H group on one molecule and an oxygen or nitrogen on a neighbour differ from a shared-electron bond?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hydrogen bonds at fixed spots" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Peptide links to amino acids" },
+      "isCorrect": false,
+      "feedback": { "en": "Peptide links join the amine end and carboxyl end of two amino acids by releasing water. Base edge groups form weak hydrogen bonds instead." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sulphur bridges to other rings" },
+      "isCorrect": false,
+      "feedback": { "en": "Sulphur bridges form between two cysteine side chains in proteins. The five nucleotide bases contain carbon, hydrogen, nitrogen and oxygen, not sulphur." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Flat base rings share electrons around the ring, which creates hydrogen bonds at set edge spots." },
+      "feedback": { "en": "Sharing electrons inside the ring keeps it flat, but it is the polar edge groups like amines that pull weakly on nearby polar groups to form hydrogen bonds." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Polar edge groups like amines pull weakly on neighbouring polar groups at set spots." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Edge groups trade full electrons like ionic salts to pull neighbours at set spots." },
+      "feedback": { "en": "Trading full electrons makes ions, not hydrogen bonds. The edge groups stay neutral and attract neighbouring polar groups through partial charges." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Small polar groups such as amines sit along each base's edge in positions that differ from base to base. Those edge groups can form hydrogen bonds at fixed spots without making covalent links."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

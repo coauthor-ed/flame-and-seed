@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0306-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "higher-concentration-more-collisions",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "You double the concentration of red particles in a reacting mix, keeping temperature unchanged. Why does the reaction run faster?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each particle now moves faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Particle speed depends on temperature, which stayed the same. Adding more red particles packs them closer without making each one faster." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Particles meet far more often" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Crowding warms the liquid up" },
+      "isCorrect": false,
+      "feedback": { "en": "Crowding more particles into the same space does not raise the temperature. The rate rises because collisions happen more often at the same temperature." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every single bump now reacts" },
+      "isCorrect": false,
+      "misconception": "every-collision-reacts",
+      "feedback": { "en": "Most collisions still bounce off at the same temperature. Doubling the concentration simply raises the total number of collisions, so more collisions count each second." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Keeping temperature unchanged keeps particle speed the same, so the share of hard-enough bumps does not change. Packing twice as many red particles into the same space means partners collide far more often, raising the rate."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

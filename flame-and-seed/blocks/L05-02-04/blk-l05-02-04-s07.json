@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-02-04-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-02-04/blk-l05-02-04-s07.md",
+  "image": {
+    "src": "media/L05-02-04/blk-l05-02-04-s07.jpg",
+    "alt": "A plant cell swelling firm against its outer fence in water, a red blood cell with no fence bursting under the same conditions, water channels dotting both membranes."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-the-cholera": {
+        "x": 0,
+        "y": 0.12,
+        "w": 0.62,
+        "h": 0.62
+      },
+      "because-of-one": {
+        "x": 0.38,
+        "y": 0.12,
+        "w": 0.62,
+        "h": 0.62
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

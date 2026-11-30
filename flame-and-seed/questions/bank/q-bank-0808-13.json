@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0808-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "cold-climate-slows-decomposers-into-peat",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Dead leaves vanish in weeks in the Western Ghats, yet pile up as peat in the cold Himalaya. What slows decay?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Mountain leaves lack carbon" },
+      "isCorrect": false,
+      "feedback": { "en": "Mountain plants build their tissues from the same carbon, nitrogen, and water as lowland forests. Climate dials, not missing elements, slow the rot." },
+      "probe": { "en": "Which elements build plants in both the Western Ghats and the Himalaya, and what differs between those two places?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cold slows decomposer microbes" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cold air turns leaves to stone" },
+      "isCorrect": false,
+      "feedback": { "en": "Peat is still packed dead plant matter, not stone. Freezing temperatures simply keep fungi and bacteria from breaking it down quickly." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soil minerals seal the leaves" },
+      "isCorrect": false,
+      "feedback": { "en": "Soil minerals do not coat leaves against microbes. In warm wet forests microbes strip leaves in weeks, whereas cold limits their working season." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Low temperatures slow microbial reactions, so decomposers work only in short summers." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Decomposers crawl slowly in cold hills because leaves there have no protein." },
+      "feedback": { "en": "Himalayan plants still carry proteins and nitrogen. Cold temperatures slow microbial enzymes, not a lack of nutrients in the leaves." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Peat builds up in cold air since low temperatures turn cellulose directly into limestone." },
+      "feedback": { "en": "Limestone comes from sea shells, not cold leaves. Peat is undecomposed plant matter left behind because cold stalls microbes." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Decomposer fungi and bacteria slow down in the cold and work only during brief Himalayan summers. Because decay lags behind leaf fall, dead plant matter piles up as peat."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

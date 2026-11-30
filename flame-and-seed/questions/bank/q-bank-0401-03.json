@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0401-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "vital-force-world-consequences",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "In Kabir's vital-force world, only a living thing can make organic molecules, so heating Wohler's mineral salt produces only another mineral salt. What would follow for everyday medicines like paracetamol, dyes, and plastics in that world?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Chemists could still make them in flasks, because Wohler's salt test only ruled out making urea." },
+      "isCorrect": false,
+      "feedback": { "en": "In a vital-force world, the rule blocks every organic molecule from forming without life, not just urea. Paracetamol, dyes, and plastics are all organic compounds." },
+      "probe": { "en": "In Kabir's vital-force world, what kinds of molecules does that rule cover, and which everyday materials from the lesson belong to that group?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Factories could still make them from minerals, because matching the atom counts is always enough." },
+      "isCorrect": false,
+      "feedback": { "en": "Matching the atom counts works in our real world, where chemistry needs no vital force. In Kabir's vital-force world, ordinary atoms still cannot form organic molecules without something alive." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No factory could make them in flasks, because every organic molecule would need a living thing." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No factory could make medicines, because only medicines count as organic while plastics and dyes do not." },
+      "isCorrect": false,
+      "feedback": { "en": "Organic compounds include all carbon-based molecules like plastics and dyes, not only medicines. A vital-force rule locks factories out of making plastics and dyes as well." },
+      "whatIf": { "text": { "en": "Suppose only medicines counted as organic while plastics and dyes did not. Then factories in a vital-force world could still make plastic torch cases and coal-tar dyes in flasks. That does not follow: plastics and dyes are built around carbon just like sugar and paracetamol, so a vital-force rule locks out all of them." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Medicines, plastics, and dyes all contain a special life element that mineral salts never hold." },
+      "feedback": { "en": "Organic molecules are made of ordinary elements like carbon, hydrogen, oxygen, and nitrogen, not a special life element. In that imagined world, the missing ingredient is the vital force itself." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Glass flasks in factories cannot get hot enough to rearrange mineral salts into carbon-based molecules." },
+      "feedback": { "en": "Temperature is not what blocks flasks in Kabir's vital-force world. The vital-force rule itself forbids non-living chemistry from making any organic compound." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Paracetamol, dyes, and plastics are all organic compounds, so that world's rule blocks them." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Medicines like paracetamol, coal-tar dyes, and plastics are all carbon-based organic compounds. If only living things could make organic molecules, no factory could produce any of them in flasks."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0705-21",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "thermostat-lacks-self-building-and-copying",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A geyser's bimetal thermostat senses heat and holds water steady at sixty degrees. Does that make it alive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, steady control is alive" },
+      "isCorrect": false,
+      "misconception": "thermostat-equals-living-sensor",
+      "feedback": { "en": "Sensing heat and holding a line are only three of the six Ledger tests. A thermostat cannot build its own sensor, mend worn parts, or copy itself." },
+      "probe": { "en": "When the bimetal strip inside the geyser wears out, how does a geyser get a new strip compared with a pancreas cell?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, it shows active response" },
+      "isCorrect": false,
+      "feedback": { "en": "Responding to temperature is not enough to pass the living Ledger. A factory built that thermostat, and a plumber must replace it when it wears out." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No, it cannot build or copy" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No, it lacks any vital spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "Living things do not run on a hidden spark. The thermostat fails the Ledger because it cannot build, mend, or copy its own sensors from DNA." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Living cells build their sensors from DNA, whereas metal thermostats never wear out." },
+      "feedback": { "en": "Metal thermostats do wear out and need a plumber to replace them. The difference is that a living cell builds and mends its own parts from DNA." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Living cells build their own sensors from DNA, mend parts, and copy the whole cell." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "It cannot build or copy itself because only animals with brains can build sensors." },
+      "feedback": { "en": "Single pancreas cells have no brain or nerves, yet they build their own glucose carriers and insulin relays from their own DNA tape." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A thermostat senses heat and holds sixty degrees, yet it fails the living Ledger tests for self-making, self-mending, and copying. A factory built its sensor and a plumber replaces it, whereas a living cell builds, mends, and copies its own parts from DNA."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

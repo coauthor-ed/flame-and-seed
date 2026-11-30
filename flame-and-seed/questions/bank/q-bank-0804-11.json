@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0804-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-abo-transfusions-must-match",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A group-O person receives group-A blood in a transfusion. Why does the recipient's body attack those donor red cells?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "O cells carry too much sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "The O allele puts no surface sugar on red cells at all. The attack happens because the body recognises the donor's A sugar as foreign." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "O blood carries fewer red cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Healthy group-O blood has normal red cell counts. The difference between O and A is the surface sugar on those red cells, not cell count." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A sugar blocks oxygen supply" },
+      "isCorrect": false,
+      "feedback": { "en": "Group-A cells carry oxygen normally in group-A people. They cause trouble in a group-O recipient because the immune system treats A sugar as foreign." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A sugar is foreign to O blood" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Group-O red cells carry neither A nor B surface sugar. When group-A blood enters a group-O person, the recipient's body sees the A sugar as foreign and attacks those donor cells."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

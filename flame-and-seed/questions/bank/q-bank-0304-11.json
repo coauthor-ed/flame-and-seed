@@ -1,0 +1,90 @@
+{
+  "id": "q-bank-0304-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "break-cost-hump-keeps-molecules-whole",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Natural gas (methane) and oxygen both sit together in the kitchen air, yet nothing catches fire until Ajji strikes a match. Kabir wonders why the reaction waits when carbon dioxide and water sit lower on the energy hill. What keeps methane and oxygen molecules whole before the match?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Breaking C-H and O=O bonds releases energy only after a match starts them snapping apart."
+      },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": {
+        "en": "Breaking C-H and O=O bonds never releases energy, before or after a match. Pulling them apart always costs energy; the heat comes out later when C=O and O-H bonds form."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose breaking bonds released energy on its own with no cost. Then methane, oxygen, and even the water in Ajji's pan would fall apart into loose single atoms without waiting for any match. That does not happen: molecules stay whole until something pays to get over the starting hump."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Methane and oxygen cannot release heat on their own; the match has to supply the flame's energy."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One match supplies only a tiny start to clear the hump. Once burning begins, making C=O and O-H bonds releases far more heat than the match put in and keeps the blue flame going."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Gas molecules in room air are too far apart to bump into each other until a match draws them close."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Methane and oxygen molecules in room air already collide all the time. They bounce apart without reacting because their bonds cost energy to break first."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Breaking the old bonds costs energy first, creating a starting hump that the match gets over."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Methane has special fuel bonds that resist breaking until a flame changes them into ordinary bonds."
+      },
+      "feedback": {
+        "en": "There are no special fuel bonds. Every chemical bond costs energy to break because bonded atoms pull on each other."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The match has to supply more energy than the whole flame will ever give back, just to break the gas apart."
+      },
+      "feedback": {
+        "en": "One tiny match gets the reaction over a starting hump that is much smaller than the full break cost, and the new bonds pay back far more heat than the match put in."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Every chemical bond costs energy to pull apart, so reactants stay whole until a match clears the hump."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Even when products sit lower on the energy hill, breaking the reactant bonds costs energy first. That cost creates a starting hump that keeps molecules whole until the match gets the reaction going."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

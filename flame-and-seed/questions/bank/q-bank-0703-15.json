@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0703-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "jammer-mechanism-and-mutation-escape",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A quorum-jammer drug keeps wound bacteria from making slime, yet a resistant strain later grows back. How did that strain escape?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Body defences built its new wall" },
+      "isCorrect": false,
+      "feedback": { "en": "Body defences try to clear the bacteria, not shield them. The resistant strain escaped because a mutant pocket stopped fitting the jammer." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cells grew new locks on purpose" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Bacteria cannot design helpful mutations in response to a drug. A random mutant whose switch pocket no longer fits the jammer survives and multiplies." },
+      "probe": { "en": "Think of the mutations you met in Book VIII. What decides which new pocket shapes turn up as bacteria divide?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells counted by touching walls" },
+      "isCorrect": false,
+      "misconception": "quorum-needs-cell-contact",
+      "feedback": { "en": "Bacteria do not switch to counting by touch. Escape happens when a mutant switch pocket keeps out the jammer while still reading the signal." },
+      "whatIf": {
+        "text": { "en": "Suppose wound bacteria could switch to counting neighbours by direct touch. Then packing cells together in fast flow would already trigger a biofilm without needing leaked signal molecules, yet fast flow keeps packed cells as loners." }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mutant pocket rejects jammer" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Jammer exposure forces cells to reshape pockets so the drug no longer fits." },
+      "feedback": { "en": "A jammer does not cause cells to reshape their pockets on purpose. Most cells stay blocked, and only a chance mutant whose pocket no longer fits the jammer escapes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The mutant pocket breaks the jammer molecule apart outside the cell and digests it as food." },
+      "feedback": { "en": "The mutant pocket does not digest the jammer. A small change in pocket shape simply keeps the jammer from fitting, so the real signal can still switch on slime." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Because the jammer kills nothing, a chance pocket mutant that rejects it keeps dividing." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A jammer only blocks the switch pocket without killing bacteria, so any chance mutant with a pocket that rejects the jammer keeps reading signal, builds slime, and spreads."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

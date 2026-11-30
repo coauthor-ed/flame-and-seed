@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0309-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "volts-steady-while-charge-and-energy-grow",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "A Daniell cell powers a bench lamp steadily for ten minutes instead of one minute. How do its volts and energy change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Volts climb; same total energy" },
+      "isCorrect": false,
+      "feedback": { "en": "Voltage is fixed by the zinc-copper drop at about 1.1 volts, so it does not climb with time. Meanwhile, more charge passes in ten minutes, so total energy delivered grows." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Volts steady; more total energy" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Volts steady; same total energy" },
+      "isCorrect": false,
+      "misconception": "voltage-equals-total-energy",
+      "feedback": { "en": "Voltage alone is not total energy. Total energy is volts times charge, so passing ten times as much charge at the same steady volts delivers more total energy." },
+      "probe": { "en": "During a ten-minute run of the Daniell cell instead of a one-minute run, what happens to the amount of charge passing through the lamp, and how does total energy depend on volts and charge?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Volts climb; more total energy" },
+      "isCorrect": false,
+      "misconception": "voltage-equals-total-energy",
+      "feedback": { "en": "Energy grows because more charge flows over ten minutes, not because the voltage climbs. The steepness of the zinc-copper fall stays steady near 1.1 volts." },
+      "whatIf": { "text": { "en": "Suppose voltage climbed as a cell ran longer. Then leaving a single 1.1 V Daniell cell connected long enough would push it past 2 V and light a real LED on its own. That does not happen: one Daniell cell stays near 1.1 V over hours while more charge passes." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The lamp creates extra electrical energy on its own each minute it stays lit." },
+      "feedback": { "en": "A lamp converts electrical energy into light and heat; it never creates energy. The extra energy comes from more zinc reacting over the longer run." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The voltmeter reading stays locked at 1.1 V only because the lamp blocks the battery from raising its voltage higher." },
+      "feedback": { "en": "The cell's 1.1 V is set by the free-energy drop between zinc and copper, not by the lamp; a voltmeter alone reads 1.1 V too." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The zinc-copper drop stays fixed per coulomb, while more electrons fall over ten minutes than over one." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A cell's voltage is the free-energy drop per coulomb, set by zinc and copper, so it stays steady near 1.1 V. Running for ten minutes moves far more charge through the lamp, so total energy (volts times charge) grows."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

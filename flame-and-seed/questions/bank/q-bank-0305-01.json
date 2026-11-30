@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0305-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "salt-dissolves-into-wrapped-ions",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When kitchen salt dissolves in plain water, what happens to the ions in the crystal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water wraps up each single ion" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Whole NaCl molecules drift off" },
+      "isCorrect": false,
+      "misconception": "salt-is-molecules",
+      "feedback": { "en": "Salt has no NaCl molecules in its crystal. Water pulls sodium and chloride ions off one by one, not in linked pairs." },
+      "probe": { "en": "Salt water lights the LED, whereas neutral molecules like sugar do not. If salt drifted off in neutral NaCl pairs, how could the solution carry an electric current?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The salt ions vanish for good" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-dissolving",
+      "feedback": { "en": "Nothing vanishes when salt dissolves. The solution weighs the water plus the salt, and boiling off the water brings the salt back." },
+      "whatIf": { "text": { "en": "Suppose salt ions truly vanished when they dissolved. Then boiling the water away would leave an empty dish, and the solution would weigh no more than plain water. Neither happens: solid salt comes back and the full mass stays." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Salt turns into a new liquid" },
+      "isCorrect": false,
+      "misconception": "physical-chemical-by-looks",
+      "feedback": { "en": "No new liquid substance forms here. Dissolving only separates the ions and spreads them through the water, and boiling off the water brings the salt back." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water breaks the covalent bond inside each NaCl pair to free the two ions." },
+      "feedback": { "en": "Salt is an ionic lattice, not covalent NaCl molecules. There is no covalent pair for water to break." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Bent water has charged ends that pull Na+ and Cl- off the lattice one by one." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water wraps the ions only after the crystal melts from the heat of being stirred." },
+      "feedback": { "en": "Salt melts only at very high heat, not in a cool glass. Water's charged corners pull the ions off without melting the crystal." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Water's negative oxygen corners pull on Na+ and its positive hydrogen ends pull on Cl-. Ion by ion, the lattice comes apart and each ion floats off wrapped in water."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

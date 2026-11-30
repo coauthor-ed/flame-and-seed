@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0307-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "sweet-juice-hides-acid-from-taste",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Sweet orange juice tastes sugary, not sour, yet hibiscus turns pink in it. What does this show about the juice?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sugar turns hibiscus pink too" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar does not shift hibiscus to pink. The pink colour comes from loose H+ ions in the juice, not from sugar." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It is no acid since it is sweet" },
+      "isCorrect": false,
+      "misconception": "taste-decides-acid-base",
+      "feedback": { "en": "Sweetness hides sourness on the tongue, so taste cannot rule out an acid. Turning hibiscus pink shows loose H+ ions are present." },
+      "probe": { "en": "When Kabir tested cold tea and sweet fruit juice on the kitchen counter, how did their indicator colours compare with what his tongue tasted?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It holds H+ hidden under sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hibiscus only reacts to colour" },
+      "isCorrect": false,
+      "feedback": { "en": "Hibiscus changes colour when its dye molecules gain or lose H+ ions, not because of the colour of the drink. Clear vinegar also turns hibiscus pink." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Dissolved sugar breaks apart in water to release extra loose H+ ions." },
+      "feedback": { "en": "Sugar stays as neutral molecules in water and does not release H+ ions. Fruit juice holds its own acid alongside the sugar." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Any drink that contains both fruit and sugar must hold more H+ than vinegar." },
+      "feedback": { "en": "Sweet fruit juice holds a gentler acid with fewer H+ ions than vinegar, not more; even a small H+ count still shifts the indicator." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Hibiscus turns pink from loose H+ ions even when sugar hides the sour taste." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Sweet orange juice still releases loose hydrogen ions (H+) in water, which turn hibiscus pink. Sugar hides the sourness on your tongue, so the H+ ion count, not taste, decides whether a liquid is an acid."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

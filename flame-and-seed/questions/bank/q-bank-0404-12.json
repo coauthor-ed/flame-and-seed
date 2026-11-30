@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-0404-12",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "starch-cellulose-glycogen-sort",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Starch, cellulose, and glycogen are all built from the same glucose bead. Sort each clue to the chain it describes."
+  },
+  "categories": [
+    { "id": "starch", "label": { "en": "Starch" } },
+    { "id": "cellulose", "label": { "en": "Cellulose" } },
+    { "id": "glycogen", "label": { "en": "Glycogen" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Coiled spiral chain stored inside a potato and a moong seed" }, "correctCategoryId": "starch" },
+    { "id": "chip-2", "text": { "en": "Alpha-linked plant food store that saliva snips into sweet maltose pairs" }, "correctCategoryId": "starch" },
+    { "id": "chip-3", "text": { "en": "Flat, straight chains stacked with hydrogen bonds inside cotton threads" }, "correctCategoryId": "cellulose" },
+    { "id": "chip-4", "text": { "en": "Beta-linked plant wall material that passes uncut through a human gut" }, "correctCategoryId": "cellulose" },
+    { "id": "chip-5", "text": { "en": "Bushy chain branching every ten beads inside chicken liver and muscle" }, "correctCategoryId": "glycogen" },
+    { "id": "chip-6", "text": { "en": "Many-ended animal food store built for fast adding and quick release" }, "correctCategoryId": "glycogen" }
+  ],
+  "explanation": {
+    "en": "Alpha links coil into plant starch and branch every ten beads into animal glycogen, both usable as food. Beta links flip each ring flat so chains stack and hydrogen-bond into tough cellulose walls."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

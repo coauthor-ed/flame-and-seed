@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0308-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-pendulum-looks-same-reversed",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ajji plays a reversed video of a swinging pendulum, and Kabir cannot tell it is backwards. Why does this clip fool him?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pendulums break the Levelling" },
+      "isCorrect": false,
+      "feedback": { "en": "A real pendulum still obeys the Levelling and slows to a stop over time as rubbing spreads its motion into warmth. Over a few swings, that spreading is just too tiny to spot." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Almost nothing spreads out" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Swinging looks tidy both ways" },
+      "isCorrect": false,
+      "misconception": "entropy-means-visual-mess",
+      "feedback": { "en": "The arrow of time is not about whether motion looks tidy by eye. Reversed clips give themselves away whenever heat or particles clearly gather instead of spreading out." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Gravity pulls only forwards" },
+      "isCorrect": false,
+      "feedback": { "en": "Gravity pulls downward the same way whether a clip plays forwards or backwards. What marks time's direction in most clips is spreading out." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In a short clip of a smooth pendulum, almost nothing spreads out, so reversed motion looks just as natural as forward motion. Time's visible arrow comes from energy or particles spreading into more ways."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-02-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-02-01/blk-l04-02-01-s00-open.md",
+  "image": {
+    "src": "media/L04-02-01/open-bg.jpg",
+    "alt": "A kitchen utility corner in the morning, a plain cement platform by a whitewashed wall."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-02-01/CylinderOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

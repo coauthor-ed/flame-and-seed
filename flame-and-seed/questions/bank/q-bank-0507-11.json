@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0507-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "later-entry-carrier-pumps-fewer-ions",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "The second kind of full carrier joins the chain past the first ion-pumping block. How does its ion count compare with NADH?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More ions cross per pair" },
+      "isCorrect": false,
+      "feedback": { "en": "Joining past the first pumping block means electrons skip that pump, so they cannot push more ions than NADH does." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same ten ions cross per pair" },
+      "isCorrect": false,
+      "feedback": { "en": "Ten hydrogen ions cross when electrons start at the first block from NADH. Skipping the first pumping block lowers that count." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Zero ions cross per pair" },
+      "isCorrect": false,
+      "feedback": { "en": "Electrons entering past the first block still pass through the remaining two pumping blocks, so they still push ions across the wall." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fewer ions cross per pair" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "NADH feeds electrons into the first block, so three pumping blocks push ten hydrogen ions across the wall. The second kind of carrier enters past the first pumping block, so electrons skip that pump and fewer ions cross per pair."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

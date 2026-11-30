@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0801-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sloppy-error-rate-collapses-without-shift",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In the simulation, a population with a sloppy error rate of one in a thousand collapses before the world even shifts. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every copying slip is fatal" },
+      "isCorrect": false,
+      "misconception": "mutations-always-harmful",
+      "feedback": { "en": "A single slip rarely kills on its own; most change nothing. The problem at one in a thousand is collecting too many slips per copy at once." },
+      "whatIf": { "text": { "en": "Suppose every single copying slip killed its cell. Then even a tuned copier at one slip in a billion, which still leaves a few slips in a long genome, would collapse in a steady world, yet tuned populations stay healthy." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Too many slips break key jobs" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells run out of DNA letters" },
+      "isCorrect": false,
+      "feedback": { "en": "A sloppy copier still puts DNA letters in place; it simply puts wrong letters in too often, breaking working proteins." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Proofreading halts all copying" },
+      "isCorrect": false,
+      "feedback": { "en": "Proofreading does not shut copying down. At a sloppy rate, too many mismatches slip past and ruin vital proteins." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "At this rate each copy gathers many slips, so too many land in jobs the cell needs." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Too many slips break key jobs because every single copying slip ruins a working protein." },
+      "feedback": { "en": "A single slip rarely kills on its own; most change nothing. Collapse happens only when the rate is so high that each copy collects several harmful slips at once." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sloppy copying breaks key jobs because DNA nucleotides run out fast." },
+      "feedback": { "en": "A high error rate does not use up DNA letters. It builds faulty proteins because too many letters are copied wrong." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Most slips change nothing, a few break a protein, and very few help. At one error in a thousand, each copy gathers about twelve slips, so too many land in key jobs even in a steady world."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

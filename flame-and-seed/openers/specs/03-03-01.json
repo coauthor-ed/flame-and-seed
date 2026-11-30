@@ -1,0 +1,97 @@
+{
+  "lesson": "03-03-01",
+  "name": "BrownOpener",
+  "kind": "POE",
+  "motif": "go-brown",
+  "lighting": "day",
+  "question": "What turns a cut apple and a gate brown?",
+  "hook": "Both fade from bright to brown and orange.",
+  "alt": "A garden gate wall at morning, a plain stone wall top.",
+  "aria": "Opening film. A cut apple sits on a wall beside an iron gate. Slowly the white face of the apple turns brown, and the gate edge turns orange with rust. Kabir peers at both. The question appears: What turns a cut apple and a gate brown?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian front garden at morning, an iron gate with plain bars at the far right, green bushes on the left. A plain stone garden wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, leaf green, iron black, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-peer"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a cut apple, bright white inside"
+    ],
+    [
+      2.5,
+      "the cut face begins to brown"
+    ],
+    [
+      4.5,
+      "fully brown"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        548
+      ],
+      {
+        "t0": 4.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-peer",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a half apple at [672,525] whose cut face colour fades from white to brown from 2.0 s to 4.5 s; short orange streaks creep over the gate bars",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 48
+}

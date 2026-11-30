@@ -1,0 +1,32 @@
+{
+  "id": "blk-l08-05-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-05-01/blk-l08-05-01-s06.md",
+  "image": {
+    "src": "media/L08-05-01/blk-l08-05-01-s06.jpg",
+    "alt": "Twenty simulated beetle generations shown as a strip of changing colour populations, alongside four drawers representing different kinds of evidence."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "twenty-generations-of": {
+        "x": 0.288,
+        "y": 0.368,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "four-kinds-of": {
+        "x": 0,
+        "y": 0.37,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

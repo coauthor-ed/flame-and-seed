@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0502-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "carrier-flex-and-downhill-limit",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Kabir builds a flexible glucose carrier protein in a cell's bilayer. Glucose is scarce outside the cell and already crowded inside. What happens when glucose meets the carrier?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The carrier bends and pushes glucose uphill into the crowded inside, because any flexible carrier protein can force molecules against a crowd." },
+      "isCorrect": false,
+      "misconception": "channels-push-uphill",
+      "feedback": { "en": "Channels and ordinary carriers only move molecules downhill from crowded to scarce. Without a pump spending energy, a carrier cannot push glucose uphill." },
+      "whatIf": {
+        "text": { "en": "Suppose a carrier could push glucose uphill on its own. Then a cell could pile up crowded sugar inside without any energy-spending pump, yet carriers flip when fit bends them and only move molecules downhill." }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The carrier traps glucose and freezes facing outward, because pocket flexing only occurs when the cell spends fuel energy directly on the pocket." },
+      "isCorrect": false,
+      "feedback": { "en": "A carrier pocket bends automatically whenever glucose fits inside it, with no fuel needed to flip. Only a rigid, broken lock freezes." },
+      "probe": { "en": "In the carrier sim, what caused the flexible pocket to bend and flip from outward to inward once glucose sat inside it?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The carrier moves no net glucose inward against the crowd, because channels and carriers only move molecules downhill." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The carrier turns into a bare bilayer patch, because glucose molecules walk straight across oily tails once the carrier bends." },
+      "isCorrect": false,
+      "feedback": { "en": "The carrier stays a shaped protein pocket that lets glucose avoid the oily tails; glucose still cannot cross bare lipid tails." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A carrier flips by binding fit alone, so molecules move faster out of the crowded side than out of the scarce side." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Glucose molecules inside a cell bind tightly to the outer cellulose fence instead of entering the flexible carrier pocket." },
+      "feedback": { "en": "Cellulose is outside plant cells and does not bind glucose away from carriers. Net flow goes downhill because more molecules hit the pocket from the crowded side." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every carrier pocket refuses to bend at all whenever sugar molecules already sit in any quantity on the far side of the lipid wall." },
+      "feedback": { "en": "The carrier pocket still bends whenever a molecule fits it from either side. Net flow stops going inward simply because crowded inside molecules hit and flip out more often." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A carrier flips whenever a matching molecule bends its pocket, without spending fuel. Because molecules hit the pocket more often from the crowded side, carriers only move net glucose downhill."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

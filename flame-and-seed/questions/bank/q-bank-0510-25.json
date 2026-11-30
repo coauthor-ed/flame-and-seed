@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-0510-25",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "internal-self-work-vs-external-load",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Both a steam engine and a living cell catch part of a fall on a load. What does the cell's load do differently?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It works just like a flywheel" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An engine's flywheel spends its work outside the engine. A cell spends its work inside itself to mend worn parts, grow, and build more cell."
+      },
+      "probe": {
+        "en": "In the one-week duel run, what happened to the steam engine's condition and fuel compared with the cell's?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It turns all fuel into work" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": {
+        "en": "A living cell catches about a third of its fuel's energy drop as ATP coins, while about two-thirds leaves as heat."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose a cell turned all of its fuel's energy drop into work with zero heat. Then the cell would give off no warmth at all. That does not happen: it catches about a third as coins and releases two-thirds as heat."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It repairs and builds itself" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It runs on a vital life spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": {
+        "en": "A cell has no separate vital spark; its pumps, enzyme repair, growth, and fuel-making are all paid for by ATP coins caught from the slow fire."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The cell uses ATP to run a tiny mechanical flywheel inside its wall that pushes broken enzyme pieces back together."
+      },
+      "feedback": {
+        "en": "A cell has no mechanical flywheel inside it. It spends its ATP coins directly on pumps, making replacement enzymes, and building new walls."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The cell spends its coins on pumps, replacing worn enzymes, new wall, and, in a leaf, its own fuel."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cell stores every ATP coin unused inside its wall so that an invisible vital spark can mend worn enzymes later."
+      },
+      "feedback": {
+        "en": "A cell does not store coins idle for a vital spark; it actively spends ATP on pumps, enzyme replacement, and growth."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A steam engine turns a flywheel that does nothing for the engine itself. A living cell spends its caught work on pumps, replacing worn enzymes, building new wall, and making its own fuel in green cells."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

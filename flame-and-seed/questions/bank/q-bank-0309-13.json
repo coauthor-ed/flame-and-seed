@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0309-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "recharging-needs-bigger-outside-voltage",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "During recharging, how does the mains charger turn a flat lead-acid battery's products back into starting reactants?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fresh lead flows down the wire" },
+      "isCorrect": false,
+      "feedback": { "en": "No lead atoms travel through the copper wires from the charger. Recharging reverses the chemical reaction inside the plates already in the box." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A smaller voltage pulls it back" },
+      "isCorrect": false,
+      "feedback": { "en": "A voltage smaller than the cell's own cannot overcome the cell's downhill push. To run the redox reaction uphill, the outside voltage must be bigger than the cell's own." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A bigger voltage pushes it back" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Charger refills stored current" },
+      "isCorrect": false,
+      "misconception": "battery-is-store-of-current",
+      "feedback": { "en": "A battery does not store a tank of current. Recharging uses electrical energy to force electrons uphill and rebuild the starting chemical reactants on the plates." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Discharging is a redox reaction running downhill, so reversing it means pushing electrons uphill. The mains charger applies a voltage bigger than the battery's own, forcing electrons back and turning products into starting reactants."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

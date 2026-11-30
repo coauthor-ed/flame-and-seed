@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0305-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "scent-in-air-vs-sugar-in-water",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Why does a scent molecule in still air diffuse thousands of times faster than a sugar molecule in still water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Scent aims straight for noses" },
+      "isCorrect": false,
+      "misconception": "particles-aim-during-diffusion",
+      "feedback": { "en": "A scent molecule takes a blind random walk like any other particle. It does not aim for noses." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Air allows longer free steps" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sugar particles never jiggle" },
+      "isCorrect": false,
+      "feedback": { "en": "Dissolved sugar molecules jiggle all the time. They just bump into tightly packed water molecules after very tiny steps." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water locks sugar in one spot" },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not lock sugar in place; sugar still diffuses through still water, only very slowly because each step is short." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Air molecules are far apart, so a scent molecule travels a much longer distance between collisions. In water, packed neighbours cut each random-walk step very short."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "pull-decides-metal-vs-nonmetal",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Aluminium has 13 protons and carbon has 6, yet aluminium is a metal and carbon is not. Which pulls outer electrons harder?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon: its shell sits closer" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Aluminium: it has more protons" },
+      "isCorrect": false,
+      "misconception": "more-protons-always-pulls-harder",
+      "feedback": { "en": "Aluminium's outer electrons sit further out in the third shell behind ten inner electrons, so its pull is weak enough to make it a metal." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both equal: neither is fluorine" },
+      "isCorrect": false,
+      "feedback": { "en": "Fluorine pulls hardest, but other elements still differ widely in pull. Weak pull makes a metal like aluminium, while stronger pull makes a non-metal like carbon." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon: dull solids pull hard" },
+      "isCorrect": false,
+      "feedback": { "en": "Looks do not measure pull: iodine gleams yet pulls strongly as a non-metal. Carbon pulls harder because its outer shell sits closer to the nucleus." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Weak pull on outer electrons makes a metal and strong pull makes a non-metal. Carbon's outer electrons sit in the closer second shell with less shielding, so carbon pulls them harder than aluminium does."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,141 @@
+{
+ "lesson": "05-09-05",
+ "kind": "biology (L05)",
+ "name": "GreenOnlyOpener",
+ "motif": "three-trays",
+ "lighting": "day",
+ "question": "Which seedling lives under green light alone?",
+ "hook": "Three seedlings under three coloured sheets; the one under green droops.",
+ "alt": "A sunny windowsill in the afternoon, a plain stone ledge under a window.",
+ "aria": "Opening film. Three seedlings stand on the window sill, each behind its own pane of coloured glass: red, green and blue. Days pass, light and dark. The seedlings behind red and blue grow taller. The one behind green droops and turns pale. Kabir folds his arms. The question appears: Which seedling lives under green light alone?",
+ "backdropFrom": "media/L02-01-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home with a wide open window and soft green trees outside, afternoon sun on a cream wall, a small potted tulsi plant at the far left. A plain stone windowsill runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm cream, stone grey, leaf green, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "three seedlings under coloured sheets"
+  ],
+  [
+   1.5,
+   "days pass"
+  ],
+  [
+   3.0,
+   "the middle one droops"
+  ],
+  [
+   4.8,
+   "Kabir slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    460,
+    490
+   ],
+   {
+    "h": 190,
+    "droop": 0
+   }
+  ],
+  [
+   "seedling",
+   [
+    672,
+    490
+   ],
+   {
+    "h": 190,
+    "droop": [
+     [
+      1.5,
+      0
+     ],
+     [
+      5.0,
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   "seedling",
+   [
+    884,
+    490
+   ],
+   {
+    "h": 190,
+    "droop": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    338
+   ],
+   {
+    "t0": 5.8,
+    "r": 180,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: three thin coloured panes (warm, leaf, water at alpha 0.35) standing over the three seedlings; the pane over the middle seedling is leaf-tone",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   368,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   373,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -62,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

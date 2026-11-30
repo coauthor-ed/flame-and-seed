@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0807-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "commensalism-must-be-measured-not-assumed",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A remora rides a shark and eats scraps. Why do biologists say it only seems like commensalism?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sharks always eat their remoras" },
+      "isCorrect": false,
+      "feedback": { "en": "Remoras attach and ride sharks without being eaten; the open question is whether carrying them costs the shark." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shark cost was never measured" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Remoras fix nitrogen for sharks" },
+      "isCorrect": false,
+      "feedback": { "en": "Fish do not fix nitrogen gas; rhizobia bacteria in legume root nodules do that." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Parasites never swim near hosts" },
+      "isCorrect": false,
+      "feedback": { "en": "Parasites live on or inside hosts; distance does not decide between commensalism and parasitism, measuring cost does." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A partnership is classified by measuring each partner with and without the other, not by guessing from looks. Because nobody has measured the shark's cost with and without remoras, commensalism is only apparent."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

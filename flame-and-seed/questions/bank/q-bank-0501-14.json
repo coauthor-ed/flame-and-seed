@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-0501-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "random-walk-time-scales-with-square",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Sugar and oxygen move inward from a cell's skin to its centre. What happens to travel time at ten times the radius?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Travel takes ten times longer" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only a straight march scales linearly with distance. Because walkers bounce back and forth randomly, 10x distance takes 100x longer."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose random-walk time grew only ten times at ten times the radius. Then a large potato or wide cell would stay fed much farther in. That does not happen: Ajji's large potato stayed raw in the middle and the sphere sim starved past a tenth of a millimetre."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Travel speeds up ten times" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A larger cell does not speed up molecular bumping. With a wider radius, random walkers take far more steps to reach the centre."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Travel stays quick by aiming in" },
+      "isCorrect": false,
+      "misconception": "particles-aim-during-diffusion",
+      "feedback": {
+        "en": "Individual molecules do not know where the centre is or aim inward. Each takes a blind random walk, bumping in every direction."
+      },
+      "probe": {
+        "en": "In Book 3's ink-drop sim, how did an individual walker move when you watched its path?"
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Travel takes 100 times longer" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Random-walk travel time grows with the square of distance, so ten times the radius takes a hundred times longer."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each molecule moves ten times slower inside a wide cell because crowded water molecules block its straight path inward."
+      },
+      "feedback": {
+        "en": "Individual molecules do not slow down, and they never take a straight path inward. Travel takes 100 times longer because a blind random walk scales with the square of distance."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Ten times the radius makes the outer skin ten times thicker, slowing every molecule that enters."
+      },
+      "feedback": {
+        "en": "The phospholipid bilayer stays two tails thick regardless of cell radius. The 100x delay comes from random-walk scaling with the square of distance."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "By random walk, travel time grows with the square of the distance. Growing a cell's radius ten times makes the trip to the centre a hundred times longer."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

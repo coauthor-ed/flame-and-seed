@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-05-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-05-01/blk-l03-05-01-s06.md",
+  "image": {
+    "src": "media/L03-05-01/blk-l03-05-01-s06.jpg",
+    "alt": "A boy spooning sugar into a glass, a pile of sugar starting to build at the bottom and sit there undissolved."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "how-much-can": {
+        "x": 0.056,
+        "y": 0.086,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "spoon-after-spoon": {
+        "x": 0.22,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "that-says-ajji": {
+        "x": 0.368,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "blk-l02-02-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-02-04/blk-l02-02-04-s06.md",
+  "image": {
+    "src": "media/L02-02-04/blk-l02-02-04-s06.jpg",
+    "alt": "A spoon of ghee dropped into hot dal beading into golden drops that refuse to mix."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-goes-back": {
+        "x": 0,
+        "y": 0.306,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "ajji-spoons-some": {
+        "x": 0.356,
+        "y": 0.106,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "because-a-share": {
+        "x": 0.1,
+        "y": 0.1,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

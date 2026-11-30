@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0402-08",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "same-molecule-vs-isomer-vs-different-formula",
+  "estimatedTimeSec": 125,
+  "stem": {
+    "en": "Each card compares two carbon-hydrogen structures. Sort every pair into whether the two drawings show the same molecule, two isomers, or two different formulas."
+  },
+  "categories": [
+    {
+      "id": "same",
+      "label": { "en": "Same molecule (only rotated or flexed)" }
+    },
+    {
+      "id": "isomer",
+      "label": { "en": "Isomers (equal formula, altered linking)" }
+    },
+    {
+      "id": "other",
+      "label": { "en": "Different formulas (unequal element totals)" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "A straight 4-carbon single-bond chain drawn left-to-right, and a straight 4-carbon single-bond chain drawn right-to-left." },
+      "correctCategoryId": "same"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "An open 4-carbon single-bond chain curled into a U shape, and an open 4-carbon single-bond chain stretched into a zigzag." },
+      "correctCategoryId": "same"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "A straight 4-carbon single-bond chain, and a 3-carbon single-bond chain with 1 carbon attached to the middle." },
+      "correctCategoryId": "isomer"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "A straight 5-carbon single-bond chain, and a 4-carbon single-bond chain with 1 carbon attached to a middle carbon." },
+      "correctCategoryId": "isomer"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "Ethene, with one double bond between two carbons, and ethyne, with one triple bond between two carbons." },
+      "correctCategoryId": "other"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "An open 6-carbon single-bond chain, and a closed 6-carbon single-bond ring." },
+      "correctCategoryId": "other"
+    }
+  ],
+  "explanation": {
+    "en": "Check atom counts first: if the counts differ, the pair has different formulas. When counts match, check who is bonded to whom: identical neighbours mean the same molecule, while altered connections make isomers."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

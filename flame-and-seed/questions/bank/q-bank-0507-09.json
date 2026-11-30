@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0507-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "chain-order-weak-to-strong-pullers",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Electrons travel from NADH to oxygen in the mitochondrion. What sets the direction they move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each next puller grips weaker" },
+      "isCorrect": false,
+      "feedback": { "en": "If each next block pulled more weakly, electrons would stay with the stronger holder instead of stepping forward." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each next puller grips harder" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hydrogen ions drag them forward" },
+      "isCorrect": false,
+      "feedback": { "en": "Hydrogen ions are pushed across the membrane by the complexes; they do not pull electrons down the chain." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "NADH shoots them straight to O2" },
+      "isCorrect": false,
+      "misconception": "electrons-go-straight-to-oxygen",
+      "feedback": { "en": "NADH never hands electrons straight to oxygen in one jump; electrons step down a chain of complexes, each gripping harder than the last." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The electron transport chain is ordered from weakest to strongest puller. Because each next complex grips electrons harder than the one before, electrons move one way from NADH down to oxygen."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

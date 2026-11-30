@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-0102-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "one-kind-vs-two-kinds",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Two rules for electric charge, tested with plastic combs, wool, glass rods, and silk. Fill in what each rule predicts for every test, and see which test splits the two rules."
+  },
+  "columns": [
+    {
+      "id": "two-kinds",
+      "label": { "en": "Two kinds of charge" },
+      "note": { "en": "Like charges push apart and opposite charges pull together." }
+    },
+    {
+      "id": "one-kind",
+      "label": { "en": "Kabir's one-kind rule" },
+      "note": { "en": "Every rubbed object carries the same one kind of charge, and like charges push apart." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Two plastic combs are both rubbed on wool and brought close." },
+      "outcomes": ["push-apart", "pull-together"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "One rubbed plastic comb is held near the wool it was rubbed on." },
+      "outcomes": ["push-apart", "pull-together"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Two glass rods are both rubbed on silk and brought close." },
+      "outcomes": ["push-apart", "pull-together"]
+    }
+  ],
+  "outcomes": [
+    { "id": "push-apart", "text": { "en": "Push apart" } },
+    { "id": "pull-together", "text": { "en": "Pull together" } }
+  ],
+  "answers": {
+    "two-kinds": { "r1": "push-apart", "r2": "pull-together", "r3": "push-apart" },
+    "one-kind": { "r1": "push-apart", "r2": "push-apart", "r3": "push-apart" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "two-kinds": { "en": "Two combs rubbed on wool carry the same kind of charge, so they push apart, and two glass rods rubbed on silk push apart for the same reason. Rubbing leaves the comb and wool with opposite kinds, so they pull together." },
+    "one-kind": { "en": "Under Kabir's one-kind rule, every rubbed object carries the same one kind of charge, so every pair of rubbed objects pushes apart. Only testing the comb near its wool splits the two rules, and in real life they pull together." }
+  },
+  "explanation": {
+    "en": "Both rules predict that two identically rubbed combs push apart and that two identically rubbed glass rods push apart. Only testing two oppositely rubbed objects, the comb and the wool, splits them and shows there must be two kinds of charge."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

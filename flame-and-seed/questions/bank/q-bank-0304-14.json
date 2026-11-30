@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-0304-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "sweat-evaporation-endothermic-grips",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Kabir plays cricket for two hours and drips with sweat. How does evaporating sweat keep his body from getting too hot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cold sweat flows into his skin" },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": {
+        "en": "Sweat comes out of your warm body, and coldness does not flow into skin. Cooling happens because heat leaves the skin when liquid sweat turns into vapour."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sweat simply turns into nothing" },
+      "isCorrect": false,
+      "misconception": "evaporated-water-vanishes",
+      "feedback": {
+        "en": "Evaporating water does not disappear into nothing. Whole H2O molecules escape into the air as invisible water vapour, carrying away energy from the skin as they break free."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Breaking O-H bonds uses heat" },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": {
+        "en": "Evaporation does not break the strong covalent O-H bonds inside each H2O molecule. It only pulls whole water molecules apart from each other by overcoming hydrogen bonds."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Turning into vapour takes heat" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Evaporating sweat is endothermic: pulling whole water molecules away from their neighbours takes energy from the skin. That energy goes into the grips bin as liquid water becomes vapour, carrying heat away from the body."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

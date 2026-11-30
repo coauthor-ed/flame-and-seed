@@ -1,0 +1,152 @@
+{
+  "lesson": "03-03-04",
+  "name": "TakerOpener",
+  "kind": "SKL",
+  "motif": "take-bowl",
+  "lighting": "dusk",
+  "question": "What do we call the one that takes?",
+  "hook": "Three small things slide toward one bowl and none come back.",
+  "alt": "A quiet lane in the evening, a high stone step across the width.",
+  "aria": "Opening film. A bowl sits on a stone step. Small bright beads slide in from both sides, and none come back out. Kabir points at the bowl. The question appears: What do we call the one that takes?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian lane at evening, a whitewashed wall with a small arched doorway on the left, a lamp post at the far right. A plain high stone step runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, stone grey, lamp yellow, dusk blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-point"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "an empty bowl"
+    ],
+    [
+      1.5,
+      "a bead slides in from the left"
+    ],
+    [
+      2.5,
+      "another from the right"
+    ],
+    [
+      3.5,
+      "a third"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "bowl",
+      [
+        672,
+        640
+      ],
+      {
+        "w": 380,
+        "deep": 90,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "a",
+      [
+        380,
+        588
+      ],
+      [
+        660,
+        608
+      ],
+      {
+        "t0": 1.5,
+        "dur": 0.8,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "b",
+      [
+        980,
+        588
+      ],
+      [
+        690,
+        608
+      ],
+      {
+        "t0": 2.5,
+        "dur": 0.8,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "c",
+      [
+        380,
+        558
+      ],
+      [
+        640,
+        608
+      ],
+      {
+        "t0": 3.5,
+        "dur": 0.8,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-point",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.2
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 88
+}

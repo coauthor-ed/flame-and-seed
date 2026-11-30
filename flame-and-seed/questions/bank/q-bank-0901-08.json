@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0901-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "single-part-loop-removals-predict-distinct-failures",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Take one part away from a running living bubble at a time. Predict what happens under each of these three removals, then compare how each failure differs."
+  },
+  "columns": [
+    {
+      "id": "no-tape",
+      "label": { "en": "Tape removed" },
+      "note": { "en": "Enzymes, turbine, fuel, ATP, and pumps are present at the start." }
+    },
+    {
+      "id": "no-pumps",
+      "label": { "en": "Pumps removed" },
+      "note": { "en": "Turbine, fuel, tape, and ribosomes keep running inside the wall." }
+    },
+    {
+      "id": "no-water",
+      "label": { "en": "Water removed" },
+      "note": { "en": "Every loop molecule stays intact inside, completely dry." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Worn-out protein machines fail without replacement, like a mature red blood cell." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "ATP coins pile up unused while the inside stops staying different from outside." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every arrow pauses intact at once and can restart later when the missing piece returns." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "The ATP turbine keeps turning at the start." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "no-tape": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "no-pumps": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" },
+    "no-water": { "r1": "no", "r2": "no", "r3": "yes", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "no-tape": { "en": "With enzymes and fuel present, the turbine turns at first and pumps spend ATP, so coins do not pile up. Without a tape, worn protein machines cannot be replaced, so the bubble breaks down instead of pausing intact." },
+    "no-pumps": { "en": "The tape and ribosomes still replace proteins and the turbine keeps making ATP, yet with no pumps to spend coins, ATP piles up unused while the inside matches the outside." },
+    "no-water": { "en": "Drying stops every reaction, including the turbine, without unfolding proteins. Every loop part remains intact and restarts when water returns, just like a dry seed." }
+  },
+  "explanation": {
+    "en": "Removing different parts breaks the loop in distinct ways: no tape stops protein replacement, no pumps leave ATP coins piling up unused, and no water pauses the whole intact loop like a dry seed."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

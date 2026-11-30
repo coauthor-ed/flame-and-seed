@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-0501-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "compartments-contain-damage-locally",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In Kabir's jelly-plant world, a whole root tip is one smooth jelly with no box walls. When Ajji pricks one tip spot or boils one end, why does the whole plant suffer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Damage spreads the whole length and fluid leaks out because there are no separate compartments."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The boiled end loses a vital life spark that instantly drains out of the rest of the plant."
+      },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": {
+        "en": "There is no life spark that drains out. In a real plant made of cells, boiling one end kills only the cells at that end while nearby cells carry on."
+      },
+      "probe": {
+        "en": "In Book 0, why did a simple life-spark story fail to explain a seed boiled for ten seconds versus five minutes?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Smooth jelly lacks any phospholipid skin around it at all, so heat breaks every part apart at once."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A single outer bilayer could still wrap the whole jelly, yet without inner box walls separating it into cells, a cut or boil anywhere ruins the whole interior."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Boiling removes a physical root part from the tip, leaving the upper stem missing an organ."
+      },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": {
+        "en": "Boiling does not remove physical parts. In a real cell-built root, boiling one tip kills only those local cells while leaving the rest of the root intact."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose boiling killed by removing a physical shoot or root part. Then under the Lens a boiled seed would be missing that part. That does not happen: its coat, halves, and tiny shoot are all still there."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A single jelly with no box walls mixes its outer cellulose into the whole root tip, breaking every part at once."
+      },
+      "feedback": {
+        "en": "Cellulose is a rigid outer fence, not something that dissolves and breaks the stem from within. Damage spreads because there are no separate bilayer compartments to stop leaks."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Without separate compartments, a leak or damage at one spot spreads through the shared fluid."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without box walls, a pinprick lets pond bacteria rush through the entire plant in less than a second."
+      },
+      "feedback": {
+        "en": "Bacteria do not race through a whole plant in a second. The jelly plant fails right away because its own fluid leaks out and damage spreads through one shared space."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In a real plant, cells are separate compartments, so boiling or cutting one end damages only those cells. In one continuous jelly with no compartments, fluid leaks out and damage spreads throughout."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

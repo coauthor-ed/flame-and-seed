@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0105-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "predict-from-column",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A newly found element lands right below potassium in column 1 of Mendeleev's table. What can you predict about it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A sharp gas like chlorine" },
+      "isCorrect": false,
+      "feedback": { "en": "Chlorine belongs to the sharp-smelling column near the other side of the table. Column 1 holds lithium, sodium and potassium, all soft metals that fizz in water." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A soft metal that fizzes" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Same atomic mass as potassium" },
+      "isCorrect": false,
+      "feedback": { "en": "Going down a column moves to later rows with heavier atoms, not the same mass. A column shares chemical behaviour, not atomic mass." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing until someone sees it" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "Mendeleev predicted how missing elements would weigh and behave before anyone found them, and later finds like gallium matched his columns." },
+      "probe": { "en": "Did Mendeleev wait until someone held gallium in their hand before he wrote down its mass and how easily it would melt? Where did that prediction come from?" }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Column 1 is a family of soft, fizzy metals, so a new card there should share that behaviour." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every element heavier than potassium in Mendeleev's table is a soft metal that fizzes in water." },
+      "feedback": { "en": "Heavier rows include sharp-smelling elements like bromine and iodine too. It is column 1, not being heavier, that predicts a soft fizzy metal." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "All elements sitting anywhere in the lower half of the periodic table are soft metals that fizz." },
+      "feedback": { "en": "The lower rows hold many different families, not only fizzy metals. Behaviour repeats down a column, not across the bottom of the table." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In Mendeleev's table, each column is a family of elements that behave alike. Because lithium, sodium and potassium in column 1 are all soft metals that fizz in water, an element below potassium is predicted to do the same."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "blk-l08-08-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-08-03/blk-l08-08-03-s01.md",
+  "image": {
+    "src": "media/L08-08-03/blk-l08-08-03-s01.jpg",
+    "alt": "A big sealed glass jar on a verandah bench holding soil, compost, three seedlings, grass, snails and a beetle, in bright sunlight."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "sealed-nothing-in": {
+        "x": 0.125,
+        "y": 0.25,
+        "w": 0.75,
+        "h": 0.75
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

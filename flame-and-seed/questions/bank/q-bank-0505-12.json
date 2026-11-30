@@ -1,0 +1,54 @@
+{
+  "id": "q-bank-0505-12",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "glycogen-bank-roles-sort",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Sort each glycogen-bank event by the job it performs in the liver or muscle cell."
+  },
+  "categories": [
+    { "id": "build", "label": { "en": "Storing new beads" } },
+    { "id": "clip", "label": { "en": "Withdrawing with phosphate" } },
+    { "id": "unfork", "label": { "en": "Removing a side junction" } }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "Glycogenin attaches the first few glucoses to itself to begin a chain." },
+      "correctCategoryId": "build"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "Glycogen synthase transfers an activated glucose from a carrier nucleotide." },
+      "correctCategoryId": "build"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "A six-glucose piece is snipped and reattached to create a second free end." },
+      "correctCategoryId": "build"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "A chain-end cutter frees pre-tagged glucose without spending an ATP coin." },
+      "correctCategoryId": "clip"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "High ATP slows the allosteric enzyme down when energy is plentiful, while spent coins speed it up." },
+      "correctCategoryId": "clip"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "Three glucose units shift onto a neighbouring chain while water cuts the fourth free." },
+      "correctCategoryId": "unfork"
+    }
+  ],
+  "explanation": {
+    "en": "Glycogenin, glycogen synthase, and the branching enzyme build and branch the store. Glycogen phosphorylase clips pre-tagged beads off ends under allosteric control, while the debranching enzyme clears each fork."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,112 @@
+{
+ "lesson": "08-07-04",
+ "kind": "biology (L05)",
+ "name": "InsideYouOpener",
+ "motif": "swallow-bacterium",
+ "lighting": "day",
+ "question": "How did bacteria end up inside our cells?",
+ "hook": "A cell swallows a small bacterium that stays and divides inside.",
+ "alt": "A kitchen corner in the morning, a small fridge at the far right, a plain counter.",
+ "aria": "Opening film. On the bench a big pale cell drifts toward a small orange bacterium. Its edge opens round it and closes over it, and the bacterium sits inside in a gold loop. It does not die: it divides into two, and then the big cell splits into two cells, each with an orange one inside. Kabir rests his chin in his hands. The question appears: How did bacteria end up inside our cells?",
+ "backdropFrom": "media/L03-06-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian kitchen corner in morning light, a small white fridge at the far right, a pale green wall on the left. A plain steel counter top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: fridge white, wall green, steel grey, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a round cell and a small bacterium"
+  ],
+  [
+   2.4,
+   "the cell swallows it"
+  ],
+  [
+   4.0,
+   "it divides inside"
+  ],
+  [
+   4.8,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    308
+   ],
+   {
+    "r": 120,
+    "splits": [],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    308
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small bean-shaped bacterium (warm, 50 px) approaches from the right at [900,380], is engulfed at 2.4 s and sits inside the cell with a small gold ring (its own loop); at 4.0 s it divides in two",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   338,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   343,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -72,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,99 @@
+{
+ "lesson": "08-06-03",
+ "kind": "biology (L05)",
+ "name": "FromDnaOpener",
+ "motif": "two-trees",
+ "lighting": "day",
+ "question": "Do looks and DNA draw the same tree?",
+ "hook": "Two trees grow side by side and two tips on one swap places.",
+ "alt": "A classroom in the afternoon, a big plain green blackboard behind a long wooden teacher's desk.",
+ "aria": "Opening film. On the blackboard two small family trees are chalked side by side, one drawn from looks and one drawn from DNA, with letter strips over its tips. Both grow to the same four coloured tips. Then two middle tips of the DNA tree swap places, and a gold line joins the blue tip in both trees: it now sits on a different branch. Ajji holds up a finger. The question appears: Do looks and DNA draw the same tree?",
+ "backdropFrom": "media/L04-01-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian classroom in the afternoon, a big plain dark green blackboard on the back wall, tall windows with white light on the right. A plain wooden teacher's desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: board green, wood brown, chalk white, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two small trees side by side"
+  ],
+  [
+   3.0,
+   "both have four tips"
+  ],
+  [
+   3.4,
+   "two tips swap places"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    388
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two small branching trees at [500,520] (warm) and [850,520] (water) growing from the root with four tips each between 0.8 and 3.0 s; at 3.4 s the two middle tips of the right tree swap places",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   428,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   433,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

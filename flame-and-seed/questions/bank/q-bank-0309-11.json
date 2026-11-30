@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0309-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "removing-salt-bridge-stops-daniell-cell",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "You lift the salt bridge out of a Daniell cell while the outer wire stays joined. What happens to the lamp?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Dies: charge builds in beakers" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stays lit: wire joins the pair" },
+      "isCorrect": false,
+      "misconception": "wire-alone-runs-battery",
+      "feedback": { "en": "The outer wire is only half the loop. Without the salt bridge, extra zinc ions make the zinc beaker positive and missing copper ions make the copper beaker negative, halting the flow." },
+      "probe": { "en": "When zinc ions keep entering the zinc beaker and copper ions leave the copper beaker with no salt bridge between them, what happens to the electrical balance of the two liquids?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dies: electrons cannot swim back" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Free electrons never travel through the salt bridge; they only travel along the metal wire. The salt bridge lets ions cross between the two beakers to keep both solutions neutral." },
+      "whatIf": { "text": { "en": "Suppose free electrons swam through the salt bridge to complete the loop. Then electrons would travel directly through salt water in every cell instead of needing a wire. That does not happen: ions carry charge across liquids and salt bridges while electrons stay in the outer wire." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stays lit: zinc keeps dissolving" },
+      "isCorrect": false,
+      "misconception": "oxidation-without-reduction",
+      "feedback": { "en": "Zinc cannot keep dissolving once charge builds up in the two beakers and stops electrons from reaching copper. Both half-reactions halt together when the ionic path breaks." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The lamp dies because free electrons pile up inside the liquid salt water once the salt bridge is lifted out." },
+      "feedback": { "en": "Free electrons never enter the salt water; they stay in the metal wire. Charge builds up from excess zinc ions in the zinc beaker and missing copper ions in the copper beaker." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without ions crossing to keep both beakers neutral, charge builds up and halts the electron flow." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The lamp dies because charge builds up in the beakers until both zinc and copper lose their reactivity gap forever." },
+      "feedback": { "en": "Lifting the salt bridge does not change the two metals or their reactivity gap; putting the bridge back restores ionic balance and lights the lamp again." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Without the salt bridge, positive charge piles up in the zinc beaker and negative charge in the copper beaker, stopping more electrons from flowing. Ions crossing the bridge are what keep both beakers balanced so the lamp stays lit."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

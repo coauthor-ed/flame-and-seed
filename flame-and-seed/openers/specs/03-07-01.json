@@ -1,0 +1,97 @@
+{
+  "lesson": "03-07-01",
+  "name": "TurmericOpener",
+  "kind": "POE",
+  "motif": "colour-flip",
+  "lighting": "day",
+  "question": "Why did the yellow stain turn red?",
+  "hook": "A yellow stain goes red under soap and yellow again under water.",
+  "alt": "A courtyard laundry stone in the morning, a flat washing stone.",
+  "aria": "Opening film. A yellow stain on a cloth turns red under a dab of soap. A little water makes it yellow again. Kabir shrugs. The question appears: Why did the yellow stain turn red?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian courtyard in the morning, a tap at the far left and a clothesline across the back wall, a steel bucket at the far right. A plain flat washing stone runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, bucket steel, cloth white, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-shrug"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a cloth with a yellow stain"
+    ],
+    [
+      2.0,
+      "it turns red"
+    ],
+    [
+      4.0,
+      "back to yellow"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        378
+      ],
+      {
+        "t0": 2.0,
+        "r": 100,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-shrug",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a white cloth patch at [672,530] with a yellow stain that turns red at 2.0 s, and back to yellow at 4.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      318,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      318,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -122
+}

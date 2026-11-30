@@ -1,0 +1,115 @@
+{
+  "lesson": "03-06-03",
+  "name": "PotatoOpener",
+  "kind": "POE",
+  "motif": "foam-up",
+  "lighting": "day",
+  "question": "Why is the potato not used up?",
+  "hook": "The glass foams over, and the potato comes out unchanged.",
+  "alt": "A washbasin ledge in the morning, a plain tiled ledge.",
+  "aria": "Opening film. Peroxide sits in a glass doing almost nothing. A small potato piece drops in and the glass foams over. The same piece is lifted out and drops into a fresh glass, which foams too. Ajji holds it up. The question appears: Why is the potato not used up?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian bathroom corner in morning light, white tiles on the back wall, a small window with frosted glass at the far left. A plain tiled washbasin ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: tile white, pale blue, steel, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-hold-up"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a glass of peroxide, calm"
+    ],
+    [
+      1.5,
+      "the potato drops in"
+    ],
+    [
+      2.0,
+      "the glass foams over"
+    ],
+    [
+      4.0,
+      "the potato is lifted out"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "glass",
+      [
+        672,
+        520
+      ],
+      {
+        "w": 180,
+        "h": 220,
+        "level": 0.6,
+        "tone": "lite"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        328
+      ],
+      {
+        "t0": 2.0,
+        "r": 120,
+        "tone": "warm"
+      }
+    ],
+    [
+      "cast",
+      "ajji-hold-up",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "one small draw layer: foam that swells over the glass rim from 2.0 s, and a small potato piece that drops in at 1.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      408,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      408,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -32
+}

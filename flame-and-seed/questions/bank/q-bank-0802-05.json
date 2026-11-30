@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-0802-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "dominant-does-not-mean-common-or-strongest",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In a wild pea patch, 90 percent of plants are short and 10 percent are tall. Can tall still be dominant?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: one tall copy shows tall" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "No: dominant means most common" },
+      "isCorrect": false,
+      "misconception": "dominant-means-common",
+      "feedback": {
+        "en": "Dominant does not mean common. It only means one copy of that version shows up in a hybrid, even if few plants in a patch carry it."
+      },
+      "probe": {
+        "en": "Think back to Mendel's first cross between pure tall and pure short peas. What evidence from that cross tells you which version is dominant?"
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: dominant means the strongest" },
+      "isCorrect": false,
+      "misconception": "dominant-means-common",
+      "feedback": {
+        "en": "Dominant does not mean physically stronger or better. A version is dominant simply because one copy shows instead of hiding in a hybrid."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: tall wins in bright sun" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sunlight does not decide dominance. In Mendel's crosses, a single tall factor showed up in every hybrid regardless of how bright the garden was."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Wild patches hide extra tall factors inside short plants, so one copy shows." },
+      "feedback": {
+        "en": "Short plants carry two short factors (tt), so no tall factor can hide inside them. One tall copy shows simply because tall is dominant."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Dominant only means one copy shows in a hybrid, even when the version is rare." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sunlight helps a single tall factor multiply faster than short ones in wild soil." },
+      "feedback": {
+        "en": "Dominance is about what shows in a hybrid, not how fast plants multiply in sunlight. Even a rare trait can show whenever one copy is present."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Dominant only means a version shows whenever one copy is present, as in Tt hybrids. A rare version in a wild patch can still be dominant."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0302-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "molar-mass-is-per-molecule-not-sample",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Ajji pours 18 g of water into a glass and calls it one mole. Kabir pours half of it away, leaving 9 g on the balance, and writes that water's molar mass is now 9 g per mole. What went wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing went wrong: molar mass always equals the grams sitting on the balance." },
+      "isCorrect": false,
+      "feedback": { "en": "The grams on the balance tell you the mass of your sample, not the substance's molar mass. Molar mass is always the weight of one full mole, which stays 18 g per mole for water." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water's molar mass fell because smaller samples always hold lighter atoms." },
+      "isCorrect": false,
+      "feedback": { "en": "Every hydrogen atom still has relative mass 1 and every oxygen atom still has 16. Making the pile smaller never changes what each atom weighs." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Molar mass is always 1 g per mole for any sample weighed on a shop balance." },
+      "isCorrect": false,
+      "misconception": "mole-is-a-fixed-mass",
+      "feedback": { "en": "Molar mass depends on the atoms inside one molecule, not a fixed 1 g rule. One mole of water weighs 18 g, while one mole of hydrogen atoms weighs 1 g." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pouring half away left half a mole; molar mass stays 18 g per mole." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Molar mass is the mass of one full mole of a substance, fixed by the atoms in each molecule. Pouring half the water away leaves 9 g, which is half a mole, while water's molar mass stays 18 g per mole."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

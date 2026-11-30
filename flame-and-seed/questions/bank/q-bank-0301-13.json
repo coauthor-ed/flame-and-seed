@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0301-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "lone-o-balanced-but-unreal",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Look at C + O2 gives CO + O. The atom counts match on both sides. What is the problem with this equation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lone O atoms do not leave fire" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "None: matching counts prove it" },
+      "isCorrect": false,
+      "misconception": "balanced-means-real-reaction",
+      "feedback": { "en": "Matching atom counts are necessary, not enough. The equation must also name real molecules that actually form." },
+      "probe": { "en": "Does levelling the atom pans check whether a molecule can exist on its own? Think back to equations on the board that balanced by count yet still lied." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "None: hot coal splits O2 apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Heat does break O2 bonds during burning, yet oxygen atoms do not leave a fire on their own. They leave bonded into real molecules like CO2." },
+      "whatIf": { "text": { "en": "Suppose burning coal let lone O atoms fly off on their own. Then catching gas from a coal fire would collect single O atoms. That does not happen: oxygen atoms pair up or bond into real molecules like CO2." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon burning makes no gases" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon burning in air forms real gases like carbon dioxide, CO2. The problem here is writing a lone oxygen atom as a product." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen atoms are far too heavy to float out of a fire unless another atom pulls them up." },
+      "feedback": { "en": "Oxygen gas mixes through air easily. Lone oxygen atoms are absent because oxygen atoms pair up or bond rather than staying alone." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A real equation needs real products, and oxygen atoms pair up or bond instead of leaving alone." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A hot flame destroys any lone oxygen atom on the right side before it can leave the burning coal." },
+      "feedback": { "en": "Atoms are never destroyed in a chemical reaction. Lone oxygen atoms simply do not form as a stable product of a fire; they leave paired or bonded, as in CO2." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Matching atom counts is necessary, not enough. Oxygen atoms leave a fire bonded into real molecules like CO2, never as lone O atoms."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

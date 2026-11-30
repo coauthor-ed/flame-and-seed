@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0509-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dark-plant-respires-and-loses-mass",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A watered sapling is kept in a warm, dark cupboard for two weeks. What happens to the CO2 around it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It drops as warmth makes food" },
+      "isCorrect": false,
+      "misconception": "light-drives-reaction-by-heat",
+      "feedback": { "en": "Warmth does not push carbon dioxide and water uphill into sugar. Without light, the plant cannot build new sugar and instead burns what it stored." },
+      "whatIf": { "text": { "en": "Suppose warmth alone drove sugar-making. Then Kabir's watered willow inside a dark box at room temperature would have gained wood and lowered CO2. That does not happen: without light, it burned its stored sugar, raised CO2, and died." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stays flat as plants pause" },
+      "isCorrect": false,
+      "misconception": "plants-do-not-respire",
+      "feedback": { "en": "Living plant cells do not pause in the dark. Like all living cells, they keep burning stored sugar and releasing carbon dioxide." },
+      "probe": { "en": "Think back to Kabir's willow kept in the dark and to how every living cell stays alive in Book 5: what happens to a plant's fuel when there is no light?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It rises as stored sugar burns" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It drops as leaves use dark air" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaves can only push carbon dioxide into sugar when light provides the energy push. In the dark, the plant gives out carbon dioxide instead of taking it in." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without light to push sugar-making uphill, plant cells respire stored sugar and release CO2." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Darkness forces leaves to turn oxygen directly into CO2 as sugar burns." },
+      "feedback": { "en": "Oxygen does not turn into carbon dioxide. The carbon atoms in the released CO2 come from the stored sugar the plant respires." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warm air in the cupboard breaks stored sugar down on its own without living cells doing anything." },
+      "feedback": { "en": "Cupboard warmth does not break sugar down by itself. The sapling's living cells respire stored sugar step by step to stay alive." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Without light, a plant cannot run photosynthesis uphill. Its living cells keep respiring stored sugar to stay alive, so they release CO2 into the surrounding air."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

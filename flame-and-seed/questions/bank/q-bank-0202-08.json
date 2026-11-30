@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0202-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "hcn-triple-bond-linear",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "In hydrogen cyanide (HCN), a central carbon atom forms one single bond to hydrogen and one triple bond (three shared pairs) to nitrogen. Carbon has no other electron pairs. What shape does HCN take?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tetrahedral near 109 degrees, because four shared pairs around carbon push in four directions." },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon does share four pairs in all, but three of those pairs stay together between carbon and nitrogen as one cloud group. Counting groups gives two, not four." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Flat cross near 90 degrees, because four shared pairs around carbon always lie in one plane." },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Four separate groups would lift into a 3D tetrahedron rather than a flat cross, and here the triple bond acts as one group, leaving only two groups." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Linear at 180 degrees, because the triple bond and single bond push apart as two groups." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Trigonal at 120 degrees, because three atoms joined together always settle in a flat triangle." },
+      "isCorrect": false,
+      "feedback": { "en": "Three atoms do not force a 120-degree triangle. Shape follows the number of cloud groups around the central carbon, and two groups point opposite ways at 180 degrees." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Just like a double bond, the three shared pairs of a triple bond travel together between the same two atoms and push as one cloud group. Carbon in HCN therefore has only two cloud groups, which push opposite ways into a 180-degree linear shape."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

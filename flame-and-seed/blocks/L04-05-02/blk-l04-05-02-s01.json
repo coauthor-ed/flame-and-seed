@@ -1,0 +1,32 @@
+{
+  "id": "blk-l04-05-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-05-02/blk-l04-05-02-s01.md",
+  "image": {
+    "src": "media/L04-05-02/blk-l04-05-02-s01.jpg",
+    "alt": "Twenty kinds of coloured bead and an impossibly long necklace of a hundred, with a number so large the boy gives up counting."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-starts-to": {
+        "x": 0.306,
+        "y": 0.286,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "twenty-to-the": {
+        "x": 0.015,
+        "y": 0.015,
+        "w": 0.769,
+        "h": 0.769
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

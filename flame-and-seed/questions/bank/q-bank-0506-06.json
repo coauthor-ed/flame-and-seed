@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-0506-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "oxidation-is-losing-electrons",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In a cell, a carbon hands two electrons to NAD+. No oxygen is anywhere near. Has the carbon been oxidised?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: no oxygen touched it" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Oxidation is losing electrons. The carbon's score went up when NAD+ took its two electrons, with no oxygen in sight." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only once NADH meets oxygen" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "The carbon's score goes up the moment NAD+ takes its electrons. What NADH does later does not change that." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: it lost two electrons" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: NAD+ took only energy" },
+      "isCorrect": false,
+      "misconception": "nadh-is-like-atp",
+      "feedback": { "en": "NAD+ takes two electrons and becomes NADH. It is an electron carrier, not an energy coin like ATP." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Oxidation means losing electrons, not meeting oxygen. When NAD+ takes two electrons from the carbon, the carbon's score goes up: it is oxidised."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

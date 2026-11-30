@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0503-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "botulism-toxin-mechanism-vs-dose",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "The same fusion-cutting toxin is used in tiny medical doses and is deadly in larger ones. What sets the two outcomes apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tiny doses speed up endocytosis" },
+      "isCorrect": false,
+      "feedback": { "en": "The toxin never speeds up endocytosis at any dose. In both tiny and large amounts, it cuts the proteins that let vesicles fuse." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tiny doses help vesicles fuse" },
+      "isCorrect": false,
+      "feedback": { "en": "Even a tiny medical dose blocks vesicle fusion to relax a clenched muscle. It never helps vesicles fuse." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Large doses dissolve muscles" },
+      "isCorrect": false,
+      "feedback": { "en": "Larger doses do not dissolve muscle tissue. They stop breathing by blocking nerve-to-muscle vesicle signals to the breathing muscles." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Large doses stop breathing" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "At every dose the toxin works the same way by cutting vesicle-fusion proteins. Tiny doses stay local to relax one clenched muscle, while larger doses block signals to the breathing muscles."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

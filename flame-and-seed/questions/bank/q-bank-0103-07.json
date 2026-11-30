@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0103-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "electron-held-by-opposite-charge",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Electrons sit far out from the nucleus, with empty space between them. What keeps an electron from wandering away?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its own steady forward speed" },
+      "isCorrect": false,
+      "feedback": { "en": "Forward speed on its own would carry an electron away, not keep it near the atom. What holds a negative electron to the atom is the pull of the positive nucleus." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pull of the positive nucleus" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Being pinned in one fixed spot" },
+      "isCorrect": false,
+      "misconception": "electrons-stuck-in-place",
+      "feedback": { "en": "Nothing pins an electron in place like a dot on a wall. It stays with the atom because opposite charges pull together, so the negative electron sits low on the Hill near the positive nucleus." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A hard outer wall on the atom" },
+      "isCorrect": false,
+      "feedback": { "en": "Rutherford's gold foil test showed there is no hard outer wall around an atom. Opposite charges pull across empty space, holding the negative electron to the positive nucleus." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Electrons are negative and the nucleus is positive. Opposite charges pull together, so the electrons sit low on the Hill near the nucleus and do not wander away."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

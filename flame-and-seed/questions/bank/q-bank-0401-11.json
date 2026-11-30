@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0401-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "co2-gas-vs-sio2-giant-web",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Carbon dioxide is a gas at room temperature, while silicon dioxide is solid sand. What causes this huge difference?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Single SiO2 units are hard bits" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "Hardness is not a property of one isolated unit. Sand is hard and solid because silicon and oxygen atoms link into one giant covalent web throughout the grain." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "SiO2 is just a heavier molecule" },
+      "isCorrect": false,
+      "misconception": "heavier-always-boils-higher",
+      "feedback": { "en": "Silicon dioxide does not exist as separate heavy molecules at all, and mass alone never explains such a huge gap. Its atoms are covalently joined across the whole grain." },
+      "probe": { "en": "In a grain of sand, how are the silicon and oxygen atoms connected to their neighbours compared with separate molecules of carbon dioxide?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "CO2 has no covalent bonds in it" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide does have strong covalent bonds inside each molecule. It is a gas because only weak pulls act between separate CO2 molecules." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "SiO2 forms a giant bonded web" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Silicon and oxygen link into a giant web held by weak passing pulls that freeze sand solid." },
+      "feedback": { "en": "Weak passing pulls could never keep sand a hard solid up to high temperatures. Sand's giant web is linked throughout by strong covalent bonds." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sand is linked by strong covalent bonds throughout, while separate CO2 molecules have only weak pulls between them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Silicon and oxygen form a giant ionic web of full positive and negative charges, unlike neutral CO2." },
+      "feedback": { "en": "Silicon dioxide is a covalent web of shared electron pairs, like diamond, not an ionic lattice of full charges." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Carbon dioxide consists of small separate molecules with only weak pulls between them, so it floats away as a gas. Silicon dioxide is a giant covalent web of shared pairs, like diamond, so it stays a hard solid."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

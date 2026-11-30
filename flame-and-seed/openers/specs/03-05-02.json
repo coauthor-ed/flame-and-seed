@@ -1,0 +1,133 @@
+{
+  "lesson": "03-05-02",
+  "name": "FullUpOpener",
+  "kind": "POE",
+  "motif": "pile-up",
+  "lighting": "day",
+  "question": "Why does the sugar finally stop going in?",
+  "hook": "The last spoon sits on the bottom and will not melt.",
+  "alt": "A garden cafe table under a tree at noon, a plain round table top.",
+  "aria": "Opening film. Spoonfuls of sugar go into a glass. At last a white pile stays on the bottom. Ajji stirs and warms it and the pile shrinks away. The question appears: Why does the sugar finally stop going in?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garden cafe at noon, dappled shade under a big tree on the left, a plain hedge behind. A plain wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: tree green, wood brown, white, dappled gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-stir"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a glass of water"
+    ],
+    [
+      1.5,
+      "spoons of sugar go in"
+    ],
+    [
+      3.5,
+      "a pile stays on the bottom"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "glass",
+      [
+        672,
+        560
+      ],
+      {
+        "w": 190,
+        "h": 230,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "pour",
+      "sugar",
+      [
+        672,
+        258
+      ],
+      [
+        672,
+        428
+      ],
+      {
+        "on": [
+          [
+            1.5,
+            3.5
+          ]
+        ],
+        "tone": "lite",
+        "liquid": false
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        508
+      ],
+      {
+        "t0": 3.8,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "ajji-stir",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a white pile of sugar on the bottom of the glass that grows from 2.0 s to 3.8 s and stays",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      448,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 8
+}

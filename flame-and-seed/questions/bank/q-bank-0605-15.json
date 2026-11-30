@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0605-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "eukaryotic-nucleus-tradeoff-control-and-variety",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Keeping DNA inside a nucleus costs a plant cell extra minutes per message. What key advantage does that delay buy it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One gene stays one fixed protein" },
+      "isCorrect": false,
+      "misconception": "one-gene-one-protein-only",
+      "feedback": { "en": "Having a nucleus with an editing room lets one gene be spliced into several different proteins, not locked to just one." },
+      "probe": { "en": "In the previous lesson, how did human cells make over a hundred thousand proteins from about twenty thousand genes?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Safe DNA and richer control" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells double in twenty minutes" },
+      "isCorrect": false,
+      "feedback": { "en": "Doubling in twenty minutes is the speed advantage of fast bacteria without a nucleus, not the benefit of a slow eukaryotic nucleus." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ribosomes enter pores to edit" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes stay outside the nucleus. Editing is done inside the nucleus by the splicing machine before mRNA is exported." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pores escort ribosomes into chromatin, so the extra minutes buy editing and control." },
+      "feedback": { "en": "Pores keep ribosomes outside the nucleus; they escort copyists in and finished mRNA out." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Extra minutes guard DNA and add switches because mRNA gets copied from both DNA strands at once." },
+      "feedback": { "en": "Only one DNA strand of a gene is copied into mRNA; the extra controls come from chromatin packing, splicing, and pore traffic." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Separating rooms shields DNA, allows exon editing, and adds new pore and spool controls." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Paying a few minutes to separate copying from translation protects the DNA from cutters, gives room for capping, tailing, and alternative splicing, and adds control points at pores and chromatin spools."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

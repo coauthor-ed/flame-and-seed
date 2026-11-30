@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-00-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "P.1 Is the flame alive? - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0001-01.json", "type": "mcq-single@2", "topicId": "seven-signs-do-not-prove-life", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-00-01-01.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-02.json", "type": "mcq-single@2", "topicId": "one-counterexample-retires-rule", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-00-01-01.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-03.json", "type": "mcq-single@2", "topicId": "virus-inactive-outside-living-thing", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-00-01-01.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-04.json", "type": "mcq-single@2", "topicId": "test-dry-seed-with-water", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-00-01-01.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-05.json", "type": "mcq-single@2", "topicId": "maggots-come-from-flies", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-00-01-02.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-06.json", "type": "predict-grid@1", "topicId": "which-test-splits-spontaneous-generation", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-00-01-02.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-07.json", "type": "mcq-single@2", "topicId": "drying-stops-microbe-growth", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-00-01-02.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-08.json", "type": "mcq-single@2", "topicId": "dahi-starter-is-life-from-life", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-00-01-02.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-09.json", "type": "mcq-single@2", "topicId": "parts-alone-do-not-make-life", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-00-01-03.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-10.json", "type": "mcq-single@2", "topicId": "heat-harm-builds-with-time", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-00-01-03.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-11.json", "type": "mcq-single@2", "topicId": "hypothesis-must-predict", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-00-01-03.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-12.json", "type": "mcq-single@2", "topicId": "fair-test-changes-one-thing", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-00-01-03.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-13.json", "type": "mcq-single@2", "topicId": "zoom-ladder-factor-of-ten", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-00-01-04.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-14.json", "type": "mcq-single@2", "topicId": "unseen-life-below-eye-limit", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-00-01-04.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-15.json", "type": "mcq-single@2", "topicId": "record-keeps-beaten-ideas", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-00-01-04.json", "chapterId": "flame-and-seed/mod-00-01"},
+    {"ref": "questions/bank/q-bank-0001-16.json", "type": "mcq-single@2", "topicId": "difference-in-what-they-are-made-of", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-00-01-04.json", "chapterId": "flame-and-seed/mod-00-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

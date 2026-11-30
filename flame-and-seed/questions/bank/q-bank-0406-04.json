@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0406-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "uncharged-phosphate-world-loses-spring",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In Kabir's world, a dial removes the negative charge from every phosphate group while keeping phosphorus and its four oxygens unchanged. What happens when he joins three of these uncharged phosphates in a row and then lets the end one go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Joining three still takes a huge push, and letting one go pays out from breaking a high-energy bond." },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "No chemical bond stores energy that comes out on breaking. Without negative charge crowding the phosphates, joining three takes no uphill push against repulsion." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Joining three still needs a strong push, because phosphorus atoms always spring apart on their own." },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphorus atoms do not push themselves apart on their own. It is the negative charges on the phosphate groups in water that create the repulsion." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The three join easily yet store nothing, because still molecules never hold energy in either world." },
+      "isCorrect": false,
+      "misconception": "still-means-no-energy",
+      "feedback": { "en": "In the real world, a still chain of three charged phosphates does hold stored energy on the charge Hill. It loses that stored fall in Kabir's world only because the charges are gone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The three join without resistance, and letting the end one go releases almost no energy at all." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Negative charge repulsion is what makes a three-phosphate chain sit high on the Hill. With the charges turned off, three phosphates join without resistance and letting the end one go releases almost nothing."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

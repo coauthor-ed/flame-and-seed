@@ -1,0 +1,20 @@
+{
+  "id": "blk-l08-08-05-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-08-05/blk-l08-08-05-s00-open.md",
+  "image": {
+    "src": "media/L04-01-03/open-bg.jpg",
+    "alt": "A rooftop at night under a huge moon, a plain whitewashed parapet wall."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L08-08-05/AncientSunOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

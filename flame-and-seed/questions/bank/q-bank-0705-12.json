@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0705-12",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "organ-layers-multiple-tissues-for-one-job",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "The small intestine's inner lining is folded into tiny fingers, backed by connective mesh with blood vessels, two muscle layers, and a nerve net. Why is the small intestine an organ rather than a single tissue?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It counts as an organ mainly because its inner lining folds into tiny fingers." },
+      "isCorrect": false,
+      "feedback": { "en": "Folding increases absorbing surface, yet a single folded sheet is still one tissue. An organ needs different tissues layered together for one job." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It is called an organ only because it belongs to the body's digestive chain." },
+      "isCorrect": false,
+      "feedback": { "en": "Joining other organs makes an organ system, not an organ. Inside the small intestine itself, four distinct tissues layer together." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Any folded sheet of cells that absorbs nutrients from a meal is an organ." },
+      "isCorrect": false,
+      "feedback": { "en": "A sheet of similar absorbing cells is just epithelial tissue. An organ combines several different tissue types working together." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Several distinct tissues layer together there to carry out a shared job." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "An organ is a structure built from several different tissues layered together for a shared function. The small intestine pairs epithelial, connective, muscle, and nervous tissue to absorb nutrients and move food along."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

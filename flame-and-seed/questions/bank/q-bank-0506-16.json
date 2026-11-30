@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0506-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "emptying-speed-sets-pace",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A cell has no shortage of glucose. Its NADH is being emptied, but only half as fast as glycolysis could fill NAD+. Once things settle, how fast does the pipeline run?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "At the speed the NADH is emptied." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "At full speed, for as long as glucose lasts." },
+      "isCorrect": false,
+      "misconception": "pathway-stops-only-without-fuel",
+      "feedback": { "en": "Glucose is plentiful, but empty NAD+ is not. The filling step can only go as fast as empty NAD+ comes back." },
+      "whatIf": { "text": { "en": "Suppose the pipeline kept full speed. Then it would fill NAD+ twice as fast as it is emptied, and soon none would be empty. That cannot last: with no empty NAD+, the filling step has to wait." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "At full speed, by building extra NAD+." },
+      "isCorrect": false,
+      "feedback": { "en": "Extra NAD+ fills up too, and then the cell is back where it started. Only the emptying sets the pace." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Not at all; the NAD+ gets used up." },
+      "isCorrect": false,
+      "misconception": "nad-used-up",
+      "feedback": { "en": "NAD+ is not used up; it keeps coming back, only slowly. So the pipeline slows but does not stop." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each glucose needs two empty NAD+, so filling can only go as fast as NAD+ comes back empty." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The amount of glucose sets the speed of glycolysis." },
+      "feedback": { "en": "Here glucose is plentiful, yet the pipeline still waits for empty NAD+." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A slow emptier means the NAD+ soon runs out for good." },
+      "feedback": { "en": "Emptied NAD+ comes back and is filled again, so it never runs out; it only arrives slowly." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Glycolysis can fill NAD+ only as fast as it comes back empty. Here the emptying is the slowest part, so the whole pipeline slows to match it."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

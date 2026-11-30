@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0307-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "diluting-acid-approaches-seven",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "You keep pouring pure water into a small spoon of hydrochloric acid, diluting it over and over. Where does its pH head?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Crosses 7 and becomes a base" },
+      "isCorrect": false,
+      "feedback": { "en": "Pure water sits at pH 7, with equal hydrogen and hydroxide ions. Adding neutral water can never give an excess of hydroxide ions to turn an acid basic." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Drops down toward 0 as you pour" },
+      "isCorrect": false,
+      "misconception": "higher-ph-means-more-acid",
+      "feedback": { "en": "Adding water spreads the hydrogen ions thinner, which raises the pH number toward 7 rather than dropping it toward 0." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stays locked at its starting pH" },
+      "isCorrect": false,
+      "feedback": { "en": "While well below 7, each ten-fold dilution cuts the loose hydrogen ion count to a tenth and raises the pH reading by one, so the pH does not stay fixed." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rises near 7 without crossing" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "While well below 7, each ten-fold dilution cuts the loose hydrogen ion count to a tenth and raises the pH by one. Because pure water itself sits at pH 7, diluting an acid with pure water brings the pH closer and closer to 7 without ever crossing into a base."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

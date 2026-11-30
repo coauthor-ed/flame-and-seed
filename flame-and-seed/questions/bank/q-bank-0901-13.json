@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0901-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "respiration-vs-combustion-same-equation-with-load",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Equal grams of glucose release the same total energy whether burned in a dish or respired by yeast. What makes yeast alive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yeast carries a vital life spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "No vital spark separates yeast from a flame. Both contain the same atoms; yeast is alive because its closed loop catches the energy fall on a load." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A loop catches the fall on load" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cell burning uses new reactants" },
+      "isCorrect": false,
+      "misconception": "respiration-unlike-burning",
+      "feedback": { "en": "Yeast respiration and burning glucose use the same reactants, glucose and oxygen, and make the same products. The difference is the wall, steps, and load." },
+      "whatIf": { "text": { "en": "Suppose yeast ran a completely different reaction from burning glucose. Then one gram of glucose would release a different total amount of energy when burned versus respired. Both follow the same overall equation and release the exact same total energy." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sugar falls without oxygen near" },
+      "isCorrect": false,
+      "feedback": { "en": "Complete respiration uses oxygen just as burning does, which is why both release the same total energy. Yeast differs because its loop puts that fall on a load." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A living loop catches the energy fall on a load because yeast cells hold a vital spark inside their wall." },
+      "feedback": { "en": "No vital spark drives the loop. Protein enzymes and an ATP turbine catch the downhill fall in small steps to pay pumps and copying." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Instead of dropping straight to heat, yeast channels the fall through steps that pay pumps and copying." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Stepped pathways in yeast catch the fall on a load by turning carbon atoms into pure ATP coins." },
+      "feedback": { "en": "Carbon atoms become carbon dioxide and water, not ATP coins. The energy released in steps recharges ADP into ATP to pay the loop." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Burning and cell respiration run the same downhill equation with the same total energy drop. A flame lets it fall straight to heat, whereas yeast's closed loop catches part of that fall on a load."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

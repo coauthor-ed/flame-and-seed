@@ -1,0 +1,140 @@
+{
+  "lesson": "03-09-02",
+  "name": "MeterOpener",
+  "kind": "DET",
+  "motif": "read-meter",
+  "lighting": "day",
+  "question": "Why does each pair read a different number?",
+  "hook": "Three wires, three different pushes.",
+  "alt": "A hobby workbench in a garage in the afternoon, a plain wooden bench top.",
+  "aria": "Opening film. Three pairs of metal strips sit on a bench. A signal runs along each wire, quickly on one, slowly on another. Kabir counts on his fingers. The question appears: Why does each pair read a different number?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garage at afternoon, a plain roller door half open behind, a pegboard of plain tools at the far left. A plain wooden workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, garage grey, tool red, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-count-fingers"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "three pairs of metal strips"
+    ],
+    [
+      1.5,
+      "a signal on the first wire"
+    ],
+    [
+      2.5,
+      "a faster one on the second"
+    ],
+    [
+      3.5,
+      "a slow one on the third"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "zip",
+      "a",
+      [
+        420,
+        598
+      ],
+      [
+        620,
+        598
+      ],
+      {
+        "t0": 1.5,
+        "dur": 0.8,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "b",
+      [
+        620,
+        548
+      ],
+      [
+        820,
+        548
+      ],
+      {
+        "t0": 2.5,
+        "dur": 0.4,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "c",
+      [
+        620,
+        638
+      ],
+      [
+        820,
+        638
+      ],
+      {
+        "t0": 3.5,
+        "dur": 1.4,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-count-fingers",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 98
+}

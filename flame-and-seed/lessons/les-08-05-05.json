@@ -1,0 +1,41 @@
+{
+  "id": "les-08-05-05",
+  "lessonId": "les-08-05-05",
+  "type": "lesson",
+  "title": {
+    "en": "Lamarck's mice"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-s00-open.json"
+    },
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-s01.json"
+    },
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-s02.json"
+    },
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-s03.json"
+    },
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-s04.json"
+    },
+    {
+      "blockRef": "questions/L08-05-05/q-l08-05-05-s05.json"
+    },
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-a01.json"
+    },
+    {
+      "blockRef": "blocks/L08-05-05/blk-l08-05-05-s06.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0304-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "steady-cricket-oil-vs-water-settles",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "During cricket while sweating works normally, why does a body with oil's specific heat capacity settle at the same steady temperature as a watery body?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Body size raises specific heat" },
+      "isCorrect": false,
+      "misconception": "specific-heat-changes-with-amount",
+      "feedback": {
+        "en": "Specific heat capacity is the energy to warm one gram by one degree, so body size never changes it. Oil warms faster at first, yet settles at the same steady reading."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oil and water warm equally fast" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oil warms about twice as fast as water for the same heat. It still settles at the same temperature because higher temperature triggers more sweat until heat out matches heat in."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sweat matches the heat output" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Muscles stop making heat" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Running muscles keep making heat throughout the match. The temperature stops climbing because evaporating sweat carries heat away as fast as the muscles make it."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Specific heat capacity sets how fast the body warms up, so an oil body reaches the steady level sooner. The steady temperature itself is set by the point where sweat cooling matches the muscles' heat output."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

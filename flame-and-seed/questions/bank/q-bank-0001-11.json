@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0001-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "hypothesis-must-predict",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "A friend says every living thing has a spark, and dead things have lost it. What is the trouble with this idea?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "None; it explains every death" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "Saying the spark went out after something dies only renames death. It cannot predict in advance what will kill a seed and what will only slow it." },
+      "probe": { "en": "The spark story has only two states. Can it say why five minutes of boiling kills a seed and a warm soak does not?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No one has ever seen a spark" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "Not seeing something with bare eyes does not rule it out. Nobody saw microbes in Pasteur's broth without a lens, yet the dusty bend still proved something was there." },
+      "whatIf": { "text": { "en": "Suppose only what we see counts. Then microbes would not count either. Yet the dust in Pasteur's bend clouded the broth, though no one saw a microbe." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It only applies to dry seeds" },
+      "isCorrect": false,
+      "feedback": { "en": "The spark idea claims to cover every living thing, not just dry seeds. Its real trouble is that it makes no clear prediction to test." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It predicts nothing new" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A two-state spark story cannot say beforehand what a test will show." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Anything too small or invisible to see cannot be real in science." },
+      "feedback": { "en": "Invisible things can still be real and testable, like the microbes in dust that clouded Pasteur's broth." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A scientific hypothesis must already be proved true before anyone writes it down." },
+      "feedback": { "en": "A hypothesis is a testable guess, not something already proved. The trouble with the spark idea is not that it is unproved, but that it makes no clear prediction to test." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A useful hypothesis predicts what a new test will show, so an experiment can check it. The spark story only draws spark or no spark after the fact, so it predicts nothing new."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

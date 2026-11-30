@@ -1,0 +1,15 @@
+{
+  "id": "blk-l08-05-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-05-03/blk-l08-05-03-s01.md",
+  "image": {
+    "src": "media/L08-05-03/blk-l08-05-03-s01.jpg",
+    "alt": "A single wild mustard-like plant branching over generations of selection into six vegetable shapes: two long leaves, a white cauliflower, a green broccoli, a purple kohlrabi, a green cabbage, and a pale pink root vegetable with a fan of leaves."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

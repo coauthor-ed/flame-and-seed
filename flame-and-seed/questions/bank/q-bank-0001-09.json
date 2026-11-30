@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0001-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "parts-alone-do-not-make-life",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "A boiled chana never sprouts, yet under a lens it shows the same parts as a soaked one. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A hidden part must be missing" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "The lens shows the coat, both halves and the tiny curled shoot are all still there, and the boiled seed even weighs more after soaking. No part is missing, yet it still cannot sprout." },
+      "probe": { "en": "In Ajji's test, the boiled moong seed kept its coat, both halves and tiny shoot, and even grew heavier. What evidence is there that cooking took a part out?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Parts alone are not enough" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Boiling drove its spark out" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "A spark story only has two states, spark or no spark. It cannot explain why ten seconds of boiling only delays a seed while five minutes stops it completely." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The boiled coat blocked water" },
+      "isCorrect": false,
+      "feedback": { "en": "Water did get into the boiled seed. A boiled seed turns fatter, softer and heavier than a dry one because it drinks water, yet it still cannot sprout." },
+      "whatIf": { "text": { "en": "Suppose boiling sealed the coat and kept water out. Then the boiled moong seed would stay dry and light. Instead, it grew fatter, softer and heavier because it drank water." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The boiled seed keeps every visible part and still never sprouts in water." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Seeds also need sunlight on their coats before they can start sprouting." },
+      "feedback": { "en": "Live soaked seeds crack their coats and sprout in water without needing sunlight first. The boiled seed failed in the exact same bowl and light." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Parts are not enough because boiling drove out the seed's spark of life." },
+      "feedback": { "en": "A two-state spark story cannot explain why brief boiling only delays sprouting while longer boiling stops it. The lens shows the parts remain, so something in how they are arranged inside was lost." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Under the lens a boiled seed has the same coat, halves and tiny shoot as a live one, yet it never sprouts. Keeping all the parts is not enough; something about how the parts were arranged inside has been lost."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

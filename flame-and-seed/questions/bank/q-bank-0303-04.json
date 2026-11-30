@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0303-04",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "rust-needs-only-oxygen-evidence-board",
+  "estimatedTimeSec": 140,
+  "skin": "case",
+  "claim": {
+    "en": "Rusting needs only oxygen: the more oxygen touches iron, the faster it rusts."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "A nail half in water rusts far more at the waterline, where air meets wet iron, than deep under still water where oxygen arrives slowly." },
+      "source": { "en": "Four-nail test" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "A nail kept in a damp jar with oxygen removed stays bright and shiny without forming rust." },
+      "source": { "en": "Damp jar test" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "A nail kept in dry air has full oxygen with nothing in the way, yet it barely rusts after a month." },
+      "source": { "en": "Four-nail test" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "A nail in salt water rusts faster than one in plain water, even though both sit under the same room air." },
+      "source": { "en": "Four-nail test" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Rust on a wet iron nail is orange-brown, whereas the iron oxide formed on burned steel wool is black." },
+      "source": { "en": "Colour observation" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim holds up, because taking oxygen away stops rusting and the half-wet nail rusts right where air meets it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen is needed, yet the claim fails: dry air barely rusts iron and salt water speeds rusting under the same air." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim fails because oxygen plays no part at all; water and salt alone are what turn iron into rust." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "The dry-air nail and the salt-water nail are the cards that break the oxygen-only rule. Without them, the remaining clues would still fit the claim that more oxygen alone means more rust." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "The waterline nail and the damp oxygen-free nail both fit oxygen being needed for rusting. The dry-air nail and salt-water nail count against the oxygen-only rule, because water is also needed and salt speeds the electrical step. The colour difference between orange rust and black iron oxide on burned steel wool does not tell us whether oxygen alone causes rusting."
+  },
+  "explanation": {
+    "en": "Rust needs oxygen, but oxygen alone is not enough. The dry-air and salt-water tests show that water is needed too, and salt speeds the electrical step."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

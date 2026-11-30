@@ -1,0 +1,62 @@
+{
+  "id": "q-l08-01-02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir turns the copier's speed up, one step at a time. Fewer of the copier's mistakes get caught at every step, and the rate card climbs. Why is there no setting where the rate gets better?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Two losses grow at once: the copier picks wrong more often, and it spends less time on each letter."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Faster copying is more accurate, because a warmed-up enzyme picks the right letter better."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Faster is worse at every step of this dial. Turn it up and watch the rate card: it only ever climbs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The dial only changes how fast the strand is drawn, not how many letters come out wrong."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The dial feeds two things into the one number on the card: how often the copier picks wrong, and how much of that proofreading still gets."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Nothing in the copying depends on speed, so the rate card ought to stay where it is."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The rate card moves at every step of the dial, and it never moves back down. The catch chip falls with it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The dial turns two things at once. The copier's own mistake rate rises with speed, and the share proofreading still catches falls, because there is less time spent on each letter. The number on the card is the two multiplied together, which is why it climbs at every step and never flattens. Only the slowest setting is a real rate; every other setting is the sim's own."
+  },
+  "hints": [],
+  "tags": [
+    "mod-08-01"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

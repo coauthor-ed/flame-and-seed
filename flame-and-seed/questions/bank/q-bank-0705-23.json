@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-0705-23",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "boiled-seed-fails-ledger-via-unfolded-receptors",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A live moong seed is boiled and now fails all six Ledger tests. What broke during boiling?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Peptide bonds snapped apart" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Boiling does not snap peptide bonds in the protein chain. Heat undoes the weak pulls holding each receptor and relay protein in its folded shape." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Receptor proteins unfolded" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Vital spark left the embryo" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "There is no vital spark that blows out on heating. The boiled seed fails the Ledger because heat unfolds its receptor and relay proteins so signals fail." },
+      "whatIf": {
+        "text": {
+          "en": "Suppose death were just a vital spark blowing out. Then the boiled seed's receptor and relay proteins would stay folded, yet heat unfolds those proteins so nothing fits or relays."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Seed coats blocked all water" },
+      "isCorrect": false,
+      "feedback": { "en": "Water still enters a boiled seed. It fails every Ledger test because heat unfolded the receptor and relay proteins inside its cells." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat undid weak folds in receptors and relays, while breaking every peptide bond too." },
+      "feedback": { "en": "Peptide bonds are strong links along the chain and stay intact during boiling. Only the weak pulls holding the folded shape give way." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Boiling breaks weak folds because receptors lose every amino acid inside them." },
+      "feedback": { "en": "The amino acids stay linked in the same chain. Boiling simply undoes the weak folds that gave each receptor its working shape." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heat undid the weak pulls holding receptor and relay shapes in their folded form." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Boiling does not snap peptide bonds, but heat undoes the weak pulls holding receptor and relay proteins in their folded shapes. Once unfolded, nothing fits or relays signals, so the boiled seed fails all six Ledger tests."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

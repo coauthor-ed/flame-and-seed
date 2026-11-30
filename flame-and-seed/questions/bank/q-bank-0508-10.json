@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0508-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "marathon-aerobic-sugar-efficiency",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "How does sugar cost per ATP compare between a fifty-minute aerobic run and running on fermentation alone?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fermentation takes more sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Aerobic takes far more sugar" },
+      "isCorrect": false,
+      "misconception": "aerobic-burns-more-sugar",
+      "feedback": { "en": "Aerobic respiration actually uses far less sugar per ATP, because it makes about thirty ATP per glucose instead of two. Fermentation drains the sugar store fifteen times faster." },
+      "whatIf": { "text": { "en": "Suppose aerobic respiration used more glucose per ATP than fermentation. Then a fifty-minute runner would drain glucose fifteen times faster in the powerhouse than in fermentation. That does not happen: aerobic respiration yields thirty ATP per glucose instead of two, saving sugar for the whole race." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both spend equal sugar per ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "They do not spend equal sugar per ATP. Aerobic respiration gets about thirty ATP per glucose, whereas fermentation gets only two." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fermentation needs zero sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Fermentation still depends on glucose as its fuel in glycolysis. It spends fifteen times more sugar per ATP than aerobic respiration." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each glucose gives only two ATP in fermentation because oxygen destroys the remaining sugar before it can make coins." },
+      "feedback": { "en": "Fermentation runs without oxygen; it spends fifteen times more sugar per ATP because glycolysis makes only two ATP per glucose and leaves most energy unspent in lactate." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Fermentation drains sugar faster because the cell spends extra ATP to empty NADH onto pyruvate." },
+      "feedback": { "en": "The cell does not spend extra ATP to empty NADH; fermentation needs more sugar per ATP because each glucose yields only two ATP instead of thirty." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Fermentation yields only two ATP per glucose instead of thirty, spending fifteen times more sugar per coin." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Aerobic respiration yields about thirty ATP per glucose, whereas fermentation yields only two. Over a fifty-minute race, fermentation would spend fifteen times more sugar per ATP and also pile up acid that brakes the muscle."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

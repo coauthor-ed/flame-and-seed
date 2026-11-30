@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0705-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "clump-without-switches-starves-and-dries",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A ball of cells that make food from light sticks and signals, with identical switches in every cell. What happens as it grows larger?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Inner cells get fed by surface" },
+      "isCorrect": false,
+      "feedback": { "en": "Food enters only at the outside edge. Without transport or specialised cells, nothing carries it deep inside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Inner cells starve in the dark" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stuck cells build a tough coat" },
+      "isCorrect": false,
+      "feedback": { "en": "A tough outer coat only forms when surface cells flip different switches from inner cells. Here every cell runs the same pages." },
+      "probe": { "en": "In the simulation, when every switch was identical, which jobs did the surface cells do compared with the inner cells?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stuck cells thrive at any size" },
+      "isCorrect": false,
+      "feedback": { "en": "Sticking and signalling alone never pass a millimetre. Every cell tries to do every job poorly, and the first drought kills the ball." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Only surface cells reach light and food, so buried cells doing every job starve." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only surface cells reach light and food because sticking together deletes inner DNA." },
+      "feedback": { "en": "Sticking never deletes DNA. All cells keep the same DNA; the trouble is that none flip different switches to share the work." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Buried cells cannot take in food once surface cells signal them to stop." },
+      "feedback": { "en": "Surface cells do not tell inner cells to stop eating. Food simply enters at the surface and never reaches the buried centre." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When every cell runs the same switches, buried cells cannot reach light, water, or food and starve in the dark. A clump stays tiny until cells specialise."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

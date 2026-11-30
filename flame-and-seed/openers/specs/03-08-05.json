@@ -1,0 +1,97 @@
+{
+  "lesson": "03-08-05",
+  "name": "RewindOpener",
+  "kind": "POE",
+  "motif": "run-backwards",
+  "lighting": "night",
+  "question": "Why was it easy to spot the reversed ones?",
+  "hook": "A ball bounces up and then, for a moment, runs backwards.",
+  "alt": "A living room low table at night, a plain wooden table top.",
+  "aria": "Opening film. A ball falls and bounces lower each time. Then the same bounces run backwards and the ball rises higher each time. Kabir shrugs. The question appears: Why was it easy to spot the reversed ones?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room at night, a sofa on the left and a dark window with a few stars, a floor lamp at the far right. A plain wooden low table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, sofa blue, lamp yellow, night blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-shrug"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a ball high up"
+    ],
+    [
+      1.2,
+      "it falls and bounces lower"
+    ],
+    [
+      3.5,
+      "it runs backwards and rises"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        498
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-shrug",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a ball that falls from y 250 and bounces lower three times by 3.5 s, then the same bounces run in reverse back to y 250 by 6.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.55
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 118
+}

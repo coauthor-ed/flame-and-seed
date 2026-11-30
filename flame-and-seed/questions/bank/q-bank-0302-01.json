@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0302-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "mixed-sack-breaks-weigh-and-divide",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Weighing a bag and dividing by ten grains works for pure rice, but fails for a sack mixing four grains. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Mixed grains lose mass together" },
+      "isCorrect": false,
+      "feedback": { "en": "Mixing grains in one sack does not change their mass. The total weight is still the sum of every grain inside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Grains differ widely in mass" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only metal coins weigh evenly" },
+      "isCorrect": false,
+      "feedback": { "en": "Rice, dal and chickpeas all work for weigh-and-divide when kept separate, because grains of one kind weigh nearly the same." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ten grains are too tiny to weigh" },
+      "isCorrect": false,
+      "feedback": { "en": "Ten grains of pure rice weigh enough for the scale and still give an accurate count. Scale sensitivity is not what changed in the mixed sack." },
+      "probe": { "en": "When you weighed ten grains of pure rice, did the scale read them well enough to count the bag? What was different once four kinds of grain were mixed together?" }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Any tiny difference in mass between two items always makes weigh-and-divide completely useless for counting them." },
+      "feedback": { "en": "Small differences around a steady average still work well, as with pure rice grains or a natural element whose isotope mix stays fixed. The method fails when a ten-grain sample cannot match the sack's mix." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because the grains differ in mass, weighing the whole sack gives the wrong total weight on the shop balance." },
+      "feedback": { "en": "The shop balance still reads the true total weight of the whole sack accurately. The error comes from dividing that total by a ten-grain sample whose average mass does not match the sack's mix." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each ten-grain sample picks a different mix of tiny and fat grains, so its weight cannot stand for the sack." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Counting by weighing needs items of the same mass, or a steady mix where every sample has nearly the same average mass. When tiny and fat grains are mixed, each ten-grain sample picks a different mix and gives a wrong count."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

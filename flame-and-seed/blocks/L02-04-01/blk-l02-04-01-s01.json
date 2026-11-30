@@ -1,0 +1,38 @@
+{
+  "id": "blk-l02-04-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-04-01/blk-l02-04-01-s01.md",
+  "image": {
+    "src": "media/L02-04-01/blk-l02-04-01-s01.jpg",
+    "alt": "A spoon of white ghee melting into a clear golden puddle on a hot roti, then setting again as a white smear when waved in the air."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "she-holds-the": {
+        "x": 0.444,
+        "y": 0.022,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "same-ghee-she": {
+        "x": 0.05,
+        "y": 0,
+        "w": 0.8,
+        "h": 0.8
+      },
+      "you-warmed-it": {
+        "x": 0.474,
+        "y": 0.417,
+        "w": 0.526,
+        "h": 0.526
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

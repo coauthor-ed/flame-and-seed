@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-05-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.2 Gates, channels and pumps - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0502-01.json", "type": "mcq-single@2", "topicId": "charge-not-size-blocks-ions", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-02-01.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-02.json", "type": "mcq-single@2", "topicId": "glucose-hydroxyls-resist-oily-core", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-02-01.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-03.json", "type": "mcq-single@2", "topicId": "impermeability-preserves-difference", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-02-01.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-04.json", "type": "mcq-single@2", "topicId": "bare-bilayer-permeability-rules", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-05-02-01.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-05.json", "type": "mcq-single@2", "topicId": "oily-belt-anchors-protein-in-wall", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-02-02.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-06.json", "type": "mcq-single@2", "topicId": "channel-lining-charge-selectivity", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-02-02.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-07.json", "type": "mcq-single@2", "topicId": "potassium-channel-oxygen-cage", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-02-02.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-08.json", "type": "mcq-single@2", "topicId": "carrier-flex-and-downhill-limit", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-05-02-02.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-09.json", "type": "mcq-single@2", "topicId": "atp-pays-for-uphill-pump", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-02-03.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-10.json", "type": "mcq-single@2", "topicId": "potassium-leak-sets-resting-voltage", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-02-03.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-11.json", "type": "mcq-single@2", "topicId": "pump-stop-causes-sodium-and-water-entry", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-02-03.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-12.json", "type": "match-categorize@1", "topicId": "classify-transport-mechanisms", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-02-03.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-13.json", "type": "mcq-single@2", "topicId": "turgor-balances-osmosis-with-fence", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-02-04.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-14.json", "type": "mcq-single@2", "topicId": "plasmolysis-shrinks-skin-not-fence", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-02-04.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-15.json", "type": "mcq-single@2", "topicId": "water-channels-change-speed-not-direction", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-02-04.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-16.json", "type": "predict-grid@1", "topicId": "plant-vs-animal-osmosis-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-05-02-04.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-17.json", "type": "mcq-single@2", "topicId": "salt-without-sugar-cannot-enter-fast", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-02-05.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-18.json", "type": "mcq-single@2", "topicId": "blood-side-pump-drives-gut-cotransport", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-02-05.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-19.json", "type": "mcq-single@2", "topicId": "excess-sugar-reverses-osmosis", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-02-05.json", "chapterId": "flame-and-seed/mod-05-02"},
+    {"ref": "questions/bank/q-bank-0502-20.json", "type": "sequence-order@1", "topicId": "ors-coupled-rehydration-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-05-02-05.json", "chapterId": "flame-and-seed/mod-05-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

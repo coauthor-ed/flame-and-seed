@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-05-03",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.3 Swallow and spit - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0503-01.json", "type": "mcq-single@2", "topicId": "endocytosis-topological-outside", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-03-01.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-02.json", "type": "mcq-single@2", "topicId": "swallowing-costs-outer-surface", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-03-01.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-03.json", "type": "mcq-single@2", "topicId": "no-fuse-bilayer-world", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-03-01.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-04.json", "type": "sequence-order@1", "topicId": "endocytosis-causal-sequence", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-03-01.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-05.json", "type": "mcq-single@2", "topicId": "empty-pit-does-not-pinch", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-03-02.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-06.json", "type": "mcq-single@2", "topicId": "drinking-vs-pickup-concentration", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-03-02.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-07.json", "type": "mcq-single@2", "topicId": "non-choosy-receptor-world", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-05-03-02.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-08.json", "type": "predict-grid@1", "topicId": "drinking-vs-receptor-pickup-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-05-03-02.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-09.json", "type": "mcq-single@2", "topicId": "surface-balance-swallow-equals-spit", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-03-03.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-10.json", "type": "mcq-single@2", "topicId": "vesicle-fuses-with-lysosome", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-03-03.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-11.json", "type": "mcq-single@2", "topicId": "exocytosis-exports-workshop-products", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-03-03.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-12.json", "type": "mcq-single@2", "topicId": "membrane-recycling-not-one-loop", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-05-03-03.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-13.json", "type": "mcq-single@2", "topicId": "blocking-exocytosis-shrinks-surface", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-03-04.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-14.json", "type": "mcq-single@2", "topicId": "nerve-signals-via-exocytosis", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-03-04.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-15.json", "type": "mcq-single@2", "topicId": "botulism-toxin-mechanism-vs-dose", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-03-04.json", "chapterId": "flame-and-seed/mod-05-03"},
+    {"ref": "questions/bank/q-bank-0503-16.json", "type": "mcq-single@2", "topicId": "delivered-outside-drops-products-pile", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-05-03-04.json", "chapterId": "flame-and-seed/mod-05-03"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

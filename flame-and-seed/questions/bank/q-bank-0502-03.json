@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0502-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "impermeability-preserves-difference",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Why would a cell with a completely leaky bilayer that passes every ion freely fail to stay alive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Outer cellulose coats would melt" },
+      "isCorrect": false,
+      "feedback": { "en": "Ions leaking across a bilayer do not melt cellulose. What kills the cell is losing all salt and charge differences between inside and outside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dissolved gases would stop entry" },
+      "isCorrect": false,
+      "feedback": { "en": "Gases still cross a leaky wall easily. The fatal problem is that sodium, potassium, and chloride level out until the inside matches outside." },
+      "whatIf": {
+        "text": { "en": "Suppose a leaky wall harmed the cell only by blocking dissolved gases instead of letting ions cross. Then sodium and potassium would still stay separate across the wall. That does not happen: in the leaky-wall sim every ion levels and no nerve can fire." }
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its inside would match outside" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Membrane lipids would turn soapy" },
+      "isCorrect": false,
+      "feedback": { "en": "Passing ions does not change two-tailed lipids into single-tailed soap. Instead, the cell settles to the outside chemistry and loses its living difference." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "All ions flow only inward through a completely leaky wall, so the cell gets flooded with outside fluid until inside and outside are identical." },
+      "feedback": { "en": "Ions move both ways across a leaky wall until inside and outside match; they do not flow only inward." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without a barrier stopping ions, sodium, potassium, and chloride flow freely until inside and outside reach equal concentrations." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without a barrier stopping ions, every cell protein immediately escapes through the wall until nothing remains inside except bath water." },
+      "feedback": { "en": "Large proteins still cannot pass a bare bilayer easily; what levels the cell is ions flowing both ways until charges and salt match." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A wall that blocks ions is what lets a cell stay chemically different from its surroundings. If ions leak freely, salt and charge differences vanish and the cell levels with the outside."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

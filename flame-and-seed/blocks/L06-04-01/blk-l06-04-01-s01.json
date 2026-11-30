@@ -1,0 +1,26 @@
+{
+  "id": "blk-l06-04-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-04-01/blk-l06-04-01-s01.md",
+  "image": {
+    "src": "media/L06-04-01/blk-l06-04-01-s01.jpg",
+    "alt": "A small folded adaptor molecule on a charging enzyme's arm, its three-letter anticodon loop at one end and a matching bead on the hook at the other, bridging the tape and the protein."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-cell-has": {
+        "x": 0.088,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

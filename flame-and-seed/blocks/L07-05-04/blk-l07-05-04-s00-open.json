@@ -1,0 +1,20 @@
+{
+  "id": "blk-l07-05-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-05-04/blk-l07-05-04-s00-open.md",
+  "image": {
+    "src": "media/L03-04-02/open-bg.jpg",
+    "alt": "A winter-morning verandah ledge with soft mist, a plain stone ledge."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L07-05-04/PruneTipOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

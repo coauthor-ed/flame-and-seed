@@ -1,0 +1,44 @@
+{
+  "id": "blk-l03-07-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-07-03/blk-l03-07-03-s01.md",
+  "image": {
+    "src": "media/L03-07-03/blk-l03-07-03-s01.jpg",
+    "alt": "A boy with heartburn drinking a glass of baking soda water and making a face, with hydrogen ions and hydroxide ions meeting to make water in a thought bubble."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "acid-met-base": {
+        "x": 0.412,
+        "y": 0.006,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "kabir-thinks-a": {
+        "x": 0.008,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "water-he-says": {
+        "x": 0,
+        "y": 0.202,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "and-what-was": {
+        "x": 0.256,
+        "y": 0.412,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

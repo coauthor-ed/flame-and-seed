@@ -1,0 +1,15 @@
+{
+  "id": "blk-l08-02-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-02-04/blk-l08-02-04-s01.md",
+  "image": {
+    "src": "media/L08-02-04/blk-l08-02-04-s01.jpg",
+    "alt": "A Victorian study desk with a lamp, a closed book, and an artist's palette where blue and yellow paint are mixed to green."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-09-06-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-09-06/blk-l03-09-06-s05.md",
+  "image": {
+    "src": "media/L03-09-06/blk-l03-09-06-s05.jpg",
+    "alt": "A new wall chart drawn as a ladder whose rungs carry the six element colours, a boy with three mangoes, and a faint kidney in the corner."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "you-have-the": {
+        "x": 0.302,
+        "y": 0.422,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "she-unrolls-a": {
+        "x": 0,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "book-iv-she": {
+        "x": 0.136,
+        "y": 0.056,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

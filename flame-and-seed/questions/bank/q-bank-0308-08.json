@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0308-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "full-free-energy-vs-heat-only-hill-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare two versions of the Hill: the full free-energy Hill (heat plus temperature-weighted ways) and the old heat-only Hill (heat alone, with ways switched off). Predict whether each process runs by itself or does not run on each Hill, then see which cases split the two models."
+  },
+  "columns": [
+    {
+      "id": "full-hill",
+      "label": { "en": "Full free-energy Hill" },
+      "note": { "en": "Weighs heat cost or release together with inside ways scaled by temperature." }
+    },
+    {
+      "id": "heat-only",
+      "label": { "en": "Old heat-only Hill" },
+      "note": { "en": "Counts only heat given out or taken in, with ways switched completely off." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "A lit candle burning in room air (gives out a large amount of heat; ways change little compared with that heat)." },
+      "outcomes": ["runs", "stops"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "An ice cube melting on a warm kitchen counter at +10 C (takes in heat; gains ways)." },
+      "outcomes": ["runs", "stops"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "An ice cube melting inside a deep freezer at -10 C (takes in heat; gains ways)." },
+      "outcomes": ["runs", "stops"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "A drop of blue ink spreading through still water (no heat drop; huge gain in ways)." },
+      "outcomes": ["runs", "stops"]
+    }
+  ],
+  "outcomes": [
+    { "id": "runs", "text": { "en": "Runs by itself" } },
+    { "id": "stops", "text": { "en": "Does not run" } }
+  ],
+  "answers": {
+    "full-hill": {
+      "r1": "runs",
+      "r2": "runs",
+      "r3": "stops",
+      "r4": "runs"
+    },
+    "heat-only": {
+      "r1": "runs",
+      "r2": "stops",
+      "r3": "stops",
+      "r4": "stops"
+    }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "full-hill": { "en": "Because the full Hill counts temperature-weighted ways alongside heat, the lit candle runs on heat, warm ice at +10 C melts because ways outweigh the heat cost, ink spreads on ways alone, and freezer ice at -10 C stays frozen because the heat cost wins when cold." },
+    "heat-only": { "en": "With ways switched off, only heat-giving changes run, so the lit candle burns and freezer ice stays frozen. However, this old Hill wrongly predicts that ice at +10 C never melts and ink never spreads." }
+  },
+  "explanation": {
+    "en": "Both Hills agree on a burning candle and freezer ice, so those tests cannot tell them apart. Warm ice melting at +10 C and ink spreading split the two models and show why the Hill must count ways weighed by temperature."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

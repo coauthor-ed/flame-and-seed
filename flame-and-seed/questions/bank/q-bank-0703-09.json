@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0703-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "fast-flow-vs-crevice-quorum",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Bacteria sit packed side by side on a stone in a rushing stream, yet build no slime mat. What stops their quorum?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells cannot keep steady touch" },
+      "isCorrect": false,
+      "misconception": "quorum-needs-cell-contact",
+      "feedback": { "en": "Bacteria do not count neighbours by touching each other. Fast flow sweeps their leaked signal molecule away before threshold is reached." },
+      "probe": { "en": "The bacteria on the stone are already packed side by side. In the biofilm simulation, what changed at the surface when the flow sped up?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cells sense current and wait" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Bacteria cannot sense water speed and choose to hold back. Their switches simply stay unbent because signal washes away." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water blocks gene transcription" },
+      "isCorrect": false,
+      "feedback": { "en": "Stream water does not freeze or block genes inside cells. In still water or a crevice, the same cells switch on slime genes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fast flow washes signal away" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Fast flow clears signal because cells stop leaking signal in moving water." },
+      "feedback": { "en": "Bacteria keep leaking signal even in a stream. Fast flow simply carries each leaked molecule away before concentration can build up." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Rushing water sweeps leaked signal away, so concentration never reaches threshold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Cold stream water breaks down the leaked signal molecules as soon as they leave cells." },
+      "feedback": { "en": "Stream water does not break down the signal molecules. It simply sweeps them downstream faster than the cells can build up a threshold." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Even when cells sit crowded on a stone, fast water flow carries leaked signal molecules away at once, so surface concentration stays below threshold and the cells stay loners."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

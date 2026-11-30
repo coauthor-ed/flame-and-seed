@@ -1,0 +1,186 @@
+{
+ "lesson": "04-05-01",
+ "kind": "biochemistry (L04)",
+ "name": "PaneerOpener",
+ "motif": "curdle",
+ "lighting": "dusk",
+ "question": "What is the white stuff in milk?",
+ "hook": "Hot milk gets a few drops of nimbu. White clumps gather and knit into one slab.",
+ "alt": "A courtyard cooking platform at dusk, a low brick hearth top across the width.",
+ "aria": "Opening film. A pot of hot milk sits on a small fire. Drops of nimbu fall in. White clumps gather in the clear whey and knit into one slab. Ajji stirs. The question appears: What is the white stuff in milk?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A courtyard cooking platform at dusk, a low brick hearth top across the width. A plain low brick hearth top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: brick red, dusk orange, cream, charcoal. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "backdropFrom": "media/L02-04-02/open-bg.jpg",
+ "cast": [
+  "ajji-stir"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a pot of milk on a small fire"
+  ],
+  [
+   1.8,
+   "half a nimbu appears above it"
+  ],
+  [
+   2.2,
+   "three drops fall in"
+  ],
+  [
+   3.0,
+   "white clumps gather in clear whey"
+  ],
+  [
+   5.5,
+   "the clumps knit into one slab"
+  ],
+  [
+   5.0,
+   "Ajji slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "heat",
+   [
+    560,
+    490
+   ],
+   {
+    "w": 200,
+    "n": 7,
+    "h": 40,
+    "t0": 0.4,
+    "light": 160
+   }
+  ],
+  [
+   "vessel",
+   "milk",
+   [
+    560,
+    490
+   ],
+   {
+    "w": 230,
+    "h": 130,
+    "level": 0.75,
+    "tone": "lite"
+   }
+  ],
+  [
+   "prop",
+   "prop-lemon-half",
+   [
+    700,
+    268
+   ],
+   {
+    "h": 90,
+    "alpha": [
+     [
+      1.4,
+      0
+     ],
+     [
+      1.8,
+      1
+     ],
+     [
+      3.8,
+      1
+     ],
+     [
+      4.2,
+      0
+     ]
+    ]
+   }
+  ],
+  [
+   "drops",
+   [
+    560,
+    400
+   ],
+   {
+    "times": [
+     2.2,
+     2.8,
+     3.4
+    ],
+    "xs": [
+     -30,
+     0,
+     30
+    ],
+    "from": 130,
+    "r": 8,
+    "tone": "gold",
+    "stay": false
+   }
+  ],
+  [
+   "ring",
+   [
+    560,
+    318
+   ],
+   {
+    "t0": 5.8,
+    "r": 130,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stir",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer over the milk surface: from 3.0 s white clumps (lite blobs) gather and clear pale-gold whey shows around them; the clumps knit into one slab by 5.5 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   640,
+   368,
+   1.3
+  ],
+  [
+   6.5,
+   640,
+   374,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -62
+}

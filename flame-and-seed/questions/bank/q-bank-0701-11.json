@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0701-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "insulin-moves-glucose-carriers-to-cell-walls",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "After lunch, insulin arrives at muscle and fat cells. How does insulin make these cells take glucose out of the blood?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It punches holes in membranes" },
+      "isCorrect": false,
+      "feedback": { "en": "The cell membrane stays sealed. Glucose enters through protein carriers moved to the membrane, not open holes." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It enters cells to haul glucose" },
+      "isCorrect": false,
+      "misconception": "signal-must-enter-cell",
+      "feedback": { "en": "Insulin stays outside on surface receptors and never enters muscle or fat cells to carry glucose." },
+      "whatIf": { "text": { "en": "Suppose insulin had to enter muscle cells and haul glucose inside itself. Then surface receptors would not be needed, yet insulin fits outer receptors and sends more carriers to the membrane through a relay." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It breaks glucose down in blood" },
+      "isCorrect": false,
+      "feedback": { "en": "Insulin does not break glucose down in the blood. It triggers cells to absorb glucose through membrane carriers." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It sends carriers to membranes" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A receptor relay moves extra glucose carriers to the membrane because insulin enters and builds them." },
+      "feedback": { "en": "Insulin stays outside on the receptor and does not build new carriers; the relay shifts existing carriers to the cell membrane." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The membrane gains extra carriers because insulin fits outer receptors and starts a relay." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Extra carriers reach the membrane because muscle cells lack any resting glucose gates." },
+      "feedback": { "en": "Cells already have carriers inside; insulin's relay adds more glucose carriers to the membrane after a meal." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Insulin fits receptors on the outside of muscle and fat cells. That signal runs an internal relay that moves more glucose carriers to the cell membrane so glucose flows in."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

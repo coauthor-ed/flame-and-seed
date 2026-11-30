@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0606-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "gurdon-frog-proves-full-genome-kept",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Gurdon put a tadpole gut-cell nucleus into a frog egg with no nucleus and grew a frog. What did that prove?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Special cells drop extra DNA" },
+      "isCorrect": false,
+      "misconception": "different-cells-different-dna",
+      "feedback": { "en": "If gut cells dropped unused genes, a gut nucleus could only build gut lining. Growing a whole frog proved every gene stayed." },
+      "probe": { "en": "If a specialised gut cell had thrown away its eye, muscle, and nerve genes, what kinds of cells could its nucleus build?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Egg cytoplasm holds frog genes" },
+      "isCorrect": false,
+      "feedback": { "en": "Egg proteins help unwind chromatin, but they do not carry nuclear genes. The frog's genes came from the gut nucleus." },
+      "whatIf": { "text": { "en": "Suppose the egg's cytoplasm already held a full set of nuclear genes. Then an egg with no nucleus could develop on its own, yet an emptied egg needs a donor nucleus to grow." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Gut cells keep all body genes" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Gut genes directly build eyes" },
+      "isCorrect": false,
+      "feedback": { "en": "Gut genes build gut parts, not eyes. The gut nucleus still held silent eye genes that unwound inside the egg." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Making muscle, nerve, and eye cells from one gut nucleus shows it kept every gene." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Making a whole frog shows every gene stayed because gut genes double as eye recipes." },
+      "feedback": { "en": "Gut genes do not make eye proteins. Silent eye genes were already on the tape and unwound inside the egg." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A whole frog grows from a gut nucleus because every cell keeps all DNA unlocked all the time." },
+      "feedback": { "en": "In a gut cell, nerve and eye genes are wound tight and silent. Only inside the egg do egg proteins unwind the whole tape." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A gut nucleus grew muscle, nerve, blood, and eye cells, proving specialised cells keep the whole tape. Cells differ in which genes are switched on, not in which genes they hold."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

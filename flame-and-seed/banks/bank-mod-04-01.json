@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-04-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "IV.1 Why carbon? - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0401-01.json", "type": "mcq-single@2", "topicId": "flask-urea-matches-body-urea", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-01-01.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-02.json", "type": "mcq-single@2", "topicId": "meaning-of-organic-today", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-01-01.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-03.json", "type": "mcq-single@2", "topicId": "vital-force-world-consequences", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-04-01-01.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-04.json", "type": "evidence-board@1", "topicId": "only-life-makes-organic-board", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-04-01-01.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-05.json", "type": "mcq-single@2", "topicId": "two-facts-make-carbon-builder", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-01-02.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-06.json", "type": "mcq-single@2", "topicId": "closing-ring-reduces-hydrogens", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-01-02.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-07.json", "type": "mcq-single@2", "topicId": "no-intrinsic-bond-limit-on-length", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-01-02.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-08.json", "type": "mcq-single@2", "topicId": "weak-cc-bond-dial-world", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-04-01-02.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-09.json", "type": "mcq-single@2", "topicId": "why-si-si-weaker-than-c-c", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-01-03.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-10.json", "type": "mcq-single@2", "topicId": "si-o-stronger-than-si-si-crust", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-01-03.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-11.json", "type": "mcq-single@2", "topicId": "co2-gas-vs-sio2-giant-web", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-01-03.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-12.json", "type": "predict-grid@1", "topicId": "carbon-vs-silicon-backbone-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-04-01-03.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-13.json", "type": "mcq-single@2", "topicId": "why-branch-corner-has-fewest-h", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-01-04.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-14.json", "type": "mcq-single@2", "topicId": "double-line-in-skeleton-meaning", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-01-04.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-15.json", "type": "mcq-single@2", "topicId": "why-letters-appear-in-skeletons", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-04-01-04.json", "chapterId": "flame-and-seed/mod-04-01"},
+    {"ref": "questions/bank/q-bank-0401-16.json", "type": "mcq-single@2", "topicId": "three-bond-world-breaks-skeletons", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-04-01-04.json", "chapterId": "flame-and-seed/mod-04-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

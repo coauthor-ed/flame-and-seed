@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-06-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-06-01/blk-l03-06-01-s01.md",
+  "image": {
+    "src": "media/L03-06-01/blk-l03-06-01-s01.jpg",
+    "alt": "Microbes inside sour milk drawn as tiny round workers running the same sphere equations from the blackboard, faster in the warm carton."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "same-microbes-same": {
+        "x": 0.412,
+        "y": 0.006,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "the-germs-like": {
+        "x": 0.006,
+        "y": 0.006,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "the-germs-are": {
+        "x": 0.188,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

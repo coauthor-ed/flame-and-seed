@@ -1,0 +1,90 @@
+{
+  "id": "q-bank-0510-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "aerated-vs-flooded-root-atp-yield",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Two matching moong seeds hold equal starch stores. Seed 1 sprouts in damp, airy soil and Seed 2 sits in a flooded pot with almost no air. To press the same number of ATP coins for growth, how does Seed 2's sugar use compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Seed 2 uses about fifteen times as much sugar because without air it catches two ATP per glucose, not thirty."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Seed 2 needs less sugar per ATP because fermentation converts all of sugar's energy into ATP coins with zero lost as heat."
+      },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": {
+        "en": "Fermentation catches far less energy per glucose, not more, and every pathway loses some energy as heat. Most energy stays unspent in ethanol."
+      },
+      "probe": {
+        "en": "In the slow-fire game's end cards, how many ATP coins did one sugar yield without air compared with one sugar in air?"
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Seed 2 stops splitting sugar on day one because the glycolysis pipeline requires oxygen at the very first step."
+      },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": {
+        "en": "Glycolysis runs in the cytosol without oxygen and keeps pressing two ATP per glucose when the pot is flooded."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Seed 2 still presses thirty ATP per glucose by letting full NADH buckets dump their electrons directly into the flood water."
+      },
+      "isCorrect": false,
+      "misconception": "electrons-dump-anywhere",
+      "feedback": {
+        "en": "NADH cannot dump electrons into water. Without oxygen at the end of the mitochondrion's staircase, the thirty-ATP route stalls."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Without oxygen at the end of the staircase, the mitochondrion stalls and fermentation catches only two ATP per glucose."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Flood water washes most of each starch grain away, leaving only a tiny fraction of the sugar to press ATP."
+      },
+      "feedback": {
+        "en": "Waterlogging does not wash away the starch inside the seed. The seed loses yield because fermentation leaves most of each sugar's energy locked in ethanol."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Without oxygen, glycolysis runs fifteen times slower than normal, so the seed must open fifteen glucose chains together just to keep up."
+      },
+      "feedback": {
+        "en": "Glycolysis still yields two ATP per glucose; the seed uses about fifteen times as much sugar because each glucose yields fifteen times fewer ATP coins."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "With air, the slow fire yields about thirty ATP per sugar; without air, fermentation yields only two ATP per sugar. To earn the same ATP, the flooded seed must use about fifteen times more sugar."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,237 @@
+{
+ "lesson": "05-06-04",
+ "kind": "biology (L05)",
+ "name": "JamOpener",
+ "motif": "buckets-full",
+ "lighting": "day",
+ "question": "What happens when every bucket is full?",
+ "hook": "Three jars fill one by one under a tap; with no jar left, it spills over.",
+ "alt": "A garden tap at midday, a plain stone sink slab.",
+ "aria": "Opening film. The kitchen tap runs into a glass jar on the counter. When it is full, the line of jars moves along and the next empty jar takes its place. After the third jar there is no empty one left. The tap keeps running, the last jar overflows and a puddle spreads across the counter. Kabir shrugs. The question appears: What happens when every bucket is full?",
+ "backdropFrom": "media/L03-08-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garden tap at midday, a plain wall with a steel tap at the top centre, green bushes at the far left. A plain stone sink slab runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, tap steel, bush green, midday gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "three empty buckets"
+  ],
+  [
+   2.0,
+   "the first is full"
+  ],
+  [
+   3.6,
+   "the third is full"
+  ],
+  [
+   4.2,
+   "a last drop spills"
+  ],
+  [
+   4.6,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "b1",
+   [
+    500,
+    590
+   ],
+   {
+    "w": 110,
+    "h": 120,
+    "level": [
+     [
+      0.5,
+      0
+     ],
+     [
+      2.0,
+      1.0
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "b2",
+   [
+    672,
+    590
+   ],
+   {
+    "w": 110,
+    "h": 120,
+    "level": [
+     [
+      1.4,
+      0
+     ],
+     [
+      2.8,
+      1.0
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "b3",
+   [
+    844,
+    590
+   ],
+   {
+    "w": 110,
+    "h": 120,
+    "level": [
+     [
+      2.2,
+      0
+     ],
+     [
+      3.6,
+      1.0
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "t1",
+   [
+    500,
+    338
+   ],
+   [
+    500,
+    478
+   ],
+   {
+    "on": [
+     [
+      0.8,
+      2.0
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "pour",
+   "t2",
+   [
+    672,
+    338
+   ],
+   [
+    672,
+    478
+   ],
+   {
+    "on": [
+     [
+      1.6,
+      2.8
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "pour",
+   "t3",
+   [
+    844,
+    338
+   ],
+   [
+    844,
+    478
+   ],
+   {
+    "on": [
+     [
+      2.4,
+      3.6
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    458
+   ],
+   {
+    "t0": 5.6,
+    "r": 230,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 38,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

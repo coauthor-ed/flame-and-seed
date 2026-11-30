@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0702-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "thin-bare-vs-thick-bare-vs-myelinated-grid",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Three nerve cables use the same voltage-gated channels and refractory lockout. For each test below, predict whether it holds true for each cable."
+  },
+  "columns": [
+    {
+      "id": "thin-bare",
+      "label": { "en": "Thin bare nerve" },
+      "note": { "en": "Narrow axon with no myelin sleeve." }
+    },
+    {
+      "id": "thick-bare",
+      "label": { "en": "Thick bare nerve" },
+      "note": { "en": "Millimetre-wide bare escape nerve, like a squid's." }
+    },
+    {
+      "id": "thin-myelin",
+      "label": { "en": "Thin myelinated nerve" },
+      "note": { "en": "Narrow axon wrapped in a myelin sleeve with bare gaps." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Voltage flips fire only at bare gaps rather than along every millimetre." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Carries action potentials fast enough for quick whole-body escape or reflex." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Packs high speed into a narrow cable without needing a thick axon." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Refractory lockout keeps each travelling wave moving one way only." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "thin-bare": { "r1": "no", "r2": "no", "r3": "no", "r4": "yes" },
+    "thick-bare": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" },
+    "thin-myelin": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "thin-bare": { "en": "A thin bare cable must refire at every millimetre, so its signal travels slowly, though the refractory lockout still keeps the wave one-way." },
+    "thick-bare": { "en": "A millimetre-wide bare nerve carries flips further before they fade, giving fast escape speed at the cost of space." },
+    "thin-myelin": { "en": "Myelin lets voltage flips jump from gap to gap, achieving high speed in a narrow cable." }
+  },
+  "explanation": {
+    "en": "Thick bare nerves gain speed through width, whereas myelin lets a thin cable jump from gap to gap for high speed in small space. All three depend on the refractory lockout for one-way travel."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

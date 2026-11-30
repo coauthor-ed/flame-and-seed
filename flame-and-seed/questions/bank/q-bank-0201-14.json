@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0201-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "hot-wire-conducts-less",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A copper wire carrying current to an LED is warmed over a gentle flame. Why does it carry slightly less current?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Shaking ions block the drift" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Heat locks electrons to atoms" },
+      "isCorrect": false,
+      "misconception": "metal-electrons-locked-to-atoms",
+      "feedback": { "en": "Warming copper does not stop the outer electrons from being pooled. The sea still drifts, only a little less freely than when the wire is cool." },
+      "whatIf": { "text": { "en": "Suppose warming copper locked its outer electrons back onto single atoms. Then nothing in the wire would be free to drift, and the LED would go completely dark. That does not happen: a warm copper wire still lights the LED, with only a slight drop in current." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Warm ions swell and crowd wire" },
+      "isCorrect": false,
+      "misconception": "particles-expand-when-heated",
+      "feedback": { "en": "Heating does not make individual copper ions swell bigger. Instead, heat makes the ions jiggle harder in place, getting in the way of the drifting sea." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Warmth drains the battery fast" },
+      "isCorrect": false,
+      "misconception": "battery-is-store-of-current",
+      "feedback": { "en": "A battery is not a tank of current that drains when a wire warms up. The wire itself carries less current because its hotter ions jiggle harder." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Shaking copper ions catch and lock the drifting electrons inside their inner shells." },
+      "feedback": { "en": "Hot ions do not trap electrons inside their inner shells. The loose sea keeps drifting, only bumped more often by ions jiggling harder in place." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The shaking ions break free from their rows and float in the opposite direction to the electrons." },
+      "feedback": { "en": "Warming a copper wire without melting it does not free the ions from their rows. They stay in place and only jiggle harder." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heating makes the copper ions jiggle harder in place, getting in the way of drifting electrons." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Warming a metal makes its positive ions jiggle harder in their rows. That harder jiggling gets in the way of the drifting electron sea, so the wire carries slightly less current."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

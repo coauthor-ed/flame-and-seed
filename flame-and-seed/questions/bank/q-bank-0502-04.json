@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0502-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "bare-bilayer-permeability-rules",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Four substances are placed outside a pure phospholipid bubble with no proteins: carbon dioxide, alcohol, water, and sodium ions. Which outcome matches the bare-bilayer sim?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sodium ions cross fastest of all, water and alcohol cross slowly, and carbon dioxide bounces off the outer phosphate heads." },
+      "isCorrect": false,
+      "misconception": "small-ions-cross-bare-bilayer",
+      "feedback": { "en": "Tiny size does not get an ion past oil. A sodium ion's charge holds a tight water shell that cannot enter the oily middle, whereas uncharged carbon dioxide and alcohol dissolve right through." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Carbon dioxide and water cross fast, alcohol stays completely outside, and sodium ions slip slowly between the tails." },
+      "isCorrect": false,
+      "feedback": { "en": "Alcohol is small and uncharged enough to cross fast, whereas polar water crosses only slowly and charged sodium ions with water shells cannot enter the oily core." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water crosses fastest of all, sodium ions cross slowly with their shells, and carbon dioxide and alcohol never enter oil." },
+      "isCorrect": false,
+      "feedback": { "en": "Water is polar so it crosses only slowly, and sodium's water shell cannot enter oil at all. Small uncharged carbon dioxide and alcohol cross fastest." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon dioxide and alcohol cross fast, water crosses slowly, and sodium ions fail to cross the oily core." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A bare bilayer passes small uncharged molecules like carbon dioxide and alcohol quickly. Polar water slips through slowly, while charged sodium ions with their water shells are stopped by the oily core."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

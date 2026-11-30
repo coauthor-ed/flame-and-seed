@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0408-22",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "boiled-seed-proteins-unfolded-not-broken",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Compared with the live seed, the boiled seed has intact DNA, fats, and starch. How did its protein molecules change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They unfolded and tangled up" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They snapped into amino acids" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Gentle boiling does not snap covalent peptide bonds along a protein chain; it only shakes apart the weak pulls that held the fold." },
+      "probe": { "en": "When egg white was heated in Module 5, which bonds stayed intact along each protein chain, and what kind of pull let go?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They lost their vital spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "No vital spark exists to leave the seed. The real physical change is that every protein lost its folded shape and tangled." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They vanished from the seed" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "Every protein chain is still present in the boiled seed with its sequence intact; only its working fold was lost." },
+      "whatIf": { "text": { "en": "Suppose boiling made all protein molecules vanish from the seed. Then counting molecules in the boiled seed would find zero protein chains. That does not happen: the boiled seed still holds the exact same thousands of protein chains, only unfolded." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Boiling heat breaks every covalent peptide bond first, and those loose amino acids then tangle into stiff knots." },
+      "feedback": { "en": "Peptide bonds stay intact during boiling; heat only shakes apart the weak pulls that held each chain folded." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water rushing through the boiled seed coat washes out the protein pockets, leaving empty tangled threads." },
+      "feedback": { "en": "Nothing washed the proteins out; each chain simply unfolded when heat broke its weak internal pulls." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heat shook apart the weak pulls holding each fold, exposing oily beads that stuck together." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Boiling shakes apart the weak pulls that keep proteins folded without snapping their peptide chains. Exposed oily beads then stick to neighbouring chains, tangling every protein."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

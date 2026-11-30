@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0605-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "introns-serve-as-recutting-seams",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Introns are cut out and thrown away from every mRNA. Why are they not simply useless baggage in a genome?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They spell amino acids in chains" },
+      "isCorrect": false,
+      "misconception": "all-dna-is-protein-recipes",
+      "feedback": { "en": "Introns are non-coding stretches between exons. They are spliced out before export and never spelled into amino acids." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They mark gaps to recut exons" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "They escort mRNA through pores" },
+      "isCorrect": false,
+      "feedback": { "en": "Introns are removed inside the nucleus before the message ever reaches a pore. Carriers at the pores escort finished, spliced mRNA." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They fold into protein enzymes" },
+      "isCorrect": false,
+      "feedback": { "en": "Introns are RNA segments thrown away, not protein chains. Only the joined exons are translated by ribosomes to fold into proteins." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Introns sit between exons and act as seams where a recipe can be cut and re-joined in more than one way. Without those seams between exons, alternative splicing could not rearrange exon sets cleanly."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

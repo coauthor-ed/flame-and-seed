@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0406-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "still-three-phosphate-stores-energy",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A chain of three phosphates sits still in water before any job starts. Does it hold stored energy, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No, still chains hold no energy" },
+      "isCorrect": false,
+      "misconception": "still-means-no-energy",
+      "feedback": { "en": "A still object can still hold stored energy, like a marble paused at the top of a hill. Three crowded negative phosphates sit high on the charge Hill even while sitting still." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, breaking its bond pays out" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Breaking any chemical bond always costs energy. The payout comes because the separated phosphates, wrapped by water and no longer crowded, sit much lower on the Hill." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes, crowded charges sit high" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes, phosphorus burns in water" },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphorus in a phosphate group is already joined to four oxygens and cannot burn like a match strip. The stored fall comes from three repelling negative charges held close together." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Like a still marble at the top of a slope, a still chain of three negatively charged phosphates sits high on the charge Hill. Letting the end phosphate go into water lets the pieces settle into a much lower energy state."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

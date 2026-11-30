@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0606-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "tight-chromatin-overrides-transcription-factors",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A researcher adds muscle transcription factors into a nerve cell, yet muscle genes stay silent. Why do those factors fail to switch them on?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nerve cells deleted muscle DNA" },
+      "isCorrect": false,
+      "misconception": "different-cells-different-dna",
+      "feedback": { "en": "A nerve cell carries the exact same DNA tape as a muscle cell, muscle genes included. Those genes are still present, just wound tight." },
+      "probe": { "en": "In Gurdon's frog experiment, a gut-cell nucleus grew muscle, nerve, and eye cells. What did that show about the genes inside a specialised cell?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Muscle factors leave via pores" },
+      "isCorrect": false,
+      "feedback": { "en": "Nuclear pores escort proteins carrying the entry tag inside, not out at random. Even inside the nucleus, the factors cannot reach DNA that is packed shut." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Copyists ignore every enhancer" },
+      "isCorrect": false,
+      "feedback": { "en": "RNA polymerase responds to transcription factors whenever DNA is accessible. The problem here is that tight chromatin hides the DNA before any factor can bind." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Muscle spools stay wound tight" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Tightly packed chromatin sits above factors, blocking access regardless of which factors arrive." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Tightly packed chromatin stops copying because nerve cells have already deleted muscle enhancers." },
+      "feedback": { "en": "Nerve cells keep the full DNA tape, enhancers and all. Chromatin packing hides those sequences without deleting them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Packed chromatin silences the genes because housekeeping genes use up all ribosomes." },
+      "feedback": { "en": "Housekeeping genes keep running alongside specialised genes in any cell; ribosomes are not used up. Tight chromatin blocks transcription before mRNA is even made." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Chromatin sits above transcription factors: a DNA region wound tight in a nerve cell is unreadable no matter which factors are present. The muscle genes are still there, just locked shut."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

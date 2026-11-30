@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0303-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "metal-ladder-as-reductant-order",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "On the metal ladder (Mg, Zn, Fe, Cu), zinc pushes iron out of solution, yet copper cannot. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both metals swap, just slower" },
+      "isCorrect": false,
+      "misconception": "displacement-runs-both-ways",
+      "feedback": { "en": "Displacement runs one way down the ladder. Copper holds its electrons tighter than iron does, so copper cannot hand electrons to iron ions at any speed." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Zinc gives up electrons easily" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Copper is the stronger reductant" },
+      "isCorrect": false,
+      "misconception": "oxidant-gets-oxidised",
+      "feedback": { "en": "A reductant gives electrons away, so stronger reductants sit higher up the ladder. Copper sits at the bottom and holds its electrons tightly, while zinc gives them up easily." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Iron atoms want to stay solid" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Metal atoms have no wishes or plans. Whether iron stays dissolved or turns solid depends only on which metal gives up electrons more easily." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The metal ladder ranks metals as reductants by how easily they give up electrons. Zinc sits above iron and hands electrons to iron ions, whereas copper sits below iron and cannot."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

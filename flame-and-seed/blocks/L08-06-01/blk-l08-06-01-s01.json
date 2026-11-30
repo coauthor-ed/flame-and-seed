@@ -1,0 +1,15 @@
+{
+  "id": "blk-l08-06-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-06-01/blk-l08-06-01-s01.md",
+  "image": {
+    "src": "media/L08-06-01/blk-l08-06-01-s01.jpg",
+    "alt": "An old study with an open book of ruled boxes on a desk, pressed plants on paper sheets, an inkwell and a candle."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0808-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "missing-decomposers-bottle-crash-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A sealed bottle has no decomposers and crashes in month two. Put the four events in order, first to last, and set aside any card that is not on the path."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Living plants use up the remaining usable soil nitrogen and nothing returns ammonia" } },
+    { "id": "b", "text": { "en": "Plants and snails drop dead leaves and wastes onto the bottle floor" } },
+    { "id": "c", "text": { "en": "Plants turn yellow and stop growing, so snails run out of food too" } },
+    { "id": "d", "text": { "en": "With fungi and bacteria missing, carbon and nitrogen stay locked inside dead matter" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Leaves switch to breathing pure nitrogen gas straight out of the jar's air" } },
+    { "id": "f", "text": { "en": "The hunting beetle breaks dead snail shells down into ammonia for seedlings" } }
+  ],
+  "explanation": {
+    "en": "Dead matter piles up first, and with no decomposers its nitrogen stays locked. Plants then drain the usable nitrogen and yellow, which starves the snails. Leaves cannot use nitrogen gas, and a beetle is a consumer rather than a decomposer, so both decoys are off the path."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

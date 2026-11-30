@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-05-05-s03-line",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-05-05/blk-l01-05-05-s03-line.md",
+  "image": {
+    "src": "media/L01-05-05/blk-l01-05-05-s03-line.jpg",
+    "alt": "A notebook page ruled into three columns. The first holds a flame over three coloured balls. The second holds six coloured balls. An equals sign, and the third repeats them, with a pinch of grey ash and an amber ball beside them. A hand offers a mango at the right edge."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

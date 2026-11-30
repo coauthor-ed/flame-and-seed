@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0702-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "potassium-gates-reset-voltage-after-peak",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "At an action potential's peak, voltage hits plus forty millivolts. What brings that spot on the membrane back down to minus seventy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sodium shuts as potassium exits" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium reverses straight outside" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium gates snap shut on their own after one millisecond rather than letting sodium flow backward. Slower potassium gates open and potassium rushes out." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pumps reset all ions instantly" },
+      "isCorrect": false,
+      "feedback": { "en": "Pumps work steadily over time, not in one millisecond. The fast reset happens because sodium gates shut and potassium rushes out through open potassium gates." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The stimulus fades away outside" },
+      "isCorrect": false,
+      "feedback": { "en": "Once an action potential fires, each spot flips and resets on its own channels regardless of what happens at the original stimulus." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "After about a millisecond, the voltage-gated sodium channels shut on their own while slower potassium gates open. Positive potassium rushes out, dropping the membrane voltage back toward resting minus seventy millivolts."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

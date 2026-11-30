@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0407-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "choosy-vs-any-pair-world-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare real RNA base pairing with Kabir's any-pair world. Fill in what each world predicts for the four tests, then look for the tests that split the two worlds."
+  },
+  "columns": [
+    {
+      "id": "choosy",
+      "label": { "en": "Real choosy pairing" },
+      "note": { "en": "A fits only U, and G fits only C." }
+    },
+    {
+      "id": "any-pair",
+      "label": { "en": "Kabir's any-pair world" },
+      "note": { "en": "Every base pairs with every other base." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Can an A on one strand stick to a U on the facing strand?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Can an A on one strand stick to a C or G on the facing strand?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Does one strand's sequence force one exact partner sequence?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Can pairing serve as a reliable template to copy a message?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "choosy": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "yes" },
+    "any-pair": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "choosy": { "en": "A fits only U and G fits only C, so A rejects C and G. Because each base picks one exact partner, one strand sets the partner sequence and works as a reliable template." },
+    "any-pair": { "en": "Because every base sticks to every other base, A sticks to U, C, and G alike. One strand could match any partner sequence, so pairing carries no information and cannot copy a message." }
+  },
+  "explanation": {
+    "en": "Both worlds let A stick to U, so the first test cannot tell them apart. The last three tests split them: pairing is useful as a template only because it is choosy."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

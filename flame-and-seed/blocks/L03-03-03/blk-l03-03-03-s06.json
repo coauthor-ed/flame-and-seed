@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-03-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-03-03/blk-l03-03-03-s06.md",
+  "image": {
+    "src": "media/L03-03-03/blk-l03-03-03-s06.jpg",
+    "alt": "A boy in a yellow t-shirt points a thumb at his own chest. On the left a clay diya burns, with a flat black disc inside the flame, beside a tall narrow column shaped like a laboratory thermometer: a round white bulb at its foot and a small white dot near its top. A molecule of four identical red spheres floats to the right of that column. A smaller column and a smaller red molecule are repeated over the boy's heart."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-in-the": {
+        "x": 0,
+        "y": 0.188,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "and-in-you": {
+        "x": 0.375,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "the-same-he": {
+        "x": 0.083,
+        "y": 0.083,
+        "w": 0.833,
+        "h": 0.833
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

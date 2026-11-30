@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0807-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "host-locks-frozen-let-parasite-key-win",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In the arms-race simulation, Kabir freezes host cell locks so they never mutate, while parasites still mutate. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Parasites stop mutating too" },
+      "isCorrect": false,
+      "feedback": { "en": "Random copying slips keep happening in parasites even when the host stops changing its locks." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Key fit stays stuck near zero" },
+      "isCorrect": false,
+      "feedback": { "en": "Once parasites mutate into a matching key against a fixed lock, that matching line spreads until fit climbs high." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Host clones out-breed parasites" },
+      "isCorrect": false,
+      "feedback": { "en": "Without new locks, breeding faster cannot stop a parasite whose key already fits the single host lock." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Parasite key fits every host" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A host that cannot mutate has no answer to parasite copying slips. The parasite's key improves by selection until it opens the host's single lock and never drops back."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

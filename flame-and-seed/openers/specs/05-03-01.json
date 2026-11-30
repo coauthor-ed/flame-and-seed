@@ -1,0 +1,112 @@
+{
+ "lesson": "05-03-01",
+ "kind": "biology (L05)",
+ "name": "MacrophageOpener",
+ "motif": "chase-swallow",
+ "lighting": "day",
+ "question": "What do the white cells do at a scrape?",
+ "hook": "A white cell chases a small dark dot and wraps it up.",
+ "alt": "A village health clinic room, a plain desk top.",
+ "aria": "Opening film. A glass slide with a red drop from a scrape lies on the bench. A lens opens over the drop. Inside, a pale white cell crawls after a dark germ, reaches out round it and swallows it whole. Kabir looks glum. The question appears: What do the white cells do at a scrape?",
+ "backdropFrom": "media/L03-07-05/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian village health clinic, a white wall with a plain window on the left, an empty shelf at the far right. A plain wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: clinic white, wood brown, window blue, noon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a pale cell and a dark dot"
+  ],
+  [
+   1.0,
+   "the cell drifts toward it"
+  ],
+  [
+   3.6,
+   "it wraps round the dot"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    430,
+    382
+   ],
+   {
+    "r": 70,
+    "splits": [],
+    "threads": 0,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    700,
+    382
+   ],
+   {
+    "t0": 5.6,
+    "r": 130,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small dark dot (warm, r 14) drifts at [800,420]; the cell moves from x 430 to x 740 between 1.0 and 3.4 s, stretches toward the dot, and wraps over it at 3.6 s; the dot then sits inside the cell",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   640,
+   392,
+   1.2
+  ],
+  [
+   6.5,
+   640,
+   397,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -28,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

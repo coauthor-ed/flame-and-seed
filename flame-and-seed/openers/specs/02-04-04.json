@@ -1,0 +1,120 @@
+{
+ "lesson": "02-04-04",
+ "name": "IceOpener",
+ "kind": "POE",
+ "motif": "float",
+ "lighting": "day",
+ "question": "Why does ice float on water?",
+ "hook": "A cube of ice bobs high in a glass of water.",
+ "alt": "A balcony at noon, a plain steel table top across the width.",
+ "aria": "Opening film. An ice cube drops into a glass of water. It bobs and floats with part of it above the surface. Kabir peers at it. The question appears: Why does ice float on water?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian apartment balcony at noon, a railing and blue sky behind, a potted plant at the far left. A plain steel table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sky blue, steel, white, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a glass of water"
+  ],
+  [
+   1.5,
+   "an ice cube drops in"
+  ],
+  [
+   2.5,
+   "it bobs and floats"
+  ],
+  [
+   4.0,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "glass",
+   [
+    672,
+    680
+   ],
+   {
+    "w": 200,
+    "h": 230,
+    "level": [
+     [
+      1.95,
+      0.75
+     ],
+     [
+      2.3,
+      0.81
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    521
+   ],
+   {
+    "t0": 1.95,
+    "r": 90,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.0,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   450,
+   1.4
+  ],
+  [
+   6.5,
+   672,
+   456,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: a pale ice cube that falls in at 1.4 s, sinks a little, then bobs up to float with a third above the water",
+ "shifted": 32
+}

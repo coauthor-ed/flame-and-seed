@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "selection-has-no-chooser",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In a dry year, only the deep-rooted plants in a field make seeds. Next year most plants have deep roots. Who chose them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The plants chose deeper roots" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "A plant cannot choose its roots. The deep-rooted ones were already there, and the dry year left only them to make seeds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nature picked them on purpose" },
+      "isCorrect": false,
+      "misconception": "selection-has-a-chooser",
+      "feedback": { "en": "Nobody did any picking, not even nature. Plants with short roots dried up before they made seeds, and that is all selection is." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No one; drought removed the rest" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Roots dug deeper, then passed on" },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "Roots that a plant grows during its life are not passed to its seeds. A seed carries what the parent was born with." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The drought did the removing, with no one intending it. Plants that already had deep roots were left to make seeds, so deep roots became commoner."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

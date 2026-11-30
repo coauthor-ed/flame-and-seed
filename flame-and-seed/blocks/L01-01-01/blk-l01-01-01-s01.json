@@ -1,0 +1,44 @@
+{
+  "id": "blk-l01-01-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-01/blk-l01-01-01-s01.md",
+  "image": {
+    "src": "media/L01-01-01/blk-l01-01-01-s01.jpg",
+    "alt": "A ball of steel wool glowing orange on a kitchen balance as a grandmother touches a match to it, a boy watching open-mouthed."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "she-puts-a": {
+        "x": 0.25,
+        "y": 0.22,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "kabir-says-the": {
+        "x": 0.4,
+        "y": 0.2,
+        "w": 0.6,
+        "h": 0.6
+      },
+      "she-touches-a": {
+        "x": 0.06,
+        "y": 0.15,
+        "w": 0.65,
+        "h": 0.65
+      },
+      "watch-the-number": {
+        "x": 0.3,
+        "y": 0.32,
+        "w": 0.4,
+        "h": 0.4
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

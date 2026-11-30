@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0402-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "water-sand-rust-bottom-of-hill",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Water, sand, and rust look completely different, yet none of them burns in air. What do all three share?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Their fuel stuff has vanished" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Nothing vanished when hydrogen, silicon, or iron joined oxygen. All the original atoms are still present, simply locked with oxygen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All are already fully oxidised" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "None holds any oxygen atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "All three are oxides rich in oxygen: hydrogen oxide (water), silicon dioxide (sand), and iron oxide (rust)." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All just need a far hotter fire" },
+      "isCorrect": false,
+      "feedback": { "en": "No hotter match can make water, sand, or rust burn in air, because their atoms have already lost everything air can pull away." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Water (hydrogen at plus 1), sand (silicon at plus 4), and rust (iron at plus 3) are all fully oxidised dead ends at the bottom of the Hill. Each has already fallen as far as air can push it, so none can burn."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

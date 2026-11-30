@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0103-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "model-dropped-by-result",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Soon after 1909, scientists dropped the plum-pudding model of the atom. Why did they drop it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A new lens finally let them see the nucleus directly" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "No one could photograph or see inside an atom in 1909. Scientists still retired the old model because an indirect test ruled it out." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Scientists always replace older models with newer ones" },
+      "isCorrect": false,
+      "feedback": { "en": "A model is not dropped just because it is old. Scientists keep a model until real measurements clash with what it predicts." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rutherford was more famous than the model's author" },
+      "isCorrect": false,
+      "feedback": { "en": "Fame does not decide which model stays. The plum-pudding model failed because its prediction clashed with the gold foil count." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It could not explain the particles that bounced back" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The plum-pudding model predicted that every fast particle would pass through with only a small wobble. Because a few particles bounced straight back, that model failed the test and had to be dropped."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

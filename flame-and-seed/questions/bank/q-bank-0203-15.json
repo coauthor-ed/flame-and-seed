@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0203-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "oceans-need-bent-polar-water",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "In a world where water molecules are straight at 180 degrees instead of bent at 104 degrees, Earth's liquid oceans flash into vapour at ordinary temperatures. What happens to the water molecules themselves when the oceans turn into vapour?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Liquid water vanishes into empty air, leaving no H2O left anywhere on the planet." },
+      "isCorrect": false,
+      "misconception": "evaporated-water-vanishes",
+      "feedback": { "en": "Turning to vapour does not destroy water. The same H2O molecules are still there, just spread far apart as an invisible gas." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each H2O molecule splits apart into separate hydrogen and oxygen gases in steam." },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": { "en": "Flashing to vapour breaks only the weak pulls between molecules. The covalent O-H bonds inside each H2O molecule stay intact." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Whole H2O molecules drift apart as vapour once overall polarity and pulls drop." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Straight water molecules actively push each other away, just as water repels oil." },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water molecules do not repel each other, and real water does not repel oil either. Straight water simply loses its charged sides, so its molecules barely pull together." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Straight water loses its overall polarity, so its molecules hold each other only weakly and boil far below zero. The covalent bonds inside each molecule stay intact, so whole H2O molecules simply drift apart into vapour."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

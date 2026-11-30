@@ -1,0 +1,135 @@
+{
+ "lesson": "02-01-02",
+ "name": "SaucerOpener",
+ "kind": "BLD",
+ "motif": "evaporate",
+ "lighting": "day",
+ "question": "Why does salt grow into little cubes?",
+ "hook": "The water in the saucer thins away and tiny cubes are left behind.",
+ "alt": "A sunny windowsill in the afternoon, a plain stone ledge under a window.",
+ "aria": "Opening film. A saucer of salty water sits on a sunny windowsill. Wisps of water rise, the water shrinks away, and small white cubes appear in the saucer, one by one. Kabir kneels and looks closely. The question appears: Why does salt grow into little cubes?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home with a wide open window and soft green trees outside, afternoon sun on a cream wall, a small potted tulsi plant at the far left. A plain stone windowsill runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm cream, stone grey, leaf green, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-kneel-look"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a saucer of salty water on the sill, in a patch of sun"
+  ],
+  [
+   1.8,
+   "wisps rise; the water starts to thin away"
+  ],
+  [
+   3.0,
+   "small white cubes show on the saucer floor, one by one"
+  ],
+  [
+   5.2,
+   "ring on the cubes"
+  ],
+  [
+   5.5,
+   "Kabir slides in, kneeling"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "sun",
+   [
+    [
+     0.5,
+     520,
+     330
+    ],
+    [
+     7.5,
+     820,
+     350
+    ]
+   ],
+   {
+    "r": 240,
+    "alpha": 0.5
+   }
+  ],
+  [
+   "steam",
+   [
+    740,
+    452
+   ],
+   {
+    "t0": 1.8,
+    "t1": 5.2,
+    "n": 6,
+    "rise": 130,
+    "w": 260,
+    "a": 0.45
+   }
+  ],
+  [
+   "ring",
+   [
+    740,
+    456
+   ],
+   {
+    "t0": 5.2,
+    "r": 110,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-kneel-look",
+   "left",
+   {
+    "t": 5.5,
+    "h": 0.4
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   740,
+   420,
+   1.35
+  ],
+  [
+   6.5,
+   740,
+   430,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: a shallow steel saucer on the sill whose water shrinks away, and seven tiny white cubes that grow on its floor from 3.0 s",
+ "shifted": -62
+}

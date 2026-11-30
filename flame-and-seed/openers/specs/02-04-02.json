@@ -1,0 +1,107 @@
+{
+ "lesson": "02-04-02",
+ "name": "BoilRaceOpener",
+ "kind": "DET",
+ "motif": "race-boil",
+ "lighting": "night",
+ "question": "Which needs the hottest flame to boil?",
+ "hook": "Five pans on a fire empty one after another, in a surprising order.",
+ "alt": "A courtyard cooking platform at dusk, a low brick hearth top across the width.",
+ "aria": "Opening film. Five small pans stand in a row over the same fire. One by one they boil dry, the nearest first and the last one very late. Kabir watches. The question appears: Which needs the hottest flame to boil?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village courtyard at dusk, a mud wall and a tree with a dim sky behind, a stack of firewood at the far left. A plain low brick hearth top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm brick red, mud brown, dusk blue, ember orange. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "five pans in a row"
+  ],
+  [
+   2.0,
+   "the first boils dry"
+  ],
+  [
+   3.0,
+   "the second and third boil dry"
+  ],
+  [
+   4.2,
+   "the fourth boils dry"
+  ],
+  [
+   6.0,
+   "the fifth is still full"
+  ],
+  [
+   4.5,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "heat",
+   [
+    692,
+    604
+   ],
+   {
+    "w": 700,
+    "t0": 0.3,
+    "h": 74,
+    "n": 18,
+    "light": 300
+   }
+  ],
+  [
+   "cast",
+   "kabir-stand-watch",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.4
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   0.8,
+   672,
+   420,
+   1.15
+  ],
+  [
+   6.5,
+   672,
+   430,
+   1.15
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.5
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: five small steel pans in a row on the hearth over the fire, each with a water level that falls as it boils dry (2.0, 3.0, 4.0, 5.0 s; the fifth stays full), with bubbles and steam while it boils",
+ "shifted": -62
+}

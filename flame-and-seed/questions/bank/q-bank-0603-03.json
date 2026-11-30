@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0603-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "four-letter-code-cost-vs-benefit",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Four-letter words give 256 codons instead of 64. What extra cost would a four-letter code force on every cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Extra codons ruin protein folds" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Spare codons do not hurt folding; a protein only folds after its chain of twenty kinds of amino acid is built."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose extra codons ruined protein folds. Then the real three-letter code with forty-four spare words would fail too, yet cells build working proteins with it."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Four-letter words must overlap" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Word length does not force overlap. Four-letter non-overlapping words would simply make every mRNA strip a third longer."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Proteins gain unwanted beads" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "More codons still name only the twenty amino acids. A four-letter code does not invent new amino acids or add extra beads."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every mRNA copy becomes longer" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each amino acid needs four mRNA letters instead of three, so every message grows by one-third." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "With 256 codons, every protein must include all 256 words at least once in its mRNA strip." },
+      "feedback": {
+        "en": "An mRNA only lists codons for the beads in that protein. It grows longer because each bead takes four letters instead of three."
+      }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Four-letter words force the cell to insert blank letters between every codon on the mRNA strip." },
+      "feedback": {
+        "en": "Codons sit right next to each other with no blanks. The strip lengthens because four letters per bead is a third longer than three."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Three-letter codons already give sixty-four words for twenty amino acids. Using four letters per codon would make every mRNA message a third longer for no gain in naming power."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

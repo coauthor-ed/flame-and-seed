@@ -1,0 +1,44 @@
+{
+  "id": "blk-l09-01-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L09-01-03/blk-l09-01-03-s01.md",
+  "image": {
+    "src": "media/L09-01-03/blk-l09-01-03-s01.jpg",
+    "alt": "A boy holds up a torn notebook page in a child's round handwriting, seven lines each with a small drawing beside it and a blue tick: Eating, Breathing, Growing, moving, Responding, Reproducing, Dying. Below the last line, a flame is circled in red."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "living-things-eat": {
+        "x": 0.107,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "seven-signs-the": {
+        "x": 0.2,
+        "y": 0.5,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "i-was-twelve": {
+        "x": 0.333,
+        "y": 0.117,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "then-why-keep": {
+        "x": 0,
+        "y": 0.172,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

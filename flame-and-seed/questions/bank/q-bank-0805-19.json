@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0805-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "slips-are-not-aimed",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "One farm starts a new bug spray; the next farm never sprays. Do slips that resist it turn up less often there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Less: no one needs it there" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Copying slips are not aimed. The resist slip turns up just as often where no one sprays; there it simply does not spread." },
+      "probe": { "en": "On the hard-seed island, did the big-beak slip arrive once it was needed, or was it there already? What does that tell you about slips?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same: slips come by chance" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Less: no spray to write it" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "The spray does not write a slip. It only kills the bugs without one, so the few that had it by chance are left to breed." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Less: no bugs toughen up there" },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "A bug that lives through a spray does not pass on toughness it gained. Its young get only the copy it was born with, slips and all." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A copying slip is a chance error; it cannot sense the spray." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Living things make the changes they need to survive." },
+      "feedback": { "en": "Evolution has no foresight. The useful slip comes by chance, and the spray only decides who survives." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Slips are so rare that none of them can ever help." },
+      "feedback": { "en": "Slips are rare, but some do help. The big-beak slip helped the finches when the drought came." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Slips are chance copying errors, so the resist slip turns up as often on both farms. The spray decides only whether it spreads: on the sprayed farm it does, on the other it stays rare."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

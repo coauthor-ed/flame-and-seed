@@ -1,0 +1,62 @@
+{
+  "id": "q-l03-03-03-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In carbon monoxide, CO, carbon and oxygen share three pairs: CO has a triple bond. One of those three pairs was brought by oxygen alone, so it holds none of carbon's electrons. What is carbon's oxidation number?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Plus 2. Carbon brought two of the shared electrons, and oxygen pulls harder, so it takes both. Carbon loses two, not three."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Plus 3."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You counted the three shared pairs. But one of them was oxygen's own to begin with, so only two of carbon's electrons were ever at stake. Oxygen takes those two: plus 2."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Minus 2."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Size is not the score. Oxygen pulls harder than carbon, so oxygen takes the electrons, and carbon's score goes up, not down."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Zero."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Splitting every pair evenly would give zero. But oxygen pulls harder than carbon, so the two electrons carbon brought both go to oxygen instead."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Count what carbon brought, not what was shared. Carbon brought two of the shared electrons, and oxygen pulls harder, so it takes both. Carbon loses two: plus 2."
+  },
+  "hints": [],
+  "tags": [
+    "mod-03-03"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

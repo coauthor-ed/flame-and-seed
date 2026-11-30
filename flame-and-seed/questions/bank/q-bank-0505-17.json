@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0505-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-atp-locks-myosin-into-rigor",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Kabir switches a working muscle's ATP supply to zero right after a contraction. What happens to the myosin heads and muscle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They stay bound; muscle locks" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They detach; muscle goes limp" },
+      "isCorrect": false,
+      "misconception": "atp-only-for-pull-not-release",
+      "feedback": { "en": "Myosin heads do not detach on their own when ATP runs out. Fresh ATP binding is what opens a bound head's grip on actin, so without ATP the muscle locks in rigor." },
+      "probe": { "en": "In the myosin step-through from the previous lesson, what happened after ADP left the pocket, and what triggered the head to release actin?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They pull more; muscle shortens" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Myosin cannot keep pulling or shortening the muscle when its ATP coins are gone. Without fresh ATP to reset the cycle, every bound head stops still." },
+      "whatIf": { "text": { "en": "Suppose myosin heads could keep pulling and shortening the muscle with zero ATP supplied. Then a muscle could keep doing mechanical work after its energy coins ran out. That does not happen: in the muscle sabotage panel, cutting ATP locks every bound head still and stops the cycle." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They break down; muscle softens" },
+      "isCorrect": false,
+      "feedback": { "en": "Myosin heads are intact proteins that do not break down right away when ATP stops. Instead, they stay clamped onto actin and the muscle locks stiff." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Running out of ATP thickens the cell fluid like cold glue, trapping every myosin head in place." },
+      "feedback": { "en": "The cell fluid does not thicken or glue the proteins together. Each head stays locked because its pocket lacks the fresh ATP needed to release actin." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Zero ATP makes myosin heads pull extra hard at once and jam the actin tracks tightly." },
+      "feedback": { "en": "Without ATP, myosin heads do not pull harder. They remain locked simply because the step that releases their grip never happens." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bound heads need fresh ATP to detach, so zero ATP leaves them locked on actin." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Because fresh ATP binding is what opens a myosin head's grip on actin, cutting the ATP supply to zero leaves bound heads stuck in place. The muscle therefore locks in rigor instead of relaxing."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

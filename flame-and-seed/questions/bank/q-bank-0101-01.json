@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0101-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "rust-gains-mass-from-air",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An iron nail is left in damp air until it is rusty. No rust falls off. How does its mass compare with before?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lighter: rust eats the iron" },
+      "isCorrect": false,
+      "misconception": "rust-weighs-less",
+      "feedback": { "en": "Rust looks eaten, but nothing left the nail. Like the steel wool on Ajji's balance, the nail takes in something from the air." },
+      "probe": { "en": "When steel wool burned on Ajji's balance, which way did the reading move? Where did the extra grams come from?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same: air adds no weight" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Air has mass. The steel wool gained about 4 g, and the only thing it took in was air." },
+      "whatIf": { "text": { "en": "Suppose air had no mass. Then whatever joined the steel wool from the air would add nothing, and the wool would stay at 50 g. It does not: it went up to about 54 g." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Heavier: air joined the iron" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Lighter: the iron fades away" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Mass never fades away. Ajji's balance showed that mass only moves in or out, and here it moves in from the air." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Something from the air joins the iron to make rust, and that something has mass." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Rust is a heavier kind of metal than iron." },
+      "feedback": { "en": "The nail did not swap one metal for another. Extra mass must come from outside the nail, and the only thing touching it was damp air." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The damp air makes the nail swell up." },
+      "feedback": { "en": "Swelling changes size, not mass. The balance goes up only when new stuff joins the nail." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Rust forms when something from the air joins the iron. Nothing leaves the nail, so the rusty nail weighs more than the clean one."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

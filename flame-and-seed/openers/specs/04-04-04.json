@@ -1,0 +1,140 @@
+{
+ "lesson": "04-04-04",
+ "kind": "chemistry (L04)",
+ "name": "RiceOpener",
+ "motif": "energy-drain",
+ "lighting": "day",
+ "question": "What happens if we flip every link in rice?",
+ "hook": "A plate of hot rice steams. Every link in a chain above it flips, the steam stops, and the gold jar beside it drains.",
+ "alt": "A dining table in the morning, a plain wooden tabletop by a window.",
+ "aria": "Opening film. A plate of hot rice steams beside a tall tank of gold energy. A twist runs through the rice, the steam stops, and the tank drains almost empty. Ajji watches. The question appears: What happens if we flip every link in rice?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian dining table in the morning by a window. A plain wooden tabletop runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, window white, cream, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "backdropFrom": "media/L02-02-04/open-bg.jpg",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a plate of hot rice, steam rising, the tank full"
+  ],
+  [
+   3.2,
+   "a twist runs through the rice and the steam stops"
+  ],
+  [
+   3.4,
+   "the tank drains"
+  ],
+  [
+   4.5,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "energy",
+   [
+    900,
+    549
+   ],
+   {
+    "w": 110,
+    "h": 200,
+    "level": [
+     [
+      1,
+      0.85
+     ],
+     [
+      3.4,
+      0.85
+     ],
+     [
+      5.0,
+      0.12
+     ]
+    ],
+    "tone": "gold"
+   }
+  ],
+  [
+   "steam",
+   [
+    520,
+    467
+   ],
+   {
+    "t0": 0.8,
+    "t1": 3.2,
+    "n": 5,
+    "rise": 120,
+    "w": 140,
+    "a": 0.4
+   }
+  ],
+  [
+   "ring",
+   [
+    520,
+    517
+   ],
+   {
+    "t0": 3.2,
+    "r": 130,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a steel plate (glass tone) with a heap of cooked rice (cream blobs, width 240) at [520,540]; at 3.2 s a twist ripples through the heap, each grain flipping once from left to right",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   427,
+   1.2
+  ],
+  [
+   6.5,
+   700,
+   433,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -3
+}

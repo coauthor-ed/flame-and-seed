@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0803-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "three-to-one-needs-pair-separation-not-count-alone",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In a Tt x Tt cross, what happens to the three-to-one ratio if gametes get half the chromosomes by count alone?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ratio fails; T and t mis-sort" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ratio holds; half count suffices" },
+      "isCorrect": false,
+      "misconception": "gamete-needs-only-half-count",
+      "feedback": { "en": "Half by count alone lets both T and t go into the same gamete or leaves both out, so the clean half-T half-t split breaks." },
+      "probe": { "en": "If gametes take half the chromosomes by count alone, what different combinations of T and t can a pollen grain end up carrying?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ratio tilts; all gametes get T" },
+      "isCorrect": false,
+      "feedback": { "en": "Count-alone sorting is random across all chromosomes, so it does not steer every gamete to keep T." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ratio holds; T and t still part" },
+      "isCorrect": false,
+      "feedback": { "en": "T and t part reliably only when meiosis lines up each homologous pair as a pair. Count-alone sorting can put both T and t together or neither." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without pairing, gametes can get both T and t or neither, breaking the equal half-T half-t split." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Gametes mis-sort T and t because count-alone sorting breaks the T chromosome into separate pieces." },
+      "feedback": { "en": "No chromosomes break during sorting. The split fails because both T and t chromosomes can land in the same gamete when pairs are ignored." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Count-only gametes break the ratio because crossing over swaps T and t onto different chromosome pairs." },
+      "feedback": { "en": "Crossing over swaps matching parts within one pair, never between different pairs. Here the ratio fails because T and t are not parted one per gamete." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Mendel's 3:1 ratio depends on homologous pairs separating so half the gametes carry T and half carry t. Sorting by count alone lets gametes receive both T and t or neither, breaking the ratio."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

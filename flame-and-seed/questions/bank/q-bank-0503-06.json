@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0503-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "drinking-vs-pickup-concentration",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A nutrient is very scarce in the outside bath. How does a plain drinking vesicle compare with a receptor-pit vesicle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Drinking concentrates it equally" },
+      "isCorrect": false,
+      "feedback": { "en": "Plain drinking takes in a random gulp of the bath in its ordinary proportions, so a scarce nutrient stays just as scarce inside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Drinking dumps it in the soup" },
+      "isCorrect": false,
+      "misconception": "endocytosis-dumps-into-cytosol",
+      "feedback": { "en": "A drinking vesicle stays a closed membrane bubble around its gulp; it does not spill the outside bath directly into the cell's open room." },
+      "whatIf": { "text": { "en": "Suppose a drinking vesicle dumped its gulp loose into the cell's open soup as it pinched. Then the bubble's wall would vanish at the surface. That does not happen: a vesicle stays a closed bubble of bilayer carrying its gulp inside." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Receptors gulp the bath's mix" },
+      "isCorrect": false,
+      "feedback": { "en": "Only plain drinking gulps the bath's mix. Receptor pockets fit just the chosen nutrient, keeping most other solutes out." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Receptors pack it far tighter" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each receptor pocket acts like a tiny pump that pushes extra nutrient molecules through the wall." },
+      "feedback": { "en": "Receptors bind and hold their target molecule inside a dimpled pit until it pinches off as a vesicle; they do not pump molecules across the bilayer." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Receptor pockets bind only that nutrient and exclude other solutes, whereas drinking gulps the bath's mix." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pit membranes attract the scarce nutrient from across the bath, while plain drinking only catches random water drops." },
+      "feedback": { "en": "Receptors do not pull molecules from afar; dissolved molecules bump at random, and the pockets trap only the matching ones that collide with them." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Both routes pinch off a bilayer vesicle, but drinking grabs the bath in its ordinary proportions while receptor pits bind only the target nutrient and pack it roughly a hundred times tighter."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

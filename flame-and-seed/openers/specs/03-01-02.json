@@ -1,0 +1,129 @@
+{
+  "lesson": "03-01-02",
+  "name": "AccountantOpener",
+  "kind": "POE",
+  "motif": "count-level",
+  "lighting": "day",
+  "question": "Where did the other oxygen go?",
+  "hook": "Two balls on one side, one on the other, and the beam will not tip.",
+  "alt": "A school classroom in the afternoon, a plain teacher's table under a window.",
+  "aria": "Opening film. A beam balance stands on a table with two coins on each pan. Coins slide into new groups on both pans, yet the beam stays level. Kabir peers at it. The question appears: Where did the other oxygen go?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school classroom in afternoon light, a window with leafy trees on the left, an empty blackboard with no marks on the back wall at the far right. A plain wide teacher's table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: chalk green, wood brown, cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-peer"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a balance on the table"
+    ],
+    [
+      1.5,
+      "coins drop on both pans"
+    ],
+    [
+      3.5,
+      "the coins regroup, the beam stays level"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "weigh",
+      [
+        672,
+        600
+      ],
+      {
+        "w": 420,
+        "left": [
+          [
+            1.5,
+            0
+          ],
+          [
+            2.5,
+            4
+          ]
+        ],
+        "right": [
+          [
+            1.5,
+            0
+          ],
+          [
+            2.5,
+            4
+          ]
+        ],
+        "full": 6,
+        "tone": "gold"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        448
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-peer",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 48
+}

@@ -1,0 +1,119 @@
+{
+ "lesson": "07-03-03",
+ "kind": "biology (L05)",
+ "name": "PlaqueOpener",
+ "motif": "city-grows",
+ "lighting": "day",
+ "question": "How do mouth bacteria count each other?",
+ "hook": "A speck of a cell grows into a crowded row, and slime grows round it.",
+ "alt": "A Dutch merchant's study in soft window light, a heavy plain oak table across the width.",
+ "aria": "Opening film. On the old oak table a speck of a cell divides again and again into a crowded row. Each cell gives off small dots, so the dots grow thicker as the crowd grows. Once the crowd is big, a thick pale slime grows round the whole of it. Kabir rests his chin on his hands. The question appears: How do mouth bacteria count each other?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A seventeenth-century Dutch study in soft grey window light, a tall leaded window at the far left with pale light streaming in. A dark wood panelled wall with a plain empty hanging cloth at the right and a closed wooden chest in the far corner. In the foreground a heavy oak table, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with carved plain panels in warm brown. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: oak brown, window grey-blue, candle gold, deep green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a single speck of a cell"
+  ],
+  [
+   1,
+   "it divides again and again"
+  ],
+  [
+   3.4,
+   "a crowded city"
+  ],
+  [
+   3.6,
+   "a slimy edge forms"
+  ],
+  [
+   4.8,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    458
+   ],
+   {
+    "r": 80,
+    "splits": [
+     1,
+     2.2,
+     3.4
+    ],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: after 3.6 s a pale slime outline (lite, alpha 0.5, thick) grows round the whole crowd of cells",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

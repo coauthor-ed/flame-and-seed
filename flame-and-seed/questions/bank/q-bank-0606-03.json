@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "egg-proteins-unwind-gut-chromatin",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A gut nucleus has nerve and skin genes wound tight. What changes inside that nucleus after entering the emptied egg?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "New genes replace the gut genes" },
+      "isCorrect": false,
+      "feedback": { "en": "No new genes are added to replace gut DNA. The gut nucleus already carries the full tape, only wound tight in places." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Egg ribosomes cut tight DNA out" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes translate mRNA in the cytosol and never cut nuclear DNA. Removing tight genes would prevent a whole frog from growing." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tight spools block every gene" },
+      "isCorrect": false,
+      "feedback": { "en": "If every gene stayed blocked, the egg could never grow into a tadpole. Inside the egg, the tight chromatin loosens up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Egg proteins unwind the spools" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Inside the egg, egg proteins unwind the gut nucleus's tight chromatin so the whole tape opens again. That lets copyists reach nerve, skin, and muscle genes."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

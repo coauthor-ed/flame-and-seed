@@ -1,0 +1,102 @@
+{
+ "lesson": "05-02-02",
+ "kind": "biology (L05)",
+ "name": "GateBuildOpener",
+ "motif": "gate-builds",
+ "lighting": "day",
+ "question": "How do you build a hole that chooses?",
+ "hook": "A gap opens in a wall of beads and only small dots fit through.",
+ "alt": "A village irrigation canal at morning, a plain concrete ledge, a sluice gate at the far right.",
+ "aria": "Opening film. A glass tank of water stands on the ghat steps, with a wall of pale beads across its middle. A gap opens in the wall and green beads line it into a narrow tube. A big warm dot sinks to the tube and is stopped at its mouth. A small blue dot slips through to the bottom. Kabir rests his chin in his hands. The question appears: How do you build a hole that chooses?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. Top third: a pale blue morning sky with two thin soft clouds. Next, a flat band of distant green fields with a row of small round trees; at the far right stands a small concrete sluice structure, two plain grey concrete pillars joined by a beam, with a closed flat steel gate between them. Below the fields, a calm strip of canal water in soft blue runs across the whole width with gentle horizontal highlights. In the foreground a light grey concrete ledge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and the slab's plain front face fills the bottom quarter with faint vertical joints. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: concrete grey, canal blue, field green, pale morning sky. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a wall of beads across the frame"
+  ],
+  [
+   1.6,
+   "a gap opens and lines itself"
+  ],
+  [
+   3.0,
+   "a big dot is stopped at the mouth"
+  ],
+  [
+   3.6,
+   "a small dot passes through"
+  ],
+  [
+   4.6,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a row of round beads (lite, r 18) across the frame at y 400 from x 330 to x 1020; at 1.6 s a gap opens at x 672 and six leaf beads line a narrow tube; a big warm dot (r 22) comes from above at 3.0 s and stops at the mouth; a small water dot (r 9) at 3.6 s passes through to the bottom",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

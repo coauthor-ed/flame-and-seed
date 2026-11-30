@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0504-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "how-active-site-lowers-hump",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "How does an enzyme's active site actually lower the energy hump for a starch piece sitting inside it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It adds free energy from nothing" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "An enzyme supplies no extra energy of its own. It lowers the energy hump by gripping and straining the substrate link." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It offers a rigid open shelf" },
+      "isCorrect": false,
+      "feedback": { "en": "A rigid pocket that cannot close applies no strain and leaves the energy hump at the open-water height." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It bends and strains the link" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It snaps its own peptide bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "The enzyme does not break its own peptide bonds. Its folded pocket presses on the substrate's link while keeping its own chain intact." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "When the starch piece docks, the active site closes around it and charged side chains press on the alpha link. Squeezing the substrate toward its halfway-broken shape lowers the energy hump."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

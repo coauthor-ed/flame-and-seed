@@ -1,0 +1,26 @@
+{
+  "id": "blk-l06-04-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-04-03/blk-l06-04-03-s06.md",
+  "image": {
+    "src": "media/L06-04-03/blk-l06-04-03-s06.jpg",
+    "alt": "Four labelled-by-icon outcomes of a single letter swap: no change, one bead swapped, an early stop, and a scrambled reading frame."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-missense-one": {
+        "x": 0.412,
+        "y": 0.306,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

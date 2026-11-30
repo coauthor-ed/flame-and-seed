@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0408-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-one-oxygen-makes-dna-last",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "RNA breaks into pieces within hours in warm water while DNA lasts for years. What chemical difference stops DNA from self-cutting?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "DNA lacks the second-carbon OH" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "DNA pairs two same-sugar chains" },
+      "isCorrect": false,
+      "misconception": "rna-dna-same-sugar",
+      "feedback": { "en": "RNA and DNA do not share the same sugar. RNA carries ribose with a second-carbon hydroxyl, whereas DNA carries deoxyribose with one oxygen fewer." },
+      "probe": { "en": "When the cut-away zoomed in on an RNA backbone break, which group on the ribose sugar swung round to attack the phosphate link?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "RNA has no phosphate in spine" },
+      "isCorrect": false,
+      "feedback": { "en": "Both RNA and DNA have alternating sugar-phosphate spines. RNA breaks faster because ribose's extra hydroxyl attacks that phosphate link." },
+      "whatIf": { "text": { "en": "Suppose RNA broke fast because it lacked phosphates in its spine. Then RNA would not have alternating sugar-phosphate links at all, yet both RNA and DNA share the exact same phosphate link." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA loses water at every turn" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA does not keep losing water each turn. Its backbone survives in warm water because deoxyribose has no second-carbon hydroxyl to attack the link." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Deoxyribose lacks the second-carbon OH, so water molecules in the cell cannot reach the spine." },
+      "feedback": { "en": "Water molecules still reach DNA; the spine holds because there is no nearby hydroxyl to swing round and start the cut." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "DNA lacks the second-carbon OH because thymine strips that oxygen off the sugar." },
+      "feedback": { "en": "Thymine is a base with an extra carbon, not a tool that alters sugar; deoxyribose already lacks that oxygen before bases attach." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without a second-carbon OH to swing round and attack the phosphate link, the spine holds." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Ribose carries a reactive hydroxyl group on its second carbon right next to the phosphate link, so it can swing round and cut the RNA spine. Deoxyribose swaps that hydroxyl for a plain hydrogen, leaving DNA stable for years."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0309-22",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "bigger-plates-give-more-current-same-volts",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In a lemon jar, Kabir replaces narrow zinc and copper strips with wide plates of the same metals. What changes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Higher volts, same low current" },
+      "isCorrect": false,
+      "misconception": "bigger-plates-raise-voltage",
+      "feedback": { "en": "The two metals are still zinc and copper, so their gap on the reactivity series has not changed and the voltage stays the same. Wider plates raise the current instead." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same volts, same low current" },
+      "isCorrect": false,
+      "feedback": { "en": "Plate size does matter when a device like a radio needs more current. Wider zinc and copper plates let more current flow at the same voltage." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Same volts, much more current" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Lower volts, much more current" },
+      "isCorrect": false,
+      "feedback": { "en": "Wider plates do not reduce a cell's voltage. Because the metal pair is unchanged, the voltage stays steady while the current rises." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The voltage of one cell is set by the gap between its two metals, so keeping zinc and copper keeps the volts unchanged. Wider plates give more surface for the reaction and supply more current."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

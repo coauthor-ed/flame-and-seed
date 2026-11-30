@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0501-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "mango-cell-thin-living-shell",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A cell grows to mango size in water rich in oxygen and sugar. After an hour, what is inside it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Well-fed living core all inside" },
+      "isCorrect": false,
+      "misconception": "bigger-cell-feeds-better",
+      "feedback": { "en": "Oxygen reaches only about a tenth of a millimetre in from the skin, so the deep middle runs out of oxygen and sugar and dies." },
+      "whatIf": {
+        "text": { "en": "Suppose a mango-sized cell fed its centre easily because its outer skin is large. Then supply shading would reach all the way in, yet oxygen reaches only a tenth of a millimetre and the core dies." }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Empty pocket filled up with air" },
+      "isCorrect": false,
+      "feedback": { "en": "A cell in water holds fluid inside its membrane, not air. Without oxygen reaching the middle, that inner fluid rots." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Solid grease balls all through" },
+      "isCorrect": false,
+      "feedback": { "en": "Single-tailed soap makes solid grease balls, not a huge cell. A large phospholipid cell still encloses fluid, though its centre starves." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Live shell round a dead core" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water freezes stiff in a huge cell, so only the warm outer shell receives food and oxygen." },
+      "feedback": { "en": "Cell water does not freeze at room temperature. Diffusion simply takes a hundred times longer at ten times the distance, so the centre starves." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Diffusion reaches only about a tenth of a millimetre inward, so the deep middle runs out of oxygen and sugar." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen molecules stop moving by random bumps once they enter a large cell, leaving every part past the rim starving." },
+      "feedback": { "en": "Molecules keep bumping blindly everywhere. The problem is distance: random-walk time grows with the square of radius, so food arrives too late." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In a mango-sized cell, diffusion reaches only about a tenth of a millimetre inward before oxygen and sugar run out. That leaves a thin living shell around a dead core."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

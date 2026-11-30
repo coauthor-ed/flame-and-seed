@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-09-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-09-02/blk-l03-09-02-s06.md",
+  "image": {
+    "src": "media/L03-09-02/blk-l03-09-02-s06.jpg",
+    "alt": "A ladder of metals against a steep slope, the steeper the drop between two rungs the brighter the glow, a wire running down it."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "a-steeper-fall": {
+        "x": 0,
+        "y": 0.356,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "volts-times-charge": {
+        "x": 0.322,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

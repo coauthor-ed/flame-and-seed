@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-01-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-01-04/blk-l03-01-04-s06.md",
+  "image": {
+    "src": "media/L03-01-04/blk-l03-01-04-s06.jpg",
+    "alt": "A shopkeeper weighing a bag of coins on a scale instead of counting them, a boy watching from the counter."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "how-do-you": {
+        "x": 0.022,
+        "y": 0.022,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "the-way-the": {
+        "x": 0.03,
+        "y": 0.35,
+        "w": 0.65,
+        "h": 0.65
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

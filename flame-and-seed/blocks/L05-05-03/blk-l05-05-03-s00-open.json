@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-05-03-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-05-03/blk-l05-05-03-s00-open.md",
+  "image": {
+    "src": "media/L03-04-04/open-bg.jpg",
+    "alt": "A cricket ground boundary at late afternoon, a low concrete wall top."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-05-03/SugarWithdrawOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

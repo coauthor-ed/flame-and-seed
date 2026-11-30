@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-0604-12",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "classify-four-mutation-outcomes",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each edit changes one spot on an mRNA. Sort each edit by what it does to the protein."
+  },
+  "categories": [
+    { "id": "silent", "label": { "en": "Silent: same amino acid stays" } },
+    { "id": "missense", "label": { "en": "Missense: one amino acid changes" } },
+    { "id": "nonsense", "label": { "en": "Nonsense: chain stops early" } },
+    { "id": "frameshift", "label": { "en": "Frameshift: downstream codons shift" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "AAA becomes AAG; the ribosome still places lysine there." }, "correctCategoryId": "silent" },
+    { "id": "chip-2", "text": { "en": "GAA turns into GAG; glutamate goes in at position nine as before." }, "correctCategoryId": "silent" },
+    { "id": "chip-3", "text": { "en": "CCC becomes GCC, placing alanine in place of proline." }, "correctCategoryId": "missense" },
+    { "id": "chip-4", "text": { "en": "AAA becomes AUA, putting isoleucine at codon four instead of lysine." }, "correctCategoryId": "missense" },
+    { "id": "chip-5", "text": { "en": "UGG turns into UGA mid-tape, and a release protein binds." }, "correctCategoryId": "nonsense" },
+    { "id": "chip-6", "text": { "en": "UAC becomes UAA at codon ten, so no tRNA fits and the subunits let go." }, "correctCategoryId": "nonsense" },
+    { "id": "chip-7", "text": { "en": "One C is deleted at position five, regrouping every triplet after it." }, "correctCategoryId": "frameshift" },
+    { "id": "chip-8", "text": { "en": "One extra G is inserted after AUG, altering all triplets to the end." }, "correctCategoryId": "frameshift" }
+  ],
+  "explanation": {
+    "en": "Ask what changes at the ribosome: same bead means silent, one swapped bead means missense, an added stop codon means nonsense, and an insertion or deletion not in threes means a frameshift."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

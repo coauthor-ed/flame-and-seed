@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0801-12",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cytokinesis-in-plant-cells-after-mitosis",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Mitosis ends when two new nuclei form. How does a plant cell finish splitting into two separate daughter cells afterwards?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It pinches its cell wall in" },
+      "isCorrect": false,
+      "feedback": { "en": "Animal cells pinch in two, because they have no rigid cell wall. A plant cell builds a new wall across the middle instead." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It builds a wall in the middle" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It dissolves both new nuclei" },
+      "isCorrect": false,
+      "feedback": { "en": "The nuclear envelopes dissolved at the start of mitosis and just rebuilt around the two sets. Next, the plant cell divides its body by building a middle wall." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It copies its DNA a second time" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA is copied once per cell cycle before mitosis, not right after nuclei rebuild. After mitosis, the plant cell splits in two by building a middle wall." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Mitosis finishes when two nuclei form around the two equal chromosome sets. Because a plant cell has a rigid outer wall, it finishes dividing by building a new wall across the middle."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

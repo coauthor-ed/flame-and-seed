@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0104-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "ions-carry-in-salt-water",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "In a lit salt-water circuit, electrons carry current in the copper wire. What carries current across the salt water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Free electrons swimming across" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Salt water has no free electrons. Free electrons move only in the metal wire; in the glass, charged atoms carry the current." },
+      "probe": { "en": "In a lit circuit, do free electrons carry charge through both copper wire and salt water, or does the liquid use a different kind of carrier?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Positive and negative ions" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Whole neutral salt molecules" },
+      "isCorrect": false,
+      "misconception": "salt-is-molecules",
+      "feedback": { "en": "Uncharged particles cannot carry current. Salt splits into charged ions in water, unlike sugar which stays as neutral molecules." },
+      "whatIf": { "text": { "en": "Suppose salt dissolved into neutral molecules with no charge. Then salt water would behave like sugar water and leave the LED dark. That does not happen: salt water lights the LED brightly." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A liquid called electricity" },
+      "isCorrect": false,
+      "misconception": "current-is-a-liquid",
+      "feedback": { "en": "Current is not a separate fluid. If electricity were a liquid flowing through wet glasses, distilled water and sugar water would light the LED too." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water separates salt's charged ions so they drift two ways under the battery's push." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Ions form only when electrons jump out of the copper wire and stick to plain water drops." },
+      "feedback": { "en": "If the wire's electrons made ions from plain water, distilled water would light the LED too. The ions come from the salt itself." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every solid that dissolves in water breaks into positive and negative ions that carry charge." },
+      "feedback": { "en": "Sugar dissolves completely in water yet stays as uncharged molecules, not ions, which is why sugar water leaves the LED dark." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In the wire, free electrons carry the current. In salt water, there are no free electrons; positive and negative ions from the salt drift in opposite directions to carry charge."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

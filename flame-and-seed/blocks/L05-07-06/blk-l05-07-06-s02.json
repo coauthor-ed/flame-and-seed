@@ -1,0 +1,29 @@
+{
+  "id": "blk-l05-07-06-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L05-07-06/blk-l05-07-06-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "As heat and energy. It was turned into energy.",
+      "feedback": "Kabir's card: \"Fat is energy. It became energy.\""
+    },
+    {
+      "id": "b",
+      "text": "Breathed out as carbon dioxide, mostly, with the rest leaving as water."
+    },
+    {
+      "id": "c",
+      "text": "In sweat and urine, as fat.",
+      "feedback": "Kabir's card: \"It comes out the way it went in.\""
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

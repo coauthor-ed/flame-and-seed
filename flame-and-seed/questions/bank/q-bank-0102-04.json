@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0102-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "rubbing-energy-to-warmth",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A playground swing rocks back and forth on its own and slowly comes to a stop. Where did its starting energy go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Used up until nothing is left" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "The energy did not disappear. Rubbing at the hooks and against the air turned it into warmth, too slight to feel by hand." },
+      "probe": { "en": "In the rubbing marble run, what did the red trail and the thermometer show along the track as each climb grew shorter?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Warming the swing and the air" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Still stored inside the swing" },
+      "isCorrect": false,
+      "feedback": { "en": "Hanging still at the bottom, the swing has neither extra height nor speed, so that energy is no longer stored in the swing." },
+      "whatIf": { "text": { "en": "Suppose the starting energy were still stored in the swing. Then it would still be able to rise up again from the bottom. It does not: once it stops hanging still, it never swings up again on its own." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Lost as the swing became tired" },
+      "isCorrect": false,
+      "feedback": { "en": "A swing cannot get tired. It slowed down because rubbing moved its energy out into the swing parts and the air as warmth." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The swing started out hot at the top and passed its own heat into the cool air." },
+      "feedback": { "en": "The swing did not start out hot. The warmth came from its energy of height and movement shifting through rubbing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A swing hanging still at the bottom always warms the chains and the air around it." },
+      "feedback": { "en": "A still swing adds no new warmth. The chains and air warmed while the swing was moving and rubbing against them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each swing rubbed at the hooks and against the air, shifting its energy into warmth." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Nothing was lost when the swing stopped. Rubbing at the hooks and against the air shifted its starting energy into warmth, too slight to feel by hand."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

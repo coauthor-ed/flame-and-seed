@@ -1,0 +1,126 @@
+{
+ "lesson": "08-05-04",
+ "kind": "biology (L05)",
+ "name": "FinchesOpener",
+ "motif": "island-splits",
+ "lighting": "day",
+ "question": "What makes two kinds of finch, not just colours?",
+ "hook": "A rising sea splits one island in two and the birds on each side change.",
+ "alt": "A tropical shore with a calm sea, a flat sandy rock ledge across the width.",
+ "aria": "Opening film. Out at sea a single island with six finches, all alike. The sea cuts through its middle and splits it in two. On the left half the beaks grow thick and short; on the right half they grow long and thin. A finch from the left flies over to the right half, stands among them, and flies home again. Kabir points. The question appears: What makes two kinds of finch, not just colours?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright tropical sky of clear blue with a few soft clouds. A calm turquoise sea behind with two small green islands far away, and a few palm tops at the far left and far right edges. In the foreground a flat sunlit rock ledge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of warm sandy rock with a few small shells. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: sea turquoise, sand, palm green, bright blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a single island"
+  ],
+  [
+   1.6,
+   "the sea rises and splits it"
+  ],
+  [
+   2.6,
+   "birds with big beaks on one half"
+  ],
+  [
+   2.6,
+   "small beaks on the other"
+  ],
+  [
+   3.6,
+   "two kinds"
+  ],
+  [
+   4.8,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "sun",
+   [
+    [
+     0.3,
+     300,
+     150
+    ],
+    [
+     8.0,
+     1000,
+     150
+    ]
+   ],
+   {
+    "r": 120,
+    "tone": "gold",
+    "alpha": 0.8
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    548
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a flat island (warm, 500 wide) at [672,520] that splits down the middle at 1.6 s into two halves with a gap of water (water tone) widening; the left half carries small round birds with big triangular beaks (warm) and the right half birds with small thin beaks (lite) from 2.6 s; a dotted line (lite) divides them at 3.6 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 128,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

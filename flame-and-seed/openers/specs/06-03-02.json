@@ -1,0 +1,148 @@
+{
+ "lesson": "06-03-02",
+ "kind": "biology (L05)",
+ "name": "CodebreakerOpener",
+ "motif": "one-letter-chain",
+ "lighting": "dusk",
+ "question": "What chain does a message of only U make?",
+ "hook": "A tape of one repeated letter goes into a tube and one repeated bead comes out.",
+ "alt": "A basement laboratory in the evening, a long dark wooden bench, a green lamp at the far left.",
+ "aria": "Opening film. Under the desk lamp a test tube stands in a rack. A strip of eight boxes, every one the same letter, slides into the tube one box at a time. Then a chain of six beads, all of one kind, grows up out of the tube. Ajji points at it. The question appears: What chain does a message of only U make?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A dark teal back wall with plain horizontal bands of tiles fills the upper area. At the far left stands a lamp with a round green shade that throws a warm yellow pool of light over the wall; at the far right is a small high window showing a deep blue evening sky, and below it two plain closed wooden cabinets with no labels. In the foreground a long dark wooden bench, one flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and the bench's plain front face fills the bottom quarter with simple panels. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: deep green, dark wood, lamp gold, evening blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a test tube under the lamp"
+  ],
+  [
+   1,
+   "a strip of one repeated letter slides in"
+  ],
+  [
+   3,
+   "a chain of one bead comes out"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "tube",
+   [
+    672,
+    516
+   ],
+   {
+    "w": 120,
+    "h": 190,
+    "level": 0.5,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "zip",
+   "tape",
+   [
+    380,
+    294
+   ],
+   [
+    650,
+    364
+   ],
+   {
+    "t0": 1,
+    "dur": 1.8,
+    "tone": "warm",
+    "bend": -30
+   }
+  ],
+  [
+   "zip",
+   "chain",
+   [
+    700,
+    364
+   ],
+   [
+    980,
+    304
+   ],
+   {
+    "t0": 3,
+    "dur": 1.4,
+    "tone": "gold",
+    "bend": -40
+   }
+  ],
+  [
+   "ring",
+   [
+    900,
+    324
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a strip of eight warm letter boxes sliding into the tube from the left between 1.0 and 2.8 s; a chain of five gold beads growing out of the right side from 3.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   394,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   399,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -36,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

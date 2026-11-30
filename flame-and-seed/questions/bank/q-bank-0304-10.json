@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-0304-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "made-vs-broken-sets-heat-direction",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Burning hydrogen gives out heat, while splitting water needs a battery. What decides whether a reaction gives out or takes in heat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Energy freed by breaking bonds" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": {
+        "en": "Breaking bonds never frees energy; it always goes in the pay column. Heat comes out only when making the new bonds pays back more than breaking cost."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra energy made by fuel" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": {
+        "en": "No fuel creates energy from nowhere. The heat from burning hydrogen comes from the difference in bond energy between the old bonds and the stronger O-H bonds formed."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Whether made bonds pay more" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "If the starting stuff is a gas" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Solid iron rusting and a sprouting seed both give out heat, even though their fuels are solids. Heat direction depends on bond energies, not on whether reactants are gases."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Every reaction pays to break old bonds and earns when new bonds form. If the new bonds pay back more than breaking cost, heat goes out; if they pay back less, as in splitting water, energy must come in."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

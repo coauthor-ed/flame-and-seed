@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-0001-06",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "which-test-splits-spontaneous-generation",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Two stories of food spoiling, tested on jam and milk from Ajji's kitchen. For each test, pick what each story predicts. Then see which test can tell the two stories apart."
+  },
+  "columns": [
+    {
+      "id": "sg",
+      "label": { "en": "Life from the food itself" },
+      "note": { "en": "Living things appear on their own in the right food, even if nothing gets in." }
+    },
+    {
+      "id": "lfl",
+      "label": { "en": "Life only from life" },
+      "note": { "en": "Living things come only from living things that get in or are already there." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Jam is boiled and sealed hot under wax." },
+      "outcomes": ["spoils", "keeps"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The same jam is left open, with a wet spoon in it, for weeks." },
+      "outcomes": ["spoils", "keeps"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Fresh unboiled milk stands overnight with the lid on." },
+      "outcomes": ["spoils", "keeps"]
+    }
+  ],
+  "outcomes": [
+    { "id": "spoils", "text": { "en": "Spoils" } },
+    { "id": "keeps", "text": { "en": "Keeps" } }
+  ],
+  "answers": {
+    "sg": { "r1": "spoils", "r2": "spoils", "r3": "spoils" },
+    "lfl": { "r1": "keeps", "r2": "spoils", "r3": "spoils" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "sg": { "en": "If life appears on its own from food, boiling and sealing cannot stop it, so the sealed jam, the open jam and the covered milk should all spoil. Real boiled jam sealed under wax keeps, so this story fails on the first test." },
+    "lfl": { "en": "Boiling kills microbes already in the jam and wax keeps new ones out, so sealed jam keeps. Leaving jam open with a wet spoon adds water and lets microbes in so they can grow, and fresh milk already had microbes inside, so a spoiled covered vessel does not prove life came from the food." }
+  },
+  "explanation": {
+    "en": "Only a test where the two stories predict different results can decide between them. Open jam and covered fresh milk spoil under both stories, so only boiled, sealed jam splits them."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

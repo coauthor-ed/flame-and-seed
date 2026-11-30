@@ -1,0 +1,116 @@
+{
+ "lesson": "08-03-01",
+ "kind": "biology (L05)",
+ "name": "HalfOpener",
+ "motif": "halve-count",
+ "lighting": "night",
+ "question": "How many must a pollen cell carry?",
+ "hook": "A cell with four threads halves into two cells with two each.",
+ "alt": "A bedroom at night, a plain pale wall and a window of stars, a low bench across.",
+ "aria": "Opening film. Over the bench a cell holds four threads: two long green ones and two short blue ones, a matching pair of each. The pairs line up across the middle. The cell splits in two, and each new cell takes one long and one short thread, then gets a gold rim like a pollen grain. Ajji watches. The question appears: How many must a pollen cell carry?",
+ "backdropFrom": "media/L01-03-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A child's bedroom at night with the light off, a large plain pale lavender wall, a small window high at the far left showing a few stars, a folded quilt at the far right. A plain low wooden bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: night violet, pale lavender, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a cell with four threads"
+  ],
+  [
+   2.0,
+   "the matching pairs line up"
+  ],
+  [
+   3.4,
+   "the cell splits"
+  ],
+  [
+   4.0,
+   "each daughter holds two threads"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    478
+   ],
+   {
+    "r": 110,
+    "splits": [],
+    "threads": 4,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    478
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "after build: the four threads line up in two matching pairs at 2.0 s; at 3.4 s the cell pinches in two with one thread of each pair going to each daughter, two threads in each",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.7
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 98,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

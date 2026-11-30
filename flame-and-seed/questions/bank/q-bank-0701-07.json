@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0701-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "relay-off-switch-requires-camp-cutter",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Minutes after a scare, adrenaline leaves the blood. Why would the heart still keep racing if the cell's cyclic AMP cutter failed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Old cyclic AMP stays active" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Adrenaline stays glued inside" },
+      "isCorrect": false,
+      "feedback": { "en": "Adrenaline stays outside and lets go once blood levels drop. What stays active inside is cyclic AMP." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "ATP keeps switching enzymes on" },
+      "isCorrect": false,
+      "feedback": { "en": "ATP only provides parts to build cyclic AMP when the membrane enzyme is active. Without the cutter, old cyclic AMP keeps the relay running." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Heart receptors cannot let go" },
+      "isCorrect": false,
+      "feedback": { "en": "Receptors let go once adrenaline leaves the blood. The problem is inside: cyclic AMP already made is never broken down." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "explanation": {
+    "en": "Once adrenaline leaves the blood, receptors let go, but cyclic AMP already made inside keeps driving the relay until the cyclic AMP cutter breaks it down."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

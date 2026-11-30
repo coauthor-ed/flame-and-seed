@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0803-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "nondisjunction-pair-imbalance-even-if-total-count-matches",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "During meiosis in one parent, pair 21 fails to separate and pair 23 leaves an empty spot. The gamete still carries 23 chromosomes. If it joins a normal gamete, will the child have normal chromosome pairs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: pair 21 ends up with three copies and pair 23 with only one." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: twenty-three plus twenty-three gives forty-six, a full normal set." },
+      "isCorrect": false,
+      "misconception": "gamete-needs-only-half-count",
+      "feedback": { "en": "Forty-six is the right total count, yet the pairs are still unbalanced. Pair 21 has three copies while pair 23 has only one." },
+      "probe": { "en": "In the first lesson's count-alone test, what happened to seeds that had the right total count yet doubled one pair and missed another?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: the spare chromosome 21 replaces the missing chromosome in pair 23." },
+      "isCorrect": false,
+      "feedback": { "en": "Chromosome 21 carries different genes from pair 23, so a spare chromosome 21 cannot stand in for a missing sex chromosome." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: crossing over evens out doubled and missing pairs after fertilisation." },
+      "isCorrect": false,
+      "feedback": { "en": "Crossing over happens during meiosis before gametes form, and it only swaps matching stretches within a pair, never moving chromosomes between pairs after fertilisation." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Mitosis inside the joined egg splits pair 21 into three copies and leaves pair 23 with only one." },
+      "feedback": { "en": "Mitosis inside the joined egg only copies the unbalanced set already brought by the parent gametes; the pair error started during meiosis." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Crossing over before division shifts a chromosome from pair 23 onto pair 21, leaving three copies and one." },
+      "feedback": { "en": "Crossing over swaps matching pieces within a pair and never moves a whole chromosome between pairs; here both pairs simply failed to part." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Count stays forty-six, yet pair 21 gets three copies and pair 23 gets one because pairs failed to part." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A normal child needs one of each of the 23 pairs from each parent, not merely 23 chromosomes in total. Here, the joined cell has 46 chromosomes overall, yet carries three copies of chromosome 21 and only one sex chromosome."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

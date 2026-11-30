@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0601-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "avery-dnase-stops-transformation",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Oswald Avery separated the chemicals in dead smooth bacteria to find the transforming carrier. Which step finally stopped transformation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Removing all fats and sugars" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "With fats and sugars stripped away, the extract still turned rough bacteria smooth."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stripping all proteins away" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Avery removed proteins and transformation still worked, so stripping proteins did not stop the transfer."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Washing off the slippery coat" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The smooth coat is made from the recipe, not the recipe itself, and the extract without coats still transformed cells."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cutting DNA with an enzyme" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "explanation": {
+    "en": "Removing proteins, fats, and sugars left transformation intact, whereas adding a DNA-cutting enzyme stopped it. That pointed straight to DNA as the carrier."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

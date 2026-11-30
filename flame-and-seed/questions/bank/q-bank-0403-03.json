@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0403-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "carboxyl-arrangement-releases-h-ion",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Both lamp spirit and vinegar's acid carry an O-H group, yet only vinegar's acid turns an indicator. What extra feature makes it acidic?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its carbon chain is much longer" },
+      "isCorrect": false,
+      "feedback": { "en": "Lamp spirit and vinegar's acid both have a two-carbon chain. Chain length does not make a molecule sour; the carboxyl arrangement on the end carbon does." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Its molecules mix much faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Both lamp spirit and vinegar mix completely with water. Mixing with water does not turn an acid indicator; releasing a hydrogen ion does." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its end carbon double-bonds O" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its O-H holds two hydrogens" },
+      "isCorrect": false,
+      "feedback": { "en": "An O-H group always has one oxygen and one hydrogen. Vinegar acts acidic because the same end carbon also holds a second oxygen by a double bond." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Vinegar's acid carries a carboxyl group: its end carbon holds one oxygen by a double bond and a second oxygen as an O-H. That arrangement lets the hydrogen come off as a hydrogen ion, which a lone hydroxyl group cannot do."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

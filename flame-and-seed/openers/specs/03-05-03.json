@@ -1,0 +1,122 @@
+{
+  "lesson": "03-05-03",
+  "name": "DriftOpener",
+  "kind": "POE",
+  "motif": "drift",
+  "lighting": "day",
+  "question": "What carried the smell across the room?",
+  "hook": "An ink drop spreads on its own until the whole jug is blue.",
+  "alt": "A haveli courtyard at midday, a stone platform between arches.",
+  "aria": "Opening film. A drop of ink falls into a jug of clear water. Without any stirring it blurs and spreads until the whole jug is pale blue. Kabir watches. The question appears: What carried the smell across the room?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian haveli courtyard at midday, carved stone arches on the back wall, a small fountain basin at the far left. A plain flat stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sandstone, arch cream, sky blue, midday gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-stand-watch"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a jug of clear water"
+    ],
+    [
+      1.2,
+      "an ink drop falls in"
+    ],
+    [
+      2.5,
+      "it blurs and spreads"
+    ],
+    [
+      5.0,
+      "the whole jug is pale blue"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "jug",
+      [
+        672,
+        640
+      ],
+      {
+        "w": 200,
+        "h": 260,
+        "level": 0.85,
+        "tone": "water"
+      }
+    ],
+    [
+      "drops",
+      [
+        672,
+        640
+      ],
+      {
+        "times": [
+          1.2
+        ],
+        "xs": [
+          0
+        ],
+        "from": 260,
+        "tone": "water",
+        "r": 14,
+        "stay": false
+      }
+    ],
+    [
+      "cast",
+      "kabir-stand-watch",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: an ink cloud inside the jug that starts as a small dark blob at 1.5 s and spreads to fill the water by 5.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 88
+}

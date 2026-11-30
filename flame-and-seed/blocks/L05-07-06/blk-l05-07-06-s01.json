@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-07-06-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-07-06/blk-l05-07-06-s01.md",
+  "image": {
+    "src": "media/L05-07-06/blk-l05-07-06-s01.jpg",
+    "alt": "A man who has lost visible weight standing on a scale, with a thought bubble questioning where ten kilograms of atoms actually went."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "he-burned-them": {
+        "x": 0.1,
+        "y": 0.35,
+        "w": 0.6,
+        "h": 0.6
+      },
+      "burned-means-joined": {
+        "x": 0.4,
+        "y": 0.3,
+        "w": 0.6,
+        "h": 0.6
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

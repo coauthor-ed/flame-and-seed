@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0307-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-titration-flips-on-one-drop-order",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "During a titration, base drips from a burette into a flask of acid with indicator until the colour suddenly holds on one drop. Put the steps inside the flask in causal order, first to last, and set aside any card that does not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "As water forms, the H+ count drops toward zero while the leftover acid and base ions remain as a salt." } },
+    { "id": "b", "text": { "en": "The flask starts with acid holding loose H+ ions, so the indicator shows its acid colour." } },
+    { "id": "c", "text": { "en": "On the drop where the last H+ runs out, the first excess OH- flips the indicator colour to stay." } },
+    { "id": "d", "text": { "en": "Each drop of base adds OH- ions that join with H+ ions to form neutral water." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "H+ and OH- ions sit untouched side by side in the flask until stirring cancels them." } },
+    { "id": "f", "text": { "en": "Plain water dripping into the flask pushes the acid past pH 7 all by itself." } }
+  ],
+  "explanation": {
+    "en": "The flask begins acidic with loose H+ ions, and each drop of base supplies OH- ions that react with H+ to make water while the leftover ions remain dissolved as a salt. The moment the last H+ is used up, the first tiny excess of OH- flips the indicator to stay; H+ and OH- react as soon as they meet, and pure water alone can never push an acid past pH 7."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

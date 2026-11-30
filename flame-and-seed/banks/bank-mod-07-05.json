@@ -1,0 +1,41 @@
+{
+  "id": "bank-mod-07-05",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VII.5 Many cells, one body - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0705-01.json", "type": "mcq-single@2", "topicId": "clump-without-switches-starves-and-dries", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-01.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-02.json", "type": "mcq-single@2", "topicId": "giant-single-cell-surface-to-volume-limit", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-05-01.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-03.json", "type": "mcq-single@2", "topicId": "multicellular-lineages-borrowed-single-cell-tools", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-05-01.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-04.json", "type": "predict-grid@1", "topicId": "stick-vs-signal-vs-switches-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-07-05-01.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-05.json", "type": "mcq-single@2", "topicId": "spongy-leaf-air-gaps-for-gas-diffusion", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-05-02.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-06.json", "type": "mcq-single@2", "topicId": "phloem-living-vs-xylem-dead-walls", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-05-02.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-07.json", "type": "mcq-single@2", "topicId": "moss-height-limited-by-diffusion-without-xylem", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-02.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-08.json", "type": "mcq-single@2", "topicId": "plugged-phloem-starves-roots-while-xylem-runs", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-07-05-02.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-09.json", "type": "mcq-single@2", "topicId": "connective-vessels-carry-absorbed-glucose", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-05-03.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-10.json", "type": "mcq-single@2", "topicId": "connective-scattered-cells-in-secreted-mesh", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-03.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-11.json", "type": "mcq-single@2", "topicId": "gut-lining-carriers-need-pumps-for-uphill", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-05-03.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-12.json", "type": "mcq-single@2", "topicId": "organ-layers-multiple-tissues-for-one-job", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-07-05-03.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-13.json", "type": "mcq-single@2", "topicId": "pruning-tip-wakes-side-buds", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-05-04.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-14.json", "type": "mcq-single@2", "topicId": "repeated-branch-pruning-shapes-bush", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-04.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-15.json", "type": "mcq-single@2", "topicId": "animal-stem-cells-scattered-woken-by-damage", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-04.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-16.json", "type": "sequence-order@1", "topicId": "apical-pruning-branching-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-07-05-04.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-17.json", "type": "mcq-single@2", "topicId": "broken-stop-receptor-builds-lump", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-05.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-18.json", "type": "mcq-single@2", "topicId": "head-only-meristem-cannot-mend-tail", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-05.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-19.json", "type": "mcq-single@2", "topicId": "body-checks-eliminate-most-rogues", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-05-05.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-20.json", "type": "match-categorize@1", "topicId": "regulated-repair-vs-tumour-vs-depleted-reserve", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-07-05-05.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-21.json", "type": "mcq-single@2", "topicId": "thermostat-lacks-self-building-and-copying", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-06.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-22.json", "type": "mcq-single@2", "topicId": "pancreas-opposing-partner-holds-band", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-05-06.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-23.json", "type": "mcq-single@2", "topicId": "boiled-seed-fails-ledger-via-unfolded-receptors", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-05-06.json", "chapterId": "flame-and-seed/mod-07-05"},
+    {"ref": "questions/bank/q-bank-0705-24.json", "type": "mcq-single@2", "topicId": "two-way-thermostat-still-fails-living-ledger", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-07-05-06.json", "chapterId": "flame-and-seed/mod-07-05"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

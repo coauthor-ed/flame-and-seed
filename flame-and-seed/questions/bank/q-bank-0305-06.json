@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0305-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "warm-pond-holds-less-oxygen",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "On a hot afternoon, fish in a warm, still pond come up to gasp at the surface. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Warm water holds more oxygen" },
+      "isCorrect": false,
+      "misconception": "hotter-always-dissolves-more",
+      "feedback": { "en": "Solids like sugar dissolve more in warm water, but gases go the other way. Warmer water holds less dissolved oxygen, not more." },
+      "probe": { "en": "Think back to warming water holding dissolved oxygen or carbon dioxide under the Lens. What happened to the dissolved gas readout as the water got warmer?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Warm water holds less oxygen" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Warm pond water turns too thick" },
+      "isCorrect": false,
+      "feedback": { "en": "Warming does not make water thicker; warm water flows even more easily. The fish gasp because the warm water holds less dissolved oxygen." },
+      "whatIf": { "text": { "en": "Suppose afternoon warmth made pond water too thick for fish to take in. Then warming a glass of water in the sun would turn it syrupy and slow to pour. That does not happen: warm water stays runny, yet it holds less dissolved oxygen." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Warmth blocks air at the top" },
+      "isCorrect": false,
+      "feedback": { "en": "Warmth does not form a barrier at the surface. Gas actually escapes faster from warm water because water holds gas molecules loosely." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Gas molecules are held loosely in water, so extra thermal jiggle shakes them out." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Warm water holds less oxygen because heat breaks O2 molecules into separate atoms." },
+      "feedback": { "en": "Warm pond water is nowhere near hot enough to break covalent O2 bonds. Extra jiggle simply shakes whole oxygen molecules out of the water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warm water holds less oxygen because oxygen reacts with warm water to form an acid." },
+      "feedback": { "en": "Oxygen does not react with water when warmed. It escapes as gas because warmer water's jiggle overcomes water's loose grip on it." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Unlike most solids, gases are held loosely in water, so warmer water's jiggle shakes dissolved oxygen out. A warm, still pond therefore holds less oxygen for the fish."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

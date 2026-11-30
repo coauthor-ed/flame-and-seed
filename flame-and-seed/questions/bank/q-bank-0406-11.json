@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0406-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "charger-off-halts-seed-despite-folded-proteins",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A sprouting seed is kept cool so every one of its proteins keeps its folded shape, yet its ATP charger is switched completely off. Even if its cells start with three times as many ATP coins in the till as usual, what happens next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The seed keeps growing for hours, because its folded protein machines can run uphill jobs without needing ATP." },
+      "isCorrect": false,
+      "feedback": { "en": "Folded proteins provide the working pockets, not the energy supply. Without ATP coins to pay for uphill steps, intact proteins cannot run the seed's jobs." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The seed stays active all day, drawing on the large long-term reserve of ATP that living cells keep ready." },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": { "en": "Cells hold only a few seconds' worth of ATP in the till, never a long-term vault. Starch and fat are the long-term store, and they cannot pay jobs once the charger stops." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The till lasts three times as long, still only seconds, and then every job halts despite the folded proteins." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The till empties and stays dead, because spent ATP molecules are destroyed and can never be rebuilt once used." },
+      "isCorrect": false,
+      "misconception": "atp-is-used-up-not-recycled",
+      "feedback": { "en": "Spending ATP leaves intact ADP and free phosphate that can be recharged when the charger runs. Jobs stop here because the charger is off, not because spent ATP is destroyed." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A normal till holds only a few seconds' worth of ATP, so tripling it still buys only seconds before running dry. Once the till empties with the charger off, every uphill job halts even though the seed's proteins remain folded."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

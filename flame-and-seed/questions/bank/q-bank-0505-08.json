@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-0505-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "glycogen-store-pays-back-atp-vs-vault",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A liver cell spends ATP to store lunch glucose as glycogen. What makes this glycogen store work better for long-term energy than ATP itself?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "ATP can be stored in huge long-term vaults too, so glycogen mainly acts as a spare backup."
+      },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": {
+        "en": "Cells never keep a big vault of ATP. They hold only a few seconds of ATP in the till and keep recharging the same pool from fuels like glycogen."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose cells kept lunch energy in a huge long-term vault of ATP. Then switching off the cell's ATP charger would leave plenty of coins to run jobs for hours. That does not happen: the till empties within seconds once the charger stops."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Linking glucose into glycogen creates new energy, paying out more than burning glucose gives."
+      },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": {
+        "en": "Building glycogen does not create energy. You spend roughly one ATP per bead to pack it away safely, then earn about thirty ATP when that glucose is burned later."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Spent ATP is destroyed after one use, whereas glycogen keeps its glucose rings intact for later."
+      },
+      "isCorrect": false,
+      "misconception": "atp-is-used-up-not-recycled",
+      "feedback": {
+        "en": "Spent ATP becomes ADP and phosphate, which are recycled right back into ATP rather than destroyed. What ATP lacks is long-term bulk storage capacity."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Glycogen packs huge fuel safely in one compact store, whereas a cell holds only seconds of ATP."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A cell packs huge fuel as glycogen because water destroys ATP whenever glycogen is absent."
+      },
+      "feedback": {
+        "en": "Water does not require glycogen to protect ATP. Cells still hold a small ATP pool in water; they use glycogen because ATP cannot be stockpiled for hours."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each stored glucose stays osmotically quiet and later recharges about thirty ATP when burned."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Glycogen packs long-term energy better because branch forks hold ready-made ATP inside their links."
+      },
+      "feedback": {
+        "en": "Glycogen stores glucose beads, not ready-made ATP molecules. Burning those freed glucose beads later is what recharges ADP back into ATP."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A cell keeps only seconds of ATP on hand and cannot stockpile coins. Paying a small ATP fee to bank each glucose bead into glycogen builds a safe fuel store that later recharges about thirty ATP per bead."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

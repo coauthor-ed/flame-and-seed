@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0305-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "wax-squeezed-out-by-water-hbonds",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A lump of candle wax dropped into water refuses to dissolve and floats. Why does water leave it out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water pushes wax molecules away" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively repel wax or oil. Water molecules simply pull so strongly on each other that uncharged wax is squeezed out." },
+      "probe": { "en": "Does an uncharged wax chain carry any partial charge for water to push against? What pulls are actually at work among the water molecules?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Wax chains hold strong charges" },
+      "isCorrect": false,
+      "feedback": { "en": "Wax is made of long carbon-hydrogen chains with no partial charges. If it had charged sides, water would grip it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water clings tightly to itself" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Wax floats so water misses it" },
+      "isCorrect": false,
+      "feedback": { "en": "Even if you hold wax under water, it still refuses to dissolve. Water leaves it out because water molecules grip each other far more strongly than uncharged wax." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water clings to itself by ionic bonds between full ions, crowding out wax." },
+      "feedback": { "en": "Liquid water is made of neutral molecules held by hydrogen bonds, not a crystal of full ions." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water clings to itself because wax floats on top and blocks any grip." },
+      "feedback": { "en": "Floating is about density, not why wax fails to dissolve. Even pushed under water, uncharged wax cannot break water's hydrogen bonds." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water's hydrogen bonds hold water tightly together, squeezing out uncharged wax." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Wax chains have no partial charges for water to grip. Water molecules pull so strongly on each other with hydrogen bonds that wax is squeezed out, and it floats because it is less dense than water."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

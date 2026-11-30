@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0501-19",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "wall-plus-different-inside-defines-cell",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Ajji compares a live seed and a boiled seed under the Lens. Both still have cell walls, so what separates them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Boiled one lost its tiny shoot" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "Under the Lens, the boiled seed still has its coat, halves, and tiny shoot. Nothing physical is missing; its cell insides have simply levelled." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Boiled one lost its vital spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "A life-spark story cannot explain why ten seconds of boiling only delays a seed while five minutes stops it. Boiling ruins the walls' control so insides level." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Live one keeps inside distinct" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Live one holds one smooth jelly" },
+      "isCorrect": false,
+      "feedback": { "en": "A live seed holds millions of separate walled compartments, not one smooth jelly. In a boiled seed, the walls stay while the insides match the outside." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Under the Lens, a boiled seed still has its walls, coat, and tiny shoot, yet its insides have levelled. A live seed keeps its cell insides chemically different from the outside."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

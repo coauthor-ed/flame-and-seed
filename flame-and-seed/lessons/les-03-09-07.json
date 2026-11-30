@@ -1,0 +1,15 @@
+{
+  "id": "les-03-09-07",
+  "lessonId": "les-03-09-07",
+  "type": "lesson",
+  "title": {
+    "en": "Light till dawn"
+  },
+  "blocks": [
+    { "blockRef": "blocks/L03-09-07/blk-l03-09-07-s00-open.json" },
+    { "blockRef": "blocks/L03-09-07/blk-l03-09-07-s01-play.json" },
+    { "blockRef": "blocks/L03-09-07/blk-l03-09-07-s02-close.json" }
+  ],
+  "flow": {},
+  "authoring": { "status": "human-approved", "reviewedBy": "owner (auto-approve)", "flags": [], "reviewedAt": "2026-11-30" }
+}

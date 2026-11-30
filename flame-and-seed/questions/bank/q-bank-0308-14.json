@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0308-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "some-fall-always-wasted-as-heat",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ajji adjusts the waterwheel's gear so the bucket rises slowly and smoothly instead of fast. How much of the fall becomes heat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Zero heat at the slow gear" },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": { "en": "Nothing couples with zero waste. Even at the slowest gear in the simulation, some share of the fall still turns into heat." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "More heat than the fast gear" },
+      "isCorrect": false,
+      "feedback": { "en": "Running fast wastes a larger share as heat than running slowly. Switching to a slow, smooth gear lowers the waste, though it cannot reach zero." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "None, as gears add more energy" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Gears trade speed for force and never create energy. The lift can never exceed the fall, and some energy is still lost as heat." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Less heat, yet still not zero" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Lifting slowly wastes a smaller share of the fall than lifting fast, so less energy becomes heat. Even so, nothing couples perfectly, so some of the fall is always wasted as heat."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0702-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pump-shutoff-drains-battery-gradually",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Kabir switches the neuron's pumps off while leak channels stay open. Why does the resting voltage fade slowly rather than snap to zero?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Remaining ATP holds the voltage" },
+      "isCorrect": false,
+      "feedback": { "en": "With the pumps switched off, leftover ATP cannot push ions uphill. The voltage lasts while the already-built ion gradients take time to drain." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium channels push ions back" },
+      "isCorrect": false,
+      "feedback": { "en": "Open leak channels only let ions drift downhill, not back uphill. They slowly drain the gradients rather than restoring them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ion gradients leak down slowly" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The lipid bilayer holds charge" },
+      "isCorrect": false,
+      "feedback": { "en": "The bilayer has no stored charge of its own. The voltage is held by ion differences across it, which drain over minutes to hours." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Pumps have already piled sodium outside and potassium inside. When pumps stop, sodium leaks in and potassium leaks out slowly through open channels, so the stored gradients drain over minutes to hours."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0603-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "sloppy-vs-accurate-copier-and-spares",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Cell A copies DNA with one typo per billion letters; Cell B makes one typo per thousand letters. How does the real redundant code affect Cell B compared with Cell A?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell A gains far more, because spare codons are built to protect high-accuracy copiers." },
+      "isCorrect": false,
+      "feedback": { "en": "An accurate copier slipping once in a billion letters would cope even with a strict code. Spare codons give the biggest cushion where slips happen often." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Neither cell gains protection, because every letter typo changes the amino acid anyway." },
+      "isCorrect": false,
+      "misconception": "every-typo-changes-protein",
+      "feedback": { "en": "About a quarter of typos in the real code are silent, and others swap similar beads. Without those spares, broken proteins jump more than threefold at one slip per thousand." },
+      "whatIf": { "text": { "en": "Suppose every letter typo changed an amino acid anyway and spare codons gave no protection. Then switching spare codons off at one typo per thousand would leave broken proteins unchanged, yet broken proteins jump over threefold." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cell B breaks nearly all its proteins, because one typo per thousand overwhelms all spares." },
+      "isCorrect": false,
+      "feedback": { "en": "In the simulation at one typo per thousand letters, the real code's silent typos, similar neighbours, and surface tolerance keep most proteins working." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cell B gains far more, because spare codons and similar neighbours absorb its typos." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "High-error copiers rely on spare codons to physically repair damaged DNA letters before copying them." },
+      "feedback": { "en": "Spare codons do not repair DNA letters. They cushion mRNA reading because multiple codons name the same or a similar amino acid." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "At one slip per thousand letters, Cell B meets constant typos that spares buffer, unlike Cell A." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Slowing down translation at spare codons gives Cell B extra time to fold broken chains." },
+      "feedback": { "en": "Redundancy works by keeping the amino acid unchanged or similar, not by slowing translation to fold damaged chains." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "An accurate copier slipping once in a billion letters rarely produces a typo even under a strict code. Cell B slips constantly, so silent codons and similar neighbours make sloppy copying survivable."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

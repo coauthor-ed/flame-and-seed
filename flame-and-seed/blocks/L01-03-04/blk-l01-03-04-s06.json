@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-03-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-03-04/blk-l01-03-04-s06.md",
+  "simulation": {
+    "src": "simulations/L01-03-04/ShellLadderScene-smooth-ladder.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

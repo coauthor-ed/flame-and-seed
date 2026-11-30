@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0807-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "clones-outbreed-sexual-hosts-without-parasites",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "With no parasites in the dish, clonal hosts out-breed sexual hosts even though both eat the same food. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every clone bears young itself" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sexual hosts stop mutating locks" },
+      "isCorrect": false,
+      "feedback": { "en": "Sexual hosts still shuffle genes and mutate; their slower growth comes from the birth-rate cost of sexual reproduction." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Clones need zero ATP to divide" },
+      "isCorrect": false,
+      "feedback": { "en": "Every dividing cell spends ATP to copy DNA and build cell parts; clones do not divide for free." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sexual hosts wait for parasites" },
+      "isCorrect": false,
+      "feedback": { "en": "Sexual hosts breed at their normal rate without parasites; they lose out only because clones produce more young per adult." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Sexual reproduction has a birth-rate cost because not every individual bears young, whereas every clone can produce offspring itself. Without parasites, clones out-breed shuffling hosts."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

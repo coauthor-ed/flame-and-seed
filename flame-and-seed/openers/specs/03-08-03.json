@@ -1,0 +1,108 @@
+{
+  "lesson": "03-08-03",
+  "name": "DiyaValleyOpener",
+  "kind": "POE",
+  "motif": "roll-to-floor",
+  "lighting": "dusk",
+  "question": "Why does a burnt diya never come back?",
+  "hook": "A marble rolls to the floor of a valley and stays.",
+  "alt": "A temple courtyard at dusk, a plain stone platform.",
+  "aria": "Opening film. A lit diya flickers on a stone platform. A marble beside it rolls down a curve to the bottom and stays. Ajji watches. The question appears: Why does a burnt diya never come back?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian temple courtyard at dusk, a plain carved stone doorway on the back wall, a row of dark pillars at the far left. A plain flat stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone beige, dusk purple, lamp amber, deep blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-stand-watch"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a lit diya"
+    ],
+    [
+      1.5,
+      "a marble at the top of a curve"
+    ],
+    [
+      3.0,
+      "it rolls to the bottom"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "flame",
+      [
+        900,
+        430
+      ],
+      {
+        "t0": 0.5,
+        "h": 90
+      }
+    ],
+    [
+      "ring",
+      [
+        560,
+        378
+      ],
+      {
+        "t0": 3.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "ajji-stand-watch",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a smooth valley curve from [420,360] down to [560,540] with a marble that rolls from the top at 1.5 s and settles at the bottom by 3.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      318,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      318,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.2
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -122
+}

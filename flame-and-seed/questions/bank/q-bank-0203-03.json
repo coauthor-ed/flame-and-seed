@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0203-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "stronger-puller-negative-end",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Nitrogen pulls harder on shared electrons than hydrogen does in ammonia. Which end of an N-H bond carries a slight negative charge?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nitrogen: more of the cloud" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hydrogen: smaller atom end" },
+      "isCorrect": false,
+      "feedback": { "en": "Being smaller does not make hydrogen the negative end. Hydrogen has less of the electron cloud, so the hydrogen end is slightly positive." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither: shared pairs sit flat" },
+      "isCorrect": false,
+      "feedback": { "en": "Only equal pullers keep a shared pair flat and neutral. Nitrogen pulls harder than hydrogen, so the cloud leans toward nitrogen." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nitrogen: it gained a proton" },
+      "isCorrect": false,
+      "feedback": { "en": "Bonding moves shared electrons, not protons in the nucleus. Gaining a proton would make an atom positive anyway, not negative." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Electrons carry negative charge, so the stronger puller collects more of the shared cloud and becomes slightly negative. In ammonia, that puts the partial negative charge on nitrogen and the partial positive charge on hydrogen."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

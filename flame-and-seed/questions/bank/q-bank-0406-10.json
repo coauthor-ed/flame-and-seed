@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0406-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "recharging-atp-costs-more-than-payout",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "To push a phosphate back onto ADP and remake ATP, how much energy must the charger's fall supply compared with ATP's payout?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Less energy than ATP pays out" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "If recharging cost less than ATP paid out, one spend-and-recharge loop would create energy from nowhere. A lift can never exceed the fall that pays for it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "More energy than ATP pays out" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Zero energy from any charger" },
+      "isCorrect": false,
+      "feedback": { "en": "Pushing a third negative phosphate onto two crowded negatives goes uphill. Without a bigger downhill fall driving the charger, ADP never climbs back to ATP on its own." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Exactly what ATP just paid out" },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": { "en": "No coupled recharge passes every bit of a fall into a lift without loss. Some energy always becomes heat, so the charger's fall must be larger than the coin's payout." },
+      "whatIf": { "text": { "en": "Suppose recharging ADP needed only the exact energy ATP paid out, with zero waste. Then a coupled recharge would lose no heat at all. That does not happen: every coupled lift in the waterwheel sim and every battery recharge loses some energy as heat, so the charger's fall must be bigger." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The charger must supply a bigger fall because every coupled recharge loses part as heat." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Breaking ATP's end bond destroys the phosphate, so the charger must build a new phosphate uphill." },
+      "feedback": { "en": "Spending ATP does not destroy the phosphate. The same intact phosphate goes back onto ADP, and extra energy is needed because coupling always loses heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The charger must put in extra energy because ATP leaks energy while waiting." },
+      "feedback": { "en": "ATP stays stable in water for hours without leaking away. Recharging costs more because every coupled uphill push loses part of the fall as heat." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every coupled recharge loses part of its energy as heat, just like charging a home battery. Pushing a phosphate back uphill onto ADP therefore always needs a bigger fall than the coin pays out."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0307-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "buffer-releases-h-when-base-arrives",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A splash of base enters a buffered flask holding carbonic acid and bicarbonate. How does the buffer keep the pH steady?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bicarbonate eats the base up" },
+      "isCorrect": false,
+      "misconception": "buffer-destroys-acid",
+      "feedback": { "en": "A buffer does not destroy added base or acid. Instead, its weak acid and partner sit at equilibrium, taking up or releasing hydrogen ions as needed." },
+      "probe": { "en": "Ajji told Kabir that a buffer holds hydrogen ions instead of eating substances up. When base removes loose H+ from the flask, where can replacement H+ come from?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both reactions freeze in place" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "Equilibrium never freezes. When base removes hydrogen ions, forward release outpaces the reverse reaction to replace them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Buffer locks pH with no shift" },
+      "isCorrect": false,
+      "misconception": "buffer-forbids-all-ph-change",
+      "feedback": { "en": "A buffer resists pH swings, but it never forbids change completely. Even buffered blood shifts slightly when acid or base enters." },
+      "whatIf": { "text": { "en": "Suppose a buffer completely forbade any pH shift at all. Then adding a glass of nimbu pani or breathing fast would leave blood pH unchanged to the last decimal. That does not happen: even buffered blood still shifts slightly." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbonic acid frees fresh H+" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Adding base warms the flask, which alone makes carbonic acid free fresh H+." },
+      "feedback": { "en": "No heating is needed. Removing hydrogen ions alone shifts the equilibrium so carbonic acid releases more H+." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Base removes loose H+, so equilibrium shifts to release more H+ from carbonic acid." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Like hydrochloric acid, weak carbonic acid dumps every H+ ion at once when base enters." },
+      "feedback": { "en": "Carbonic acid is a weak acid, not a strong one. It sits in equilibrium with bicarbonate and releases only enough H+ to oppose the base." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Base removes hydrogen ions from the flask, which shifts the buffer equilibrium forward. Carbonic acid then releases fresh hydrogen ions to replace them, so the pH barely rises."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

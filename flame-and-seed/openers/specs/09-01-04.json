@@ -1,0 +1,120 @@
+{
+ "lesson": "09-01-04",
+ "kind": "biology (L05)",
+ "name": "FinalDuelOpener",
+ "motif": "light-diya",
+ "lighting": "night",
+ "question": "Can you answer the last duel from the Ledger?",
+ "hook": "The diya is lit at dusk and four attack cards land on the hearth.",
+ "alt": "A courtyard cooking platform at dusk, a low brick hearth top across the width.",
+ "aria": "Opening film. At dusk the diya on the hearth is lit. Kabir slides in with his arms folded, and four cards fly in from his side and land on the hearth, two either side of the flame. Each card shows a ring of beads with one bead cracked. Ajji watches. The question appears: Can you answer the last duel from the Ledger?",
+ "backdropFrom": "media/L02-04-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village courtyard at dusk, a mud wall and a tree with a dim sky behind, a stack of firewood at the far left. A plain low brick hearth top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm brick red, mud brown, dusk blue, ember orange. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed",
+  "ajji-stand-watch"
+ ],
+ "props": [
+  "prop-diya"
+ ],
+ "beats": [
+  [
+   1.0,
+   "the diya is lit"
+  ],
+  [
+   2.0,
+   "Kabir slides in, arms folded"
+  ],
+  [
+   2.8,
+   "four cards fly in and land, two either side of the flame"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "flame",
+   [
+    672,
+    490
+   ],
+   {
+    "t0": 1.0,
+    "h": 90
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    338
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "left",
+   {
+    "t": 2.0,
+    "h": 0.43
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   368,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   373,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.5
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "handTuned": "the diya is lit on the dusk hearth; four attack cards fly in from Kabir's side and land face up, two either side of the flame, then Ajji watches"
+}

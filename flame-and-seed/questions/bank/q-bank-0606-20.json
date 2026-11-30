@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0606-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "switch-vs-recipe-diagnosis",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A bacterium keeps an intact lactose-cutter gene, normal promoter, and healthy ribosomes, yet dies of starvation in a bath containing only lactose. Meanwhile, a second mutant wastes ATP making cutters in a bath with no lactose and no glucose. Which pair of switch defects explains the two strains?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The first lost its DNA binding site locking the gene off; the second has a filled-in signal pocket so it stays on." },
+      "isCorrect": false,
+      "feedback": { "en": "You have the two defects swapped. Removing the repressor's DNA binding site leaves nowhere to block the copyist, so the gene stays on; filling the signal pocket locks it off." },
+      "whatIf": { "text": { "en": "Suppose losing the DNA site locked the lac gene shut. Then the repressor would still be blocking the copyist, yet the lesson shows it blocks only by gripping that site past the promoter, so with no site the road stays open." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The first bacterium sensed glucose instead of lactose; the second chose to keep copying cutter genes with no lactose around." },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Bacteria have no minds and never sense or choose what to copy. Both failures come from physical shape or DNA-site mutations that break how the repressor grips or releases DNA." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both strains have filled-in repressor pockets, differing only because the second strain makes extra helper proteins." },
+      "isCorrect": false,
+      "feedback": { "en": "Even if helper proteins were present, a stuck repressor sitting past the promoter still blocks RNA polymerase. The second strain must lack the repressor's DNA grip so the gene stays on." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The first has a filled-in signal pocket locking the gene off; the second lost the repressor's DNA site so it stays on." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Breaking the signal pocket locks it off while losing the DNA site turns it on because allolactose binds the DNA site." },
+      "feedback": { "en": "Allolactose binds the repressor's second pocket, not the DNA site. The DNA site is where the repressor protein itself grips to block RNA polymerase." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each defect shifts the switch because one blocks the promoter and the other deletes the enzyme gene." },
+      "feedback": { "en": "Neither defect deletes the cutter enzyme gene. Both defects alter the switch: one keeps the repressor locked on DNA, and the other removes its DNA landing site." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With no signal pocket the repressor cannot unbind, whereas with no DNA site the repressor has nowhere to block." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A filled-in signal pocket stops allolactose from bending the repressor off DNA, locking the intact gene shut in lactose. Removing the repressor's DNA binding site leaves the repressor floating loose, so with no glucose to switch the helper off, the gene runs even when there is no lactose."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

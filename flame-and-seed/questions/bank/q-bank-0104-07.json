@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0104-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "ion-stays-same-element",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In salt, a sodium atom has lost one electron to become an ion. Is it still sodium?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: losing one changes element" },
+      "isCorrect": false,
+      "misconception": "ion-changes-element",
+      "feedback": { "en": "Losing an electron gives the atom a positive charge, not a new element. An element is fixed by its proton count, not its electrons." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No: an ion is a new molecule" },
+      "isCorrect": false,
+      "misconception": "ions-are-molecules",
+      "feedback": { "en": "A single sodium ion is still one charged atom, not a molecule made of joined atoms. It also stays sodium." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: protons did not change" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: the battery puts it back" },
+      "isCorrect": false,
+      "feedback": { "en": "The battery does not need to return the electron for it to be sodium. Even without a battery, a sodium ion keeps the same protons." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The proton count in the nucleus decides which element an atom is. Losing an electron turns a sodium atom into a charged sodium ion, yet its protons do not change, so it is still sodium."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

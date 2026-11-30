@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-09-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-09-01/blk-l05-09-01-s00-open.md",
+  "image": {
+    "src": "media/L05-09-01/open-bg.jpg",
+    "alt": "A shady courtyard in the morning under a neem tree, a plain low stone platform across the width."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-09-01/WillowOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-0501-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "size-and-shape-supply-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Three cells sit in water with plenty of food and oxygen. One is a small sphere, one is a big sphere, and one is flattened and folded with the big sphere's volume. Predict each outcome."
+  },
+  "columns": [
+    {
+      "id": "small-sphere",
+      "label": { "en": "Small sphere" },
+      "note": { "en": "Radius 0.05 mm." }
+    },
+    {
+      "id": "big-sphere",
+      "label": { "en": "Big sphere" },
+      "note": { "en": "Radius 1.0 mm." }
+    },
+    {
+      "id": "folded-disc",
+      "label": { "en": "Flattened, folded cell" },
+      "note": { "en": "Same volume as big sphere." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Diffusion reaches every inside part fast enough to keep the cell fed."
+      },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Each square millimetre of skin has far more inside volume to feed than at radius 0.05 mm."
+      },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The centre starves and suffocates even with plenty of food and oxygen outside."
+      },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": {
+        "en": "Every spot inside stays close to the outer skin."
+      },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r5",
+      "text": {
+        "en": "The cell keeps a round sphere shape while still feeding its centre."
+      },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "small-sphere": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes", "r5": "yes" },
+    "big-sphere": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "no", "r5": "no" },
+    "folded-disc": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes", "r5": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "small-sphere": {
+      "en": "Below a radius of about 0.1 mm, every spot inside sits close to the skin, so diffusion keeps up and the centre stays fed."
+    },
+    "big-sphere": {
+      "en": "At 1.0 mm radius, volume has grown much faster than surface area, so each bit of skin has far too much inside to feed and the centre starves."
+    },
+    "folded-disc": {
+      "en": "Flattening and folding keep the same large volume while packing far more skin around it, so no inside spot sits far from the surface."
+    }
+  },
+  "explanation": {
+    "en": "A small sphere and a flattened, folded cell keep every inside spot close to the skin. A big sphere has too much volume per unit of skin, so its centre starves even in rich surroundings."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

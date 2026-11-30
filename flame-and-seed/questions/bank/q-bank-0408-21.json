@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0408-21",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "diya-oil-vs-seed-four-families",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Living seeds contain four carbon families: fats, sugars, proteins, and nucleotide chains. Which families appear in diya oil?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fats and folded proteins only" },
+      "isCorrect": false,
+      "feedback": { "en": "Pressed diya oil holds no proteins at all, folded or unfolded. It contains only triglyceride fats." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pure triglyceride fats only" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sugars and fats with short RNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Diya oil has no starch or sugar rings and no nucleotide tapes; it is purely triglyceride fats." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All four families in small bits" },
+      "isCorrect": false,
+      "feedback": { "en": "A live seed holds all four families, whereas diya oil is pressed fuel made of triglyceride fats alone." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Diya oil consists solely of triglyceride fats with long carbon tails. Unlike a seed, it contains no sugars, no proteins, and no RNA or DNA."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

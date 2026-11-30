@@ -1,0 +1,158 @@
+{
+ "lesson": "02-04-05",
+ "name": "TallyOpener",
+ "kind": "DUEL",
+ "motif": "tally-coins",
+ "lighting": "night",
+ "question": "Can you count every grip in a seed?",
+ "hook": "A balance tips as the grips are counted, coin by coin.",
+ "alt": "A long study table at night under a lamp, a plain tabletop.",
+ "aria": "Opening film. A beam balance stands on a table beside a lit diya. Coins drop onto the left pan one at a time as the grips are counted, and it tips. Ajji watches. The question appears: Can you count every grip in a seed?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian study room at night, a single desk lamp glowing at the far left, a dark window with a few stars behind, a bookshelf at the far right. A plain long wooden study table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep blue, lamp yellow, dark wood, warm cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a balance and a diya"
+  ],
+  [
+   1.5,
+   "coins drop on the left pan"
+  ],
+  [
+   4.0,
+   "the beam tips"
+  ],
+  [
+   4.5,
+   "Ajji slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "weigh",
+   [
+    660,
+    594
+   ],
+   {
+    "w": 320,
+    "left": [
+     [
+      1.5,
+      0
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "right": [
+     [
+      0,
+      2
+     ]
+    ],
+    "full": 6,
+    "tone": "gold"
+   }
+  ],
+  [
+   "pour",
+   "coins",
+   [
+    500,
+    60
+   ],
+   [
+    500,
+    476
+   ],
+   {
+    "on": [
+     [
+      1.5,
+      4.0
+     ]
+    ],
+    "tone": "gold",
+    "n": 12
+   }
+  ],
+  [
+   "flame",
+   [
+    960,
+    594
+   ],
+   {
+    "t0": 0.5,
+    "h": 90
+   }
+  ],
+  [
+   "ring",
+   [
+    500,
+    456
+   ],
+   {
+    "t0": 4.0,
+    "r": 80,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.5,
+    "h": 0.44
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   740,
+   440,
+   1.3
+  ],
+  [
+   6.5,
+   740,
+   446,
+   1.3
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.5
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "no draw layer, plus one plain glow layer over the backdrop lamp so the night opens around it",
+ "shifted": 7
+}

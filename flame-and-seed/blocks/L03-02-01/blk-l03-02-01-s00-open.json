@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-02-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-02-01/blk-l03-02-01-s00-open.md",
+  "image": {
+    "src": "media/L03-02-01/open-bg.jpg",
+    "alt": "A small shop counter in daylight, plain wooden top, shelves of tins behind."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L03-02-01/CoinsOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-103 sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

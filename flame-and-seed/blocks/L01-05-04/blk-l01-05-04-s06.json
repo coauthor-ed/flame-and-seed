@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-05-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-05-04/blk-l01-05-04-s06.md",
+  "image": {
+    "src": "media/L01-05-04/blk-l01-05-04-s06.jpg",
+    "alt": "The wall chart coloured into regions, metals on the left, non-metals on the right, a staircase between, with six glowing non-metal tiles and a copper pot."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "six-elements-make": {
+        "x": 0.102,
+        "y": 0.422,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "kabir-points-at": {
+        "x": 0.217,
+        "y": 0.167,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "burn-one-and": {
+        "x": 0.5,
+        "y": 0.2,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0101-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "oxygen-limits-mass-gain",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Tin is heated in a sealed jar for longer and longer. After a while its mass stops going up. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The jar's oxygen is all used" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The air is full of fire-stuff" },
+      "isCorrect": false,
+      "misconception": "burning-releases-fire-stuff",
+      "feedback": { "en": "That is the phlogiston story, and it said the tin should get lighter. The tin got heavier because something from the air joined it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The tin is too hot to take more" },
+      "isCorrect": false,
+      "feedback": { "en": "The tin was just as hot while it was still gaining mass. The gain stops because nothing in the jar is left to join it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All the air has joined the tin" },
+      "isCorrect": false,
+      "misconception": "air-is-one-substance",
+      "feedback": { "en": "Air is a mix, and only its oxygen joins the tin. The rest of the air is still in the jar when the gain stops." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Only the oxygen part of the air joins the tin, and a sealed jar holds a fixed amount of it. Once that oxygen has joined the tin, nothing is left to add mass."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

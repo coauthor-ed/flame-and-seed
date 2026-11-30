@@ -1,0 +1,38 @@
+{
+  "id": "blk-l04-07-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-07-03/blk-l04-07-03-s06.md",
+  "image": {
+    "src": "media/L04-07-03/blk-l04-07-03-s06.jpg",
+    "alt": "A strand folded back on itself into a zigzag of loops, its teeth paired tooth to tooth only where the strand doubles back, and single along the long runs between, part message and part machine."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "you-said-a": {
+        "x": 0,
+        "y": 0.04,
+        "w": 0.96,
+        "h": 0.96
+      },
+      "on-its-own": {
+        "x": 0.26,
+        "y": 0.26,
+        "w": 0.74,
+        "h": 0.74
+      },
+      "then-it-would": {
+        "x": 0,
+        "y": 0.3,
+        "w": 0.7,
+        "h": 0.7
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

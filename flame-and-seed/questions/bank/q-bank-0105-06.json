@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0105-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "proton-order-tracks-electrons",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Chemical families depend on outer electrons, yet the periodic table is ordered by proton count. Why does proton order work?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Outer shells hold the protons" },
+      "isCorrect": false,
+      "feedback": { "en": "Protons stay inside the tiny nucleus at the centre of the atom. Only electrons sit in the shells outside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Atomic mass sets the real order" },
+      "isCorrect": false,
+      "misconception": "mass-orders-the-table",
+      "feedback": { "en": "Atomic mass includes neutrons too, so mass does not fix the electron count. Tellurium is heavier than iodine yet has fewer protons and electrons; proton count is the real order." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Proton order keeps shells equal" },
+      "isCorrect": false,
+      "misconception": "same-column-same-shells",
+      "feedback": { "en": "Going down a column adds a new shell each row, so proton order does not keep shell counts equal down a column. Elements in one column share the same outer electron count." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One electron for every proton" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In a neutral atom, the number of electrons equals the number of protons. Ordering elements by proton count therefore steps through electron counts one by one, filling shells and lining up families."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

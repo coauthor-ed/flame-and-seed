@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0803-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "fertilisation-restores-pairs-mitosis-builds-embryo",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A moong pollen grain delivers its nucleus to an egg. What division turns that joined cell into a full embryo?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Meiosis keeps halving the cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Meiosis makes gametes, not body or embryo cells. After fertilisation restores the 11 pairs, every new embryo cell needs all 11 pairs copied." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Mitosis copies all 11 pairs" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Meiosis builds the root first" },
+      "isCorrect": false,
+      "feedback": { "en": "Meiosis only halves pairs to form gametes. Once fertilisation joins two gametes, ordinary mitosis builds every part of the growing embryo." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mitosis halves the 11 pairs" },
+      "isCorrect": false,
+      "misconception": "mitosis-halves-chromosomes",
+      "feedback": { "en": "Mitosis copies every chromosome so each daughter cell keeps all 11 pairs intact. Only meiosis halves the pairs to form gametes." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Fertilisation restores all 11 pairs in the joined moong cell. Mitosis then copies all 11 pairs in every division to build the multicellular embryo."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

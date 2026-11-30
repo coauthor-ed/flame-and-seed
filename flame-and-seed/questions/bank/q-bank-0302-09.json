@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0302-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "equal-moles-different-molar-mass",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Three sealed jars hold one mole each of water (18 g), carbon dioxide (44 g), and sugar (180 g). What matches?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Total atoms inside each jar" },
+      "isCorrect": false,
+      "feedback": { "en": "Each jar holds one mole of molecules, not equal atoms. A sugar molecule has 24 atoms while a water molecule has only 3." },
+      "probe": { "en": "A water molecule has 3 atoms and a C6H12O6 sugar molecule has 24 atoms. If both jars hold one mole of molecules, can their total atom counts match?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Number of molecules in each" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mass of one molecule in each" },
+      "isCorrect": false,
+      "feedback": { "en": "A mole is a fixed count, not a fixed mass. One mole of sugar weighs ten times more than one mole of water because each sugar molecule is ten times heavier." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Space each sample takes up" },
+      "isCorrect": false,
+      "feedback": { "en": "Different substances pack differently, and carbon dioxide is a gas while water is a liquid and sugar is a solid. Equal moles do not take up equal space." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every jar holds the same number of molecules because every molecule has the same mass." },
+      "feedback": { "en": "Molecules do not all weigh the same. One mole of sugar weighs 180 g while one mole of water weighs 18 g, so their single molecules differ by ten times in mass." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "One mole always means the same fixed count of molecules, whatever the substance." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "All three jars have equal molecule counts because they hold the same total atoms." },
+      "feedback": { "en": "Their total atom counts are not equal. One mole of water has 3 moles of atoms, while one mole of C6H12O6 sugar has 24 moles of atoms." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "One mole is always the same fixed count of molecules (Avogadro's number), whether the jar holds water, carbon dioxide, or sugar. Their masses and total atom counts differ because each molecule has different atoms."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

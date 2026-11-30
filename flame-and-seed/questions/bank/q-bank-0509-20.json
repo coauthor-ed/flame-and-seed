@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0509-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "indoor-led-farm-colour-comparison",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "An indoor farm grows leafy greens using LEDs of equal total brightness. Shelf 1 uses green LEDs, Shelf 2 uses red and blue LEDs, and Shelf 3 sits in total darkness. After a week, how do the three shelves compare in dry mass gained?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Shelf 1 gains the most dry mass, Shelf 2 gains less dry mass, and Shelf 3 gains none." },
+      "isCorrect": false,
+      "misconception": "plants-use-green-light-best",
+      "feedback": { "en": "Leaves look green because they bounce back more green than red or blue. Chlorophyll's absorption rungs match red and blue strongly and dip in green." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shelves 1 and 2 gain equal dry mass under equal light, while Shelf 3 gains none at all." },
+      "isCorrect": false,
+      "feedback": { "en": "Equal brightness does not give equal growth across colours. Chlorophyll's rungs absorb red and blue far more strongly than green, so Shelf 2 grows more than Shelf 1." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Shelf 2 gains the most dry mass, Shelf 1 gains less mass, and Shelf 3 gains none." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Shelves 1 and 3 tie at zero dry mass gained, while Shelf 2 gains all the new mass." },
+      "isCorrect": false,
+      "feedback": { "en": "Leaves do not reflect all green light. Helper pigments and internal bouncing let a leaf absorb about three green photons in four, so Shelf 1 still grows." },
+      "whatIf": { "text": { "en": "Suppose leaves bounced back every single green photon without catching any. Then a green-lit seedling would make zero food and match the dark one. That does not happen: a seedling under green light grows about two-thirds as much as under red." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Red and blue LEDs mix into white light, while green LEDs give weaker warmth for slower growth." },
+      "feedback": { "en": "Red and blue do not make white light, and warmth does not drive sugar making. Shelf 2 wins because chlorophyll's rungs absorb red and blue far better than green." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Shelf 2's two LED colours warm the leaves more than Shelf 1's green LEDs, while darkness adds no heat." },
+      "feedback": { "en": "Heat does not build sugar, as warm dark leaves prove by losing mass. Shelf 2 leads because chlorophyll's electron rungs match red and blue photons best." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Chlorophyll catches red and blue best, while helper pigments still catch some green for Shelf 1." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Chlorophyll's electron rungs catch red and blue photons strongly and green least, so Shelf 2 grows fastest. Shelf 1 still grows about two-thirds as much as a red-lit plant would, because helper pigments and internal bouncing let the leaf absorb most green photons."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

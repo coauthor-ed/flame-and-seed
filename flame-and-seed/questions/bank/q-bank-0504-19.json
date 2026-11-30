@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0504-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "pepsin-vs-trypsin-early-waking",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Both pepsin and trypsin are built asleep. Waking trypsin early inside its cell causes damage, yet waking pepsin does not. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pepsin cuts only starch chains" },
+      "isCorrect": false,
+      "feedback": { "en": "Amylase cuts starch, whereas both pepsin and trypsin are protein-cutters. Pepsin is safe inside a cell because of the cell's pH." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Body heat 37 C unfolds pepsin" },
+      "isCorrect": false,
+      "feedback": { "en": "Pepsin stays folded at human body temperature near 37 degrees and works well in the warm stomach. Inside a cell, it stays idle because the pH is 7, not because of body heat." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stomach cells have no protein" },
+      "isCorrect": false,
+      "feedback": { "en": "Every cell's own enzymes and structures are built of protein. Pepsin spares stomach cells inside only because the cell's open room sits near pH 7." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pepsin stays idle at cell pH 7" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A cell's inside is near pH 7. Pepsin has a second lock because it works only in acid near pH 2 and stays idle at pH 7, whereas trypsin works at pH 7 and damages the pancreas if woken early."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

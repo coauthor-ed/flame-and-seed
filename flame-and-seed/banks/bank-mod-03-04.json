@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-03-04",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.4 Heat is not temperature - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0304-01.json", "type": "mcq-single@2", "topicId": "same-heat-oil-warmer-than-water", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-04-01.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-02.json", "type": "mcq-single@2", "topicId": "specific-heat-capacity-vs-amount", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-04-01.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-03.json", "type": "mcq-single@2", "topicId": "why-waters-shc-is-so-high", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-04-01.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-04.json", "type": "mcq-single@2", "topicId": "sea-vs-sand-coastal-climate", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-03-04-01.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-05.json", "type": "mcq-single@2", "topicId": "melting-ice-flat-thermometer", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-04-02.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-06.json", "type": "mcq-single@2", "topicId": "thermometer-reads-jiggle-only", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-03-04-02.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-07.json", "type": "mcq-single@2", "topicId": "boiling-grips-bin-not-covalent", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-04-02.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-08.json", "type": "predict-grid@1", "topicId": "two-bins-vs-jiggle-only-world-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-03-04-02.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-09.json", "type": "mcq-single@2", "topicId": "why-breaking-bonds-always-costs", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-04-03.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-10.json", "type": "mcq-single@2", "topicId": "made-vs-broken-sets-heat-direction", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-04-03.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-11.json", "type": "mcq-single@2", "topicId": "break-cost-hump-keeps-molecules-whole", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-03-04-03.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-12.json", "type": "match-categorize@1", "topicId": "exo-vs-endo-process-sort", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-04-03.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-13.json", "type": "mcq-single@2", "topicId": "sprint-protection-from-water-shc", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-04-04.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-14.json", "type": "mcq-single@2", "topicId": "sweat-evaporation-endothermic-grips", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-04-04.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-15.json", "type": "mcq-single@2", "topicId": "steady-cricket-oil-vs-water-settles", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-04-04.json", "chapterId": "flame-and-seed/mod-03-04"},
+    {"ref": "questions/bank/q-bank-0304-16.json", "type": "mcq-single@2", "topicId": "hydrogen-bonds-steady-body-and-ocean", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-03-04-04.json", "chapterId": "flame-and-seed/mod-03-04"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

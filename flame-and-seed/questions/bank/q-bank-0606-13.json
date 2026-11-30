@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "enhancer-dna-looping-mechanism",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "An enhancer sequence sits thousands of DNA letters away from a gene's promoter. How can a factor bound there help copying?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "An enhancer leaves the nucleus" },
+      "isCorrect": false,
+      "feedback": { "en": "Enhancers are part of the chromosome inside the nucleus and never leave it. Moving out of the nucleus would not help RNA polymerase copy the gene." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "DNA loops to touch the copyist" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "A factor splices introns away" },
+      "isCorrect": false,
+      "feedback": { "en": "Splicing happens later on the RNA copy, done by the splicing machine. Transcription factors act on DNA to help or hinder RNA polymerase landing." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The copyist skips the promoter" },
+      "isCorrect": false,
+      "feedback": { "en": "RNA polymerase still needs the promoter to start copying in the right place. Enhancer-bound factors help it land and copy at the promoter." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "DNA bends into a loop so a transcription factor bound to a distant enhancer touches RNA polymerase at the promoter. That contact helps the copyist land and copy the gene."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

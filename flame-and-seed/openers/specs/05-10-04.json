@@ -1,0 +1,136 @@
+{
+ "lesson": "05-10-04",
+ "kind": "biology (L05)",
+ "name": "SealedJarOpener",
+ "motif": "sealed-jar",
+ "lighting": "day",
+ "question": "Can a sealed jar keep two lives going?",
+ "hook": "A plant and a snail are sealed in a glass jar under a lamp.",
+ "alt": "A living room in the evening, a curtain rail across a window above a low cabinet.",
+ "aria": "Opening film. A seedling and a snail sit side by side on the low table. A glass jar comes down over both, and its lid shuts. A lamp above switches on. Inside, small gold bubbles drift from the plant to the snail, and grey ones drift back, round and round. Ajji leans in. The question appears: Can a sealed jar keep two lives going?",
+ "backdropFrom": "media/L01-02-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room in warm evening light, a window with plain orange curtains drawn back to both sides, a bare curtain rod straight across the top of the window, a potted plant at the far left. A plain low wooden cabinet top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm orange, cream, evening gold, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a plant and a snail"
+  ],
+  [
+   1.4,
+   "a glass jar comes down"
+  ],
+  [
+   2.4,
+   "the lid closes"
+  ],
+  [
+   3.0,
+   "a lamp switches on"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    640,
+    690
+   ],
+   {
+    "h": 170,
+    "droop": 0
+   }
+  ],
+  [
+   "sun",
+   [
+    [
+     0.5,
+     640,
+     140
+    ],
+    [
+     8.0,
+     640,
+     140
+    ]
+   ],
+   {
+    "r": 120,
+    "tone": "gold",
+    "alpha": 0.8
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    538
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small snail (warm shell, lite body) beside the seedling at [760,540]; at 1.4 s a glass jar outline (glass tone) comes down over both and a lid closes on top at 2.4 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.15
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": 138,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

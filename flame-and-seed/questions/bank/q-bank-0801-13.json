@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0801-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-cuttings-yeast-buds-hydra-are-clones",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A yeast buds off a new cell, and a cut hydra regrows two whole animals. Why are both called clones?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both have zero copying slips" },
+      "isCorrect": false,
+      "misconception": "dna-copying-is-exact",
+      "feedback": { "en": "Even clones pick up rare copying slips past proofreading, so a bud or cut half is nearly identical rather than 100 percent identical." },
+      "probe": { "en": "When the Lens read a cutting's or budded yeast's genome letter by letter alongside the parent's, what did the comparison strip flag?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both combine two parents' DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Cloning needs no partner. Both the yeast bud and the regrown hydra grow from a single parent's DNA tape." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both replace DNA every season" },
+      "isCorrect": false,
+      "feedback": { "en": "Cells copy the existing DNA tape as they divide rather than replacing it with a fresh tape." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both grow by mitosis alone" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Mitosis alone builds a clone from one parent's DNA tape." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Both grow by mitosis alone because cell division always produces zero copying slips." },
+      "feedback": { "en": "Mitosis does define a clone, but it is not error-free. Each copy still picks up a few rare slips past proofreading." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Mitosis alone forms clones by combining DNA from two parents." },
+      "feedback": { "en": "Mitosis copies one parent's DNA without a partner. Mixing DNA from two parents makes varied offspring, not clones." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A clone is any new living thing made by mitosis alone from one parent's DNA tape. Yeast buds and hydra halves form this way, though rare copying slips still leave small differences."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

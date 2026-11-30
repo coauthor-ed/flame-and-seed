@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0704-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "evaporation-too-slow-wastes-ants",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Evaporation is set to zero, and sugar moves to a new corner. What happens to the ant colony?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Workers switch to new food fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Because the old trail never fades, ants keep following the strongest smell straight to the empty corner instead of switching." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Colony saves work remaking scent" },
+      "isCorrect": false,
+      "misconception": "signal-needs-no-eraser",
+      "feedback": { "en": "Saving drops does not help when the world changes. Without evaporation, the colony stays locked onto an empty corner and starves." },
+      "probe": { "en": "In the zero-evaporation simulation, what happened to the colony's food supply after the sugar moved to a new corner?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Queen clears the old floor trail" },
+      "isCorrect": false,
+      "feedback": { "en": "No queen erases floor trails in the simulation. Evaporation is the eraser, and here it is switched off." },
+      "whatIf": { "text": { "en": "Suppose a queen cleared old floor trails. Then setting evaporation to zero would not keep ants walking to an empty corner once food moved, yet in the simulation they walk the old trail to bare floor." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ants march to the empty corner" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Ants carrying no food still lay fresh drops on the empty floor, keeping the old route strong." },
+      "feedback": { "en": "Only ants carrying food back drop pheromone. The old route stays strong solely because zero evaporation never erases earlier drops." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Zero evaporation fails to erase old drops, so the empty corner keeps the strongest scent." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Workers keep marching there because the queen has not sent a new order to turn back." },
+      "feedback": { "en": "No ant gives navigation orders. Workers simply follow whichever trail on the floor smells strongest." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Evaporation acts as the trail's eraser. With evaporation at zero, old drops linger at full strength, so ants keep marching to bare floor after food moves."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

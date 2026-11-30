@@ -1,0 +1,131 @@
+{
+ "lesson": "02-04-01",
+ "name": "MeltOpener",
+ "kind": "POE",
+ "motif": "melt-set",
+ "lighting": "day",
+ "question": "What did warming change in the ghee?",
+ "hook": "Solid white ghee melts to gold on a hot roti, then sets white again as it cools.",
+ "alt": "A kitchen counter at lunchtime, an empty steel surface under a window.",
+ "aria": "Opening film. A white block of ghee sits on a hot roti on the kitchen counter. It melts into a golden puddle. A breeze passes, and the puddle sets white again. Ajji holds her hand up. The question appears: What did warming change in the ghee?",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a roti with a white block of ghee on the counter"
+  ],
+  [
+   1.5,
+   "it melts to a gold puddle; steam rises"
+  ],
+  [
+   3.6,
+   "a breeze passes"
+  ],
+  [
+   4.0,
+   "the puddle sets white again"
+  ],
+  [
+   4.5,
+   "Ajji slides in, hand raised"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "steam",
+   [
+    720,
+    400
+   ],
+   {
+    "t0": 1.5,
+    "t1": 3.4,
+    "n": 4,
+    "rise": 110,
+    "w": 120,
+    "a": 0.4
+   }
+  ],
+  [
+   "gust",
+   [
+    720,
+    400
+   ],
+   {
+    "t0": 3.6,
+    "dur": 1.5,
+    "span": 520,
+    "spread": 120,
+    "n": 5
+   }
+  ],
+  [
+   "ring",
+   [
+    720,
+    410
+   ],
+   {
+    "t0": 5.3,
+    "r": 100,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.44
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   700,
+   420,
+   1.4
+  ],
+  [
+   6.5,
+   700,
+   426,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: a roti on the counter; the ghee block melts into a gold puddle from 1.5 s and sets back to white from 4.0 s",
+ "backdropFrom": "media/L02-03-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home kitchen at lunchtime, a window with soft green leaves outside on the left, a small steel rack of plates and a pressure cooker at the far right of the back wall. A plain grey stone kitchen counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm cream walls, grey stone, steel, leaf green, noon light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "shifted": -132
+}

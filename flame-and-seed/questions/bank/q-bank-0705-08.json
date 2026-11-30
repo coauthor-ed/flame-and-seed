@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0705-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "plugged-phloem-starves-roots-while-xylem-runs",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In a young moong plant, a disease plugs every phloem tube in the stem while leaving the xylem tubes and leaf pores wide open. What happens to the roots and leaves over the next week?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Roots dry out at once because water absorbed by leaves can no longer travel down through phloem." },
+      "isCorrect": false,
+      "feedback": { "en": "Roots take water from the soil, not from leaves. Xylem carries that water upward, while phloem carries sugar made in the leaves downward." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both water rising and sugar moving stop together because xylem and phloem form a single shared pipe." },
+      "isCorrect": false,
+      "misconception": "vascular-pipes-carry-both",
+      "feedback": { "en": "Xylem and phloem are two separate pipes in each vein. Plugging phloem blocks sugar moving down, while open xylem still pulls water up." },
+      "probe": { "en": "In a leaf vein, how do the cells and travel directions of xylem and phloem compare?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Roots starve without leaf sugar moving down, while leaves still get water up via xylem." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Roots keep growing normally because roots absorb finished glucose directly out of the damp soil." },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Roots take in water and minerals from soil, not glucose. Root cells sit in the dark and depend on phloem bringing sugar down from the leaves." },
+      "whatIf": { "text": { "en": "Suppose roots took in their food from the soil. Then blocking sugar flow down the phloem would leave roots well fed, yet root tips starve when leaf sugar cannot reach them." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Phloem carries sugar from leaves to roots, whereas xylem carries water only when pores close." },
+      "feedback": { "en": "Open pores are needed for evaporation to pull water up xylem tubes. Closed pores stop that pull rather than driving it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Dead xylem tubes continue pulling water upward by evaporation, while living phloem carries minerals." },
+      "feedback": { "en": "Xylem carries water and minerals up from roots. Phloem carries the sugar that leaves make, not minerals from the soil." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Living phloem delivers sugar to roots, whereas separate dead xylem carries water upward." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Xylem and phloem are separate tubes with opposite jobs. Open xylem keeps pulling water up to the leaves, while plugged phloem cuts off the leaves' sugar from the roots."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

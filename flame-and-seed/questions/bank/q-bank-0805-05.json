@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0805-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "tested-by-forbidden-finds",
+  "estimatedTimeSec": 65,
+  "confidence": true,
+  "stem": {
+    "en": "Nobody watched evolution happen. Kabir argues that this means it can never be tested. Can it be tested?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No; only watching can test it" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "Much of science tests what nobody saw, by what it says we will or will not find. Evolution says no rabbit lies below the first fish, and anyone can go and look." },
+      "probe": { "en": "What would one rabbit found below the first fish do to the case?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes; every fossil fits it" },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "Fitting the finds is not what tests a theory, and fit alone never proves it. The test is a find that would break it, such as a rabbit below the first fish." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes; it names finds it forbids" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes; old animals turned into new" },
+      "isCorrect": false,
+      "feedback": { "en": "No fossil shows one animal turning into another. Fossils show an order of kinds in the rock layers, and that order is what can be checked." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A theory that says which finds can never turn up can be checked by looking for them." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A theory is tested only when someone watches the change happen." },
+      "feedback": { "en": "A test does not need a watcher. It needs a find that could break the theory, and no rabbit has turned up below the first fish." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The more finds that fit a theory, the better tested it is." },
+      "feedback": { "en": "Fits are easy to collect. A real test is a find that could have broken the theory and did not." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Evolution says some finds must never turn up, such as a rabbit below the first fish. Looking for them on every continent tests it, and none has been found."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

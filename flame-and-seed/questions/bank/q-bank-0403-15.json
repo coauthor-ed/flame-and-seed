@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0403-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "charged-head-gives-grease-watery-coat",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Soap is made from a fatty acid by giving its carboxyl hydrogen to caustic soda. How does that charged head help clean grease?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It chemically breaks up grease" },
+      "isCorrect": false,
+      "misconception": "soap-destroys-grease",
+      "feedback": { "en": "Soap does not chemically destroy or break down grease. It wraps the intact grease drop in a watery coat so rinsing water can carry it away." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It turns the oily tail watery" },
+      "isCorrect": false,
+      "feedback": { "en": "The hydrocarbon tail stays completely oily so it can burrow into the grease drop. Only the charged head faces outward into the water." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It straightens kinked oil tails" },
+      "isCorrect": false,
+      "feedback": { "en": "Straightening kinked oil tails would make the oil pack more solidly, not wash away. The charged head instead gives the grease drop a water-loving outer surface." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It lets water carry the drop" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "With its oily tails buried inside the grease drop and its charged heads facing outward, soap gives the grease a water-loving coat. Rinsing water pulls on those charged heads and carries the intact grease drop off the plate."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

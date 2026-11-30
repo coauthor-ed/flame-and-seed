@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-0702-20",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "four-nerve-sabotage-failure-modes",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Each case below disrupts a different link in the nerve chain. Sort each case into the failure mode it produces."
+  },
+  "categories": [
+    { "id": "start", "label": { "en": "Blocked wave initiation" } },
+    { "id": "oneway", "label": { "en": "Bidirectional ringing" } },
+    { "id": "speed", "label": { "en": "Slowed signal speed" } },
+    { "id": "gap", "label": { "en": "Interrupted cell-to-cell relay" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Pufferfish liver toxin plugs voltage-triggered sodium pores." }, "correctCategoryId": "start" },
+    { "id": "chip-2", "text": { "en": "Shellfish poison jams sodium entry channels at sensory tips." }, "correctCategoryId": "start" },
+    { "id": "chip-3", "text": { "en": "Sodium channels reopen immediately with zero recovery time." }, "correctCategoryId": "oneway" },
+    { "id": "chip-4", "text": { "en": "Newly fired axon spots excite the membrane right behind them." }, "correctCategoryId": "oneway" },
+    { "id": "chip-5", "text": { "en": "Disease strips the insulating myelin sleeve off motor axons." }, "correctCategoryId": "speed" },
+    { "id": "chip-6", "text": { "en": "Thin bare nerves refire at every spot instead of leaping across sleeves." }, "correctCategoryId": "speed" },
+    { "id": "chip-7", "text": { "en": "Botulism toxin acts at the synapse and blocks the chemical signal." }, "correctCategoryId": "gap" },
+    { "id": "chip-8", "text": { "en": "Emptied vesicles release no chemical across the synapse." }, "correctCategoryId": "gap" }
+  ],
+  "explanation": {
+    "en": "Plugging sodium gates stops action potentials from starting. Removing the refractory lockout lets waves run backward and ring. Losing myelin forces slow spot-by-spot refiring, while blocking release at a synapse stops neurotransmitter crossing it."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

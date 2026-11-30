@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-05-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-05-01/blk-l04-05-01-s00-open.md",
+  "image": {
+    "src": "media/L02-04-02/open-bg.jpg",
+    "alt": "A courtyard cooking platform at dusk, a low brick hearth top across the width."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-05-01/PaneerOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

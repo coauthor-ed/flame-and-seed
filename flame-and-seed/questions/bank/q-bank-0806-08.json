@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0806-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "archaeal-wall-lacks-peptidoglycan-antibiotic-target",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An antibiotic blocks bacterial cell-wall building in a dish at body temperature, yet an archaeon keeps growing there. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its nucleus blocks the drug" },
+      "isCorrect": false,
+      "feedback": { "en": "Archaea are prokaryotes without a nucleus. The antibiotic misses the archaeon because its cell wall is built differently." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It lacks any cell wall at all" },
+      "isCorrect": false,
+      "feedback": { "en": "Archaea do have cell walls, but their walls are made of different materials without peptidoglycan." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its wall lacks peptidoglycan" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its ribosomes destroy the drug" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes build proteins, not break down cell-wall antibiotics. The drug fails because the archaeal wall has no peptidoglycan target." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Many antibiotics target peptidoglycan in bacterial cell walls. Because archaeal walls lack peptidoglycan, those drugs miss archaea."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

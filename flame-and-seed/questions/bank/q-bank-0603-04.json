@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-0603-04",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "code-word-length-and-overlap-grid",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Compare three possible mRNA codes for building proteins from twenty amino acids using four letters. For each test row, predict Yes or No under each code design."
+  },
+  "columns": [
+    {
+      "id": "two-let",
+      "label": { "en": "Two-letter, no overlap" },
+      "note": { "en": "Codons are two letters long, read two at a time." }
+    },
+    {
+      "id": "three-ov",
+      "label": { "en": "Three-letter, overlapping" },
+      "note": { "en": "Codons are three letters long, each sharing two letters with the next." }
+    },
+    {
+      "id": "three-real",
+      "label": { "en": "Three-letter, no overlap" },
+      "note": { "en": "Codons are three letters long, read three at a time." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Can give all twenty amino acids their own codon" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Lets any amino acid sit next to any other in a chain" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Leaves spare words beyond the twenty amino acids" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Keeps a one-letter change to a single codon" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "two-let": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" },
+    "three-ov": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "no" },
+    "three-real": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "two-let": {
+      "en": "Two-letter codons give only sixteen words, so four amino acids go unnamed and zero spare words exist. Because codons do not overlap, any bead can follow any other and one letter hit stays in one codon."
+    },
+    "three-ov": {
+      "en": "Three letters give sixty-four triplets with spare words, but overlapping locks adjacent beads together and makes a one-letter change alter three codons at once."
+    },
+    "three-real": {
+      "en": "Non-overlapping three-letter codons provide sixty-four words (leaving forty-four spare), allow any bead order, and confine a one-letter change to one codon."
+    }
+  },
+  "explanation": {
+    "en": "Only a non-overlapping three-letter code passes all four tests: it names all twenty amino acids, leaves spare codons, permits any sequence, and isolates a single-letter change to one codon."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

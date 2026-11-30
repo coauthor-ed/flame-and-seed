@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0405-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "water-cohesion-drives-oily-core",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When a protein chain drops into water, its oily side chains gather inside the core. What drives them inward?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water actively pushes oil out" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water molecules do not push oily side chains away. Instead, water molecules pull strongly on each other with hydrogen bonds, squeezing the oily beads together inside." },
+      "probe": { "en": "In Book 2, when ghee and water stayed separate in a glass, what pull between water molecules kept the two layers apart?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oily beads push water outward" },
+      "isCorrect": false,
+      "feedback": { "en": "Oily side chains have no strong pull to push water outward. It is water pulling strongly on neighbouring water molecules that squeezes the oily beads into the middle." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water's own pull squeezes oil" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oily beads are heavier and sink" },
+      "isCorrect": false,
+      "feedback": { "en": "Weight does not pull oily side chains into the centre of a folded protein. Water molecules pulling tightly on each other squeeze the oily beads together out of the water." },
+      "whatIf": { "text": { "en": "Suppose oily beads gathered in the middle only because they were heavier. Then turning off water's squeeze in Kabir's world would still let the oily beads sink into a core. That does not happen: without water's squeeze, the chain wanders into a loose tangle." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water forms covalent bonds with itself around the chain, walling the oily beads inside a box." },
+      "feedback": { "en": "Water molecules pull on each other with hydrogen bonds, not covalent bonds between separate molecules. That strong hydrogen-bond network squeezes the oily beads together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water pulls strongly on itself only after two cysteine beads form a sulphur bridge to drag the oily beads to the centre." },
+      "feedback": { "en": "Water's squeeze is the biggest push and happens first, even on chains with no cysteine at all. A sulphur bridge only locks a fold after two cysteines meet." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water molecules pull strongly on each other by hydrogen bonds, squeezing nonpolar oily beads out of water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Water molecules pull strongly on each other through hydrogen bonds, so nonpolar oily side chains are squeezed together into the core while polar side chains stay outside in water. That water squeeze is the biggest push in folding."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

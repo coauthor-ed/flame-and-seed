@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0406-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "leftover-coupled-fall-becomes-heat",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A cell couples one huge energy fall directly to one small uphill job. What happens to the extra energy beyond the job?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It turns straight into heat" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stays saved as spare change" },
+      "isCorrect": false,
+      "feedback": { "en": "Coupling cannot pocket unused leftovers from a single payment. Whatever part of a coupled fall the small lift does not take leaves as heat." },
+      "whatIf": { "text": { "en": "Suppose a cell could keep leftover energy from a coupled fall as spare change. Then paying small jobs with whole glucose falls would leave the shop cool. That does not happen: the shop thermometer climbs to 60 degrees in a minute." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It vanishes once the job ends" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy never disappears into nothing. The part of the fall that the small job does not use turns into heat and warms the surroundings." },
+      "probe": { "en": "In Book 1, when a marble slowed down on a rough track, where did its missing height energy actually go?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It does far more useful work" },
+      "isCorrect": false,
+      "misconception": "bigger-fall-catches-more",
+      "feedback": { "en": "A bigger fall coupled to one small lift does not produce extra useful work. One part pays for the job, and the unmatched leftover becomes heat." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Leftover energy cannot be saved by coupling, so the share not used by the lift turns to heat." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Leftover energy becomes heat only because glucose burns with a tiny flame inside cells." },
+      "feedback": { "en": "A live seed has no flame. Even without fire, any coupled fall larger than the lift turns its unmatched energy into heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Coupling wastes extra energy as heat only when the cell runs the uphill job too fast to save it." },
+      "feedback": { "en": "Slowing the job down does not save mismatched energy. Whenever one huge fall pays for one small lift, the extra share becomes heat." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Coupling transfers only the share needed for the small uphill job and cannot save the rest as change. Because energy is conserved, all the leftover energy turns straight into heat."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

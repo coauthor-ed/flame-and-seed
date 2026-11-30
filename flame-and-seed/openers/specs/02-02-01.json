@@ -1,0 +1,97 @@
+{
+ "lesson": "02-02-01",
+ "name": "BalloonOpener",
+ "kind": "BLD",
+ "motif": "spread",
+ "lighting": "day",
+ "question": "Why do four balloons never lie flat?",
+ "hook": "Four balloons tied at one knot refuse to lie in one plane.",
+ "alt": "A terrace at evening, a plain low parapet wall across the width.",
+ "aria": "Opening film. Four long balloons are tied at one knot. They spring apart and settle pointing to the four corners of a pyramid, never flat. Kabir peers at them. The question appears: Why do four balloons never lie flat?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian rooftop terrace at golden evening, a soft pink and orange sky behind, a water tank and a clothesline pole at the far left. A plain whitewashed parapet wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm pink, orange, whitewash, evening gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "four balloons tied at a knot, lying flat"
+  ],
+  [
+   1.6,
+   "they spring apart"
+  ],
+  [
+   3.0,
+   "they settle pointing at four corners"
+  ],
+  [
+   4.0,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    352
+   ],
+   {
+    "t0": 3.0,
+    "r": 110,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.0,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   0.8,
+   672,
+   360,
+   1.45
+  ],
+  [
+   6.5,
+   672,
+   360,
+   1.45
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: four long balloons tied at a knot on the parapet top. They lie flat (two each way), spring apart at 1.6 s and settle pointing up, down-left, down-right and at the viewer",
+ "shifted": -166
+}

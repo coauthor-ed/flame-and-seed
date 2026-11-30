@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0901-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "wall-needed-so-parts-and-coins-stay-together",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Kabir puts a working tape, ribosomes, enzymes, and sugar together in open water with no bilayer wall. Why does the loop fail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Parts and coins drift apart" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water snaps the DNA tape apart" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA stays intact inside watery cell fluid without snapping apart. Without a wall, the problem is that the parts spread out into the surrounding water." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sugar stops giving off energy" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar can still react in open water. Without a wall, any energy or coins released simply float away instead of paying local machines." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ribosomes cannot touch sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes work in watery cell fluid and do not use sugar directly. They need ATP coins kept close by a bilayer wall." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A living loop needs a wall so its tape, machines, and ATP coins stay together instead of drifting apart in open water."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

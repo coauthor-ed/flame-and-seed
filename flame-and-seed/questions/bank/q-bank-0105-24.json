@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-24",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "proton-count-fixes-te-i",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Tellurium has 52 protons and slightly more mass than iodine (53 protons). Which order puts both in their true families?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Iodine first, by smaller mass" },
+      "isCorrect": false,
+      "misconception": "mass-orders-the-table",
+      "feedback": { "en": "Strict mass order puts iodine in the oxygen family and tellurium in the fluorine family, where neither fits. Counting protons puts both in their real families." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Either order works the same" },
+      "isCorrect": false,
+      "feedback": { "en": "Swapping the two moves iodine and tellurium into different columns with different outer electrons. Only one order matches how they behave." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither: leave a gap for both" },
+      "isCorrect": false,
+      "feedback": { "en": "Mendeleev left gaps for elements not yet found, like gallium under aluminium. Tellurium and iodine were both known; only their order had to follow protons." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Tellurium first, by protons" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The periodic table is ordered by proton count, because proton count fixes the outer electrons that set an element's family. Putting tellurium (52) before iodine (53) lands both in their true columns."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

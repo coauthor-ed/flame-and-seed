@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0701-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pancreas-clusters-sense-glucose-directly",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "After breakfast, blood glucose rises. How do the insulin-making cells in the pancreas detect that it is time to release insulin?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A brain nerve alerts them first" },
+      "isCorrect": false,
+      "feedback": { "en": "The brain does not need to send a nerve signal first. Each pancreas cluster measures the blood glucose level on its own." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose enters them directly" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Adrenaline warns the pancreas" },
+      "isCorrect": false,
+      "feedback": { "en": "Adrenaline is released during a fright and raises blood sugar. The pancreas senses blood glucose directly after meals." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Liver cells send them a hormone" },
+      "isCorrect": false,
+      "feedback": { "en": "The liver responds to pancreas hormones; it does not tell the pancreas when blood sugar has risen." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Pancreas cell clusters sense blood glucose directly: glucose enters them through carriers, and its level sets how much insulin they release."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

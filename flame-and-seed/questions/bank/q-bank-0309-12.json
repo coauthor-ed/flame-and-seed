@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0309-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "daniell-cell-closed-loop-why-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A Daniell cell has zinc in zinc sulphate on the left and copper in copper sulphate on the right. A wire runs through a lamp, and a salt bridge joins the beakers. Put the steps of its closed loop in causal order, and set aside any card that does not happen."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Released electrons travel along the external wire from the zinc strip through the lamp to the copper strip." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ions cross the salt bridge between the two beakers so both solutions stay electrically neutral and flow continues." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Because zinc sits higher than copper on the reactivity series, zinc atoms give up electrons and enter the left beaker as zinc ions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "At the copper strip, copper ions from the right beaker accept those arriving electrons and plate out as solid copper metal." }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Free electrons swim back through the wet salt bridge from the copper beaker to the zinc beaker." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Copper atoms dissolve off the copper strip while zinc ions plate out onto the zinc strip." }
+    }
+  ],
+  "explanation": {
+    "en": "Zinc sits higher than copper, so zinc atoms release electrons and enter the left beaker as ions. Those electrons light the lamp and reduce copper ions onto the copper strip, while ions cross the salt bridge to balance charge. Free electrons never swim through the salt bridge, and copper plates out rather than dissolving."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

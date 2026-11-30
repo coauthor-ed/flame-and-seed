@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-09-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-09-02/blk-l03-09-02-s00-open.md",
+  "image": {
+    "src": "media/L03-09-02/open-bg.jpg",
+    "alt": "A hobby workbench in a garage in the afternoon, a plain wooden bench top."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L03-09-02/MeterOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

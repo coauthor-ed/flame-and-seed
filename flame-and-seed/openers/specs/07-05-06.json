@@ -1,0 +1,147 @@
+{
+ "lesson": "07-05-06",
+ "kind": "biology (L05)",
+ "name": "ThermostatOpener",
+ "motif": "bimetal-bend",
+ "lighting": "day",
+ "question": "Is a geyser thermostat alive by our Ledger?",
+ "hook": "A two-layer strip bends in the heat, presses a switch, and the heater flame drops low.",
+ "alt": "A bathroom with white tiled walls, a plain tiled shelf across the width.",
+ "aria": "Opening film. On the tiled shelf a small heater burns beside a thin two-layer metal strip, wired to a switch. As the heat rises the strip bends, presses the switch, and the heater flame drops low. As it cools the strip straightens, lets go of the switch, and the flame comes back. A thermometer follows the heat up and down. Kabir watches. The question appears: Is a geyser thermostat alive by our Ledger?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A white tiled bathroom wall with a small frosted window high at the far right letting in pale light. A plain towel rail at the far left with one folded plain white towel. In the foreground a plain white tiled shelf, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with a row of small square white tiles. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: tile white, soft aqua, pale grey, warm light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a heater and a thin strip"
+  ],
+  [
+   1,
+   "the strip bends in the heat"
+  ],
+  [
+   3,
+   "it flips the switch, the flame dims"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   5.2,
+   "it cools and straightens"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "heat",
+   [
+    540,
+    562
+   ],
+   {
+    "w": 120,
+    "n": 5,
+    "h": 35,
+    "t0": 0.4,
+    "light": 100
+   }
+  ],
+  [
+   "thermo",
+   [
+    880,
+    562
+   ],
+   {
+    "h": 200,
+    "level": [
+     [
+      0.8,
+      0.2
+     ],
+     [
+      3,
+      0.85
+     ],
+     [
+      3.6,
+      0.85
+     ],
+     [
+      5.2,
+      0.4
+     ]
+    ],
+    "tone": "flame",
+    "mark": 0.85,
+    "id": "thermo"
+   }
+  ],
+  [
+   "ring",
+   [
+    700,
+    410
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a thin bent strip (lite over warm) at [710,470] that bends upward from 1.0 s to 3.0 s, taps a small switch (gold) at 3.0 s, and straightens again by 5.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 10,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

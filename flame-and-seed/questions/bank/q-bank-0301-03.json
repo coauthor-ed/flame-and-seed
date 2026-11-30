@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0301-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "soda-in-water-kills-stored-gas",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Kabir thinks baking soda holds carbon dioxide gas hidden inside the white powder, waiting to escape whenever it gets wet. Ajji drops a spoon of soda into plain water, and only a bubble or two appears before it stops. What does this test show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Gas forms when soda and acid re-grip, not from storage inside." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fizzing in nimbu juice already proved the hidden-gas idea right." },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "A result that fits a guess does not prove it when another idea explains it too. Plain water tests the hidden-gas guess and breaks it." },
+      "whatIf": { "text": { "en": "Suppose fizzing in nimbu juice proved the gas was hidden inside dry soda. Then plain water should release the same hidden gas when it wets the powder. That does not happen: soda in plain water gives only a slow bubble or two." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Plain water is too thick to let hidden bubbles push their way out." },
+      "isCorrect": false,
+      "misconception": "products-hiding-inside-reactants",
+      "feedback": { "en": "Water and nimbu juice flow almost the same way. Switching to nimbu juice gives a violent fizz because the acid supplies hydrogen needed to make the gas." },
+      "probe": { "en": "If gas were already hiding inside dry soda, why did switching from plain water to nimbu juice suddenly produce a violent fizz?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soda dissolved and vanished before trapped gas could get out." },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-dissolving",
+      "feedback": { "en": "Dissolving does not make substances vanish, and soda also dissolves in nimbu juice. The difference is that acid reacts with soda to build carbon dioxide." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Plain water never lets any gas escape from a liquid, so only nimbu juice can build carbon dioxide." },
+      "feedback": { "en": "Gases escape from plain water easily, as in fizzy drinks. Soda did not fizz in water because no acid was there to re-grip with it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Soda only makes gas in nimbu juice because dry powders cannot hold any atoms of carbon or oxygen inside." },
+      "feedback": { "en": "Baking soda does contain carbon and oxygen atoms, but they are gripped in the solid compound, not stored as free carbon dioxide gas." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "If gas were stored in the powder, plain water would free it; violent fizz needs the acid to re-grip." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "If carbon dioxide were hiding in baking soda, wetting the powder with plain water would release it. Violent fizz happens only with acid, showing the gas is built when soda and acid atoms re-grip."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

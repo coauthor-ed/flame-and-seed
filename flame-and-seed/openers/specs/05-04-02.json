@@ -1,0 +1,102 @@
+{
+ "lesson": "05-04-02",
+ "kind": "biology (L05)",
+ "name": "DockBayOpener",
+ "motif": "fit-and-cut",
+ "lighting": "day",
+ "question": "What is a protein with a pocket called?",
+ "hook": "A round piece and a square piece bounce off a pocket; the right one fits and is snipped in two.",
+ "alt": "A quiet river jetty at early morning, a plain wooden jetty edge across the width.",
+ "aria": "Opening film. A big green folded blob sits on the pier with a pocket in its top. A round blue piece and a square warm piece drift in, knock on it and bounce away. A piece of two gold beads drifts in and fits the pocket. The pocket closes on it, a spark, and the two beads come apart. Ajji points. The question appears: What is a protein with a pocket called?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet river jetty at early morning, calm water, a pale mist, a hazy far bank, a wooden bollard at the far left. A plain wooden jetty edge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: river blue, plank brown, morning mist. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a folded blob with a pocket"
+  ],
+  [
+   1.2,
+   "round and square pieces bounce out"
+  ],
+  [
+   2.8,
+   "the right piece fits"
+  ],
+  [
+   3.6,
+   "the pocket closes and snips it in two"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    438
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a big folded blob (leaf tone, 240 wide) at [672,380] with a pocket cut into its top; a round piece (water) and a square piece (warm) drift in at 1.2 and 2.0 s and bounce out; a two-bead piece (gold) drifts in at 2.8 s and sits in the pocket; the pocket narrows at 3.6 s, a small spark, and the two beads part",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 58,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

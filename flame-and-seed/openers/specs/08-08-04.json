@@ -1,0 +1,102 @@
+{
+ "lesson": "08-08-04",
+ "kind": "biology (L05)",
+ "name": "BiomesOpener",
+ "motif": "rain-bars",
+ "lighting": "day",
+ "question": "Can you name the place from its rain?",
+ "hook": "Twelve rain bars shrink month by month and the leafy tree turns into a cactus.",
+ "alt": "A geography classroom, a long plain teacher's table across the width.",
+ "aria": "Opening film. On the open ground a chart rises: twelve blue bars of rain, one for each month, and a red line for warmth. A broad leafy tree grows beside it. Then the rain bars shrink, month by month, to stubs, the warmth line lifts, and the tree thins and turns into a cactus. Ajji points. The question appears: Can you name the place from its rain?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright geography classroom with a big plain pale wall and two tall windows of daylight. A plain empty wall board at the left and a plain empty pinboard at the right. In the foreground a long teacher's table, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with plain wooden panels. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: pale cream, window blue, wood brown, soft green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "an empty table"
+  ],
+  [
+   1.0,
+   "twelve rain bars rise"
+  ],
+  [
+   2.0,
+   "a temperature line is drawn"
+  ],
+  [
+   3.6,
+   "a plant that fits appears"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    458
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: twelve thin bars (water) of different heights at y 520 from x 400 to x 860 rising from 1.0 to 3.0 s; a curved line (flame) drawn across above them from 2.0 s; a small plant shape (leaf) at [940,500] fades in at 3.6 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 78,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

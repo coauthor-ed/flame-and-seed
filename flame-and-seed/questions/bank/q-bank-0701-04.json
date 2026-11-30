@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-0701-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "one-to-one-relay-requires-huge-gland",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Suppose a liver cell's relay had no amplification, so one blood messenger could switch on only one phosphorylase enzyme at the end. Why could a real body not run on a one-to-one relay during a sudden fright?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A tiny gland could never ship millions of hormone molecules per cell in seconds without growing huge." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each blood messenger would have to break straight through the liver cell membrane to reach the sugar bank." },
+      "feedback": { "en": "Even a one-to-one relay still uses a surface receptor on the outside. The problem is weak output per messenger, not entering the cell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A one-to-one chain would still make each liver cell dump its whole sugar bank, flooding the blood." },
+      "feedback": { "en": "Without amplification, one messenger switches on only one enzyme and frees just two glucose beads, far too little to flood the blood." },
+      "probe": { "en": "In Kabir's one-to-one relay simulation, how many glucose beads left per messenger compared with the real relay?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "G proteins inside the cell could no longer change shape when an outer receptor bends at the membrane." },
+      "feedback": { "en": "G proteins still change shape on a one-to-one chain, but activating just one copy at each step gives almost no glucose output." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Matching the real sugar flood fails because one-to-one relays run backward toward the gland." },
+      "feedback": { "en": "Relays still run inward from the receptor without amplification; they just fail to multiply the signal." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A tiny gland falls short because every receptor destroys its messenger on contact." },
+      "feedback": { "en": "The problem is not destroyed messengers; it is that one enzyme per messenger releases far too little glucose." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Millions more messengers are needed because nothing multiplies the signal inside the cell." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "With a one-to-one relay, one messenger produces only two glucose beads. To release two million beads per cell in seconds, the gland would have to ship millions of messengers and grow as big as the liver."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

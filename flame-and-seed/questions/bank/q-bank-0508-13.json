@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0508-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "pasteur-effect-air-cuts-sugar-gulping",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Air is bubbled into a sealed fermenting yeast flask. What happens to alcohol production and sugar used per gram grown?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Alcohol stops; sugar use drops" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Alcohol rises; sugar use drops" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding oxygen turns on the powerhouse, which sends pyruvate to carbon dioxide and water instead of ethanol. Alcohol production stops rather than rising." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Alcohol stops; sugar use rises" },
+      "isCorrect": false,
+      "misconception": "aerobic-burns-more-sugar",
+      "feedback": { "en": "With oxygen, yeast gets about thirty ATP per glucose instead of two. Because each glucose gives far more ATP, the yeast needs much less sugar per gram of growth." },
+      "whatIf": { "text": { "en": "Suppose sugar used per gram of new yeast rose when air was added. Then earning thirty ATP per glucose would force yeast to spend more sugar than earning two ATP per glucose. That does not happen: Pasteur weighed far less sugar used per gram of new yeast in air." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing changes; yeast ferments" },
+      "isCorrect": false,
+      "feedback": { "en": "Normal yeast switches pipelines as soon as oxygen arrives. It stops fermenting sugar to ethanol and runs the aerobic powerhouse instead." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen lets yeast make thirty ATP per glucose directly inside fermentation, so no alcohol forms and sugar use drops." },
+      "feedback": { "en": "Fermentation itself never makes thirty ATP; oxygen lets the mitochondrial powerhouse run instead of fermentation." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen turns on the powerhouse for about thirty ATP per glucose, so yeast sips sugar instead of making ethanol." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen bubbles react with ethanol in the flask to turn it back into sugar, lowering how much fresh sugar the yeast needs." },
+      "feedback": { "en": "Oxygen does not turn ethanol back into sugar; oxygen accepts electrons at the end of the powerhouse chain so pyruvate no longer takes them to make ethanol." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In the Pasteur effect, adding air lets yeast switch to aerobic respiration, earning about thirty ATP per glucose instead of two. Ethanol production stops, and yeast needs far less sugar per gram of new growth."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

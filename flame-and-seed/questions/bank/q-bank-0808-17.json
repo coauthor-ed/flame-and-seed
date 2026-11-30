@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0808-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "burning-fossil-carbon-opens-slow-loop",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Coal and oil formed from ancient plants and plankton buried before rotting. What happens when people burn them quickly today?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Old carbon floods back as CO2" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Burning destroys ancient carbon" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning never destroys carbon atoms. It joins buried carbon with oxygen from air and releases carbon dioxide gas." },
+      "whatIf": { "text": { "en": "Suppose burning coal destroyed its carbon atoms. Then burning fossil fuels would leave atmospheric carbon dioxide unchanged, yet measured carbon dioxide has climbed steadily since 1800." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Leaves use up all new CO2 fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaves are capped by water, usable nitrogen, and RuBisCO's slow pace. Carbon dioxide has climbed for two centuries because plants cannot absorb it fast enough." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rock swallows the gas at once" },
+      "isCorrect": false,
+      "feedback": { "en": "Shells and rock lock carbon away over millions of years, far slower than factories and engines burn fossil fuels today." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Coal carbon enters air as gas since burning makes brand-new carbon atoms." },
+      "feedback": { "en": "Atoms are never created during burning. The carbon dioxide comes from ancient carbon atoms that were buried underground for millions of years." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Fossil burning adds carbon dioxide faster since ancient plants held extra oxygen." },
+      "feedback": { "en": "Burning joins buried carbon with oxygen from today's air. The surge happens because centuries of burning release carbon banked over millions of years." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Burning joins buried carbon with oxygen faster than Earth loops can absorb it." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Burning coal and oil opens the slow loop's return valve by hand. Buried carbon joins oxygen into carbon dioxide faster than leaves, sea, and rock can absorb it."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

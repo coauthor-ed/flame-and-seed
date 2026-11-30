@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0805-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "resistance-helps-only-with-drug",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A ward stops using one antibiotic for a year. If resistance costs a little speed, what happens to the resistant share?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each one turns back to ordinary" },
+      "isCorrect": false,
+      "misconception": "individuals-evolve",
+      "feedback": { "en": "A bacterium keeps the spelling it was born with. Only the share can change, and it falls slowly, because the changed ribosome is just a little slower." },
+      "whatIf": { "text": { "en": "Suppose each resistant cell turned back once the drug was gone. Then within a few generations no resistant cells would be left. That is not what is seen: the resistant ones are still there, and their share only falls a little." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rises; resistance always helps" },
+      "isCorrect": false,
+      "feedback": { "en": "Resistance only helps when the drug is there. Without it, the changed ribosome is a little slower, which is a small cost." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Falls a little, slowly" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It stays fixed; nothing changes" },
+      "isCorrect": false,
+      "misconception": "every-change-is-adaptation",
+      "feedback": { "en": "Chance and the small cost of the slip still act every generation. The share wanders and slips down; it does not freeze." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without the drug, resistance gives no advantage, and the changed ribosome is a little slower." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Bacteria stop making what they do not need." },
+      "feedback": { "en": "A bacterium cannot choose its genes. It is born with the spelling its parent had." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Once a gene is common, nothing can lower its share." },
+      "feedback": { "en": "Small costs and chance still change shares each generation, even with no drug." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The drug is the selector. Without it, resistance has no advantage and costs a little speed, so the resistant share slowly slips down."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

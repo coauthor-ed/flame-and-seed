@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-03-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.2 The chemist's dozen - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0302-01.json", "type": "mcq-single@2", "topicId": "mixed-sack-breaks-weigh-and-divide", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-02-01.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-02.json", "type": "mcq-single@2", "topicId": "why-water-is-1-to-8-by-mass", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-02-01.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-03.json", "type": "mcq-single@2", "topicId": "chlorine-35-5-from-two-isotopes", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-02-01.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-04.json", "type": "mcq-single@2", "topicId": "relative-atomic-mass-has-no-unit", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-03-02-01.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-05.json", "type": "mcq-single@2", "topicId": "why-avogadros-number-is-huge", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-02-02.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-06.json", "type": "mcq-single@2", "topicId": "equal-grams-different-atom-counts", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-02-02.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-07.json", "type": "mcq-single@2", "topicId": "mole-of-laddoos-scale-sense", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-03-02-02.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-08.json", "type": "sequence-order@1", "topicId": "why-mole-bridges-atoms-and-balance", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-02-02.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-09.json", "type": "mcq-single@2", "topicId": "equal-moles-different-molar-mass", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-02-03.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-10.json", "type": "mcq-single@2", "topicId": "front-numbers-are-moles-not-grams", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-02-03.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-11.json", "type": "mcq-single@2", "topicId": "molar-mass-is-per-molecule-not-sample", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-03-02-03.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-12.json", "type": "predict-grid@1", "topicId": "real-atom-masses-vs-equal-mass-world", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-03-02-03.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-13.json", "type": "mcq-single@2", "topicId": "adding-excess-makes-no-extra-product", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-02-04.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-14.json", "type": "mcq-single@2", "topicId": "smallest-stock-not-always-limiting", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-03-02-04.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-15.json", "type": "mcq-single@2", "topicId": "sealed-vs-open-seed-limiting-reagent", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-02-04.json", "chapterId": "flame-and-seed/mod-03-02"},
+    {"ref": "questions/bank/q-bank-0302-16.json", "type": "mcq-single@2", "topicId": "equal-moles-fixed-recipe-leftover", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-03-02-04.json", "chapterId": "flame-and-seed/mod-03-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

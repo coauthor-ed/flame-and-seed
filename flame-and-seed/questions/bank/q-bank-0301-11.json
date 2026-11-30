@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0301-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "overlapping-families-chemists-labels",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "Kabir puts 2 H2 + O2 gives 2 H2O under combination, because two gases join into one substance. His friend puts the same burning hydrogen under combustion, because a fuel joins oxygen fast with heat and light. Who sorted it right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only Kabir: nature places every chemical reaction into one strict family." },
+      "isCorrect": false,
+      "feedback": { "en": "Nature does not sort reactions into boxes; chemists use family names for convenience. Two gases joining while burning with oxygen fits both labels." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both: families are chemists' labels, so one equation can fit two." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only his friend: any reaction using oxygen belongs only to combustion." },
+      "isCorrect": false,
+      "feedback": { "en": "Some reactions with oxygen are slow combinations with no flame, and fast burning of hydrogen also joins two elements into one compound." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither: burning hydrogen uses no oil or wax, so it fits none of the four." },
+      "isCorrect": false,
+      "feedback": { "en": "Oil and wax are only examples of fuels. Hydrogen is a fuel too, and joining oxygen fast with heat and light is combustion as well as combination." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Reaction families are labels chemists use to spot patterns, not strict boxes in nature. Burning hydrogen joins two substances into one and reacts fast with oxygen giving heat and light, so it fits both combination and combustion."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

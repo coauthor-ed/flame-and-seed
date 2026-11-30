@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0805-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "species-test-is-breeding",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two kinds of moth look exactly alike. They breed in different seasons and never mate with each other. How many species are they?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One: they look the same" },
+      "isCorrect": false,
+      "misconception": "species-by-looks",
+      "feedback": { "en": "Looks are not the test. Cabbage and cauliflower look very different, yet they are one species because they breed together and have fertile young." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two: they keep apart" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "One: they share trees and food" },
+      "isCorrect": false,
+      "feedback": { "en": "Living side by side does not make one species. What counts is whether they breed with each other and have fertile young, and these moths never do." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One, if a lab can make them mate" },
+      "isCorrect": false,
+      "feedback": { "en": "A forced cross in a lab says little. The test is whether the two breed with each other on their own and have fertile young." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "explanation": {
+    "en": "A species is a group that breeds together and has fertile young. Two groups that never mate are two species, however alike they look."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

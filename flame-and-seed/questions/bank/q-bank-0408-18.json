@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0408-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "small-with-small-pinches-and-misses",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "If two small bases, C and T, are forced across from each other in DNA, what happens at that rung?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Rails bulge outward with strain" },
+      "isCorrect": false,
+      "feedback": { "en": "Bulging happens when two big two-ring bases crowd the 2.0 nm gap; two small one-ring bases leave the gap too wide to reach." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same sizes fit and hold cleanly" },
+      "isCorrect": false,
+      "misconception": "like-sized-bases-pair",
+      "feedback": { "en": "Two small one-ring bases are too short to span the 2.0 nm distance between backbones, so they cannot touch or form proper hydrogen bonds." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bases miss and rails pinch in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Four H-bonds jam the two rails" },
+      "isCorrect": false,
+      "feedback": { "en": "Forced C-T bases cannot even reach across the gap cleanly, so they form loose or missing bonds rather than four hydrogen bonds." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Two one-ring bases are too short to span the 2.0 nm gap, so their edges cannot reach to form proper hydrogen bonds and the rails pinch inward."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

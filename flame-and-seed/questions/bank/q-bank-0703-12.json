@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0703-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "species-specific-vs-cross-species-signal-evidence",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A researcher finds that a gut bacterium releases autoinducer-2, a molecule many bacterial species can make. Why does Bonnie Bassler's lesson caution against assuming other species use it as a cross-species census?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Making a molecule does not prove another species has receptors that read it and act on it as a signal." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Other species destroy autoinducer-2 before it leaves the gut, so no neighbour bacterium can ever detect it." },
+      "isCorrect": false,
+      "feedback": { "en": "Autoinducer-2 is not automatically destroyed by neighbours. The missing proof is whether other species actually read it as a census signal rather than treating it as waste." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bacteria only count other species by physically touching cells, so leaked molecules cannot serve as a census." },
+      "isCorrect": false,
+      "misconception": "quorum-needs-cell-contact",
+      "feedback": { "en": "Bacteria count neighbours using leaked signal molecules, not touch. The open question for autoinducer-2 is whether different species have switches that read it as a cross-species census." },
+      "probe": { "en": "When bacteria count their own kind in the squid pouch or on teeth, how does one cell detect how many neighbours are nearby?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cross-species molecules are always too large to cross bacterial cell walls or reach any receptor inside." },
+      "isCorrect": false,
+      "feedback": { "en": "Signal molecules used in quorum sensing are small enough to cross cell walls. The caution is that releasing a molecule is not proof other species use it as a signal." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A molecule counts as a signal only when a receiver reads it and changes behaviour, not just when it is made." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Releasing a molecule is not proof of a signal because each species destroys every molecule made by another kind." },
+      "feedback": { "en": "Other species do not automatically destroy a molecule. The gap is evidence: a census needs proof that other species have working switches that read it and respond." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Showing one species leaks autoinducer-2 cannot prove a census because only squid-pouch bacteria use quorum sensing." },
+      "feedback": { "en": "Many bacteria use quorum sensing, including tooth plaque biofilm makers. The caution is specifically about whether cross-species autoinducer-2 acts as a real signal in other species." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Making and leaking a molecule does not by itself make it a signal; cross-species sensing requires evidence that receiving species detect it and change their gene activity in response."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

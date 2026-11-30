@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0503-04",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "endocytosis-causal-sequence",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A macrophage takes in a bacterium by endocytosis. Put the four steps in causal order, first to last, and set aside any card that does not happen."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "The two wrapping edges meet and fuse closed" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shaped surface proteins grip the bacterium outside the cell" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A closed bubble pinches inside, keeping the bacterium inside a wall room" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The cell's outer bilayer flows around both sides of the bacterium" }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "A channel protein widens to let the bacterium pass straight through the bilayer" }
+    },
+    {
+      "id": "f",
+      "text": { "en": "The bacterium breaks the bilayer open to swim freely in the cell's open room" }
+    }
+  ],
+  "explanation": {
+    "en": "First, surface proteins grip the bacterium, then the fluid bilayer flows around it until its edges meet, fuse, and pinch off a closed bubble. No channel can pass something a thousand times wider than a molecule, and the bilayer seals rather than tearing open."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

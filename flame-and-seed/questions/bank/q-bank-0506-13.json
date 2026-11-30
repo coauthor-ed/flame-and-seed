@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-0506-13",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "emptier-keeps-glycolysis-going",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Three cells start with plenty of glucose. They differ only in what happens to their full NADH. For each cell, predict what you would find after an hour."
+  },
+  "columns": [
+    {
+      "id": "air",
+      "label": { "en": "Air, power plant empties" },
+      "note": { "en": "NADH hands its electrons to the power plant, which passes them down to oxygen." }
+    },
+    {
+      "id": "noair-nothing",
+      "label": { "en": "No air, nothing empties" },
+      "note": { "en": "There is no oxygen, and nothing else takes electrons off NADH." }
+    },
+    {
+      "id": "noair-pyruvate",
+      "label": { "en": "No air, dumped on pyruvate" },
+      "note": { "en": "There is no oxygen, so NADH hands its electrons to pyruvate instead." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Glycolysis is still running after an hour." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The electrons taken from glucose end up on oxygen." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Empty NAD+ keeps coming back for the pipeline." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "air": { "r1": "yes", "r2": "yes", "r3": "yes" },
+    "noair-nothing": { "r1": "no", "r2": "no", "r3": "no" },
+    "noair-pyruvate": { "r1": "yes", "r2": "no", "r3": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "air": { "en": "The power plant takes the electrons and passes them to oxygen, so NAD+ comes back empty and the pipeline keeps running." },
+    "noair-nothing": { "en": "Glucose is still plentiful, but every NAD+ fills and stays full. The filling step has nowhere to put electrons, so glycolysis stops with fuel left over." },
+    "noair-pyruvate": { "en": "No electron reaches oxygen here, yet NAD+ still comes back empty because pyruvate takes the electrons. So glycolysis keeps running without air." }
+  },
+  "explanation": {
+    "en": "Glycolysis keeps going wherever something empties the NADH. Oxygen is one way to empty it, not the only one."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

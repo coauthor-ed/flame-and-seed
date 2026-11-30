@@ -1,0 +1,26 @@
+{
+  "id": "blk-l05-04-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-04-03/blk-l05-04-03-s01.md",
+  "image": {
+    "src": "media/L05-04-03/blk-l05-04-03-s01.jpg",
+    "alt": "A boy drawing two contradictory graphs on a notebook, one rising steadily and one rising then falling off a cliff."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-draws-a": {
+        "x": 0,
+        "y": 0.342,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

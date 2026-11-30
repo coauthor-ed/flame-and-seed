@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0403-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "ester-link-loses-one-water-per-tail",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "One glycerol and three fatty acids join to build one triglyceride. How does the triglyceride's mass compare with those four starting pieces?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Less: three waters came out" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same: all starting atoms stayed" },
+      "isCorrect": false,
+      "misconception": "condensation-keeps-all-atoms",
+      "feedback": { "en": "All atoms are conserved overall, but not all stay inside the triglyceride. Each of the three ester links squeezes out one water molecule, so the fat alone weighs less." },
+      "probe": { "en": "On the fat-builder bench, what did you observe at each join when a fatty acid carboxyl met one of glycerol's hydroxyls?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "More: three new links add mass" },
+      "isCorrect": false,
+      "feedback": { "en": "Forming a chemical bond does not create extra atoms or mass. Building each ester link actually releases a water molecule, lowering the triglyceride's mass." },
+      "whatIf": { "text": { "en": "Suppose forming each ester link added mass instead of releasing atoms. Then nothing would come out when a fatty acid snapped onto glycerol. That does not happen: on the bench, you catch one water molecule escaping at every join, three in total." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Less: one glycerol came off" },
+      "isCorrect": false,
+      "feedback": { "en": "Glycerol does not fall away; it stays as the three-carbon backbone holding all three fatty acid tails together. Only three water molecules leave during building." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each fatty acid tail loses half of its hydrocarbon chain as water when it connects to glycerol." },
+      "feedback": { "en": "The long hydrocarbon tails stay intact. Only an O-H from one end and an H from the other leave as one water molecule at each join." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Three ester links burn away three oxygens and six hydrogens into empty nothing." },
+      "feedback": { "en": "Atoms never vanish into nothing and building a fat is not burning. Those atoms leave intact as three separate water molecules." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "At each of glycerol's three hydroxyls, one O-H and one H leave together as a water molecule to form an ester." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Joining each fatty acid carboxyl to one of glycerol's three hydroxyls squeezes out one water molecule to make an ester link. Because three water molecules leave, the finished triglyceride weighs less than the four starting pieces by the mass of those three waters."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

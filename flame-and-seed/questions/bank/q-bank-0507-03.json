@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0507-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "pyruvate-to-acetyl-coa-fills-nad",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "In the matrix, pyruvate loses one carbon as gas and forms acetyl-CoA. What else happens during that same enzyme step?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Electrons from it fill an NAD+" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oxygen joins it to make water" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "No oxygen touches pyruvate in this step. The carbon is oxidised because it loses electrons to NAD+, not because oxygen joins it." },
+      "probe": { "en": "In glycolysis, no oxygen was used at all. How did a carbon atom on glucose become oxidised there?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Glucose is split into pyruvate" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose was already split into pyruvate in the cytosol during glycolysis, before pyruvate entered the mitochondrion." },
+      "whatIf": { "text": { "en": "Suppose this matrix enzyme split glucose into pyruvate. Then six-carbon glucose would have to enter the matrix and split there, yet glycolysis already split glucose into pyruvate in the cytosol before pyruvate crossed the inner wall." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One direct ATP coin is pressed" },
+      "isCorrect": false,
+      "feedback": { "en": "This matrix step makes zero ATP directly. It strips one carbon dioxide, fills one NAD+, and attaches the remaining two carbons to coenzyme A." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Stripping one carbon dioxide releases two electrons, and NAD+ takes them as CoA binds the remaining two carbons." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Stripping one carbon dioxide forces NAD+ to take electrons because the enzyme needs to use up oxygen inside the matrix." },
+      "feedback": { "en": "No oxygen takes part in converting pyruvate to acetyl-CoA. NAD+ picks up the two electrons directly as carbon dioxide leaves." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Two electrons leave pyruvate for NAD+ because pyruvate was already split from glucose inside the matrix." },
+      "feedback": { "en": "Glucose is split into pyruvate in the cytosol during glycolysis, not inside the mitochondrial matrix." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In the matrix, one enzyme strips one carbon from pyruvate as carbon dioxide, transfers two electrons to NAD+, and attaches the remaining two carbons to coenzyme A to form acetyl-CoA."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

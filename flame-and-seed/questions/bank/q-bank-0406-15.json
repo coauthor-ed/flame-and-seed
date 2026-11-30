@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0406-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "flame-vs-live-seed-in-coins",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Both a flame and a live seed release the same total energy from glucose. How does the flame spend that fall differently?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It breaks the fall into steps" },
+      "isCorrect": false,
+      "feedback": { "en": "A live seed breaks the glucose fall into about thirty small steps. A flame does not use steps at all; it drops the whole fall at once as heat and light." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It catches more work in one step" },
+      "isCorrect": false,
+      "misconception": "bigger-fall-catches-more",
+      "feedback": { "en": "Dropping the whole fall in one big step catches less useful work, not more. Without small steps and coins, the flame's fall goes straight to heat and light." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It drops the whole fall at once" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It recharges ADP in one step" },
+      "isCorrect": false,
+      "feedback": { "en": "A flame does not carry ADP or recharge ATP coins. Only a living cell breaks the glucose fall into small steps to recharge ATP." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A live seed breaks the big glucose fall into about thirty small steps to recharge ATP coins. A flame skips the small steps and spends the whole glucose fall at once as heat and light."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

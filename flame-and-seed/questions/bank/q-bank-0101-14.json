@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0101-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "fixed-recipe-means-grains",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sea salt and mine salt always hold their two elements in the same ratio by mass. What does this fixed recipe suggest?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A mixture, in fixed amounts"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A mixture can be made in any amounts, like more or less sugar in tea. A fixed recipe is the mark of a compound."
+      },
+      "misconception": "mixture-is-compound"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Matter can be cut finer forever"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If matter could be cut forever, any ratio would work and recipes would be free. Salt always comes out the same."
+      },
+      "misconception": "matter-divisible-forever"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Nothing: no one sees the grains"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A balance can give evidence for things too small to see. A fixed ratio, again and again, is such evidence."
+      },
+      "misconception": "only-seen-counts"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Matter comes in whole grains"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "You cannot use half a grain, so grains join in whole numbers and the recipe by mass is fixed. Smooth matter would allow any recipe."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

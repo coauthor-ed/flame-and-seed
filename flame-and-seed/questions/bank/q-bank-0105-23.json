@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-23",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "flame-colour-from-shell-drops",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Four unknown powders go into a stove flame and give four different colours. What causes those four colours?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each atom's fixed shell gaps" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "How hot the flame burned each" },
+      "isCorrect": false,
+      "misconception": "flame-colour-from-heat",
+      "feedback": { "en": "Flame heat does not set an element's colour. Sodium gives the same bright yellow whether the stove flame is low or high." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Size of the pinch dropped in" },
+      "isCorrect": false,
+      "feedback": { "en": "A bigger pinch makes the flash brighter and longer, not a different colour. Even a tiny pinch of kitchen salt still gives yellow." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The colour of each dry powder" },
+      "isCorrect": false,
+      "feedback": { "en": "Five of Ajji's powders looked plain white, yet they gave yellow, lilac, brick-red and apple-green flames. The colour comes from electron drops inside the atom." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In each element, electrons can sit only on fixed shells, and each drop between shells gives out one colour of light. Different elements have different shell gaps, so they give different flame colours."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

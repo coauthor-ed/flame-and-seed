@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0804-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "why-100-percent-sickle-hurts-population-even-with-malaria",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In the malaria simulation, Kabir pushes the sickle allele frequency very high. What happens to total child deaths, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Deaths drop; malaria vanishes" },
+      "isCorrect": false,
+      "feedback": { "en": "Pushing the sickle allele very high increases the share of children born with two sickle copies, causing far more sickle disease deaths." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Deaths drop; all children safe" },
+      "isCorrect": false,
+      "feedback": { "en": "Only one-copy carriers are protected without disease. When the allele becomes very common, many children inherit two copies and develop sickle cell disease." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Deaths stay flat; harms cancel" },
+      "isCorrect": false,
+      "feedback": { "en": "At very high sickle frequency, two-copy sickle disease deaths surge far above the malaria deaths prevented, so total child deaths climb." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Deaths rise; two-copy surge" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "When the sickle allele becomes very common, far more children inherit two copies and suffer fatal sickle cell disease. Those extra deaths outweigh malaria protection, so total child deaths rise."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

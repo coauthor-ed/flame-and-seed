@@ -1,0 +1,97 @@
+{
+ "lesson": "04-01-04",
+ "kind": "chemistry (L04)",
+ "name": "SkeletonOpener",
+ "motif": "zigzag",
+ "lighting": "day",
+ "question": "How many carbons hide in this zigzag?",
+ "hook": "A zigzag line is drawn across the board, and a bright dot lights at every corner.",
+ "alt": "A classroom in the afternoon, a big plain green blackboard behind a long wooden teacher's desk.",
+ "aria": "Opening film. A zigzag line is drawn across a blackboard with four bends. A bright dot lights at each corner and each end, one by one. Ajji points at the board. The question appears: How many carbons hide in this zigzag?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian classroom in the afternoon, a big plain dark green blackboard on the back wall, tall windows with white light on the right. A plain wooden teacher's desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: board green, wood brown, chalk white, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "a zigzag line is drawn left to right"
+  ],
+  [
+   3.4,
+   "a gold dot lights at each corner, one by one"
+  ],
+  [
+   5.0,
+   "Ajji slides in, pointing"
+  ],
+  [
+   5.6,
+   "ring on the last corner"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    880,
+    308
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a chalk zigzag (lite stroke over a thin dark under-stroke) of five points from x 470 to 880 alternating y 370 and 290, drawn left to right from 0.8 to 3.0 s; then a gold dot (r 12) lights at each of the five points one by one from 3.4 to 4.8 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   338,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   344,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 8
+}

@@ -1,0 +1,142 @@
+{
+ "lesson": "08-02-01",
+ "kind": "biology (L05)",
+ "name": "PeaGardenOpener",
+ "motif": "cross-peas",
+ "lighting": "day",
+ "question": "What rules decide traits from two parents?",
+ "hook": "Pollen crosses from a tall plant to a short one and the seeds grow tall.",
+ "alt": "A monastery garden in spring, a plain stone garden wall across the width, pea rows behind.",
+ "aria": "Opening film. On the garden wall stand a tall pea plant and a short one. Gold pollen crosses from one flower to the other. Five young plants come up in a row between them, and every one of them grows tall. Kabir peers at them. The question appears: What rules decide traits from two parents?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A pale spring sky with soft clouds. A quiet monastery garden: long green rows of low pea plants in neat beds, a plain pale cloister arcade with round arches at the far left. In the foreground a low stone garden wall, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of warm sandstone blocks. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: spring green, sandstone, pale sky blue, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a tall plant and a short one"
+  ],
+  [
+   1.4,
+   "pollen crosses between them"
+  ],
+  [
+   3.0,
+   "a row of new pods"
+  ],
+  [
+   3.6,
+   "every young plant is tall"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    450,
+    570
+   ],
+   {
+    "h": 250,
+    "droop": 0
+   }
+  ],
+  [
+   "seedling",
+   [
+    894,
+    570
+   ],
+   {
+    "h": 130,
+    "droop": 0
+   }
+  ],
+  [
+   "zip",
+   "pollen",
+   [
+    470,
+    398
+   ],
+   [
+    880,
+    418
+   ],
+   {
+    "t0": 1.4,
+    "dur": 1.0,
+    "tone": "gold",
+    "bend": -60
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    418
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: from 3.0 s a row of five small pods (leaf) appears in the middle at y 500 from x 580 to x 760, each with a tall green shoot above it",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 18,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

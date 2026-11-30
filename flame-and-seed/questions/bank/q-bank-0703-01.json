@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-0703-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "small-pouch-vs-open-ocean-signal-buildup",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Ten thousand bacteria sit in open seawater, yet stay dark. Inside the squid's small pouch, ten thousand glow. Why the difference?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pouch traps leaked signal" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pouch keeps cells touching" },
+      "isCorrect": false,
+      "misconception": "quorum-needs-cell-contact",
+      "feedback": { "en": "Bacteria do not count by touching each other. In the small pouch, leaked signal molecules build up in the water around them." },
+      "probe": { "en": "In the Lens simulation, what did each cell actually read in the space around it before its glow genes switched on?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells decide to glow in host" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Bacteria cannot sense that they are inside a squid. They only respond when leaked signal concentration rises past threshold." },
+      "whatIf": {
+        "text": { "en": "Suppose cells simply decided to glow whenever inside a squid host. Then flushing fluid through the pouch would leave the glow running, yet flow washes the signal out and stops the glow." }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cells drop no signal in sea" },
+      "isCorrect": false,
+      "feedback": { "en": "Each bacterium leaks signal everywhere it lives. In open seawater, the molecules drift away instead of building up." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Small pouch walls keep the leaked signal from drifting away to zero." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Trapped signal molecules inside the pouch break down into light on their own." },
+      "feedback": { "en": "The signal molecule does not glow itself. It bends a transcription factor inside each cell so the glow genes switch on." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pouch walls hold signal because seawater destroys it." },
+      "feedback": { "en": "Seawater does not destroy the signal molecule. In open water, the molecules simply spread out so concentration stays near zero." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every bacterium leaks signal molecules, but open water dilutes them to near zero. Inside the squid's small pouch, the signal builds up past threshold and switches on the glow genes."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

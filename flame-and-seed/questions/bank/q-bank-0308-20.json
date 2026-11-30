@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0308-20",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "live-seed-breaks-levelling-evidence-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "A live moong seed breaks the Levelling because its folded shapes stay above the valley floor without sliding down."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "A live moong seed holds proteins folded into special shapes that are not most-ways shapes, sitting above the valley floor." },
+      "source": { "en": "Free-energy Hill observation" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "A boiled moong seed beside it has tangled proteins on the valley floor, while the live seed keeps its folded shapes." },
+      "source": { "en": "Live and boiled seed comparison" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Keeping a live seed's shapes folded takes constant coupling where bigger downhill falls pay for the uphill lifts, so the linked pair runs downhill overall." },
+      "source": { "en": "Coupling rules on the Hill" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "When coupling is cut off in the Lens, the live seed slides over days down to the exact valley floor where the boiled seed sits." },
+      "source": { "en": "Lens experiment on the live seed" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Nothing couples with zero waste; every uphill lift in nature is paid for by a bigger downhill fall that wastes some heat." },
+      "source": { "en": "Waterwheel coupling rules" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "On Ajji's phone, a swinging pendulum and a ball rolling on a smooth floor looked the same forwards and backwards." },
+      "source": { "en": "Ajji's reversed video clips" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim is supported, because the live seed keeps folded shapes above the valley floor while the boiled seed sits tangled." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim fails, because the live seed obeys the Levelling by constantly coupling bigger downhill falls to pay for its uphill lifts." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim cannot be judged from this evidence, because reversible clips like a swinging pendulum show that the Levelling does not apply to every object." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "Cutting off coupling makes the live seed slide down to the valley floor, and keeping it folded always requires bigger downhill falls. Without those two findings, staying above the floor really would look like breaking the Levelling." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Two clues show that a live seed stays folded above the valley floor, which makes the claim tempting at first glance. Three clues count against it: keeping folds takes constant coupling where bigger falls pay for lifts with heat waste, and stopping coupling lets the seed slide to the floor. The pendulum and rolling ball show why low-spreading motion looks reversible, not whether life breaks the Levelling."
+  },
+  "explanation": {
+    "en": "A live seed does not break the Levelling; it stays above the valley floor only by coupling bigger downhill falls to pay for its uphill lifts. Cut off that coupling and the Levelling catches up."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

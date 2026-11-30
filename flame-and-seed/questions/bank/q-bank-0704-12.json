@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0704-12",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "wood-wide-web-evidence-weighed",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "In real forests, trees send enough sugar through underground fungal webs to meaningfully feed shaded seedlings."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Fungal threads wrap and link the roots of neighbouring trees underground." },
+      "source": { "en": "Root and soil microscopy" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Labelled carbon placed in a sunlit tree's leaves has turned up in a connected neighbour in experiments." },
+      "source": { "en": "Isotope tracer study" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Careful field reviews find that the amount of carbon moving between trees in real forests is small." },
+      "source": { "en": "Forest field reviews" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "A fungus taking sugar from many trees and moving it to grow its own threads produces the exact same carbon labels." },
+      "source": { "en": "Fungal growth model" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Chewed maize leaves warn neighbouring plants through airborne molecules even when their pots are separated." },
+      "source": { "en": "Maize channel experiment" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Threads link trees and labelled carbon moves, yet small forest amounts keep the claim open." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Labelled carbon appearing in a neighbour proves that sunlit trees intentionally feed their shaded seedlings." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Small transfer amounts in forest reviews disprove every experiment showing carbon moving between roots." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": ["c2"],
+    "feedback": { "en": "The labelled-carbon tracer card carries the case for tree-to-tree movement. Without carbon actually crossing from one plant to another, root links alone would show only shared fungi, not transfer." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Fungal links and labelled carbon movement support the idea that carbon can cross between trees. Small measured amounts in real forests and the fungus moving sugar for its own growth count against meaningful seedling feeding, while airborne maize signals are irrelevant to underground webs."
+  },
+  "explanation": {
+    "en": "The root-fungus trade is well shown, but whether enough sugar passes between trees to feed shaded seedlings in real forests remains open science."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

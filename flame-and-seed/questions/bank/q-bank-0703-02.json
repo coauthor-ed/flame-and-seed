@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0703-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "how-signal-switches-glow-genes-on",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Inside the pouch, the leaked signal rises past threshold. How does that molecule switch on the bacteria's glow genes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It splits the bacterial wall" },
+      "isCorrect": false,
+      "feedback": { "en": "The signal diffuses back across the wall without breaking it. Inside the cell, it binds a transcription factor." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It bends a factor into shape" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It supplies ATP to the enzyme" },
+      "isCorrect": false,
+      "feedback": { "en": "The signal molecule is not fuel for the glow enzyme. It switches on the glow genes by bending a transcription factor." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It turns straight into light" },
+      "isCorrect": false,
+      "feedback": { "en": "The signal molecule does not glow itself. It flips a gene switch inside the cell so the glow enzyme is made." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Signal molecules drift back inside the cell, fit a transcription factor, and bend it into the shape that switches on the glow genes."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

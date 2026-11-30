@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0102-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "charges-make-own-slope",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A positive charge makes an energy dip for negative charges. Move the positive charge across the table. What happens to the positive charge's dip?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It stays behind, like a hole" },
+      "isCorrect": false,
+      "feedback": { "en": "The energy dip is not a real dent carved into the table. The slope is made by the charges themselves, so it does not stay behind." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It fades away as it moves" },
+      "isCorrect": false,
+      "feedback": { "en": "Moving the positive charge across the table does not weaken its pull on negative charges, so its energy dip does not fade away." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It flips into a tall hump" },
+      "isCorrect": false,
+      "feedback": { "en": "Moving a positive charge to a new spot does not flip its sign. It still pulls a negative charge toward it, so it still makes a dip." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It moves with the charge" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "An electric energy slope is not carved into the table; it is made by the charges themselves. Wherever the positive charge goes, the dip it makes for negative charges moves with it."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

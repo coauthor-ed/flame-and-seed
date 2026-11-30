@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0404-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "glycogen-branching-gives-fast-access",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Animals store glucose in liver and muscle as bushy, branched glycogen instead of one unbranched chain. What advantage do those branches give?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Branches make tough walls" },
+      "isCorrect": false,
+      "feedback": { "en": "Flat, unbranched beta chains stack into tough plant walls. Branched glycogen is a loose, bushy animal food store, not a wall." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Branches block the alpha cutter" },
+      "isCorrect": false,
+      "feedback": { "en": "Glycogen uses alpha links that cutters can break easily. Branching helps cutters reach glucose faster instead of blocking them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Branches allow faster release" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Branches add fuel energy" },
+      "isCorrect": false,
+      "feedback": { "en": "Every bead in glycogen is still an ordinary glucose ring. Branching changes how quickly beads can be added or freed, not the energy per bead." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Branching every ten beads or so gives glycogen a bushy shape with many free ends. Cutters can add or remove glucose beads at many ends at once whenever liver or muscle needs fuel quickly."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

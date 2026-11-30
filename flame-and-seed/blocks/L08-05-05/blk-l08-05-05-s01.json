@@ -1,0 +1,32 @@
+{
+  "id": "blk-l08-05-05-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-05-05/blk-l08-05-05-s01.md",
+  "image": {
+    "src": "media/L08-05-05/blk-l08-05-05-s01.jpg",
+    "alt": "A giraffe stretching to reach high leaves, its neck slightly lengthening in its lifetime, an idea about to be tested with mice and scissors."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "that-is-horrible": {
+        "x": 0.43,
+        "y": 0.2,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "it-tested-a": {
+        "x": 0,
+        "y": 0.017,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

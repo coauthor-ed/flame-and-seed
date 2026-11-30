@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0507-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "proton-gradient-has-concentration-and-charge",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Hydrogen ions in the gap are pushed back toward the matrix for two reasons. Besides being crowded, what else drives them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water flow: ions ride water in" },
+      "isCorrect": false,
+      "feedback": { "en": "Ions are not swept across the wall by bulk water flow; they move down their crowding difference and electrical charge difference." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Charge pull: plus gap to minus" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Heat push: warm gap pushes down" },
+      "isCorrect": false,
+      "feedback": { "en": "The gradient is not driven by a temperature difference between gap and matrix; it is driven by ion crowding and electrical charge." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen pull: O2 sucks ions in" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen accepts electrons at the end of the chain, rather than pulling ions from the gap; charge attraction between the positive gap and negative matrix pulls them back." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Because each hydrogen ion carries a positive charge, pumping ions into the gap makes the gap positive and the matrix negative. Both the crowding difference and this charge pull drive ions back into the matrix through ATP synthase."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

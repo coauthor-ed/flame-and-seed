@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0204-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "matka-cooling-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Water left overnight in a clay matka is cooler than the room air by morning. Put the four causal steps in order from first to last, and set aside the two cards that do not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Only the fastest water molecules at the damp outside break free into the dry air." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Because temperature is average jiggle, the water inside the matka becomes cooler." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water seeps through tiny pores in the clay to keep the outside of the pot damp." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The water molecules left behind move more slowly on average, so their average jiggle drops." }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Coldness from the clay wall flows inward to chill the water." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Water molecules shrink as they squeeze through the tiny clay pores." }
+    }
+  ],
+  "explanation": {
+    "en": "Cooling starts when water seeps through clay pores to the outside, where only the fastest molecules escape into the air. That lowers the average jiggle of the molecules left behind, which means a lower temperature. Clay does not send cold inward, and molecules never shrink."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

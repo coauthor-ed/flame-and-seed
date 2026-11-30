@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0306-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "potato-catalyst-reused-unchanged",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Ajji fishes grated potato out of hydrogen peroxide after foaming stops and drops it into a fresh glass. It foams again. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Potato still holds spare fuel" },
+      "isCorrect": false,
+      "misconception": "catalyst-is-consumed",
+      "feedback": { "en": "Fuel gets used up as it reacts, so less would remain each time. The potato keeps foaming fresh glasses just as strongly because it is not a reactant." },
+      "probe": { "en": "If the potato were getting used up like fuel, what would happen to the foaming after you moved it into several fresh glasses?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The catalyst adds extra energy" },
+      "isCorrect": false,
+      "misconception": "catalyst-changes-energy-or-yield",
+      "feedback": { "en": "A catalyst supplies no energy of its own and cannot change the energy released. It only offers a lower hump so the peroxide reacts faster." },
+      "whatIf": { "text": { "en": "Suppose the potato gave out energy of its own to power the foaming. Then reusing the same piece in glass after glass would create energy from nothing. That never happens: energy is conserved, and the potato only lowers the hump." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fresh glass holds extra bubbles" },
+      "isCorrect": false,
+      "feedback": { "en": "Fresh hydrogen peroxide is a clear liquid with no hidden bubbles waiting inside. Oxygen bubbles form only as the potato's catalyst helps peroxide break down." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The catalyst comes out unchanged" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "It stays unchanged by warming the glass slightly without offering any path." },
+      "feedback": { "en": "A catalyst does take part by offering a different, lower-hump pathway, and then comes out unchanged at the end." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "It offers a lower-hump route for peroxide to break down and comes out unchanged." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "It stays unchanged because peroxide reacts on its own whenever any solid lump drops in." },
+      "feedback": { "en": "Dropping a plain glass marble or pebble in peroxide does not make it foam. The potato carries a specific catalyst that lowers the activation-energy hump." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The potato carries a catalyst that offers a lower-hump route for hydrogen peroxide to break down. Because a catalyst is neither consumed nor changed by the overall reaction, the same piece makes a fresh glass foam again."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

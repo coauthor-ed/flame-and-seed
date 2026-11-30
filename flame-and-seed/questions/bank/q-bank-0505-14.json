@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0505-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "adp-release-holds-fast-for-next-atp",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "At the end of a myosin stroke, both phosphate and ADP have left the pocket. What state is the head in now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Floating freely off the track" },
+      "isCorrect": false,
+      "feedback": { "en": "The head does not drift away when ADP leaves. It stays clamped onto the actin track until a fresh ATP arrives." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cocked back and ready to pull" },
+      "isCorrect": false,
+      "feedback": { "en": "The head was cocked earlier when it split ATP. By the time ADP leaves, it has already snapped forward and finished the pull." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Clamped tight onto the track" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Unable to ever bind fresh ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "Its pocket is empty and ready to accept fresh ATP. That next ATP is what will release its grip." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Once phosphate and ADP have both left, the myosin head stays locked tightly to the actin track. Its empty pocket waits for a fresh ATP molecule to bind and release it."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

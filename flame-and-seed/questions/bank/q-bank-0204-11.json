@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0204-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "backwards-slow-escape-world-sweat",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In Kabir's backwards world, only the slowest molecules escape when a liquid evaporates, while the fastest ones stay behind. After a cricket match, a player sits in warm air covered in sweat. What happens to the player's skin as the sweat dries?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sweat warms the skin, because the fastest molecules are left behind as slow ones leave." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Air still cools the skin as usual, because coldness from the air flows into the sweat." },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a substance that flows in from the air. Real sweat cools only because the fastest molecules escape; in the backwards world the slow ones leave instead." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Temperature stays unchanged, because water molecules that evaporate simply vanish away." },
+      "isCorrect": false,
+      "misconception": "evaporated-water-vanishes",
+      "feedback": { "en": "Evaporating molecules do not vanish; they fly off as gas and carry their energy with them. Leaving only fast molecules behind raises the average jiggle." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cooling gets even stronger, because removing the slowest molecules lowers the average jiggle." },
+      "isCorrect": false,
+      "feedback": { "en": "Taking the slowest runners off a team raises the team's average speed, not lowers it. Losing the slowest molecules leaves a higher average jiggle, which means warmer sweat." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "explanation": {
+    "en": "Temperature tracks the average jiggle of the molecules left behind. If the slowest molecules escape first, the remaining sweat keeps the fastest ones, so its average jiggle rises and warms the skin."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

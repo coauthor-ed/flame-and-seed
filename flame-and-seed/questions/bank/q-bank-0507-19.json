@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "blocking-last-puller-jams-krebs",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Cyanide only blocks the last puller at oxygen. Why does the Krebs cycle inside the matrix also stop within seconds?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "NAD+ gets used up like a fuel" },
+      "isCorrect": false,
+      "misconception": "nad-used-up",
+      "feedback": { "en": "NAD+ is a reusable carrier, not a fuel. It only needs the electron chain to empty NADH back into NAD+." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No ATP is left to run the wheel" },
+      "isCorrect": false,
+      "feedback": { "en": "The Krebs cycle does not spend turbine ATP to turn. It stalls because its empty electron carriers run out." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Full NADH cannot return as NAD+" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Matrix fuel runs out in seconds" },
+      "isCorrect": false,
+      "misconception": "pathway-stops-only-without-fuel",
+      "feedback": { "en": "Even with plenty of pyruvate in the matrix, the cycle jams when every NAD+ carrier is stuck full." },
+      "probe": { "en": "In the glycolysis lesson, when glycolysis stalled at step six while plenty of glucose remained, what missing helper stopped the pipeline?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Stuck NADH clogs the inner wall pores, stopping oxygen from entering the Krebs cycle." },
+      "feedback": { "en": "The Krebs cycle does not touch oxygen directly; it needs empty NAD+ to accept electrons from carbon." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without the chain taking electrons, NADH stays full and Krebs lacks NAD+." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Built-up NADH turns into poison inside the matrix and blocks the Krebs enzymes." },
+      "feedback": { "en": "NADH is not a poison. The wheel stops simply because there are no empty NAD+ buckets left to fill." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Blocking the last puller stalls the entire electron chain, so NADH cannot hand off its electrons. With no empty NAD+ returning to the matrix, the Krebs cycle runs out of carriers and stops."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

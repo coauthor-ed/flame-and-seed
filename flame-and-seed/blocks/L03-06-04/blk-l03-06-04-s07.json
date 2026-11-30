@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-06-04-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-06-04/blk-l03-06-04-s07.md",
+  "image": {
+    "src": "media/L03-06-04/blk-l03-06-04-s07.jpg",
+    "alt": "Two rooms with figures crossing the door both ways at equal rates, and a boy imagining making one room bigger, heating it, or pulling people out."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "what-if-i": {
+        "x": 0.375,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "then-the-traffic": {
+        "x": 0,
+        "y": 0.206,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

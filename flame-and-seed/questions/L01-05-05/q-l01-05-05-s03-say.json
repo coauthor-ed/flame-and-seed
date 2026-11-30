@@ -1,0 +1,32 @@
+{
+  "id": "q-l01-05-05-s03-say",
+  "type": "semantic-descriptive@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "prompt": {
+    "en": "Write the Ledger line. What is the flame made of, what is the seed made of, and is there a difference?"
+  },
+  "rubric": [],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Model answer"
+      },
+      "text": {
+        "en": "The flame is carbon, hydrogen and oxygen. The seed is those same three plus nitrogen, phosphorus, sulphur and a pinch of metals. The boiled seed has the same list as the live one. So the elements are not what separate a living seed from a dead one."
+      },
+      "rubricId": null
+    }
+  ],
+  "mode": "full-answer",
+  "hints": [],
+  "tags": [
+    "mod-01-05"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

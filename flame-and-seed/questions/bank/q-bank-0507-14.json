@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "cytosol-nadh-entry-cost",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Twelve carriers from one glucose are worth about twenty-eight ATP, yet the turbine makes twenty-six. Why are two ATP worth lost?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Krebs cycle burns two ATP coins" },
+      "isCorrect": false,
+      "feedback": { "en": "The Krebs cycle does not burn ATP; it makes two direct ATP per glucose while filling electron carriers." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Matrix glycolysis spends two ATP" },
+      "isCorrect": false,
+      "misconception": "glycolysis-in-mitochondria",
+      "feedback": { "en": "Glycolysis runs in the cytosol, not the matrix, and its net two ATP are already counted separately. The two ATP worth lost from the carriers is the cost of moving electrons from cytosol NADH across the tight inner wall." },
+      "probe": { "en": "In the glycolysis lesson, which part of the cell did glycolysis run in, and why does that create an extra crossing step for its two NADH?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cytosol NADH pays to cross in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Two NADH dump electrons as heat" },
+      "isCorrect": false,
+      "feedback": { "en": "Those two NADH from glycolysis do not waste their electrons as heat; they transfer them across the inner wall at a cost of about two ATP worth." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two cytosol NADH lose two ATP worth because the leaky outer wall blocks them until the cell spends energy." },
+      "feedback": { "en": "The outer wall is leaky to small molecules; it is the tight inner wall that stops cytosol NADH from entering directly." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Glycolysis fills two NADH in the cytosol, so passing their electrons across the tight inner wall costs two ATP worth." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Cytosol NADH pays an entry cost because NADH itself cannot enter the matrix without burning two ATP at the outer wall." },
+      "feedback": { "en": "NADH molecules do not cross by burning ATP at the outer wall; they pass their electrons across the tight inner wall." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Glycolysis takes place in the cytosol, so its two NADH are outside the mitochondrion. Passing their electrons across the tight inner wall costs about two ATP worth, leaving twenty-six from the turbine plus four made earlier."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

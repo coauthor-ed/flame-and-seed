@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0702-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "tetrodotoxin-kills-by-plugging-sodium-gates",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Pufferfish liver holds a tiny molecule that kills in minute doses. How does one milligram stop breathing so quickly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It melts the myelin sleeve off" },
+      "isCorrect": false,
+      "feedback": { "en": "Losing myelin slows nerve signals, whereas pufferfish toxin halts action potentials completely by blocking sodium channel mouths." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It blocks electrons in the axon" },
+      "isCorrect": false,
+      "misconception": "nerve-carries-electrons-like-wire",
+      "feedback": { "en": "A nerve does not carry electrons like a wire. Signals depend on sodium ions rushing through voltage-gated channels, which the toxin plugs." },
+      "probe": { "en": "In the nerve-versus-wire race, what moved along the nerve to carry the signal?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It empties the cell's ATP coins" },
+      "isCorrect": false,
+      "feedback": { "en": "Blocking ATP pumps drains the battery slowly over minutes to hours. Pufferfish toxin kills rapidly because it plugs sodium gates directly." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It plugs sodium channel mouths" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Action potentials cannot start or travel because fitted plugs block sodium channels." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Plugging sodium pores stops signals because each gate normally pushes electrons down." },
+      "feedback": { "en": "Sodium channels let sodium ions rush downhill into the axon; nerves do not push electrons like copper wires." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Blocked sodium pores stop breathing because resting pumps quickly stop holding ATP." },
+      "feedback": { "en": "ATP pumps keep running at rest; breathing stops immediately because blocked sodium gates cannot fire any nerve wave." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The pufferfish toxin molecule fits into voltage-gated sodium channels like a plug. With sodium entry blocked, nerves to the breathing muscles cannot fire or carry action potentials."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

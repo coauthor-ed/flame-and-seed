@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-0510-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "fossil-fuels-and-oils-from-leaves",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Oil in a diya and coal in a power station both burn well. Where did their stored energy first come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Leaves stored sunlight as sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Soil food entered through roots" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Plant roots take in water and minerals, not food. The carbon chains in seed oils and coal were built by leaves from air and sunlight."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rocks made fuel without any life" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bare rock does not lift carbon dioxide into fuel. Coal formed from ancient plants whose leaves built sugars millions of years ago."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose coal and oil formed purely from rocks without green plants. Then neither would hold carbon chains built from air by leaves. That does not happen: diya oil came from seed plants and coal came from ancient plants that stored sunlight as sugar."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Underground heat pressed dry air" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pressing air with underground heat cannot turn carbon dioxide into fuel. Living green cells had to lift carbon uphill using sunlight first."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Sunlight lifted electrons in green leaves to build sugars, which formed seed oil or compressed into coal."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Leaves absorbed ready-made oil straight from deep rocks and stored it unchanged inside plant seeds and coal seams."
+      },
+      "feedback": {
+        "en": "Rocks do not supply ready-made oil to plants. Leaves built sugars from air and water using sunlight, and seeds and coal formed from those sugars."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Green leaves trapped underground heat inside stone layers so that plant seed oil and buried coal could later burn."
+      },
+      "feedback": {
+        "en": "Coal and seed oil burn because of the high-energy carbon compounds built by photosynthesis, not because stone layers trapped underground heat."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Seed oil in a diya and coal buried underground are both stored products of photosynthesis. Leaves used sunlight to build sugars from air, and those sugars were turned into plant oils or compressed over millions of years into coal."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

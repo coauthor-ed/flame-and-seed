@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0306-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "removing-product-drives-seed-chain",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A reversible step in a seed normally stops halfway, yet in a living cell it runs all the way. How?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The cell shuts the reverse path" },
+      "isCorrect": false,
+      "feedback": { "en": "The cell cannot lock a reversible reaction's reverse path shut. The step runs forward because the next step keeps taking its product away." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The next step removes product" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "A special force pushes forward" },
+      "isCorrect": false,
+      "feedback": { "en": "Le Chatelier's principle is not a special force. Removing product simply leaves fewer product molecules to cross backward, so the forward rate stays ahead." },
+      "whatIf": { "text": { "en": "Suppose a special force pushed molecules forward on its own. Then taking away product would not matter to the crossing rates. Yet removing product drives the step only because fewer product molecules remain to cross back." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A catalyst moves the balance" },
+      "isCorrect": false,
+      "misconception": "catalyst-changes-energy-or-yield",
+      "feedback": { "en": "A catalyst speeds both directions equally and never shifts where equilibrium settles. To drive the step past halfway, the cell keeps removing its product." },
+      "probe": { "en": "Earlier you saw a catalyst lower an activation-energy hump equally from both sides. What can a catalyst change about a reversible reaction, and what must stay fixed?" }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Taking product away pulls on the reactants with a force that drags them forward." },
+      "feedback": { "en": "There is no pulling force. Removing product simply drops the reverse rate because fewer product molecules are left to cross back." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Removing product lowers the activation-energy hump so only forward hits count." },
+      "feedback": { "en": "Removing product does not change the hump height; it keeps the product room empty so the reverse crossing rate stays low." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With product taken away, fewer molecules cross back so forward stays ahead." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In a living cell, each reaction step feeds the next one, continuously taking its product away. Because few product molecules remain to cross back, the step never settles at equilibrium and runs forward."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0309-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "salt-water-speeds-corrosion-ion-bridge",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Salt water splashed on a damp iron gate makes it rust much faster than plain rainwater. Why does adding salt speed corrosion?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Salt ions make a better bridge" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Salt lets electrons swim faster" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Electrons travel through the iron metal, never through water. Dissolved salt adds ions that carry charge across the water film much better than plain rainwater." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Salt supplies extra oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Common salt contains sodium and chloride ions, not oxygen. The oxygen for rusting comes from the air, while salt speeds up the ionic loop in the water." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Salt eats away iron by itself" },
+      "isCorrect": false,
+      "feedback": { "en": "Dry salt on dry iron does not rust it. Corrosion is a tiny cell that still needs iron, oxygen, and water; salt only makes the water a better ionic bridge." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Dissolved salt ions form a better bridge by carrying extra oxygen atoms straight into the solid iron metal." },
+      "feedback": { "en": "Common salt supplies sodium and chloride ions, not oxygen. The oxygen comes from the air while salt ions carry charge across the water film." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Corrosion is a tiny electrochemical cell, and dissolved salt ions carry charge across the water faster." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Salt ions bridge the iron patches by moving freely even through dry salt crystals." },
+      "feedback": { "en": "Dry salt crystals lock their ions in place. Water is needed to free the ions so they can move and close the ionic loop." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "An iron gate in damp air acts like a tiny cell of its own: one patch of iron gives electrons, another hands them to oxygen, and water carries ions between them. Adding salt supplies abundant ions, making that water film a much better ionic bridge and speeding up rusting."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

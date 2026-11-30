@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0701-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "final-output-comes-from-cell-machinery",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "One blood messenger triggers two million glucose molecules to leave a liver cell. Where do those glucose molecules come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Made fresh from blood water" },
+      "isCorrect": false,
+      "feedback": { "en": "Water has no carbon atoms to make glucose. The liver cell already holds stored glucose chains in its sugar bank." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Carried in by the messenger" },
+      "isCorrect": false,
+      "feedback": { "en": "One messenger molecule cannot carry two million glucose molecules, and it never even enters the cell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Built by the membrane receptor" },
+      "isCorrect": false,
+      "feedback": { "en": "The receptor only bends to start the relay. It cannot build millions of glucose molecules from nothing." },
+      "whatIf": { "text": { "en": "Suppose the membrane receptor built all two million glucose molecules itself. Then the liver cell would need no internal sugar store or phosphorylase, yet glycogen phosphorylase clipping the sugar bank is what releases the glucose." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Clipped from the cell's store" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Glycogen phosphorylase clips stored glucose beads off the sugar bank because the messenger enters." },
+      "feedback": { "en": "Phosphorylase works inside the cell, switched on by the relay, while the messenger stays outside on the receptor." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Switched-on phosphorylase frees glucose beads because it clips them off the liver's sugar bank." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Stored glucose beads leave the sugar bank because the receptor itself breaks glycogen apart." },
+      "feedback": { "en": "The receptor stays in the cell membrane to pass the bend inward; glycogen phosphorylase inside does the clipping." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The liver cell already stores glucose as chains in its sugar bank. The relay switches on a million copies of glycogen phosphorylase to clip those beads free."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0304-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "same-heat-oil-warmer-than-water",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Equal masses of water and oil sit on identical flames for two minutes. Oil hits 70 degrees, water 45. Which got more heat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Oil: its reading is higher" },
+      "isCorrect": false,
+      "misconception": "heat-and-temperature-same",
+      "feedback": { "en": "A higher temperature means faster jiggle, not more heat. Both cups sat on the same flame for the same time, so both received the same heat energy." },
+      "probe": { "en": "Both cups sat on identical flames for the exact same two minutes. Did one burner deliver more energy, or did the same energy make oil jiggle harder?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water: it held more heat in" },
+      "isCorrect": false,
+      "feedback": { "en": "Water did not pull extra energy out of its flame. Both burners delivered the same heat, and water simply warmed less on that same energy." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both got the same heat energy" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cooking oil pulls heat in faster" },
+      "isCorrect": false,
+      "feedback": { "en": "A cup of oil does not pull extra energy out of an identical burner. Both flames delivered the same heat; oil warmed more because each gram of oil needs less heat per degree." },
+      "whatIf": { "text": { "en": "Suppose oil pulled twice as much heat from the flame as water did. Then the sim's energy counter under oil would climb twice as fast as the counter under water on identical flames. It does not: both energy counters climb together, showing equal heat entered both cups." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Identical flames burning for the same two minutes deliver equal heat energy to both cups." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Equal masses of any two liquids always take in the exact same heat, even over different flames." },
+      "feedback": { "en": "Equal mass alone does not force equal heat flow. A stronger flame or a longer time would deliver more heat even to the same mass." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Both liquids started in the same room, so they must take in equal heat at every step." },
+      "feedback": { "en": "Sharing the same starting room only means the same starting temperature. Equal heat entered because both flames and heating times matched." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Heat is the energy flowing from the flame, while temperature is the jiggle it causes. Identical flames for two minutes gave equal heat to both cups, yet oil's temperature rose more because its specific heat capacity is lower."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

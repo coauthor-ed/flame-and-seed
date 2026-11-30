@@ -1,0 +1,103 @@
+{
+ "lesson": "08-05-05",
+ "kind": "biology (L05)",
+ "name": "LamarckOpener",
+ "motif": "stretch-neck",
+ "lighting": "night",
+ "question": "Can use and disuse be passed on?",
+ "hook": "A giraffe stretches its neck taller, but its calf is born with the old neck.",
+ "alt": "A library reading table in the late afternoon, a plain table under a lamp.",
+ "aria": "Opening film. On the reading table a short-necked animal stretches its neck up and up to reach a leaf hanging above, and eats it. A calf appears beside it, with a short neck. A dotted gold outline of a long neck flickers over the calf and fades away. Ajji folds her arms. The question appears: Can use and disuse be passed on?",
+ "backdropFrom": "media/L02-02-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian school library at late afternoon, tall shelves of plain book spines on the left and right, a standing lamp glowing at the far left. A plain long wooden reading table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, warm lamp yellow, cream, deep blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "an animal with a short neck"
+  ],
+  [
+   1.0,
+   "it stretches up for a leaf"
+  ],
+  [
+   3.2,
+   "its calf appears"
+  ],
+  [
+   3.6,
+   "the calf has the short neck"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    397
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: an animal (warm round body with a short neck) at [520,500] that stretches its neck up from 1.0 s to 2.4 s to reach a leaf (leaf) at [520,300]; at 3.2 s a small calf (warm) appears beside it at [700,520] with the short neck",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   437,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   442,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.1
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -3,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

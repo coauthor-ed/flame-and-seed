@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-0603-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "poly-u-assigns-codon-without-start-frame",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In Nirenberg's test tube, reading could start at any U on an all-U strip. Why did the chain hold one amino acid?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every three letters spell UUU" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Reading starts only at spot 1" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Without a fixed start signal in the tube, reading can start at letter 1, 2, or 3, yet an all-U strip spells UUU from every spot."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only one amino acid was added" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nirenberg added all twenty amino acids to the tube, and only phenylalanine was built into chains because every codon read UUU."
+      },
+      "probe": {
+        "en": "When Nirenberg set up his test tube, how many kinds of amino acid did he put inside?"
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Single U letters name one bead" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A codon is always three letters long. An all-U strip gives one bead because every three-letter window along it reads UUU."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Because all twenty amino acids were mixed together, only the codon UUU could match any letter on the RNA." },
+      "feedback": {
+        "en": "Adding all twenty amino acids just made them available; it was the pure U strip that forced every three-letter window to spell UUU."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A long string of U repeats makes the tube split the strip into single UUU pieces first." },
+      "feedback": {
+        "en": "The strip stays in one piece. Every three-letter step spells UUU because there is no other letter on the strip."
+      }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With only U on the strip, starting at the first, second, or third letter still reads only UUU." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Even when reading starts at different spots on an all-U mRNA, every group of three letters spells UUU. That made phenylalanine the only amino acid added to the chain."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

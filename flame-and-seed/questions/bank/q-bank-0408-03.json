@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0408-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "x-ray-dimensions-pitch-and-width",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In Photo 51, horizontal bars form the arms of the X. What property of the helix sets their vertical gap?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Total length of the DNA fibre" },
+      "isCorrect": false,
+      "feedback": { "en": "The vertical gap between bars comes from the repeating turn height (3.4 nm), not the overall length of the whole fibre." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Order of the four base letters" },
+      "isCorrect": false,
+      "feedback": { "en": "All four bases fit inside the same repeating spiral geometry, so base order does not set the vertical bar gap." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Height of one full spiral turn" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Width across the two backbones" },
+      "isCorrect": false,
+      "feedback": { "en": "Helix width sets how far out the bars extend across the film (2.0 nm), whereas vertical bar spacing measures the height of one spiral turn." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In a spiral's X-ray shadow, the vertical gap between bars records the height of one full turn (3.4 nm, ten rungs per turn), whereas how far out the bars extend records the 2.0 nm width."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

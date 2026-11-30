@@ -1,0 +1,186 @@
+{
+ "lesson": "05-08-02",
+ "kind": "biology (L05)",
+ "name": "TwoWaysOpener",
+ "motif": "four-samples",
+ "lighting": "day",
+ "question": "Which two samples make the same thing?",
+ "hook": "Four jars on the table: two bubble up, two stay quiet.",
+ "alt": "A dining table in the morning, a plain wooden tabletop by a window.",
+ "aria": "Opening film. Four jars stand on the table, each with a red balloon over its mouth. In the first and third jars the liquid fizzes and the balloons fill up and stand. The second and fourth stay quiet: no gas, their balloons stay limp, but they slowly turn cloudy with white clumps. Kabir counts on his fingers. The question appears: Which two samples make the same thing?",
+ "backdropFrom": "media/L02-02-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room in soft morning light, a window with plain white curtains on the left, a wall shelf with a clay lamp on the far right. A plain wooden dining table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm wood, white, soft blue, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "four jars in a row"
+  ],
+  [
+   1.4,
+   "two of them begin to fizz"
+  ],
+  [
+   3.0,
+   "the other two stay quiet"
+  ],
+  [
+   4.8,
+   "Kabir slides in, counting"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "a",
+   [
+    440,
+    549
+   ],
+   {
+    "w": 100,
+    "h": 110,
+    "level": 0.6,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "b",
+   [
+    600,
+    549
+   ],
+   {
+    "w": 100,
+    "h": 110,
+    "level": 0.6,
+    "tone": "gold"
+   }
+  ],
+  [
+   "vessel",
+   "c",
+   [
+    760,
+    549
+   ],
+   {
+    "w": 100,
+    "h": 110,
+    "level": 0.6,
+    "tone": "warm"
+   }
+  ],
+  [
+   "vessel",
+   "d",
+   [
+    920,
+    549
+   ],
+   {
+    "w": 100,
+    "h": 110,
+    "level": 0.6,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    440,
+    507
+   ],
+   {
+    "t0": 1.4,
+    "dur": 3.0,
+    "n": 10,
+    "r": 7,
+    "rise": 70,
+    "w": 60,
+    "tone": "lite"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    600,
+    507
+   ],
+   {
+    "t0": 1.8,
+    "dur": 3.0,
+    "n": 10,
+    "r": 7,
+    "rise": 70,
+    "w": 60,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    520,
+    437
+   ],
+   {
+    "t0": 5.8,
+    "r": 130,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   437,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   442,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -3,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

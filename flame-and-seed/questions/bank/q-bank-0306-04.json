@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0306-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "most-collisions-bounce-off-world",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "Oil sits in an unlit diya and a dry moong seed sits in a jar. Oxygen molecules strike both of them billions of times a second. Why do neither the oil nor the seed burst into flame on contact with air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Room-temperature oxygen hits are harmless because only hot flame gases, not air oxygen, can burn fuel." },
+      "isCorrect": false,
+      "feedback": { "en": "Ordinary oxygen in room air is the exact same gas that feeds a flame. A match is needed only to make collisions hard enough to react, not to change the oxygen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Liquid oil and dry seeds cannot react with oxygen unless a chemical turns them to gas first." },
+      "isCorrect": false,
+      "feedback": { "en": "Solids and liquids do react directly at their surfaces with oxygen once collisions are hard enough; no separate chemical is needed first." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every collision with oxygen reacts right away, yet the changes are too weak to give off heat." },
+      "isCorrect": false,
+      "misconception": "every-collision-reacts",
+      "feedback": { "en": "If every collision reacted, Kabir's simulation showed that the diya oil and the dry seed would burn up on contact in seconds. Most bumps simply fail." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Most of those collisions bounce off unchanged because only collisions hard enough actually count." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Oxygen molecules strike the oil and the seed constantly, yet at room temperature almost all of those collisions bounce off. Only collisions hard enough actually count as reactions."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

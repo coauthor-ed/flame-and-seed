@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0305-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cooling-hot-syrup-grows-crystals",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A cook dissolves extra sugar in hot water, then lets the clear syrup cool. Why do crystals grow on the spoon?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cooler water holds less sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cooling turns water to solid" },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not freeze into sugar crystals at room temperature. Only the extra dissolved sugar comes back out as solid crystals." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sugar reacts with the spoon" },
+      "isCorrect": false,
+      "misconception": "physical-chemical-by-looks",
+      "feedback": { "en": "No chemical reaction happens with the spoon. The spoon only gives the extra sugar a surface to settle on as the syrup cools." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cooler water holds more solid" },
+      "isCorrect": false,
+      "feedback": { "en": "For most solids like sugar, cooler water holds less solute, not more. That is why the extra sugar comes back out as crystals." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Hot water dissolves more sugar than cool water can hold. As the saturated syrup cools, the extra sugar cannot stay dissolved and comes back out as solid crystals."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

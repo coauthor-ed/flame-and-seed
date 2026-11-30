@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0204-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "liquid-water-denser-than-ice",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Liquid water has more molecules per box than ice, even though both are pure H2O. How do liquid molecules pack closer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Liquid water has zero H-bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "Liquid water still makes plenty of hydrogen bonds, which is why drops dome on a coin. They simply form and break constantly instead of locking into rings." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tumbling breaks open the cage" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ice molecules sit fully still" },
+      "isCorrect": false,
+      "misconception": "particles-still-in-solid",
+      "feedback": { "en": "Molecules in ice still jiggle in place rather than sitting completely still. Even if they stopped moving, stillness alone would not make a lattice wider than liquid." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Covalent O-H bonds get shorter" },
+      "isCorrect": false,
+      "feedback": { "en": "Melting does not shrink the strong covalent O-H bonds inside each H2O molecule. It only unlocks the weaker hydrogen bonds between neighbouring molecules." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In liquid water, molecules tumble past one another as hydrogen bonds form and break constantly. Without the rigid four-bond rings of ice, molecules slip into the spaces and pack closer."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

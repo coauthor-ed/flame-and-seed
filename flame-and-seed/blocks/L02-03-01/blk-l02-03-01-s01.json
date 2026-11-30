@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-03-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-01/blk-l02-03-01-s01.md",
+  "image": {
+    "src": "media/L02-03-01/blk-l02-03-01-s01.jpg",
+    "alt": "A boy stirring ghee that refuses to blend into dal, beside a wall drawing of a tug-of-war where the knot sits slightly off-centre."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "it-is-share": {
+        "x": 0.338,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "ajji-points-at": {
+        "x": 0,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0803-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "meiosis-checkpoint-loss-reaches-every-cell",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Why does a nondisjunction error in meiosis appear in every cell of the child, unlike a copying error in one skin cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Eggs keep dividing all life" },
+      "isCorrect": false,
+      "feedback": { "en": "Human eggs do not keep dividing by meiosis throughout life; an egg waits for decades before finishing division. A gamete error spreads because the embryo grows from that one joined cell." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Every embryo cell copies it" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Skin cells fix wrong pairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Skin cells do not fix chromosome counts once wrong; a copying slip in one skin cell stays confined to the patch of skin cells descended from that cell." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Meiosis runs in skin cells too" },
+      "isCorrect": false,
+      "feedback": { "en": "Skin cells divide by mitosis, never meiosis. A meiotic error starts in the gamete before fertilisation, so every cell of the child inherits it." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The fertilised egg is the single starting cell for the whole body, and mitosis copies its chromosome set into every cell of the child. A copying error in one skin cell reaches only the cells grown from that skin cell."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

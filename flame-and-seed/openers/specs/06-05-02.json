@@ -1,0 +1,99 @@
+{
+ "lesson": "06-05-02",
+ "kind": "biology (L05)",
+ "name": "SpliceEditorOpener",
+ "motif": "cut-and-join",
+ "lighting": "day",
+ "question": "Why is a gene written with junk in it?",
+ "hook": "Scissors cut the junk out of a strip and the pieces are taped together.",
+ "alt": "An art room in daylight, a plain table under a bright window.",
+ "aria": "Opening film. A letter strip lies over the counter: four coloured pieces with grey stretches between them. A pair of scissors snips out each grey stretch in turn, and the grey bits drop away. Then the coloured pieces slide together into one short strip. Kabir shrugs. The question appears: Why is a gene written with junk in it?",
+ "backdropFrom": "media/L02-02-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school art room in bright daylight, a big window with green trees outside, shelves of coloured paper rolls on the back wall at the far right. A plain wide art table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: white, sky blue, leaf green, paper yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a strip with grey stretches"
+  ],
+  [
+   1.6,
+   "scissors cut the grey out"
+  ],
+  [
+   3.8,
+   "the coloured pieces join"
+  ],
+  [
+   4.8,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    409
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a strip at y 460 from x 400 to x 940 with four coloured pieces (warm, leaf, water, gold) separated by grey stretches (glass tone); at 1.6 s a pair of scissors (lite) cuts out each grey stretch in turn until 3.2 s; the coloured pieces slide together into one short strip at 3.8 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   439,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   444,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -1,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

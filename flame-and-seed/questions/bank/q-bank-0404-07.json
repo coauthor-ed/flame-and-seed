@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0404-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "condensation-leaves-one-bridging-oxygen",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two glucose hydroxyls meet to build maltose. Why does only one oxygen stay as the bridge between the two rings?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One oxygen stayed on its ring" },
+      "isCorrect": false,
+      "misconception": "condensation-keeps-all-atoms",
+      "feedback": { "en": "Neither ring keeps the second oxygen when the two hydroxyls join. One hydroxyl gives up its whole O-H and the other gives up its H, so the second oxygen leaves inside a water molecule." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "One oxygen left as oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "The extra oxygen does not leave as oxygen gas. It leaves bonded to two hydrogens as a single water molecule." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One oxygen moved inside a ring" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither glucose ring takes in an extra oxygen atom. The second oxygen leaves with two hydrogens as a water molecule." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One oxygen left inside water" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "When two hydroxyls meet in condensation, one gives up its whole O-H and the other gives up its H. Those pieces leave as one water molecule, leaving the remaining oxygen as the bridge between the rings."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

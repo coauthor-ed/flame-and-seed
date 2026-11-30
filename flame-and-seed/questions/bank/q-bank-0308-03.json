@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0308-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-ink-never-gathers-back",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Every ink molecule in a jug walks randomly and could wander back into one corner. Why does the ink never gather back?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water pushes ink to the walls" },
+      "isCorrect": false,
+      "feedback": { "en": "Water molecules bump ink randomly from all sides rather than shoving it outward. Nothing forces ink to the walls." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ink molecules aim to stay apart" },
+      "isCorrect": false,
+      "misconception": "particles-aim-during-diffusion",
+      "feedback": { "en": "Ink molecules have no aim and cannot sense empty water. Each molecule takes a blind random walk, and spreading happens only because spread arrangements vastly outnumber gathered ones." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Motion stops once ink spreads" },
+      "isCorrect": false,
+      "feedback": { "en": "Ink molecules never stop jiggling and walking in water. Even after the colour looks even, every molecule keeps moving randomly." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Spread ways outnumber gathered" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Each ink molecule walks randomly, so every single arrangement has the same chance. Because spread-out arrangements outnumber corner-gathered ones by a number too vast to write, the ink is always found spread out."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

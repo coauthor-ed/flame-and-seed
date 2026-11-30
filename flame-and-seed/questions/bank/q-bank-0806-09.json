@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0806-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "dna-and-legged-fossils-link-whales-to-hippos",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Why does modern classification place whales right beside hippos rather than far apart on their own aquatic branch?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water habitats made them alike" },
+      "isCorrect": false,
+      "misconception": "classify-by-way-of-life",
+      "feedback": { "en": "Living in water gave whales fins and streamlined shapes, but those traits mislead about kinship. DNA and legged fossils place whales beside hippos." },
+      "probe": { "en": "When you compare a whale's flippers and lungs with a fish's fins and gills, which parts came from water life and which came from ancestors?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Whales came from modern hippos" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Whales and modern hippos are sister lineages that share an ancient hoofed-mammal ancestor; neither modern animal turned into the other." },
+      "whatIf": { "text": { "en": "Suppose whales descended directly from living hippos. Then hippos would have to be older than every whale fossil, yet DNA and fossils show both lineages split from a shared hoofed-mammal ancestor." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hippos once swam in the ocean" },
+      "isCorrect": false,
+      "feedback": { "en": "Hippos are freshwater and land animals; it was an early hoofed mammal lineage on the whale side that returned to the sea." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA and legged fossils agree" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Gene distances match whales to hippos, and early whale fossils with legs confirm it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Whales sit beside hippos on the tree, as both spend much time in water." },
+      "feedback": { "en": "Shared water habits alone group whales with fish. Only shared DNA and legged fossils link whales to hippos." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Whale DNA matches hippo DNA because modern hippos walked into the sea and became whales." },
+      "feedback": { "en": "Modern hippos did not become whales; both lines branched off from an earlier common ancestor." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both DNA distances and fossils of early whales with legs show that whales are hoofed mammals whose ancestors returned to the sea, sitting closest to hippos."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

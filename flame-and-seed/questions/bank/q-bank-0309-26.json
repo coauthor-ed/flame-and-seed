@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0309-26",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "eaten-peanut-protein-nitrogen-path",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "When the body breaks down a peanut, carbon and hydrogen leave as carbon dioxide and water. Where does leftover protein nitrogen go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Vanishes once the fuel is spent" },
+      "isCorrect": false,
+      "feedback": { "en": "Atoms never vanish in chemical reactions. Protein nitrogen not used to build body tissues leaves the body in urine rather than disappearing." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Breathed out as nitrogen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Although air is mostly nitrogen gas, the body does not breathe out protein nitrogen as gas. Leftover nitrogen from broken-down protein leaves in urine." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Exits in urine with low energy" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stays as a special life element" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Nitrogen is an ordinary element found in air and soil, not a special life element. Leftover protein nitrogen leaves the body in urine." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Carbon and hydrogen from broken-down peanut fuel leave as carbon dioxide and water. Excess nitrogen from broken-down protein is conserved too, leaving the body in urine with little energy."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

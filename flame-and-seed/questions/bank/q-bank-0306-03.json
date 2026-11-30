@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0306-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "warm-shelf-milk-harder-collisions",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Shelf milk sours in eight hours while fridge milk lasts two days, with the same microbes. Why is shelf milk faster?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cold flows in to freeze germs" },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a substance that flows in, and a fridge does not freeze milk solid. Lower temperature simply means slower particles and fewer hard collisions." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shelf milk holds extra reactants" },
+      "isCorrect": false,
+      "feedback": { "en": "Both cartons hold the same milk and the same microbes. Only the temperature differs between the shelf and the fridge." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "More collisions hit hard enough" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Germs choose to work when warm" },
+      "isCorrect": false,
+      "feedback": { "en": "Microbes do not decide to work harder on a warm shelf. They simply run chemical reactions, and warmer particles collide harder so those reactions run faster." },
+      "probe": { "en": "Ajji reminded Kabir that microbes only run the same chemical reactions as on the board. When the milk is warmer, what changes about how its particles collide?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Warm milk swells each particle to a larger size, so colliding particles hit with more force." },
+      "feedback": { "en": "Warming does not make particles swell. Particles stay the same size; they simply move faster and collide harder." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Warmer particles move faster, so a much larger share of their collisions carry enough energy." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warm air around the carton pushes extra oxygen into the milk so every collision turns into a reaction." },
+      "feedback": { "en": "Even in warm milk, most collisions still bounce off. The souring speeds up because faster motion makes a bigger share of bumps hard enough." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Microbes sour milk through ordinary chemical reactions. At shelf temperature, particles move faster than in the fridge, so a larger share of their collisions are hard enough to count and the reaction runs much faster."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

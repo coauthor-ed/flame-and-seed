@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0102-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "halfway-height-and-speed",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A marble slides down a smooth ramp with no rubbing. Halfway down, how is its energy held?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Already all turned into speed" },
+      "isCorrect": false,
+      "feedback": { "en": "Halfway down, the marble is still above the bottom, so it still has potential energy left to turn into speed as it drops further." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Part in height, part in speed" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Still all in stored height now" },
+      "isCorrect": false,
+      "feedback": { "en": "The marble is already moving halfway down, so part of its stored energy has already turned into kinetic energy." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither while it is on the way" },
+      "isCorrect": false,
+      "feedback": { "en": "Energy does not disappear in the middle of a run. As the marble drops, potential energy changes smoothly into kinetic energy." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "On the way down, potential energy turns steadily into kinetic energy rather than switching all at once. Halfway down, the marble still has height left and is already moving, so its energy is shared between both."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

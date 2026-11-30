@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-01-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-01-04/blk-l06-01-04-s06.md",
+  "simulation": {
+    "src": "simulations/shared/LedgerScene-note-live.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

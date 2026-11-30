@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0606-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "cell-types-share-dna-and-housekeeping-differ-in-chromatin",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Muscle, nerve, and gut cells sit in the same body and share the same DNA tape. For each cell type, predict whether each statement holds."
+  },
+  "columns": [
+    {
+      "id": "muscle",
+      "label": { "en": "Muscle cell" },
+      "note": { "en": "Uses myosin and actin for movement." }
+    },
+    {
+      "id": "nerve",
+      "label": { "en": "Nerve cell" },
+      "note": { "en": "Carries electrical signals across the body." }
+    },
+    {
+      "id": "gut",
+      "label": { "en": "Gut cell" },
+      "note": { "en": "Makes digestive enzymes in the gut lining." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Carries the DNA sequence for myosin and actin genes" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Keeps glycolysis and ribosome genes loose and active" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Keeps muscle-gene chromatin loose and muscle factors active" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Keeps nerve-gene chromatin loose and nerve factors active" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "muscle": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "no" },
+    "nerve": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "yes" },
+    "gut": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "muscle": { "en": "A muscle cell keeps the full DNA tape and active housekeeping genes, loosens muscle chromatin with muscle factors present, and keeps nerve regions wound tight." },
+    "nerve": { "en": "A nerve cell keeps the same DNA tape (including myosin and actin genes) and housekeeping genes active, but keeps muscle chromatin tight and nerve chromatin loose." },
+    "gut": { "en": "A gut cell carries the full DNA tape and runs housekeeping genes, while keeping both muscle-specific and nerve-specific chromatin regions wound tight." }
+  },
+  "explanation": {
+    "en": "Every body cell keeps the same DNA tape and keeps housekeeping genes loose and active. Cell identity comes from which specialised chromatin regions are kept loose and which transcription factors are made."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0308-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "valley-floor-slides-with-temperature",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Water does not split into hydrogen and oxygen in a kitchen, yet it splits at the Sun's surface. What changed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heating always favours products" },
+      "isCorrect": false,
+      "misconception": "heating-always-shifts-forward",
+      "feedback": { "en": "Warming does not always push toward products. For gas dissolving in water, warming pushes gas out instead of forward." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Gravity tore the atoms apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Gravity pulls whole masses together rather than snapping covalent bonds inside water molecules. Temperature is what shifts the balance between heat cost and ways." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Splitting now gives out heat" },
+      "isCorrect": false,
+      "misconception": "only-exothermic-runs-alone",
+      "feedback": { "en": "Pulling water apart into hydrogen and oxygen still costs heat at any temperature. A change does not need to give out heat to run by itself when ways gained outweigh the heat cost." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ways outweigh the heat cost" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Splitting water gains ways, and higher temperature weighs those ways more heavily until they outweigh the heat cost. That slides the free-energy valley floor toward hydrogen and oxygen so splitting runs downhill."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

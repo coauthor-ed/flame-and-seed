@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0702-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "sodium-leak-shifts-resting-voltage-from-k-balance",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "With only potassium leak channels open, resting voltage sits near minus ninety-five millivolts. Adding one sodium leak channel shifts it to minus seventy. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Positive sodium leaks slowly in" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium clogs potassium channels" },
+      "isCorrect": false,
+      "feedback": { "en": "Potassium channels stay open and keep leaking potassium out. The sodium channel adds a small inward leak of positive charge." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pumps stop moving potassium in" },
+      "isCorrect": false,
+      "feedback": { "en": "Pumps keep running to hold both gradients steady. Adding a sodium leak channel shifts the balance by letting positive sodium trickle inward." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Negative sodium leaks outward" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium ions carry positive charge and sit crowded outside, so opening a sodium leak channel lets positive sodium enter the cell." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Pumps keep sodium crowded outside, so opening a sodium leak channel lets a trickle of positive sodium ions enter. That small inward positive leak makes the inside less negative, shifting balance from minus ninety-five to minus seventy millivolts."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

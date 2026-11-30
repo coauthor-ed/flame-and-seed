@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0502-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "charge-not-size-blocks-ions",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Oxygen molecules and sodium ions meet a bare phospholipid bilayer in water. Which crosses the oily middle, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Oxygen as it has no charge" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium as ions are far smaller" },
+      "isCorrect": false,
+      "misconception": "small-ions-cross-bare-bilayer",
+      "feedback": { "en": "Even though a sodium ion is tiny, its full positive charge holds a tight water shell that cannot enter the oily middle." },
+      "probe": { "en": "In the bare-bilayer sim, what surrounds a charged sodium ion in water, and how did that affect its attempt to enter the oily middle?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither as the core stops all" },
+      "isCorrect": false,
+      "feedback": { "en": "The oily core stops charged ions and large molecules, yet small uncharged oxygen dissolves into the tails and crosses in an instant." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both as both are tiny specks" },
+      "isCorrect": false,
+      "feedback": { "en": "Size alone is not enough. Uncharged oxygen slips through oil, whereas charged sodium brings a water shell that oil rejects." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Uncharged oxygen dissolves briefly into the oily tails, while charged sodium holds a water shell that cannot enter oil." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen molecules actively push phosphate heads apart with their speed, while sodium ions bounce off because they are heavier than oxygen." },
+      "feedback": { "en": "Oxygen does not push heads apart, and sodium is not blocked by weight. Oxygen is uncharged so it enters oil, while sodium's charge holds water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Uncharged oxygen is a gas so it ignores lipid walls completely, whereas sodium ions stick permanently to the outside cellulose fence." },
+      "feedback": { "en": "Oxygen still dissolves through the oily middle rather than ignoring the wall, and a bare bilayer has no cellulose fence." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Small uncharged oxygen dissolves into the oily middle of a bare bilayer and crosses fast. A sodium ion carries a full charge with a tight water shell that cannot enter oil."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

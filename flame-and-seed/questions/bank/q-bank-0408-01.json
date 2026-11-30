@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0408-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-x-pattern-means-spiral",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does a DNA spiral scatter an X-ray beam into two crossing arms that form an X?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Opposite slopes seen edge on" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two straight chains cross once" },
+      "isCorrect": false,
+      "feedback": { "en": "Straight chains do not tilt back and forth across each other; a straight ladder casts one vertical streak, not an X." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Broken chains scatter randomly" },
+      "isCorrect": false,
+      "feedback": { "en": "Randomly broken or coiled chains scatter X-rays in all directions into a blur, not into two sharp crossing arms." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flat sugar rings split each ray" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar rings alone do not create two large opposite slopes along the fibre; the crossing arms come from the repeating spiral path." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Seen edge on, one side of each spiral turn slopes up to the right while the other side slopes up to the left. Those two opposite slopes scatter X-rays into the two crossing arms of an X."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

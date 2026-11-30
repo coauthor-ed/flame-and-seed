@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0105-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "new-shell-causes-repeat",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Neon sits completely quiet, yet sodium right after it fizzes like lithium. Why is there such a sudden jump?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sodium opens a new shell" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra mass makes sodium fizzy" },
+      "isCorrect": false,
+      "feedback": { "en": "Mass alone does not make an element fizz. Argon is heavier than sodium, yet argon has a full outer shell and sits as quiet as neon." },
+      "probe": { "en": "If extra mass alone made an atom fizz in water, how should argon behave? Argon is heavier than sodium, yet what does argon do?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "All eleven electrons now react" },
+      "isCorrect": false,
+      "feedback": { "en": "Ten of sodium's eleven electrons are buried in full inner shells. Only the single electron in its new outer shell takes part in reactions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Same shell count as lithium" },
+      "isCorrect": false,
+      "misconception": "same-column-same-shells",
+      "feedback": { "en": "Sodium and lithium sit in the same column because both have one outer electron, not the same number of shells. Lithium has two shells while sodium opens a third." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Neon's second shell can hold ten electrons, so sodium's 11th electron spills out on its own." },
+      "feedback": { "en": "The second shell holds eight electrons, not ten. Neon's ten electrons fill the first shell (2) and second shell (8), so sodium's 11th starts the third shell." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sodium loses its inner shells in water, leaving only one new shell around its eleven protons." },
+      "feedback": { "en": "Inner shells do not vanish in water. Sodium keeps its full inner shells of 2 and 8, and its behaviour comes from the single electron in its third shell." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Neon's second shell is full at eight, so sodium's 11th electron sits alone in shell three." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Neon's ten electrons fill the first two shells (2 and 8), leaving a full, quiet outer shell. Sodium's 11th electron must start a third shell alone, giving it one outer electron like lithium and potassium."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

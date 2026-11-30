@@ -1,0 +1,115 @@
+{
+ "lesson": "06-04-04",
+ "kind": "biology (L05)",
+ "name": "SickleOpener",
+ "motif": "round-to-rod",
+ "lighting": "day",
+ "question": "How can one letter bend a red blood cell?",
+ "hook": "Round red cells squeeze through a tube, but one letter turns some into curved rods.",
+ "alt": "A village health camp room in the morning, a plain white table across the width.",
+ "aria": "Opening film. A glass vessel lies on the clinic table, wide on the left and narrow on the right. Round red blood cells drift along it and squeeze through the narrow part. Then the last three stretch into stiff curved rods and jam at the narrow mouth. Ajji looks on. The question appears: How can one letter bend a red blood cell?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A clean village health camp room in the morning, a plain pale wall, a window of white light at the far right, a plain folded cloth at the far left. A plain plain white table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: clinic white, soft green, morning light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "round red discs in a tube"
+  ],
+  [
+   1.8,
+   "they drift along"
+  ],
+  [
+   3,
+   "some stretch into rods"
+  ],
+  [
+   3.8,
+   "the rods jam at the bend"
+  ],
+  [
+   4.8,
+   "Ajji slides in, looking on"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    600,
+    418
+   ],
+   {
+    "r": 36,
+    "splits": [],
+    "threads": 0,
+    "tone": "flame"
+   }
+  ],
+  [
+   "ring",
+   [
+    740,
+    378
+   ],
+   {
+    "t0": 5.8,
+    "r": 170,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a narrow tube (glass tone, 40 px wide) from x 380 to x 960 at y 440 with a bend at x 800; six round discs (flame tone, r 26) drift right along it; from 3.0 s the last three stretch into curved rods and jam together at the bend",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   408,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   413,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -22,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

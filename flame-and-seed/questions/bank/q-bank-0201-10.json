@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0201-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sugar-dissolves-as-neutral-molecules",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Sugar vanishes cleanly into water just like salt, yet the LED stays dark. What enters the water from sugar?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Charged sugar molecules" },
+      "isCorrect": false,
+      "misconception": "ions-are-molecules",
+      "feedback": { "en": "Molecules are neutral, not charged; charged pieces are ions. Sugar's covalent bonds stay intact, so whole uncharged molecules drift freely in water without carrying current." },
+      "probe": { "en": "Are molecules charged like ions, or neutral? If sugar really split into charged ions in water like salt does, what would happen to the LED?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Loose electrons in the water" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Free electrons do not swim through water, and sugar's electrons stay shared inside its molecules. Nothing carries charge to light the LED." },
+      "whatIf": { "text": { "en": "Suppose dissolved sugar released loose electrons into water. Then the battery would push those negative charges across the glass and light the LED. That does not happen: sugar water keeps the LED dark." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Whole neutral sugar molecules" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Separate carbon and water bits" },
+      "isCorrect": false,
+      "feedback": { "en": "Dissolving does not break sugar into carbon and water. Each sugar molecule stays together as one whole unit in the water." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sugar's covalent bonds stay intact, so whole uncharged molecules drift apart." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sugar molecules are far too heavy for a battery to push through water, even if they had charge." },
+      "feedback": { "en": "Size is not why the LED stays dark. Sugar molecules carry no overall charge at all, so the battery cannot push them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water can break apart any solid into neutral molecules, which is why dissolving never makes ions." },
+      "feedback": { "en": "Salt dissolves in water into charged sodium and chloride ions and lights the LED. Only covalently bonded sugar stays as neutral molecules." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every bond in sugar is a shared covalent grip, so in water the molecules float apart whole. Because each molecule has no overall charge, nothing carries current and the LED stays dark."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

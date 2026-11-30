@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0201-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-copper-dents",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A smith hammers a copper rod into a flat blade. Atom rows slide past each other, yet the metal never splits. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Loose electrons hold all rows" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Single copper atoms are soft" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "Softness comes from how many atoms slide together, not from a single atom being soft. One copper atom on its own is not bendy." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every atom locks its electron" },
+      "isCorrect": false,
+      "misconception": "metal-electrons-locked-to-atoms",
+      "feedback": { "en": "In copper, outer electrons are loose and shared by the whole lump, not locked to single atoms. That shared pool lets rows slide without repulsion." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rows melt and refreeze at once" },
+      "isCorrect": false,
+      "feedback": { "en": "Hammering a copper rod at room temperature does not melt it. The rows slide while solid because loose electrons shared by all atoms still hold every row." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In copper, outer electrons are loose and shared by all the atoms. When a hammer pushes one row sideways, every atom still sits in the same loose electrons, so nothing repels and the metal holds."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

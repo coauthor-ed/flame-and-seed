@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0605-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "removing-envelope-exposes-dna-and-unedited-mrna",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "In a simulation, Kabir removes the nuclear envelope from a plant cell so DNA and ribosomes share one open room. He expects the cell to run just like a bacterium, only bigger. What actually goes wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ribosomes cannot read mRNA in the same room as DNA, so all protein making stops at once." },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes can still read mRNA in the same room as DNA, just as they do in bacteria. The trouble is that ribosomes jump onto unfinished copies before editing." },
+      "probe": { "en": "In a bacterium, DNA and ribosomes share one room. How do ribosomes handle mRNA in that shared room?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The exposed DNA builds all cell proteins directly on its own without waiting for mRNA copies." },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA never builds proteins directly; it only holds the sequences that copyists copy into mRNA for ribosomes to read." },
+      "whatIf": { "text": { "en": "Suppose DNA built proteins on its own without mRNA. Then removing the envelope would not make half-edited proteins from reading too early, yet the plant cell makes half-edited proteins." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every tightly wound chromatin region becomes unreadable, leaving the copyist unable to reach any gene." },
+      "isCorrect": false,
+      "feedback": { "en": "Tight chromatin already blocks copyists even when the envelope is intact. Removing the envelope exposes DNA to cutters and lets ribosomes read mRNA before it is edited." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cutters damage the exposed DNA, and ribosomes read unfinished copies into half-edited proteins." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With no wall, cutters harm DNA and half-edited proteins form because DNA makes proteins directly." },
+      "feedback": { "en": "Cutters do harm exposed DNA, but ribosomes still make proteins from mRNA; the proteins are half-edited because reading starts before editing finishes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Ribosomes crowd into the open room and copy the DNA themselves, while cell cutters harm it." },
+      "feedback": { "en": "Ribosomes read mRNA; they do not copy DNA. The proteins are half-edited because ribosomes translate the RNA copies before the cell finishes editing them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With no wall, cell cutters reach DNA and ribosomes translate copies before editing finishes." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Without the nuclear envelope, cutters in the cell damage the exposed DNA. At the same time, ribosomes begin reading eukaryotic mRNA before editing is done, yielding half-edited proteins."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

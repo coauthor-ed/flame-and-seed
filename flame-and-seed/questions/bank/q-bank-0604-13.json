@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0604-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sickle-haemoglobin-still-folds-and-binds-oxygen",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A person has the sickle-cell GAG-to-GUG mutation in haemoglobin. How does that protein behave in oxygen-rich blood?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The chain fails to fold right" },
+      "isCorrect": false,
+      "misconception": "sickle-hb-cannot-fold-or-carry-o2",
+      "feedback": { "en": "Swapping one surface bead from glutamate to valine does not stop the chain from folding. The mutant protein still folds into its normal four-chain shape." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Haemoglobin cannot hold oxygen" },
+      "isCorrect": false,
+      "misconception": "sickle-hb-cannot-fold-or-carry-o2",
+      "feedback": { "en": "Sickle haemoglobin still has intact iron-holding rings and picks up oxygen well in the lungs. Trouble starts only after it lets go of oxygen in tissues." },
+      "probe": { "en": "In high oxygen such as in the lungs, what happens to the iron-holding rings and the overall shape of mutant haemoglobin?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It folds and carries oxygen" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Copies stack into stiff rods" },
+      "isCorrect": false,
+      "feedback": { "en": "In oxygen-rich blood, the pocket on the next copy stays closed, so the oily valine patch cannot lock on. Stacking happens only when oxygen runs low." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One surface swap leaves the fold and iron rings still working until low oxygen opens a side pocket." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Haemoglobin picks up oxygen in high oxygen because red blood cells replace mutant chains in the lungs." },
+      "feedback": { "en": "Red blood cells carry the same mutant haemoglobin everywhere in the body. It works in high oxygen because the pocket stays closed while oxygen is bound." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Mutant chains carry oxygen in high oxygen because oxygen gas dissolves the oily valine patch off." },
+      "feedback": { "en": "Valine is joined into the amino-acid chain and never washes off. High oxygen keeps the protein in its oxygen-bound shape, with the side pocket closed." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The GAG-to-GUG mutation puts one oily valine on the outside of haemoglobin without breaking its fold or iron-holding rings. In oxygen-rich blood, it carries oxygen normally and stays unstacked."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0508-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "oxygen-chain-beats-ethanol-path-for-nadh",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When air reaches a yeast cell, why do NADH's electrons go down the powerhouse chain instead of onto pyruvate's two-carbon piece?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pyruvate vanishes in open air" },
+      "isCorrect": false,
+      "feedback": { "en": "Glycolysis still makes pyruvate in the cytosol whether air is present or not. The powerhouse chain simply empties NADH faster than the ethanol path can, and pyruvate enters the matrix." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water takes electrons from NADH" },
+      "isCorrect": false,
+      "misconception": "electrons-dump-anywhere",
+      "feedback": { "en": "NADH will not hand its electrons to water nearby. Only a stronger puller, such as the staircase ending on oxygen, can take them." },
+      "probe": { "en": "In the electron-chain lesson, when full NADH sat in matrix water with no working chain, what happened to its electrons, and what kind of puller was needed to take them?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "NADH empties itself near oxygen" },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "A full NADH never drops its electrons on its own just because oxygen is nearby. It needs the pullers of the staircase to take the electrons down to oxygen." },
+      "whatIf": { "text": { "en": "Suppose NADH let go of its electrons on its own whenever oxygen was nearby. Then NADH sitting in open water without any staircase would empty quickly. That does not happen: without the chain's pullers, NADH stays full even in water exposed to air." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Chain pulls harder and faster" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen pulls electrons out of NADH straight into cell water faster than the two-carbon piece can take them." },
+      "feedback": { "en": "Oxygen does not pull electrons into cell water; the protein pullers in the inner membrane take electrons from NADH and pass them down to oxygen." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen empties NADH faster because air shuts down every fermentation enzyme inside the yeast cell right away." },
+      "feedback": { "en": "Oxygen does not poison fermentation enzymes; the powerhouse chain simply beats the two-carbon ethanol acceptor for NADH's electrons." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen at the chain's end empties NADH faster than the two-carbon piece can, pulling electrons that way." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Electrons flow where the pull is strongest and fastest. When oxygen is present, the powerhouse chain empties NADH faster than the two-carbon piece made from pyruvate can, so the cell runs aerobic respiration."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

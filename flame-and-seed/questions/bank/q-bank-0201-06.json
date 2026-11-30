@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0201-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cubic-lattice-makes-cube-grains",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Salty water dries on a flat glass plate and leaves tiny square-faced cubes behind. Why are the salt grains cube-shaped?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ions pack in a cubic lattice" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each single ion is a tiny cube" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "A single ion is not shaped like a cube. The cube shape comes from millions of alternating ions repeating in three directions." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The flat glass pressed them" },
+      "isCorrect": false,
+      "feedback": { "en": "Nothing pressed the grains from the sides. The straight faces grow by themselves from the repeating cube pattern of the ions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water drops freeze into cubes" },
+      "isCorrect": false,
+      "feedback": { "en": "The water evaporated into the air and left the salt behind. The cubes are solid salt ions, not frozen water." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The visible cube shape of salt grains comes from the repeating 3D cube pattern of alternating sodium and chloride ions, not from cube-shaped single ions."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

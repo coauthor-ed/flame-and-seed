@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0306-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "rates-equal-not-amounts-equal",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A reversible reaction reaches equilibrium with far more products than reactants in the flask. What is equal at equilibrium?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Reactant and product amounts" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-equal-amounts",
+      "feedback": { "en": "There are far more products than reactants in the flask, so the amounts are clearly unequal. Equilibrium only requires the two rates to match." },
+      "probe": { "en": "In Kabir's uneven two-room challenge that held steady at five on the left and fifteen on the right, what quantity stayed equal once the room counts stopped changing?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Zero rates in both directions" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "At equilibrium, molecules still cross in both directions. The two rates are equal to each other, not equal to zero." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both energy humps on the Hill" },
+      "isCorrect": false,
+      "feedback": { "en": "When products sit lower on the Hill than reactants, the reverse hump is taller than the forward hump. Yet the two rates still match once enough products build up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The forward and reverse rates" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every reaction automatically shares equal hump heights from both sides." },
+      "feedback": { "en": "Unequal amounts happen because one direction is easier than the other; rates match when the crowded harder side balances the emptier easier side." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Amounts stop changing only when both directions run at the exact same rate." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Forward and reverse rates stay equal because both directions drop down to zero." },
+      "feedback": { "en": "The rates do not drop to zero. Molecules keep crossing both ways equally fast, so only the net change is zero." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Dynamic equilibrium means the forward and reverse rates are equal, so the amounts stop changing. The amounts of reactants and products do not have to be equal, and molecules never stop crossing."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0303-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "oxidant-is-itself-reduced",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When sodium burns in chlorine gas to make white salt, chlorine acts as the oxidant. What happens to chlorine itself?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Gains electrons, gets reduced" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Loses electrons, gets oxidised" },
+      "isCorrect": false,
+      "misconception": "oxidant-gets-oxidised",
+      "feedback": { "en": "Chlorine is the oxidant because it oxidises sodium by taking an electron from it. Taking an electron means chlorine itself is reduced, not oxidised." },
+      "probe": { "en": "Chlorine is called an oxidant because it oxidises sodium. To make sodium lose an electron, must chlorine give one away too, or take sodium's electron?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stays unchanged, helps sodium" },
+      "isCorrect": false,
+      "misconception": "oxidation-without-reduction",
+      "feedback": { "en": "Sodium loses an electron, and that electron cannot disappear into nothing. Chlorine must take it, so chlorine changes into chloride ions." },
+      "whatIf": { "text": { "en": "Suppose chlorine stayed completely unchanged while sodium lost an electron. Then sodium's electron would have nowhere to land and no chloride ions would form. That does not happen: chlorine atoms gain those electrons to build the white salt lattice." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carries hidden oxygen to salt" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Pure chlorine gas contains no oxygen at all. Oxidation here happens because electrons move from sodium to chlorine, not because oxygen joins." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Chlorine is a gas, and every gas always gains electrons whenever it touches a metal." },
+      "feedback": { "en": "Being a gas does not make a substance take electrons. Hydrogen is a gas too, yet it gives electrons away as a reductant." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "To oxidise sodium, chlorine must take sodium's electron, and gaining electrons is reduction." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Chlorine atoms are smaller than sodium atoms, and the smaller atom always gains electrons in any pair." },
+      "feedback": { "en": "Size alone is not the rule: hydrogen is smaller than chlorine, yet it acts as a reductant and loses electrons to chlorine." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "An oxidant oxidises its partner by taking electrons from it. Because chlorine takes an electron from each sodium atom, chlorine itself gains electrons and is reduced."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

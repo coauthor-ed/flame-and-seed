@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0702-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "zero-lockout-causes-ringing-muscle-cramp",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In a simulation, Kabir removes the sodium gates' one-millisecond lockout and gives one end an above-threshold poke. What happens next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One clean wave runs forward" },
+      "isCorrect": false,
+      "feedback": { "en": "A single one-way wave needs the refractory lockout behind it. With zero lockout, each fired spot immediately triggers the spot behind it too." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No wave starts at the poke" },
+      "isCorrect": false,
+      "feedback": { "en": "Removing the lockout does not block sodium gates from opening. Above threshold, a wave still starts and then triggers spots behind it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The wave stops halfway across" },
+      "isCorrect": false,
+      "feedback": { "en": "Every spot still holds its stored ion gradient, so nothing halts the flip halfway. Instead, waves bounce off both ends and collide." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Waves ring back and forth" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Without the one-millisecond refractory lockout, a newly fired spot immediately refires the spot behind it. Waves travel both ways, bounce off the ends, and keep ringing like a struck bell."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-0510-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "boiling-alcohol-freezes-enzymes",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Calvin drained green algae into boiling alcohol to freeze the Calvin cycle at two seconds. How did boiling alcohol stop it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat snapped all peptide bonds" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": {
+        "en": "Boiling alcohol opens up the enzymes' folded shapes without snapping their peptide chains into loose amino acids."
+      },
+      "probe": {
+        "en": "In Book 4, when heat or acid denatured an enzyme, what actually changed about the protein chain?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Alcohol ate the carbon atoms" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The radioactive carbon atoms stayed inside the plant molecules so Calvin could separate and detect them on film."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It unfolded the enzyme shapes" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It used up all the CO2 inside" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Removing carbon dioxide would not stop carbon that was already fixed from moving through the rest of the cycle."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose boiling alcohol only removed carbon dioxide while leaving the enzymes active. Then the three-carbon piece already made would keep turning through the wheel into later sugars before Calvin tested it. That does not happen: the label freezes at the two-second three-carbon spot."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Heating unfolds each enzyme's pocket, so the catalysts lose their fit and stop working."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Boiling alcohol unfolds the enzymes into straight chains by breaking every peptide bond between amino acids."
+      },
+      "feedback": {
+        "en": "Boiling denatures enzymes by opening up their folds, not by snapping the peptide bonds along the chain."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The heat unfolds the enzymes temporarily while hot, letting them refold back to normal once the flask cools."
+      },
+      "feedback": {
+        "en": "Boiling alcohol permanently wrecks the enzymes' folded pockets, so they stay stopped while Calvin separates the spots."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Boiling alcohol denatures the algae's enzymes at once by unfolding their shapes. Every step of the Calvin cycle freezes where it stands, trapping the labelled carbon in whichever molecule held it at that second."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

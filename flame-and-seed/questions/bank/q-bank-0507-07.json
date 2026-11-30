@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0507-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "acceptor-regeneration-keeps-cycle-running",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Suppose acetyl-CoA keeps arriving in the matrix, but the four-carbon acceptor is removed. What happens to the Krebs cycle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It runs faster on acetyl alone" },
+      "isCorrect": false,
+      "misconception": "pathway-stops-only-without-fuel",
+      "feedback": { "en": "A cycle can stall even with plenty of fuel. Without the four-carbon acceptor, incoming acetyl-CoA has nothing to attach to, so the wheel stops." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It presses ATP from acetyl alone" },
+      "isCorrect": false,
+      "feedback": { "en": "The cycle enzymes cannot process a two-carbon acetyl piece by itself; it must join the four-carbon acceptor first." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It stops as acetyl-CoA piles up" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It turns acetyl straight to CO2" },
+      "isCorrect": false,
+      "feedback": { "en": "Two-carbon acetyl pieces cannot be stripped directly to carbon dioxide on their own; they must join the four-carbon acceptor to enter the wheel." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The Krebs cycle is a cycle because the four-carbon acceptor is rebuilt on every turn. Removing that acceptor leaves incoming acetyl-CoA with nothing to join, so the cycle stops and acetyl-CoA piles up."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l08-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-01-01/blk-l08-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-08/title-card.jpg",
+    "alt": "Title card for Book VIII, The Long Game: a rainy lane of houses seen from a verandah."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L08-01-01/LongGameOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

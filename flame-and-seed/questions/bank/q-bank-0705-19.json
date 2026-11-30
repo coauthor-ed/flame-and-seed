@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0705-19",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "body-checks-eliminate-most-rogues",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Many single cells pick up a broken stop receptor during a lifetime, yet most never become cancer. Why do most fail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Deaf cells cannot pass it on" },
+      "isCorrect": false,
+      "feedback": { "en": "A cell with a broken receptor does pass the fault to its daughters when it divides. Most rogues fail because the body detects and kills them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Healthy signals still stop it" },
+      "isCorrect": false,
+      "feedback": { "en": "A cell with broken stop receptors cannot hear stop signals at all, even from healthy neighbours. Most rogues fail because the body detects and kills them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neighbours repair the receptor" },
+      "isCorrect": false,
+      "feedback": { "en": "Surrounding cells do not reach inside a rogue cell to fix its broken receptor. Instead, the body's checks eliminate most rogue cells before they spread." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Body checks kill most rogues" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "explanation": {
+    "en": "A cell with a broken stop receptor ignores stop signals and passes the fault to its daughters, yet the body's own checks detect and kill most such rogue cells before cancer develops."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

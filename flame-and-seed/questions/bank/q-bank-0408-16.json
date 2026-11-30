@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0408-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "reading-template-3-to-5-building-5-to-3",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In a living cell, a copying machine builds each new DNA strand from five-prime to three-prime. Which way must it read along the old template, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It reads five-prime to three-prime as well, because paired DNA strands run parallel along the helix." },
+      "isCorrect": false,
+      "misconception": "antiparallel-not-needed",
+      "feedback": { "en": "Parallel DNA strands cannot form hydrogen bonds because their base edge groups miss each other; paired strands must run antiparallel." },
+      "whatIf": { "text": { "en": "Suppose the copying machine read the template five-prime to three-prime while building the new strand five-prime to three-prime. Then the old and new strands would run parallel. That does not work: parallel base edge groups miss each other and zero hydrogen bonds form." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It reads either way along the template, because base pairing depends only on matching letters." },
+      "isCorrect": false,
+      "feedback": { "en": "Matching A with T and G with C is not enough on its own; the edge groups only align when the two strands run in opposite directions." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It reads three-prime to five-prime, because bases only pair when the two strands run antiparallel." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It reads three-prime to five-prime in G-C zones only, because three hydrogen bonds lock direction." },
+      "isCorrect": false,
+      "feedback": { "en": "Both A-T and G-C rungs require antiparallel backbones for their edge groups to meet, not just G-C rich zones." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Free phosphates sit at the three-prime end of the old template, so the copying machine is pulled from three to five." },
+      "feedback": { "en": "The free phosphate sits at the five-prime end, not the three-prime end; reading three-prime to five-prime follows from antiparallel pairing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Reading three-prime to five-prime ensures that every G-C pair stays wider than every A-T pair along the chain." },
+      "feedback": { "en": "All valid pairs share the same 2.0 nm width; reading three-prime to five-prime is needed because paired strands run antiparallel." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bases pair only antiparallel, so building five-prime to three-prime means reading three to five." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Because DNA bases only form hydrogen bonds when the two strands run in opposite directions, building a new strand five-prime to three-prime requires reading the template three-prime to five-prime."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

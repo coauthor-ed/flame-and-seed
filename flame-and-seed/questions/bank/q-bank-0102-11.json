@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0102-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "rubbing-moves-charge",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir rubs a plastic pen on a dry woollen sweater, and the pen ends up charged. What about the sweater?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Uncharged; it did the rubbing" },
+      "isCorrect": false,
+      "feedback": { "en": "Rubbing does not make charge out of nothing. It moves charge from one object to the other, so both objects end up charged." },
+      "whatIf": { "text": { "en": "Suppose the sweater stayed uncharged after charging the pen. Then rubbing would charge only one object, so the silk that rubbed the glass rod could never repel a rubbed balloon. It did repel the balloon, showing both objects end up charged with opposite kinds." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Charged, the opposite kind" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Charged, the exact same kind" },
+      "isCorrect": false,
+      "feedback": { "en": "Because charge moves from one object onto the other, one ends up with extra of one kind and the other with extra of the opposite kind." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Uncharged unless rubbed hard" },
+      "isCorrect": false,
+      "feedback": { "en": "Any rubbing that leaves the pen charged has already moved charge between the two, so the sweater must be charged as well." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Rubbing shifts charge from one object to the other, leaving opposite extras." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Rubbing creates two new kinds of charge from nothing, one on each object." },
+      "feedback": { "en": "Rubbing does not create new charge from nothing. Both objects already held both kinds; rubbing only moved some from one to the other." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A dry woollen sweater always carries the opposite charge to plastic even before rubbing." },
+      "feedback": { "en": "Before rubbing, both the sweater and the plastic pen are uncharged, with equal amounts of both kinds. Rubbing is what shifts charge between them." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Rubbing does not create charge; it shifts charge from one object to the other. Because the pen gained extra of one kind, the sweater was left with extra of the opposite kind."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-0401-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "carbon-vs-silicon-backbone-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Carbon and silicon sit in the same column of the periodic table, yet life is built on carbon. For each test below, fill in what carbon and silicon do, and notice which tests separate them."
+  },
+  "columns": [
+    {
+      "id": "carbon",
+      "label": { "en": "Carbon" },
+      "note": { "en": "Element at the top of the four-bond column." }
+    },
+    {
+      "id": "silicon",
+      "label": { "en": "Silicon" },
+      "note": { "en": "Element one row below carbon in the same column." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Forms four covalent bonds per atom." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Builds long, strong self-chains that survive in air." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "State at room temperature of the oxide formed on burning." },
+      "outcomes": ["gas", "solid"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Oxide links into one giant covalent web rather than small separate molecules." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } },
+    { "id": "gas", "text": { "en": "Gas" } },
+    { "id": "solid", "text": { "en": "Solid" } }
+  ],
+  "answers": {
+    "carbon": { "r1": "yes", "r2": "yes", "r3": "gas", "r4": "no" },
+    "silicon": { "r1": "yes", "r2": "no", "r3": "solid", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "carbon": { "en": "Carbon forms four bonds with a small atom, so its C-C bonds are strong enough for long chains in air, and burning makes CO2 gas that floats away." },
+    "silicon": { "en": "Silicon also forms four bonds, but its extra shell weakens Si-Si chains so oxygen tears them apart, and burning leaves solid SiO2 sand." }
+  },
+  "explanation": {
+    "en": "Both elements form four bonds, so valency alone does not separate them. Carbon wins as life's builder because its chains are strong in air and its oxide is a gas, whereas silicon's self-bonds are weak and its oxide is solid rock."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

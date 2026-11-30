@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0404-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "unsweet-food-and-cotton-share-glucose-bead",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Neither a raw potato, a cotton shirt, nor chicken liver tastes sweet. What do their main carbohydrate chains all have in common?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "None of them hold sugar rings" },
+      "isCorrect": false,
+      "misconception": "unsweet-food-has-no-sugar",
+      "feedback": { "en": "A carbohydrate does not need to taste sweet to be made of sugar rings. Long chains are too big for your tongue's sweet detector, even though every bead is glucose." },
+      "probe": { "en": "When Kabir chewed plain, unsweet roti for two minutes, why did it turn sweet even though nothing sweet was added?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All of them use beta links" },
+      "isCorrect": false,
+      "feedback": { "en": "Only cotton's cellulose uses beta links. Potato starch and chicken-liver glycogen are both joined with alpha links." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "All of them digest alike in us" },
+      "isCorrect": false,
+      "misconception": "same-atoms-same-properties",
+      "feedback": { "en": "Using the same glucose bead does not guarantee the same digestion. Our alpha cutters break starch and glycogen, while cotton's beta cellulose passes through uncut." },
+      "whatIf": { "text": { "en": "Suppose every chain built from glucose digested the same way in a human gut. Then chewing a cotton shirt would feed you just like eating a potato. That does not happen: human cutters cannot fit cellulose's beta links, so cotton passes through uncut." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All of them use glucose beads" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "All three use glucose beads because anything unsweet to the tongue is made of glucose." },
+      "feedback": { "en": "Not tasting sweet does not prove something is made of glucose; water and wax are unsweet too. What links these three is their shared glucose-ring chain." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "All three use glucose beads, just linked as coiled starch, flat cellulose, or bushy glycogen." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "All three use glucose beads because every plant wall and animal organ stores glucose only as coiled starch." },
+      "feedback": { "en": "Only the potato holds starch; cotton uses cellulose and liver holds glycogen. All three share the glucose bead, not the starch link." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Potato starch, cotton cellulose, and liver glycogen are all built from the exact same glucose bead. Only the link type and branching change, turning one sugar bead into coiled food, bushy animal stores, or flat fibres."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

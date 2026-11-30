@@ -1,0 +1,32 @@
+{
+  "id": "q-bank-0805-15",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "what-drives-the-change",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each case shows a group of living things changing over many generations. Sort each case by what drives the change."
+  },
+  "categories": [
+    { "id": "artificial", "label": { "en": "Artificial selection: a person picks who breeds" } },
+    { "id": "natural", "label": { "en": "Natural selection: the surroundings pick, with no one intending it" } },
+    { "id": "drift", "label": { "en": "Genetic drift: luck decides, in a small group" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "A dog breeder pairs only the fastest dogs for racing." }, "correctCategoryId": "artificial" },
+    { "id": "chip-2", "text": { "en": "A farmer saves seed only from the sweetest mangoes." }, "correctCategoryId": "artificial" },
+    { "id": "chip-3", "text": { "en": "A gardener keeps seed only from the reddest roses." }, "correctCategoryId": "artificial" },
+    { "id": "chip-4", "text": { "en": "Hard frosts each winter kill the thin-furred rabbits first." }, "correctCategoryId": "natural" },
+    { "id": "chip-5", "text": { "en": "Owls catch the slowest mice in a field each night." }, "correctCategoryId": "natural" },
+    { "id": "chip-6", "text": { "en": "Drought kills the short-rooted grasses first." }, "correctCategoryId": "natural" },
+    { "id": "chip-7", "text": { "en": "A storm kills half the birds on a tiny island, at random." }, "correctCategoryId": "drift" },
+    { "id": "chip-8", "text": { "en": "A few seeds, blown by chance, start new plants on a bare island." }, "correctCategoryId": "drift" }
+  ],
+  "explanation": {
+    "en": "Ask who or what decides which ones leave young. A person choosing is artificial selection; a predator, frost or drought is natural selection; plain luck in a small group is genetic drift."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

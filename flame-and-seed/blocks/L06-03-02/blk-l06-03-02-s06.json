@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-03-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-03-02/blk-l06-03-02-s06.md",
+  "image": {
+    "src": "media/L06-03-02/blk-l06-03-02-s06.jpg",
+    "alt": "A completed wall chart mapping all sixty-four three-letter codes to their bead types, filled in after years of careful test-tube work."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "sixty-four-codons": {
+        "x": 0.0,
+        "y": 0.04,
+        "w": 0.88,
+        "h": 0.88
+      },
+      "spare-words-and": {
+        "x": 0.2,
+        "y": 0.05,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "q-bank-0306-20",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "le-chatelier-pushes-sort",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "In a sealed tank, two gas molecules combine to make one and give out heat: A(gas) + B(gas) <-> C(gas) + heat. Sort each push by which way the equilibrium shifts."
+  },
+  "categories": [
+    { "id": "forward", "label": { "en": "Shifts forward (more product)" } },
+    { "id": "backward", "label": { "en": "Shifts backward (more reactant)" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Pumping extra gas A into the sealed tank." }, "correctCategoryId": "forward" },
+    { "id": "chip-2", "text": { "en": "Drawing gas C out as soon as it forms." }, "correctCategoryId": "forward" },
+    { "id": "chip-3", "text": { "en": "Squeezing the tank into a smaller space." }, "correctCategoryId": "forward" },
+    { "id": "chip-4", "text": { "en": "Warming the tank over a steady flame." }, "correctCategoryId": "backward" },
+    { "id": "chip-5", "text": { "en": "Draining gas B out of the sealed tank." }, "correctCategoryId": "backward" },
+    { "id": "chip-6", "text": { "en": "Expanding the tank to lower the pressure." }, "correctCategoryId": "backward" }
+  ],
+  "explanation": {
+    "en": "Adding A, removing C, or squeezing the tank into a smaller space all shift the mix forward toward fewer gas molecules and more C. Warming the tank, draining B, or expanding the tank all shift it backward toward A and B."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

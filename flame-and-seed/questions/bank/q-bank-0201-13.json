@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0201-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dented-copper-still-conducts",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A worker hammers a flat copper strip into a curved bowl, then wires it to a battery and LED. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Dark: hammering broke the sea" },
+      "isCorrect": false,
+      "feedback": { "en": "Hammering shifts rows of copper ions, but the shared electron sea stays around every ion in its new place. Bending does not break the sea." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glows: loose sea still drifts" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dark: electrons locked in dents" },
+      "isCorrect": false,
+      "misconception": "metal-electrons-locked-to-atoms",
+      "feedback": { "en": "In copper, outer electrons belong to the whole lump, not to single atoms. Denting shifts ion rows without locking electrons back onto individual atoms." },
+      "probe": { "en": "When copper ions slide under a hammer, what surrounds each ion in its new spot? Does the sea disappear when the shape bends?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Glows: battery sends new fluid" },
+      "isCorrect": false,
+      "misconception": "current-is-a-liquid",
+      "feedback": { "en": "Electricity is not a liquid poured from a battery. The battery pushes loose electrons that are already pooled inside the copper." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Hammering shakes the copper ions harder, which pushes the loose electron sea faster toward the LED." },
+      "feedback": { "en": "Shaking ions get in the way of drifting electrons rather than helping them. The LED glows because the pooled electron sea stays intact when rows slide." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sliding ion rows stay in the same shared electron sea, so the battery can still push it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bending a metal frees extra inner-shell electrons, making a bigger electron sea to carry current." },
+      "feedback": { "en": "Hammering only slides rows of positive ions; it does not pull electrons from inner shells. The same outer electron sea keeps conducting." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Bending and conducting come from the same shared sea of loose electrons. Hammering slides copper ions into new spots, yet the sea stays whole and still drifts when a battery pushes."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

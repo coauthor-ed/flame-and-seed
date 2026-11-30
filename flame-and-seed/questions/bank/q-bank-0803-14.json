@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0803-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "y-has-male-switch-x-carries-shared-essential-genes",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "The X chromosome carries hundreds of genes both sexes need, while Y is tiny. How does a male embryo develop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Y holds all male body genes" },
+      "isCorrect": false,
+      "feedback": { "en": "The tiny Y chromosome carries only a few genes. Most genes for building and running the body sit on X and on the other twenty-two pairs." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Male cells turn off all X genes" },
+      "isCorrect": false,
+      "feedback": { "en": "Every cell in a male needs the hundreds of shared genes on his X chromosome, so X stays active throughout development." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two Y copies build male organs" },
+      "isCorrect": false,
+      "feedback": { "en": "A male embryo is XY with only one Y chromosome, not YY. One copy of the Y switch gene is enough to start male development." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One Y gene turns on male path" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Even though Y is tiny and holds few genes, one gene on Y acts as a switch early in development to start the pathway for male organs, while the single X supplies the shared genes."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,127 @@
+{
+  "lesson": "01-05-03",
+  "name": "TugOpener",
+  "kind": "POE",
+  "motif": "tug",
+  "lighting": "day",
+  "question": "Which atom pulls the shared electrons harder?",
+  "hook": "A dupatta tug-of-war: the knot slides toward the stronger side.",
+  "alt": "A verandah at late afternoon, pillars and a tiled floor running across.",
+  "aria": "Opening film. A dupatta is stretched between two ends, with a knot in the middle. The pull begins and the knot slides steadily toward the right, the stronger side, and stays there. Kabir stands with his arms crossed. The question appears: Which atom pulls the shared electrons harder?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian house verandah in late afternoon, two round white pillars at the far left and far right, a wide view of a garden and a low compound wall beyond, long warm shadows. A plain red oxide tiled verandah floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: red oxide, whitewash, garden green, late gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-arms-crossed"
+  ],
+  "needsCutouts": [
+    "kabir-arms-crossed"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a dupatta stretched across, knot in the middle"
+    ],
+    [
+      1.2,
+      "the pull starts: the rope shivers"
+    ],
+    [
+      2.0,
+      "the knot slides right"
+    ],
+    [
+      4.4,
+      "it stops near the right end; ring"
+    ],
+    [
+      5.0,
+      "Kabir slides in, arms crossed"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "zip",
+      "rope",
+      [
+        300,
+        408
+      ],
+      [
+        1044,
+        408
+      ],
+      {
+        "t0": 0.4,
+        "dur": 0.6,
+        "bend": 0,
+        "tone": "flame"
+      }
+    ],
+    [
+      "ring",
+      [
+        900,
+        408
+      ],
+      {
+        "t0": 4.4,
+        "r": 60,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-arms-crossed",
+      "left",
+      {
+        "t": 5.0,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: the dupatta as a thick band across y 420 and its knot, knot x keys [[2.0,672],[4.4,900]]; the kit ring marks where the knot stops",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      408,
+      1.15
+    ],
+    [
+      4.4,
+      800,
+      408,
+      1.35
+    ],
+    [
+      6.5,
+      800,
+      408,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "props": [],
+  "shifted": -12
+}

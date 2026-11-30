@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0309-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "cell-needs-both-wire-and-liquid-ions",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "An iron nail and a copper coin sit on a dry plate, joined by a wire and a lamp. What happens and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Glows: wire carries the push" },
+      "isCorrect": false,
+      "misconception": "wire-alone-runs-battery",
+      "feedback": { "en": "A wire alone is only half a circuit. Without an ionic liquid touching both metals, iron cannot dissolve as ions and nothing closes the loop." },
+      "probe": { "en": "When salt water was poured out of the zinc-copper cell, what was left to carry charge between the two strips and close the circuit?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dark: electrons must swim back" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Free electrons travel along the metal wire, never through water. A liquid is needed so charged ions can carry charge across the gap between the metals." },
+      "whatIf": { "text": { "en": "Suppose free electrons swam through water to carry current. Then electrons leaving iron would cut straight through a wet glass to copper instead of detouring along the wire through the lamp. That does not happen: ions move through the liquid while electrons travel along the outer wire." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dark: no ions close the loop" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Glows: iron reacts on its own" },
+      "isCorrect": false,
+      "misconception": "oxidation-without-reduction",
+      "feedback": { "en": "Iron cannot keep losing electrons unless an ionic liquid closes the loop and something at the copper coin accepts them. Oxidation never runs alone." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without liquid on the plate, charged ions cannot leave the copper coin to travel around the outside through the metal wire." },
+      "feedback": { "en": "Ions carry charge across a liquid, never along a solid metal wire; electrons are what move through the wire." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A dry metal wire cannot conduct any charge unless salt water coats the outside of the wire." },
+      "feedback": { "en": "A dry metal wire conducts electricity fine; the loop is broken between the nail and coin where liquid ions are missing." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without an ionic liquid closing the loop between both metals, charge builds up and electron flow stops." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "An electrochemical cell needs both an outer wire for electrons and an ionic liquid to close the loop. On a dry plate with no liquid, the ionic half of the circuit is missing, so the lamp stays dark."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

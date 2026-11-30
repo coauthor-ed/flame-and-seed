@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-0601-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "live-smooth-progeny-rules-out-toxin",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Heat-killed smooth and live rough bacteria kill a mouse. What result in its blood rules out simple toxin poisoning?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Rough cells died in the blood" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dead rough cells would fit a poison, not rule it out. Instead, live coated smooth bacteria grew in the blood and stayed smooth."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose rough cells had merely died from a leftover toxin. Then no live coated bacteria could appear in the blood, yet live smooth bacteria grew and passed the coat to every daughter."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Live smooth bacteria multiplied" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dead smooth cells came back live" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Heat-killed smooth bacteria cannot revive on their own. When injected alone, the mouse lived and no smooth bacteria appeared."
+      },
+      "probe": {
+        "en": "When Griffith injected heat-killed smooth bacteria by themselves, what happened to the mouse and its blood?"
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mouse blood cells grew a coat" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mouse blood cells did not grow bacterial coats. Smooth bacteria grew from the blood and passed the coat to every daughter."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Coated cells appeared and multiplied in the blood because the mouse's own cells gave smooth coats to rough bacteria."
+      },
+      "feedback": {
+        "en": "Mouse cells do not make bacterial coats. The same transformation also worked in a dish with no mouse."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A poison cannot multiply across generations, while growing smooth daughters show rough cells got a recipe."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Smooth bacteria grew in the blood because live rough cells stripped coats off the dead smooth ones."
+      },
+      "feedback": {
+        "en": "Stolen coats cannot be passed to daughters. Every daughter cell made its own coat, so it held the recipe."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Live smooth bacteria multiplying across generations in the blood showed that rough cells received an inherited recipe, not a one-time poison."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

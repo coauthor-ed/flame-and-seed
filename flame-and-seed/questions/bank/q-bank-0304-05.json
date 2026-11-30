@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0304-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "melting-ice-flat-thermometer",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Crushed ice melts in a pan over a low flame, yet the thermometer stays stuck at zero. Where is the flame's heat going?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No heat enters while ice melts" },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": { "en": "The flame keeps pouring heat into the pan the whole time. A flat thermometer only shows that jiggle is not rising; the heat is going into melting the ice." },
+      "probe": { "en": "The gas flame stays lit under the pan for five full minutes. If no heat were entering the pan, what would make the solid ice turn into liquid water?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Heat vanishes inside the ice" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy does not vanish. The flame's heat is stored as grip energy as molecules break loose from the solid ice lattice into liquid water." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cold flows out to cancel heat" },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a stuff that flows out of ice. Heat flows from the hot flame into the pan and goes into loosening the ice's hydrogen bonds." },
+      "whatIf": { "text": { "en": "Suppose ice released coldness that simply cancelled out the flame's heat. Then no energy would be left over to loosen the ice lattice and melt it. That does not happen: steady heating turns all the ice into liquid water." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It loosens the hydrogen bonds" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Melting breaks the covalent O-H bonds inside each water molecule so the ice can flow." },
+      "feedback": { "en": "Covalent O-H bonds stay intact when ice melts. Only the weaker hydrogen bonds between neighbouring water molecules are loosened." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Loosening the ice's hydrogen bonds uses up the flame's heat, so the water holds less energy than ice." },
+      "feedback": { "en": "The heat is not used up or lost. As the flame loosens the ice's hydrogen bonds, the melted water holds more internal energy in its grips bin than the solid ice did." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "At zero degrees, incoming heat loosens hydrogen bonds between molecules instead of raising jiggle." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "While ice melts at zero degrees, incoming heat goes into the grips bin, loosening hydrogen bonds so molecules can leave the solid lattice. Because jiggle speed does not increase, the thermometer stays flat."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

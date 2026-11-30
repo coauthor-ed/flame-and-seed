@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0408-23",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-dna-alone-cannot-run-boiled-seed",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A boiled seed keeps every letter of its DNA intact. What does that DNA lack to build new folded proteins?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing since DNA runs itself" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA is only a passive tape of letters; it cannot read itself, pay energy costs, or fold new protein chains on its own." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Vital spark drained by boiling" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "Living seeds do not run on an invisible spark; they need ATP energy coins and folded protein machines to read DNA and build new folders." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "ATP coins and working folders" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fresh oil to coat each strand" },
+      "isCorrect": false,
+      "feedback": { "en": "The boiled seed's fats are already intact, and oil does not read DNA or fold proteins; ATP coins and folded machines are what are missing." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A tape alone cannot assemble beads; building and folding proteins requires ATP coins and folders." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "DNA rails fall apart into loose bases unless ATP coins glue every rung together." },
+      "feedback": { "en": "DNA stays intact after boiling, and hydrogen bonds hold its rungs together; ATP coins and folders are needed to read it and build new proteins." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Intact DNA holds the amino acid beads in its spine, while ATP coins and folders link them into chains." },
+      "feedback": { "en": "DNA is built of nucleotides, not amino acids; ATP coins and folded machines are needed to read the tape and assemble separate amino acids into folded proteins." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "DNA is only a stored tape of instructions. Without ATP energy coins and folded protein machines to read the tape and fold new chains, nothing gets built."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

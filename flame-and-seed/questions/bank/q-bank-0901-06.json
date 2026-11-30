@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0901-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "overheating-unfolds-proteins-breaking-loop-permanently",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir heats a living bubble past safe warmth, then cools it back down. Every atom stays inside. Why does it stay dead?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its vital spark escaped in heat" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "There is no vital spark to escape. Heat unfolded the enzymes so their working pockets broke, and cooling does not fold them back." },
+      "probe": { "en": "In the boiling-time test, why did ten seconds of boiling only delay the moong seed while five minutes stopped it permanently?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Unfolded proteins lost shape" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cold froze its lipid wall solid" },
+      "isCorrect": false,
+      "feedback": { "en": "Cooling back to normal warmth does not freeze the lipid wall. Even with an intact wall, unfolded enzymes cannot catch energy again." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cooling emptied its ATP reserve" },
+      "isCorrect": false,
+      "feedback": { "en": "Even if ATP stayed inside, a bubble needs folded enzymes and a turbine to recharge coins. Once heat unfolds the proteins, the loop cannot restart." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat breaks the pockets of protein machines, so the cell loses a special vital force that never returns." },
+      "feedback": { "en": "No vital force is involved. Once proteins unfold, energy capture stops, and the loop settles permanently to the valley floor." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Protein machines lose their working pockets because high heat turns every enzyme into simple sugar." },
+      "feedback": { "en": "Heating unfolds protein chains without turning them into sugar. The same atoms remain, only scrambled out of their working shape." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Unfolded protein machines lose their pockets, so all energy capture stops and the loop stays broken." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Every atom of a boiled seed or bubble is still present, yet heat unfolds its protein machines. Without folded pockets to catch energy and build proteins, the loop stays broken."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

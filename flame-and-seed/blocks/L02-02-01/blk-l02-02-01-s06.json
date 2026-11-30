@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-02-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-02-01/blk-l02-02-01-s06.md",
+  "image": {
+    "src": "media/L02-02-01/blk-l02-02-01-s06.jpg",
+    "alt": "A carbon atom drawn as a black ball with four bonds pointing at the corners of a pyramid, a boy counting on four fingers."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-carbon-says": {
+        "x": 0.5,
+        "y": 0.5,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "that-is-true": {
+        "x": 0.105,
+        "y": 0.095,
+        "w": 0.769,
+        "h": 0.769
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

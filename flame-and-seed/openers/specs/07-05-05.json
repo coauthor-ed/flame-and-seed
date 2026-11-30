@@ -1,0 +1,139 @@
+{
+ "lesson": "07-05-05",
+ "kind": "biology (L05)",
+ "name": "IgnoreStopOpener",
+ "motif": "ignore-stop",
+ "lighting": "day",
+ "question": "What happens when a cell ignores the stop signal?",
+ "hook": "Every cell obeys the stop except one, which keeps on dividing.",
+ "alt": "A village threshing ground at golden evening, a low mud wall across the frame.",
+ "aria": "Opening film. On the threshing ground six green cells and one red cell sit together, all busy dividing. A grey stop signal arrives and a stop disc settles on each green cell, which holds still. The disc slides off the red cell, and it keeps splitting into a growing lump. Kabir folds his arms. The question appears: What happens when a cell ignores the stop signal?",
+ "backdropFrom": "media/L01-03-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village threshing ground at golden evening, a wide open sky with long soft clouds, distant trees on the horizon, a bullock cart wheel leaning at the far right. A plain low smooth mud wall runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: golden evening, ochre earth, soft sky blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a cluster of cells"
+  ],
+  [
+   1,
+   "a stop signal arrives"
+  ],
+  [
+   1.4,
+   "every cell obeys but one"
+  ],
+  [
+   4.4,
+   "the odd one keeps dividing"
+  ],
+  [
+   4.8,
+   "Kabir slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    448
+   ],
+   {
+    "r": 60,
+    "splits": [
+     1.4,
+     2.4,
+     3.4,
+     4.4
+    ],
+    "threads": 0,
+    "tone": "flame"
+   }
+  ],
+  [
+   "zip",
+   "stop",
+   [
+    400,
+    348
+   ],
+   [
+    600,
+    428
+   ],
+   {
+    "t0": 0.8,
+    "dur": 0.6,
+    "tone": "lite",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: five small cells (leaf, r 22) round the flame cell at [520..820,470]; a grey stop bar (glass tone) appears at [450,400] at 1.0 s and the leaf cells hold their size while the flame cell keeps growing",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

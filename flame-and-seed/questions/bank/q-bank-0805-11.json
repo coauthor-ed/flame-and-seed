@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "resistance-gene-from-neighbour",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a hospital, one kind of bacterium has no resistance slip at all. Overnight, some of its cells start to resist a drug. Another kind living beside it is already resistant. What best explains the change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The cells decided to resist the drug" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "A bacterium cannot decide anything, or write a new gene by wanting one. It had no slip of its own, so the gene came from outside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The kind beside it passed the gene" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The drug rewrote the gene in each cell" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "A drug removes cells; it does not write the right spelling into them. Slips are random, so they would not all land on resistance overnight." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The patients' bodies got used to it" },
+      "isCorrect": false,
+      "misconception": "body-becomes-resistant",
+      "feedback": { "en": "The change is in the bacteria: some of their cells now survive the drug. A patient's body does not become resistant." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "With no slip of its own, the bacterium could not become resistant by selection alone. A neighbour can hand over a ready-made resistance gene, and that is how resistance spreads in hospitals."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

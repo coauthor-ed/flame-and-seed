@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-0510-26",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cell-vs-steam-engine-fraction-caught",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "When a spirit-burner steam engine and a living cell burn fuel for an hour, how do their energy-catching shares compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell catches all; engine leaks" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": {
+        "en": "A living cell does not catch all of its fuel's energy; about two-thirds still leaves as heat, while about one-third is caught as coins."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the cell caught every bit of fuel energy as ATP coins with no heat. Then a germinating seed would stay completely cold to the touch. That does not happen: it catches about a third and the rest escapes as heat."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Engine a third; cell a twentieth" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That flips the two shares. The toy steam engine catches only about a twentieth as work, whereas the cell catches about a third as ATP coins."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cell a third; engine a third" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both catch part of a fall, yet the steam engine wastes far more as heat, catching only about a twentieth instead of a third."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cell a third; engine a twentieth" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The steam engine runs on spirit fuel, which releases far less energy per gram than glucose inside a cell."
+      },
+      "feedback": {
+        "en": "Spirit fuel releases plenty of energy when burned; the engine loses nineteen-twentieths of it as heat instead of catching it as work."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The cell catches more ATP coins only because its outer wall traps all the heat inside and turns it straight back into ATP."
+      },
+      "feedback": {
+        "en": "A cell wall does not trap heat to convert back into ATP; two-thirds of the fuel's energy still escapes as heat, while staged steps catch one-third."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The cell steps sugar down through enzyme-coupled stages, catching about one-third while the engine loses most as heat."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In the Ledger duel, the toy steam engine catches only about one-twentieth of its fuel's energy as flywheel work, while a living cell catches about one-third as ATP coins."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

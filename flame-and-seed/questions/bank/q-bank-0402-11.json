@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0402-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-hydrocarbons-are-oily",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Hydrocarbon oil like kerosene floats on water instead of mixing in. Why do hydrocarbon chains stay separate?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water actively pushes oil away" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively repel oil molecules. Water molecules pull strongly on one another through hydrogen bonds, squeezing uncharged oil chains out." },
+      "whatIf": { "text": { "en": "Suppose water actively pushed oil molecules away instead of simply clinging to itself. Then switching water's polarity to zero in Book 2 would still leave water pushing oil out. That does not happen: without its partial charges and hydrogen bonds, water cannot squeeze uncharged oil chains out, because water never repelled oil in the first place." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Chains hold charged carbon ions" },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "A hydrocarbon's carbon score is only bookkeeping, not real ionic charge. If the chains carried real ions, polar water molecules would actually grip them and mix readily." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water breaks oil chain bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not break the covalent bonds inside kerosene or hydrocarbon oil. Both water and oil molecules remain intact in their own separate layers." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Chains have no charged sides" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Hydrocarbons have no electrons at all, so water has nothing negative to grip." },
+      "feedback": { "en": "Carbon and hydrogen atoms both have electrons and share them in covalent bonds. The chain is nonpolar because both pull on those shared electrons almost equally." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every bond in a hydrocarbon is ionic, so the plus and minus ions cancel out completely and leave no charged sides." },
+      "feedback": { "en": "Hydrocarbons are covalent molecules, not ionic crystals. They have no charged sides because carbon and hydrogen pull on shared electrons almost equally." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Carbon and hydrogen pull electrons almost equally, leaving no polar spots for water to grip onto." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Carbon and hydrogen pull on shared electrons almost equally, so a hydrocarbon chain has no charged sides for polar water to grip. Water molecules cling tightly to each other and leave the nonpolar oil floating on top."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

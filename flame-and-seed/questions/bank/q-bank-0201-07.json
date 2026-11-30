@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0201-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "breaking-vs-melting-salt",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A kitchen hammer easily shatters rock salt, yet a stove flame leaves it solid and melting salt takes intense heat. How can the same crystal break so easily yet resist melting so strongly?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A hammer splits the ions themselves in half, while heat only warms the outside surface." },
+      "isCorrect": false,
+      "feedback": { "en": "A hammer never splits individual ions. It slides a whole layer of intact ions by one place so like charges face each other and push apart." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Salt holds loose NaCl molecules that fall apart under a single sharp tap from the hammer." },
+      "isCorrect": false,
+      "misconception": "salt-is-molecules",
+      "feedback": { "en": "Salt has no separate NaCl molecules. Each ion is held by six opposite neighbours across one giant lattice." },
+      "whatIf": { "text": { "en": "Suppose salt were made of separate neutral NaCl molecules touching lightly. Then heating salt would pull them apart easily on a kitchen stove. That does not happen: melting salt takes a very hot flame because each ion is gripped by six neighbours." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Heat tightens the electric grips inside salt, while cold salt crystals easily snap in two." },
+      "isCorrect": false,
+      "feedback": { "en": "Heat does not strengthen ionic grips; heating makes ions jiggle harder until they break out of their fixed places. Salt shatters cold because shifting one plane lines up like charges that repel." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sliding a row makes like charges repel, while melting breaks ions out of fixed positions." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A hammer turns every ion positive so planes repel, while heat must pull ions out of their fixed six-way lattice." },
+      "feedback": { "en": "A hammer never changes any ion's charge. Sodium stays positive and chloride stays negative; sliding one row by one place simply puts like charges next to each other." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Shifting one layer turns pull into push, while melting breaks ions out of fixed six-neighbour positions." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sliding pushes ions closer until they repel like magnets, while intense heat moves ions out of fixed crystal rows." },
+      "feedback": { "en": "Ions are not magnets and do not repel just from being pushed closer. Opposite charges still pull; repulsion appears only when shifting a plane lines up like charges." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Breaking and melting do different things to a salt lattice. Sliding one plane by a single place lines up like charges that repel, while melting needs intense heat to break ions out of fixed lattice positions held by six neighbours."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

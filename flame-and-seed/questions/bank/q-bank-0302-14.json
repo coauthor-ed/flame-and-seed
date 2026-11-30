@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0302-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "smallest-stock-not-always-limiting",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "For 2 H2 + O2 gives 2 H2O, a sealed jar holds slightly more moles of H2 than O2. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "O2 runs out first; H2 is left" },
+      "isCorrect": false,
+      "misconception": "stock-size-alone-sets-limit",
+      "feedback": { "en": "The smaller pile does not always run out first. Because the recipe uses two moles of H2 for every one mole of O2, slightly more H2 than O2 is still far short of double, so H2 runs out first." },
+      "probe": { "en": "Each batch of water needs twice as many moles of H2 as O2. If you start with only slightly more H2 than O2, which pile finishes its batches sooner?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both finish together cleanly" },
+      "isCorrect": false,
+      "feedback": { "en": "Both reactants finish together only when you start with twice as many moles of H2 as O2. With only slightly more H2 than O2, hydrogen runs out first." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "H2 runs out first; O2 is left" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Extra O2 keeps making water" },
+      "isCorrect": false,
+      "misconception": "more-excess-makes-more-product",
+      "feedback": { "en": "Once hydrogen is gone, leftover oxygen cannot make water on its own. Water needs both hydrogen and oxygen in its fixed recipe." },
+      "whatIf": { "text": { "en": "Suppose the leftover oxygen could keep making water after hydrogen ran out. Then oxygen would have to create hydrogen atoms out of nothing. That does not happen: every water molecule needs two H atoms, so reaction stops as soon as H2 ends." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water needs twice as much H2 as O2, so slightly more H2 than O2 still runs out first." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Hydrogen runs out first because hydrogen is always written first on the left side of the arrow." },
+      "feedback": { "en": "Writing order in an equation never sets which reactant finishes first. The front numbers in the balanced recipe set how many moles of each reactant are needed." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Hydrogen runs out first because lighter gas molecules always get used up before heavier ones." },
+      "feedback": { "en": "Mass per molecule does not decide which reactant runs out when you count in moles. The balanced recipe ratio decides which pile finishes first." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Water's equation uses two moles of H2 for every one mole of O2, so you need double the H2 to use up all the O2. Starting with only slightly more H2 than O2 means H2 runs out first and some O2 is left over."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

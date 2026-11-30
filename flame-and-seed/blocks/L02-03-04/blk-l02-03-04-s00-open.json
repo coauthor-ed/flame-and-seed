@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-03-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-04/blk-l02-03-04-s00-open.md",
+  "image": {
+    "src": "media/L02-03-04/open-bg.jpg",
+    "alt": "A seaside rock ledge at sunrise, a flat rock shelf across the width."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L02-03-04/SeaOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T09:11:10.996Z"
+  }
+}

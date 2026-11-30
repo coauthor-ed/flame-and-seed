@@ -1,0 +1,62 @@
+{
+  "id": "q-l03-05-03-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir times an ink drop spreading through a glass 5 cm across. He then times the same drop in a glass 10 cm across. He says the bigger glass will take twice as long. What does the random walk say?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About four times as long as the small glass. A walker needs four times the steps to go twice the distance."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Twice as long, as Kabir says."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is true for a walker in a straight line. A random walker doubles back constantly, and twice the distance costs four times the steps."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "About the same time, because the step size does not change."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ink has no speed of its own. It has a step rate, and distance covered grows only with the square root of the steps. The bigger glass is twice the distance, so the step count goes up fourfold."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It never spreads through a bigger glass."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It always spreads. It just takes longer, and more than proportionally."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Distance grows with the square root of steps. Doubling distance means four times the steps, so four times the time."
+  },
+  "hints": [],
+  "tags": [
+    "mod-03-05"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

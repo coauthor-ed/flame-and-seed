@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0401-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "weak-cc-bond-dial-world",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In Kabir's weak-bond world, carbon still forms four bonds, but the carbon-carbon bond is turned much weaker than usual. What happens when he tries to build a ten-carbon chain or a closed six-carbon ring at room temperature?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both hold together firmly, because four bonds per carbon guarantee long chains at any bond strength." },
+      "isCorrect": false,
+      "feedback": { "en": "Four bonding directions alone are not enough to build large molecules. Without strong carbon-carbon bonds, room-temperature jiggling tears long chains apart." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Long chains snap and rings break open, because ordinary room jiggling tears weak carbon links apart." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Chains stay intact as flat crosses, because weakening a bond only flattens its four directions." },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Bond strength does not decide whether bonds lie flat, and four carbon bonds never lie in a flat cross. Weakening the carbon-carbon bond lets room-temperature jiggling snap long chains." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Rings stay closed while straight chains snap, because joining the ends removes every weak bond." },
+      "isCorrect": false,
+      "feedback": { "en": "Closing a chain into a ring adds another weak carbon-carbon bond instead of removing one. In the weak-bond world, rings break open too." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Four bonding directions allow branching, but strong carbon-carbon bonds are what keep long structures from breaking. When that bond is weakened, ordinary room-temperature jiggling snaps long chains and pops rings open."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0408-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "outside-feeler-detects-mispairs-without-reading-letters",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A cell's repair molecule slides along the outside of a zipped DNA helix. How can it spot a mispaired rung without unzipping?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It reads base letters outside" },
+      "isCorrect": false,
+      "feedback": { "en": "In a zipped double helix, the base letters face inward between the sugar-phosphate backbones, so an outside walker feels the rails' shape instead." },
+      "probe": { "en": "Where do the base letters sit inside a zipped double helix, and what did the outside of the helix show when A was forced across from G?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It checks missing sugar oxygens" },
+      "isCorrect": false,
+      "feedback": { "en": "Every nucleotide in DNA already has deoxyribose with the same missing oxygen, whether its base is paired rightly or wrongly." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It counts H-bonds in the middle" },
+      "isCorrect": false,
+      "feedback": { "en": "Hydrogen bonds sit buried inside the helix between the facing base edges; an outside molecule spots wrong pairs from the backbone width." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It feels a bulge or pinch" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Wrong base pairs swell or shrink the sugar rings themselves, changing the outside shape of each backbone." },
+      "feedback": { "en": "The sugar-phosphate backbones stay the same size; the bulge or pinch comes from two big bases or two small bases changing the gap between rails." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Big-big rungs push the rails out and small-small rungs pull them in, altering the outer shape." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Mispaired bases snap the outer rails apart into loose ends that catch the repair walker." },
+      "feedback": { "en": "The covalent backbones stay intact; what changes on the outside is the 2.0 nm spacing as the rails bulge out or pinch in." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because valid A-T and G-C pairs keep the helix exactly 2.0 nm wide, any big-big or small-small mispair causes a bulge or pinch that a molecule sliding along the outside can feel."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

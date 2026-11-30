@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0405-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "boiled-seed-vs-live-seed-protein-shapes",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A boiled moong seed is cooled back to room temperature and placed on damp cotton beside an unboiled seed. From the outside both seeds look intact, yet only the unboiled seed sprouts. What changed inside the boiled seed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Boiling drove out a special vital spark of life, which never returns once the seed has cooled down." },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "A vital spark cannot explain why ten seconds of boiling only delays sprouting while five minutes stops it completely. The real change is physical: protein chains unfolding." },
+      "probe": { "en": "In Book 0, what happened when a moong seed was boiled for ten seconds compared with five minutes, and why does a simple on-or-off spark story fail to explain that?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Boiling destroyed a physical part inside the seed coat, leaving its shoot and starch store missing." },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "Under the lens, the boiled seed still has its coat, both halves, the tiny shoot, and its starch store. No visible part is missing; the change is in the shapes of its proteins." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Boiling snapped its protein chains into loose amino acids, so cooling could not join them back up." },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Boiling does not break covalent peptide bonds into loose amino acids. Every chain keeps its exact sequence, but its unfolded coils tangle into an unusable mat." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Boiling unfolded its protein machines into tangled mats, leaving their pockets unable to work." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Boiling unfolded every protein by melting their strong peptide bonds, so the chains tangled into a mat." },
+      "feedback": { "en": "The chains did unfold and tangle, but boiling leaves covalent peptide bonds intact and shakes loose only the weak pulls holding the fold." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Drying out the water inside the hot seed unfolded its proteins, leaving dry tangled mats whose pockets fail to fit." },
+      "feedback": { "en": "The boiled seed was heated in water and then placed on damp cotton, so it did not dry out. Heat jiggle shook loose the weak folding pulls and tangled the chains." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Boiling shook loose weak folding pulls, tangling the chains so their pockets stop fitting." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A protein does its job through its folded shape, so when boiling shakes weak pulls loose and tangles the intact chains into a mat, every cutter and machine loses its pocket. The seed keeps all its atoms and starch, yet cannot sprout."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

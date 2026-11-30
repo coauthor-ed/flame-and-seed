@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0804-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-sickle-allele-settles-at-balance-in-malaria-regions",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Where malaria is common, why does the sickle allele settle at a steady balance instead of reaching 0% or 100%?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Malaria creates sickle alleles" },
+      "isCorrect": false,
+      "feedback": { "en": "The malaria parasite does not create the sickle mutation. Selection keeps the existing allele at a balance because one-copy carriers survive better than either homozygote." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two sickle copies give immunity" },
+      "isCorrect": false,
+      "feedback": { "en": "Two copies cause severe sickle cell disease, lowering survival rather than giving pure protection. It is the one-copy carriers who survive best." },
+      "whatIf": { "text": { "en": "Suppose having two sickle copies gave the best survival. Then selection would push the sickle allele toward 100%, yet two-copy children suffer sickle disease and die more often than carriers." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One-copy carriers survive best" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Zero-copy people resist malaria" },
+      "isCorrect": false,
+      "feedback": { "en": "Children with zero sickle copies suffer higher malaria deaths because the parasite grows easily in their red cells, unlike in carriers." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Malaria changes one normal copy into a protective allele, helping one-copy carriers survive best." },
+      "feedback": { "en": "Malaria does not change anyone's DNA. Carriers already inherited one sickle allele from a parent, and that single copy slows parasite growth." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every child born to two carriers stays a one-copy carrier, so one-copy carriers survive best." },
+      "feedback": { "en": "Two carriers also produce a quarter zero-copy and a quarter two-copy children. Carriers keep the allele balanced because they out-survive both extremes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "No-copy children die more of malaria and two-copy of sickle disease, so carriers do best." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In malaria regions, zero-copy children face high malaria death and two-copy children face sickle disease. One-copy carriers gain malaria protection without sickle disease, keeping the allele at a steady balance."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

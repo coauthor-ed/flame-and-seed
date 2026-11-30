@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0403-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "triglyceride-oily-and-not-sour",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Ghee is built from water-loving glycerol and three fatty acids that each carried an acidic carboxyl end. Yet melted ghee neither mixes with water nor turns an acid indicator. Why did those behaviours disappear?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every oxygen atom escaped inside the three waters during building, leaving behind a pure hydrocarbon with no oxygens." },
+      "isCorrect": false,
+      "feedback": { "en": "Only three of the nine starting oxygens leave in the three water molecules; six oxygens remain in the three ester links. Ghee is not a pure hydrocarbon." },
+      "probe": { "en": "On the fat-builder bench, after you caught the three water molecules from building a fat, where were the remaining oxygen atoms?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water actively pushes the whole triglyceride molecule away, keeping its oxygens from ever reaching the acid indicator." },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not push oil away. Water molecules pull strongly on each other with hydrogen bonds, and ghee has no free carboxyl left to release a hydrogen ion anyway." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The hydroxyls and carboxyls joined into ester links, leaving three long oily tails that outweigh those buried spots." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The glycerol backbone wraps around all three carboxyl ends like a shell, physically hiding them from both water and indicator." },
+      "isCorrect": false,
+      "feedback": { "en": "The hydroxyls and carboxyls did not stay intact under a shell. They chemically joined into ester links by losing three water molecules, leaving no free carboxyls and three huge oily tails." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Esters have no free carboxyl to release a hydrogen ion, and three long tails outweigh the ester spots." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Once glycerol joins into esters, the three tails form covalent bonds with each other so water cannot reach the backbone." },
+      "feedback": { "en": "The three fatty acid tails do not form covalent bonds with each other. Water stays away because the long nonpolar tails outweigh the buried ester spots." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Ester links erase the polarity of every oxygen atom inside them, leaving three tails with zero polar spots." },
+      "feedback": { "en": "The six oxygens inside the three ester links do not lose their oxygen-carbon polarity. Instead, three huge hydrocarbon tails outweigh those small spots completely." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Joining glycerol's hydroxyls to the fatty acids' carboxyls turns them into ester links, so no free carboxyl remains to release a hydrogen ion. Six oxygens stay in those esters, but the three huge hydrocarbon tails outweigh them completely, making ghee oily."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

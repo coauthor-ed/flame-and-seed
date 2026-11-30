@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0102-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "like-charges-fly-apart",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two negative charges are held close together, then let go. What happens to them on the Hill?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They stay; still means no energy" },
+      "isCorrect": false,
+      "misconception": "still-means-no-energy",
+      "feedback": { "en": "Holding charges still does not mean they have no energy. Two like charges pushed close sit high on the Hill, so letting go lets them move apart." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They move closer; close is low" },
+      "isCorrect": false,
+      "feedback": { "en": "Close together is low only for opposite charges. Two negative charges are like charges, so pushing them close puts them high on the Hill." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They roll apart, downhill" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "They move apart, then snap back" },
+      "isCorrect": false,
+      "feedback": { "en": "Two negative charges repel each other at every distance, so moving apart is downhill all the way. They never pull each other back together." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Two like charges pushed close together sit high on the Hill. Letting them go lets them roll apart, downhill, as their stored energy turns into speed."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0807-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "moong-pays-rhizobia-leaf-sugar-for-ammonia",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In a root nodule, rhizobia hand ammonia to the moong plant. What does the moong plant pay them back with?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Starch pulled up from the soil" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Plants do not pull starch or food from the soil. Green leaves make sugar by photosynthesis and ship it down to the nodules." },
+      "whatIf": { "text": { "en": "Suppose plants pulled starch straight out of the soil. Then a moong plant could feed its root bacteria without green leaves or sunlight, yet plants make sugar in sunlit leaves and ship it down." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sugar made in its green leaves" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fixed nitrogen from leaf pores" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaves cannot fix air nitrogen into ammonia. The rhizobia do the nitrogen fixing, and the plant pays them with sugar." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Free shelter with no fuel cost" },
+      "isCorrect": false,
+      "feedback": { "en": "Fixing nitrogen spends a large amount of ATP. The plant pays a real fuel bill in sugar made in its leaves." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Leaves ship sugar to nodules so rhizobia can turn that sugar into oxygen gas." },
+      "feedback": { "en": "Rhizobia use sugar as fuel to make ATP for fixing nitrogen, not to make oxygen, which poisons the fixing enzyme." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Photosynthesis makes sugar in leaves, and the plant trades that fuel for ammonia." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sugar moves down from leaves only after roots first absorb finished starch from soil." },
+      "feedback": { "en": "Roots take up water and minerals, not starch. Leaves make sugar from carbon dioxide and water using light." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The moong nodule is a trade: rhizobia spend ATP to make ammonia from air nitrogen, and the moong pays them in sugar made by photosynthesis in its leaves."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

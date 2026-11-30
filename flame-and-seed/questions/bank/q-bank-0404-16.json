@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0404-16",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "burning-energy-equals-food-evidence-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "Any carbohydrate built from glucose beads with the same burning energy as rice can feed a human."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Wheat roti, potato, and cooked rice are all glucose-bead chains with the same burning energy per gram, and human cutters free sugar from all of them." },
+      "source": { "en": "Roti and starch tests" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Animal glycogen and plant starch share the same glucose beads and burning energy per gram, and both serve as usable food." },
+      "source": { "en": "Starch and glycogen notebook" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Link-flipped rice holds the exact same atoms and burning energy as ordinary rice, yet eating it leaves blood glucose flat over four hours while the chain passes through uncut." },
+      "source": { "en": "Burner and four-hour gut tests" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "On link-flipped rice, the liver and muscle glycogen store empties before the first day ends because the alpha cutter slides off beta links." },
+      "source": { "en": "Glycogen log and gut cutter" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "A sprouting moong seed stores alpha starch for food and builds walls of beta cellulose so its own alpha cutters slide off the walls instead of eating them." },
+      "source": { "en": "Moong seed notebook" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "Ajji weighed a plate of cooked rice on the kitchen balance and noted that most of its 200 grams is water." },
+      "source": { "en": "Kitchen bench" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim holds true, because any carbohydrate with the same glucose beads and burning kilojoules must feed a human." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim fails, because equal atoms and burning energy do not make food unless the gut's cutter fits the link shape." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim cannot be decided, because weighing water inside cooked rice leaves no way to measure whether the chain enters the blood." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "The four-hour gut test and the emptying glycogen store carry the weight here. Even with the exact same atoms and burning kilojoules, a chain that the alpha cutter cannot grip never raises blood glucose and cannot keep the body fed." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Seeing several glucose chains like roti, potato, rice, and glycogen all feed humans fits the claim, yet three tests break it: link-flipped rice holds the same atoms and burning energy while leaving blood glucose flat, glycogen empties on day one, and even a moong seed relies on beta cellulose resisting alpha cutters. The water weight in cooked rice does not decide whether a flipped chain can feed you."
+  },
+  "explanation": {
+    "en": "Energy on burning is not the same as food. Food is energy in a shape your cutters can fit, so flipping alpha links to beta turns usable rice into fibre your cutters cannot cut."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

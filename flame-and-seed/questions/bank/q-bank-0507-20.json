@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0507-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "three-sabotages-compared-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Three different sabotages hit a working mitochondrion while fuel and oxygen are plentiful. Predict each readout right after the sabotage takes hold."
+  },
+  "columns": [
+    {
+      "id": "block-end",
+      "label": { "en": "Block last puller (cyanide)" },
+      "note": { "en": "Electrons are blocked from handing off to oxygen at the end of the chain." }
+    },
+    {
+      "id": "leak-dam",
+      "label": { "en": "Punch holes in dam (leak protein)" },
+      "note": { "en": "Hydrogen ions can slip straight across the inner wall, bypassing the turbine." }
+    },
+    {
+      "id": "jam-turbine",
+      "label": { "en": "Jam the turbine (oligomycin)" },
+      "note": { "en": "The ATP synthase rotor is wedged shut so ions cannot pass through it." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Electrons keep falling and oxygen is used" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Proton dam stays full or rises" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Turbine makes ATP normally" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Energy of the fall turns mainly into extra heat" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "block-end": { "r1": "no", "r2": "no", "r3": "no", "r4": "no" },
+    "leak-dam": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "jam-turbine": { "r1": "no", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "block-end": { "en": "Blocking the last puller stops electrons from falling to oxygen, so pumping stops, the dam drains through the open turbine, and neither ATP nor extra fall-heat is made." },
+    "leak-dam": { "en": "With holes in the wall, protons leak back past the turbine, so the dam stays drained, ATP stops, and electrons keep falling to oxygen rapidly, turning the fall into heat." },
+    "jam-turbine": { "en": "Wedging the turbine traps pumped protons in the gap so the dam fills to the brim until the chain cannot push against it, stopping oxygen use, ATP, and extra fall-heat." }
+  },
+  "explanation": {
+    "en": "All three sabotages stop normal ATP production, yet their readouts split because blocking the end halts the electron fall, leaking drains the dam into heat, and jamming the turbine fills the dam until it backs up."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

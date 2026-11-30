@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0806-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "darwin-reinterpreted-nested-boxes-as-branches",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Linnaeus drew boxes inside boxes by looks. What did Darwin show those nested boxes actually represent in nature?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fixed rooms made at creation" },
+      "isCorrect": false,
+      "feedback": { "en": "Linnaeus assumed a fixed creation, but Darwin showed that nested groups come from branching descent from shared ancestors." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Habitats where species live" },
+      "isCorrect": false,
+      "misconception": "classify-by-way-of-life",
+      "feedback": { "en": "Habitats can group unrelated animals such as whales and fish together. Nested groups reflect shared ancestry, not where organisms live." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Living species came from others" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Living species do not descend from one another. Instead, related species sit on branches that split from earlier common ancestors." },
+      "probe": { "en": "When two living species sit at tips of the same branch on Darwin's tree, how are they connected lower down on the tree?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nested branches from ancestors" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Boxes nest as branches of descent when living mammals evolve out of modern birds." },
+      "feedback": { "en": "Modern groups sit at separate branch tips rather than evolving from one another." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Shared inherited traits like milk and fur pass down from common ancestors at forks." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Darwin saw boxes as branches because organisms sharing any habitat also share ancestry." },
+      "feedback": { "en": "Sharing a habitat such as the sea shapes similar looks, but nested branches track inherited traits from ancestors." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "After Darwin, Linnaeus's boxes inside boxes were seen as nested branches of one family tree, with shared homologous traits passed from common ancestors."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

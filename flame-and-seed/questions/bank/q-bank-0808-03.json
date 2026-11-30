@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0808-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sunlight-brings-energy-not-carbon-mass",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In the carbon cycle, a moong leaf needs sunlight to build sugar. What does sunlight actually bring to that reaction?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon atoms carried in rays" },
+      "isCorrect": false,
+      "misconception": "light-gives-plant-mass",
+      "feedback": { "en": "Sunlight carries energy, not atoms. The carbon atoms in leaf sugar come from carbon dioxide in the air." },
+      "whatIf": { "text": { "en": "Suppose sunlight brought carbon atoms into the leaf. Then bright light alone would let leaves build sugar without air's carbon dioxide, yet when volcanoes stop and air's carbon dioxide drains away, leaves make less sugar." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water droplets split by leaves" },
+      "isCorrect": false,
+      "feedback": { "en": "Roots supply water to the plant. Sunlight brings the energy that helps split water and lift carbon into sugar." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Energy to lift carbon uphill" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soil minerals drawn up by heat" },
+      "isCorrect": false,
+      "feedback": { "en": "Minerals dissolve in soil water and enter through roots, whereas sunlight brings light energy to power sugar making." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sunlight brings energy to lift electrons because photons melt soil rock." },
+      "feedback": { "en": "Photons do not melt soil rock. They lift electrons inside the leaf so carbon dioxide can be built into sugar." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Solar energy powers the climb so leaves can join oxygen atoms into new carbon." },
+      "feedback": { "en": "Oxygen atoms cannot become carbon atoms. Sunlight powers the reaction that fixes air's carbon dioxide into sugar." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Photons lift electrons so RuBisCO can fix air carbon dioxide into sugar." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Sunlight brings energy, not matter. Photons push electrons uphill so RuBisCO can fix carbon dioxide from the air into sugar."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

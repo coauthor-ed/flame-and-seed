@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0604-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "ribosome-elongation-cycle-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "The ribosome holds the growing chain in its middle slot. Put the four steps of adding the next amino acid in order, first to last, and set aside the two cards that do not happen."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "The large subunit's RNA joins the middle chain onto the new amino acid" } },
+    { "id": "b", "text": { "en": "A charged tRNA enters the right-hand slot and its anticodon pairs with the codon" } },
+    { "id": "c", "text": { "en": "Everything shifts one codon left, and the empty tRNA exits from the left-hand slot" } },
+    { "id": "d", "text": { "en": "The small subunit verifies the three-letter codon-anticodon match" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "The ribosome checks that the amino acid matches the codon" } },
+    { "id": "f", "text": { "en": "A charging enzyme enters the middle slot to attach the bead" } }
+  ],
+  "explanation": {
+    "en": "First a charged tRNA enters the right-hand slot and its anticodon pairs with the codon, and the small subunit checks that three-letter match. Next the large subunit's RNA hands the chain onto the new amino acid, and everything shifts one codon left so the spent tRNA exits. The ribosome never inspects the amino acid itself, and charging enzymes work earlier outside the ribosome."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

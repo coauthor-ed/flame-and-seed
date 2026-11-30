@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0405-19",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "buried-oily-to-oily-swap-safe",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "One buried oily bead inside a protein must be replaced. Which replacement is most likely to keep the fold working?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Any of the twenty side chains" },
+      "isCorrect": false,
+      "misconception": "one-swap-too-small-to-matter",
+      "feedback": { "en": "Buried positions cannot take just any bead. Putting a charged or polar side chain into the oily middle breaks the pulls that hold the fold." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A positively charged side chain" },
+      "isCorrect": false,
+      "feedback": { "en": "A positive charge buried inside an oily core has no water or opposite charge nearby, so it sits high on the Hill and pulls the fold apart." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A negatively charged side chain" },
+      "isCorrect": false,
+      "feedback": { "en": "A negative charge buried inside an oily core has no water or opposite charge nearby, so it sits high on the Hill and pulls the fold apart." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A different oily side chain" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A buried oily position sits inside the protein's water-free core, so keeping the fold requires another oily side chain. A charged side chain in that spot sits high on the Hill and breaks the fold."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

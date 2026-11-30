@@ -1,0 +1,44 @@
+{
+  "id": "blk-l01-03-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-03-04/blk-l01-03-04-s01.md",
+  "image": {
+    "src": "media/L01-03-04/blk-l01-03-04-s01.jpg",
+    "alt": "A boy holding a torch that shines red, green and blue beams in turn, the blue beam drawn strongest."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "red-is-the": {
+        "x": 0.375,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "strong-how-says": {
+        "x": 0,
+        "y": 0.106,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "it-hurts-your": {
+        "x": 0.202,
+        "y": 0.102,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "he-is-not": {
+        "x": 0.15,
+        "y": 0.05,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

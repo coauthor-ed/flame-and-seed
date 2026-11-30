@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-01-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-03/blk-l01-01-03-s06.md",
+  "image": {
+    "src": "media/L01-01-03/blk-l01-01-03-s06.jpg",
+    "alt": "A grandmother unrolling a large periodic-table-shaped chart of blank coloured tiles on a verandah wall, a boy guarding a bowl of sprouting seeds."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "how-many-elements": {
+        "x": 0.018,
+        "y": 0.068,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "burn-one-and": {
+        "x": 0.15,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "kabir-looks-at": {
+        "x": 0.412,
+        "y": 0.406,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "blk-l03-02-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-02-01/blk-l03-02-01-s06.md",
+  "image": {
+    "src": "media/L03-02-01/blk-l03-02-01-s06.jpg",
+    "alt": "A spoon of sugar under a brass lens showing an uncountable crowd of molecules, a boy's ten fingers spread in defeat."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-chemists-invented": {
+        "x": 0.138,
+        "y": 0.167,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

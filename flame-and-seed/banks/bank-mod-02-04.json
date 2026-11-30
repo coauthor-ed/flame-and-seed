@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-02-04",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "II.4 Solid, liquid, gas - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0204-01.json", "type": "mcq-single@2", "topicId": "solid-particles-jiggle-in-place", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-02-04-01.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-02.json", "type": "mcq-single@2", "topicId": "melting-same-molecules-more-jiggle", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-04-01.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-03.json", "type": "mcq-single@2", "topicId": "ghee-straight-vs-oil-bent-chains", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-02-04-01.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-04.json", "type": "mcq-single@2", "topicId": "zero-stickiness-never-condenses", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-04-01.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-05.json", "type": "mcq-single@2", "topicId": "water-vs-diamond-covalent-trap", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-02-04-02.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-06.json", "type": "mcq-single@2", "topicId": "salt-boils-high-lattice-pull", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-04-02.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-07.json", "type": "mcq-single@2", "topicId": "h2s-heavier-boils-below-water", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-04-02.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-08.json", "type": "evidence-board@1", "topicId": "mass-only-boiling-rule-case", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-02-04-02.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-09.json", "type": "mcq-single@2", "topicId": "smaller-box-raises-gas-pressure", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-04-03.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-10.json", "type": "mcq-single@2", "topicId": "heating-sealed-gas-raises-pressure", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-04-03.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-11.json", "type": "mcq-single@2", "topicId": "backwards-slow-escape-world-sweat", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-02-04-03.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-12.json", "type": "sequence-order@1", "topicId": "matka-cooling-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-02-04-03.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-13.json", "type": "mcq-single@2", "topicId": "frozen-bottle-bulges-open-cage", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-04-04.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-14.json", "type": "mcq-single@2", "topicId": "liquid-water-denser-than-ice", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-02-04-04.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-15.json", "type": "mcq-single@2", "topicId": "sinking-ice-pond-freezes-bottom-up", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-02-04-04.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-16.json", "type": "predict-grid@1", "topicId": "water-freezing-vs-ghee-setting", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-02-04-04.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-17.json", "type": "mcq-single@2", "topicId": "seed-starch-polar-vs-oil", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-04-05.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-18.json", "type": "mcq-single@2", "topicId": "milk-souring-atoms-trade-bonds", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-02-04-05.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-19.json", "type": "mcq-single@2", "topicId": "salt-dissolving-vs-reaction", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-04-05.json", "chapterId": "flame-and-seed/mod-02-04"},
+    {"ref": "questions/bank/q-bank-0204-20.json", "type": "mcq-single@2", "topicId": "matter-and-grips-miss-what-life-does", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-02-04-05.json", "chapterId": "flame-and-seed/mod-02-04"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

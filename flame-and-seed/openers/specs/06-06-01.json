@@ -1,0 +1,131 @@
+{
+ "lesson": "06-06-01",
+ "kind": "biology (L05)",
+ "name": "GurdonOpener",
+ "motif": "nucleus-swap",
+ "lighting": "day",
+ "question": "Does a gut cell keep all its genes?",
+ "hook": "A nucleus is moved from a tadpole gut cell into an emptied egg, and a whole frog grows.",
+ "alt": "A quiet pond edge in early morning mist, a plain flat stone ledge across the width.",
+ "aria": "Opening film. A large pale egg rests on the pond ledge, a dark centre inside it. A glass needle lifts the centre out and away. The needle then takes the gold centre out of a small green gut cell beside it and puts it into the egg. The egg splits into two cells, each with a gold centre. Ajji points. The question appears: Does a gut cell keep all its genes?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet pond edge at early morning, flat green lily pads on dark water, a hazy bank far behind, soft mist. A plain flat stone ledge by the water runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: pond green, mist grey, warm stone. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "an egg with its centre lifted out"
+  ],
+  [
+   1.8,
+   "a small gold centre drifts in"
+  ],
+  [
+   4.2,
+   "the egg divides"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    238
+   ],
+   {
+    "r": 100,
+    "splits": [
+     4.2
+    ],
+    "threads": 0,
+    "tone": "lite"
+   }
+  ],
+  [
+   "zip",
+   "nuc",
+   [
+    420,
+    158
+   ],
+   [
+    660,
+    238
+   ],
+   {
+    "t0": 1.8,
+    "dur": 0.9,
+    "tone": "gold",
+    "bend": -50
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    238
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: from 0.5 s the egg shows a darker centre (warm, r 28) that lifts out and away by 1.2 s; the small gold nucleus arrives at 2.6 s and settles in the centre",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   307,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   307,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -142,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

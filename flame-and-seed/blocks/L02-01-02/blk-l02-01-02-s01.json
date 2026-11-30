@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-01-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-01-02/blk-l02-01-02-s01.md",
+  "image": {
+    "src": "media/L02-01-02/blk-l02-01-02-s01.jpg",
+    "alt": "A saucer on a sunny windowsill where evaporated salt water has left a ring of tiny perfect cubes."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "they-grew-says": {
+        "x": 0.333,
+        "y": 0.067,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "grow-one-yourself": {
+        "x": 0.117,
+        "y": 0.317,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

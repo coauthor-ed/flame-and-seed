@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-0504-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "allosteric-site-bends-fold",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In feedback inhibition, the pathway's final product binds a notch far from enzyme 1's active site. How does that slow the enzyme?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It bends fold to shut pocket" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It uses enzyme 1 up forever" },
+      "isCorrect": false,
+      "misconception": "catalyst-is-consumed",
+      "feedback": { "en": "Enzyme 1 is not used up or destroyed. Once product concentration drops and the notch empties, enzyme 1 snaps back open and runs again." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It snaps enzyme 1's backbone" },
+      "isCorrect": false,
+      "feedback": { "en": "Binding at the notch does not break peptide bonds along the backbone. It reversibly bends the fold to squeeze the active site." },
+      "probe": { "en": "In Book 4's denaturation lesson, which bonds broke when a protein changed shape, and what happened to its covalent peptide backbone?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It shifts pathway's valley" },
+      "isCorrect": false,
+      "misconception": "catalyst-changes-energy-or-yield",
+      "feedback": { "en": "Enzymes and their allosteric switches alter only reaction speed, never the valley's height on the Hill." },
+      "whatIf": {
+        "text": { "en": "Suppose product sitting in the notch moved the reaction's valley to a new height on the Hill. Then toggling the switch on and off would create a free-energy loop that makes energy from nothing. That never happens: enzymes and their switches alter only the speed, never the valley." }
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Product in the notch blocks the cell's ATP supply, so the fold bends without coins." },
+      "feedback": { "en": "Feedback inhibition does not block ATP across the cell. The bound product itself bends enzyme 1's fold to squeeze its active site." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The product fits the allosteric notch, bending the protein fold to squeeze the site shut." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The product travels from the notch through the protein chain to plug the active site directly." },
+      "feedback": { "en": "The product stays in the allosteric notch on the far side. It slows the enzyme by bending the fold, not by sitting inside the active site." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The allosteric notch sits on the far side of enzyme 1. When final product binds there, the fit bends the protein fold and squeezes the active site shut, throttling the pathway."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

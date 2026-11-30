@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0408-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "inferring-partner-shares-from-richness",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A bacterium's double-stranded DNA has far more G than A. What else must be true of its base counts?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All four stay at 25 percent" },
+      "isCorrect": false,
+      "misconception": "chargaff-means-all-four-equal",
+      "feedback": { "en": "Only some bacteria happen to have 25 percent of each base. In a G-rich species, G and C are both high while A and T are both low." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It has far more T than C" },
+      "isCorrect": false,
+      "feedback": { "en": "Each A pairs with T and each G pairs with C, so T matches the low A count while C matches the high G count." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "G must outnumber C as well" },
+      "isCorrect": false,
+      "feedback": { "en": "In double-stranded DNA, every G on one strand sits across from a C on the other, so G and C must stay equal." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It has far more C than T" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "By Chargaff's rule, every G pairs with C and every A pairs with T. Since G far outnumbers A, C must match G and far outnumber T."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

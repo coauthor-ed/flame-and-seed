@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0404-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "specific-join-spot-lets-cutter-fit",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Suppose glucose and fructose stuck together at random spots and angles every time. Could your gut's sucrose cutter still split them all?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: both rings keep same atoms" },
+      "isCorrect": false,
+      "misconception": "same-atoms-same-properties",
+      "feedback": { "en": "Having the same glucose and fructose atoms is not enough when they meet at different spots. A cutter reads the exact shape of the link, not the atom list." },
+      "probe": { "en": "In Kabir's any-join world, every lump still held one glucose and one fructose. What happened when the gut's cutter met those random lumps?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: any oxygen link fits fine" },
+      "isCorrect": false,
+      "feedback": { "en": "A cutter's pocket is shaped for one specific link spot and angle. An oxygen bridge at a random angle will not fit inside that pocket." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: one pocket fits one shape" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: joins lose no water" },
+      "isCorrect": false,
+      "feedback": { "en": "The problem is shape, not whether water left. Because every random join builds a different lump, one shaped cutter pocket cannot grip them all." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One sucrose cutter has one shaped pocket, so it only grips one fixed link shape." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Random lumps fail to fit because random links are always too strong for any water to split." },
+      "feedback": { "en": "The links fail to split because their shapes do not match the cutter's pocket, not because their bonds are unbreakable." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "One pocket fails because random joins leave no oxygen bridge at all for water to split." },
+      "feedback": { "en": "Even random hydroxyl joins would still form oxygen bridges. The sucrose cutter fails because the lumps have different shapes that do not fit its one pocket." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every real sucrose joins the same hydroxyl spots at the same angle, giving one fixed shape. Your gut's sucrose cutter has a pocket shaped for that exact link and cannot fit random lumps."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

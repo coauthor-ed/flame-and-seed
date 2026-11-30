@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0204-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "salt-boils-high-lattice-pull",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Common salt boils near 1400 degrees, far above water's 100 degrees. What must heat overcome to turn salt into gas?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Strong ionic pulls on each ion" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Weak pulls between NaCl pairs" },
+      "isCorrect": false,
+      "misconception": "salt-is-molecules",
+      "feedback": { "en": "Common salt does not consist of separate NaCl molecule pairs. Every sodium and chloride ion is held by strong opposite-charge pulls from surrounding ions." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hydrogen bonds linking the ions" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt has no hydrogen, oxygen or nitrogen, so it forms no hydrogen bonds. Its ions are held by strong opposite-charge pulls." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Greater mass of salt particles" },
+      "isCorrect": false,
+      "misconception": "heavier-always-boils-higher",
+      "feedback": { "en": "Mass adds only a small dispersion effect and cannot push a boiling point to 1400 degrees. Salt boils so high because strong ionic pulls hold opposite-charge ions tightly together." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Common salt is made of positive and negative ions, not separate molecules. Turning it into a gas requires enough jiggle to pull each ion free from the strong opposite-charge pulls of surrounding ions."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

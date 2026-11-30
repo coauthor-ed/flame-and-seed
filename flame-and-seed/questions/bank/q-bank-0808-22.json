@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0808-22",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "sterile-mule-breaks-single-rule-checklists",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Ajji lays a mule card against the Ledger's copying line, and the mule fails. What does that failure prove?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Mules are not truly alive" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "A mule burns food, repairs itself, and reads DNA, so it is plainly alive. Its failing one line shows the rule list is flawed, not that the mule is non-living." },
+      "probe": { "en": "Looking across the other Ledger lines, which life processes does a mule still carry out inside its cells?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Mule cells contain no real DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Mule cells hold DNA and read it to build proteins. The mule is sterile, so it cannot pass copies on, but its DNA is real." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sterile bodies run no slow fire" },
+      "isCorrect": false,
+      "feedback": { "en": "A mule burns food slowly in its cells just as a horse does. Being sterile affects only the copying line." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No single test defines life" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A mule runs metabolism, repair, and DNA reading, so failing one rule breaks checklists." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Checklists fail because mules copy whole bodies using RNA without cells." },
+      "feedback": { "en": "Mules do not copy bodies with RNA outside cells. A mule is a cell-built animal that simply cannot make offspring." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Failing the copying line proves checklists fail since mules lack any proteins or membranes." },
+      "feedback": { "en": "Mules have proteins and membranes like any animal. Checklists fail because a living body can miss a line yet run all the rest." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A mule burns food, repairs itself, and reads DNA, yet it cannot copy itself. Since a clearly living animal fails one line, no single rule can define life."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

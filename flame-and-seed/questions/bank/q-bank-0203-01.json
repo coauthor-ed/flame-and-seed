@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0203-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "partial-charge-not-full-ion",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In water's O-H bond, oxygen pulls the shared electrons closer. What kind of charge sits on the oxygen end?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Full minus ion: pair is stolen" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen pulls the pair closer, but hydrogen still keeps a share of it. A full ion forms only when an electron is stolen completely, not when two atoms share." },
+      "probe": { "en": "In a water molecule, did oxygen steal hydrogen's electron completely the way chlorine steals from sodium, or does hydrogen still keep a share?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Zero charge: electrons shared" },
+      "isCorrect": false,
+      "feedback": { "en": "Sharing does not always mean equal sharing. Because the electron cloud sits closer to oxygen, that end carries more negative charge than its fair half." },
+      "whatIf": { "text": { "en": "Suppose shared electrons always left both ends strictly neutral. Then water's O-H bond would behave just like the fair C-H bond in ghee, with neither end charged. That does not happen: oxygen pulls the cloud closer, giving water's O-H bond a slightly negative end and a slightly positive end." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Partial minus: lopsided share" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Partial plus: gained a proton" },
+      "isCorrect": false,
+      "feedback": { "en": "Pulling electrons does not change the protons in the nucleus. Extra electron cloud near oxygen makes that end slightly negative, not positive." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen holds more of the shared electron cloud, while one oxygen electron goes back to hydrogen." },
+      "feedback": { "en": "Hydrogen does not get an electron from oxygen in return. The charge is partial simply because the shared cloud leans toward oxygen instead of leaving hydrogen completely." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen pulls the shared cloud closer, yet hydrogen still keeps a share of those electrons." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every covalent bond between two different atoms always gives each atom exactly half of a full charge." },
+      "feedback": { "en": "Partial charges are not fixed at half a charge. How big the fraction is depends on how far apart the two atoms' pull scores are." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Oxygen pulls harder than hydrogen, so the shared electron cloud leans toward oxygen without leaving hydrogen completely. That lopsided share gives oxygen a partial negative charge, not a full ionic charge."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

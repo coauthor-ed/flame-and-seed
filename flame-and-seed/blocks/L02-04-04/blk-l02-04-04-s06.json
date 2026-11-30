@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-04-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-04-04/blk-l02-04-04-s06.md",
+  "image": {
+    "src": "media/L02-04-04/blk-l02-04-04-s06.jpg",
+    "alt": "A summary scene: three grips inside things, three pulls between things, molecule shapes, and a crowd of molecules as solid, liquid and gas, with a boy already raising an objection."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "tomorrow-you-write": {
+        "x": 0.286,
+        "y": 0.043,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "same-grips-he": {
+        "x": 0,
+        "y": 0.187,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

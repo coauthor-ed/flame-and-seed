@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0309-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-diya-flame-is-short-circuit",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does a burning oil diya act like a shorted battery rather than a working battery?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No electrons fall in a flame" },
+      "isCorrect": false,
+      "feedback": { "en": "Electrons do fall in a flame: carbon in the oil gives electrons and oxygen from the air takes them. The difference is that nothing catches work from the fall." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No load catches work from it" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Flames skip redox chemistry" },
+      "isCorrect": false,
+      "feedback": { "en": "Burning oil is a redox reaction, with oil giving electrons and oxygen taking them. It acts like a short circuit because no load stands in the path." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flames make energy out of air" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "A flame cannot create energy from air alone. The heat and light come from the chemical drop between the fuel and oxygen." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In an oil diya, electrons fall from the fuel to oxygen with no wire or motor to catch useful work. Like a shorted battery, the whole energy drop leaves straight as heat and light."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

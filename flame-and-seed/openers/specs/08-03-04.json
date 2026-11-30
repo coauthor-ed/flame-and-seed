@@ -1,0 +1,99 @@
+{
+ "lesson": "08-03-04",
+ "kind": "biology (L05)",
+ "name": "XYOpener",
+ "motif": "two-sets",
+ "lighting": "night",
+ "question": "What decides a child's sex at the start?",
+ "hook": "A matched pair and an odd pair each split into halves and meet.",
+ "alt": "A living room low table at night, a plain wooden table top.",
+ "aria": "Opening film. Over the low table, on the left a matched pair of long blue sticks, the mother's; on the right an odd pair, one long blue stick and one short orange stick, the father's. Each pair splits into halves. The halves meet in the middle as two children: one gets long plus long, the other gets long plus short, and the short stick glows. Ajji folds her arms. The question appears: What decides a child's sex at the start?",
+ "backdropFrom": "media/L03-08-05/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room at night, a sofa on the left and a dark window with a few stars, a floor lamp at the far right. A plain wooden low table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, sofa blue, lamp yellow, night blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a matched pair and an odd pair"
+  ],
+  [
+   2.0,
+   "each splits into halves"
+  ],
+  [
+   3.6,
+   "two halves meet"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    518
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a matched pair of two long sticks (leaf) at [520,520] and an odd pair of one long (warm) and one short (warm) stick at [820,520]; each pair splits into halves at 2.0 s; at 3.6 s one half from each side drifts to the middle and they meet",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 118,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

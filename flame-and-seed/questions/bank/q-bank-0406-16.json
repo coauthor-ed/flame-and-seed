@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-0406-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "atp-coins-vs-glucose-notes-grid",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Compare two ways a seed pays for small uphill jobs: using ATP coins, or using whole glucose falls. For each test, predict what happens under each currency."
+  },
+  "columns": [
+    {
+      "id": "atp-coins",
+      "label": { "en": "ATP coins" },
+      "note": { "en": "The seed breaks glucose into small ATP coins and pays one coin per small job." }
+    },
+    {
+      "id": "glucose-notes",
+      "label": { "en": "Whole glucose falls" },
+      "note": { "en": "The seed pays for each small job directly with one whole glucose fall worth ninety coins." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Do the tiny uphill jobs still get paid and completed?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "How much of each payment is wasted as heat?" },
+      "outcomes": ["low", "almost-all"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Does the cell stay cool enough to avoid cooking itself?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Do the seed's proteins keep their folded shapes after a minute?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } },
+    { "id": "low", "text": { "en": "Small share" } },
+    { "id": "almost-all", "text": { "en": "Almost all of it" } }
+  ],
+  "answers": {
+    "atp-coins": { "r1": "yes", "r2": "low", "r3": "yes", "r4": "yes" },
+    "glucose-notes": { "r1": "yes", "r2": "almost-all", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "atp-coins": { "en": "Each ATP coin matches the size of one small job, so only a small share of each coin becomes heat. The jobs get done, the cell stays cool, and its folded proteins keep working." },
+    "glucose-notes": { "en": "A whole glucose fall still pays for the tiny job, but eighty-nine ninetieths of every payment turns into heat. Within a minute the temperature climbs to 60 degrees, denaturing the seed's proteins." }
+  },
+  "explanation": {
+    "en": "Both currencies get the small uphill jobs completed, so finishing the job does not split them. Matching the coin size to the job size decides whether the leftover energy cooks the cell and unfolds its proteins."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

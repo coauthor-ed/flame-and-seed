@@ -1,0 +1,26 @@
+{
+  "id": "blk-l08-08-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-08-01/blk-l08-08-01-s06.md",
+  "image": {
+    "src": "media/L08-08-01/blk-l08-08-01-s06.jpg",
+    "alt": "One carbon atom's fast loop through a single meal and its slow loop through geological ages, drawn as two very different sized circles."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "you-said-the": {
+        "x": 0.267,
+        "y": 0.067,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

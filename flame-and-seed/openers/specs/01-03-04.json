@@ -1,0 +1,121 @@
+{
+  "lesson": "01-03-04",
+  "name": "TorchOpener",
+  "kind": "POE",
+  "motif": "colour-beams",
+  "lighting": "night",
+  "question": "Why is blue light stronger than red light?",
+  "hook": "Red, green, blue: the same torch, and blue is the one that stings.",
+  "alt": "A bedroom at night, a plain pale wall and a window of stars, a low bench across.",
+  "aria": "Opening film. In a dark bedroom a torch throws a spot of red light on the wall, dim and soft. It changes to green, then to blue, bright and sharp. Kabir points at the blue spot. The question appears: Why is blue light stronger than red light?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A child's bedroom at night with the light off, a large plain pale lavender wall, a small window high at the far left showing a few stars, a folded quilt at the far right. A plain low wooden bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: night violet, pale lavender, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-point"
+  ],
+  "beats": [
+    [
+      0.6,
+      "a dim red spot on the wall"
+    ],
+    [
+      2.4,
+      "it turns green"
+    ],
+    [
+      4.0,
+      "it turns blue, bright and sharp"
+    ],
+    [
+      4.8,
+      "Kabir slides in, pointing at it"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        428
+      ],
+      {
+        "t0": 0.6,
+        "r": 120,
+        "tone": "flame"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        428
+      ],
+      {
+        "t0": 2.4,
+        "r": 120,
+        "tone": "leaf"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        428
+      ],
+      {
+        "t0": 4.0,
+        "r": 120,
+        "tone": "water"
+      }
+    ],
+    [
+      "cast",
+      "kabir-point",
+      "right",
+      {
+        "t": 4.8,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "a filled light spot inside each ring, fading in as the previous fades (red dim, green brighter, blue brightest); a torch on the bench at [520,552] with a faint cone to the spot",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      0.6,
+      672,
+      448,
+      1.25
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.3
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.7
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 98
+}

@@ -1,0 +1,97 @@
+{
+  "lesson": "03-08-01",
+  "name": "FourCoinsOpener",
+  "kind": "DET",
+  "motif": "no-return",
+  "lighting": "day",
+  "question": "Why does the ink never gather back?",
+  "hook": "One ink drop breaks into four, and none come back.",
+  "alt": "A pond-side stone ghat at dawn, a wide stone step.",
+  "aria": "Opening film. Four coins sit together on a stone step. They drift apart one at a time and never come back together. Kabir folds his arms. The question appears: Why does the ink never gather back?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian pond-side ghat at dawn, a still pond with a pale pink sky behind, a banyan tree at the far left. A plain wide stone step runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: pond blue, dawn pink, stone grey, banyan green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-arms-crossed"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "four coins together"
+    ],
+    [
+      2.0,
+      "they drift apart"
+    ],
+    [
+      4.0,
+      "spread far apart, none returns"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        508
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-arms-crossed",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: four coins at [650,540] that drift to [450,540], [600,540], [750,540] and [900,540] between 2.0 s and 4.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      448,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 8
+}

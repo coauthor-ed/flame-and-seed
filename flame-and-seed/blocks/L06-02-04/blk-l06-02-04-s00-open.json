@@ -1,0 +1,20 @@
+{
+  "id": "blk-l06-02-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-02-04/blk-l06-02-04-s00-open.md",
+  "image": {
+    "src": "media/L04-03-04/open-bg.jpg",
+    "alt": "A village hand-pump washing corner in the morning, a plain stone washing slab."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L06-02-04/TapStuckOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

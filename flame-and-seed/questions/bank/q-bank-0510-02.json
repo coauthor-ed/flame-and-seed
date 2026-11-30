@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-0510-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "rubisco-binds-oxygen-wastes-energy",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "RuBisCO sits in a leaf surrounded by air rich in oxygen. How does that oxygen affect RuBisCO?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It blocks out oxygen completely" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "RuBisCO's pocket cannot shut out oxygen completely because oxygen and carbon dioxide are similar in size and shape."
+      },
+      "probe": {
+        "en": "In the RuBisCO simulation, what happened when you placed oxygen into the enzyme's pocket instead of carbon dioxide?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oxygen speeds up sugar making" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oxygen entering the pocket adds no carbon to the acceptor. Instead of building sugar, the leaf must spend energy cleaning up the mistake."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose oxygen boosted sugar making at RuBisCO's pocket. Then leaves would gain extra sugar in oxygen-rich air. That does not happen: oxygen fits the pocket by mistake and the leaf wastes energy cleaning up."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oxygen fits and wastes energy" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It turns that oxygen to sugar" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sugars are built from carbon skeletons, not from oxygen gas alone. Binding oxygen is a costly error that the leaf has to undo."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "RuBisCO gets permanently jammed when oxygen enters its pocket, forcing the cell to rebuild the whole enzyme."
+      },
+      "feedback": {
+        "en": "Oxygen does not break or jam RuBisCO permanently. The enzyme stays intact, and the leaf spends energy clearing the wrong product."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Oxygen fits the pocket meant for carbon dioxide, so the leaf spends energy cleaning up the mistake."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Oxygen enters the pocket and reacts with carbon dioxide there, forming a waste gas that drains energy."
+      },
+      "feedback": {
+        "en": "Oxygen does not react with carbon dioxide in the pocket. It takes carbon dioxide's place on the acceptor, and cleaning up costs energy."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Air has five hundred times more oxygen than carbon dioxide, and oxygen also fits RuBisCO's pocket. When oxygen binds instead of carbon dioxide, the leaf wastes energy cleaning up."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

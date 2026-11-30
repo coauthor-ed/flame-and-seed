@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0305-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "straight-water-cannot-dissolve-salt",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Imagine straightening every water molecule from bent into a straight line. Each O-H bond inside water is still polar, yet a salt crystal dropped into this straight water sits untouched at the bottom. Why can straight water no longer pull the salt lattice apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Straightening breaks the covalent O-H bonds, turning the water into separate uncharged gases." },
+      "isCorrect": false,
+      "feedback": { "en": "The O-H covalent bonds stay intact when the angle changes. Straight water fails to dissolve salt because its overall polarity vanishes, not because it splits into gases." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Any molecule with polar bonds stays polar overall, so the salt lattice must hold its ions tighter." },
+      "isCorrect": false,
+      "misconception": "polar-bonds-always-polar-molecule",
+      "feedback": { "en": "Polar bonds can cancel when a molecule is straight, just as in carbon dioxide. Without a charged side, water cannot pull on the unchanged salt lattice." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Straight water actively pushes salt ions away, just as ordinary water pushes wax and oil away." },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Neither bent nor straight water actively repels wax or salt. Straight water simply lacks a charged side to grip the positive and negative ions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The two opposite O-H pulls cancel out, leaving no overall charged side to turn toward an ion." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "When water is straight, the two equal O-H pulls point in opposite directions and cancel out. With no negative oxygen side or positive hydrogen side left, water cannot pull ions off the salt lattice."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

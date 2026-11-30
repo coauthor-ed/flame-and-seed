@@ -1,0 +1,5668 @@
+{
+  "terms": [
+    {
+      "id": "virus",
+      "term": "virus",
+      "match": [
+        "viruses"
+      ],
+      "means": {
+        "en": "A tiny packet of DNA or RNA in a protein coat. It can only copy itself inside a living cell."
+      },
+      "lesson": 1,
+      "group": "biology"
+    },
+    {
+      "id": "microbe",
+      "term": "microbe",
+      "match": [
+        "microbes"
+      ],
+      "plain": {
+        "en": "a living thing too small to see without a lens"
+      },
+      "means": {
+        "en": "A living thing so small you need a lens to see one. Bacteria and yeast are microbes."
+      },
+      "lesson": 2,
+      "group": "biology"
+    },
+    {
+      "id": "spontaneous-generation",
+      "term": "spontaneous generation",
+      "plain": {
+        "en": "life from non-life"
+      },
+      "means": {
+        "en": "The old idea that living things appear on their own from non-living stuff, like broth. It was tested, and it failed."
+      },
+      "lesson": 2,
+      "group": "biology"
+    },
+    {
+      "id": "hypothesis",
+      "term": "hypothesis",
+      "match": [
+        "hypotheses"
+      ],
+      "plain": {
+        "en": "a guess that can be tested"
+      },
+      "roots": [
+        {
+          "part": "hypo",
+          "means": {
+            "en": "under"
+          }
+        },
+        {
+          "part": "thesis",
+          "means": {
+            "en": "a placing"
+          }
+        }
+      ],
+      "means": {
+        "en": "An idea that can be tested. A test can keep it or throw it out."
+      },
+      "lesson": 2,
+      "group": "biology"
+    },
+    {
+      "id": "vital-force",
+      "term": "vital force",
+      "plain": {
+        "en": "a 'life spark'"
+      },
+      "roots": [
+        {
+          "part": "vital",
+          "means": {
+            "en": "of life"
+          }
+        }
+      ],
+      "means": {
+        "en": "The old idea that living things carry an extra force that non-living things lack. The course tests it and it fails."
+      },
+      "lesson": 3,
+      "group": "biology"
+    },
+    {
+      "id": "dormant",
+      "term": "dormant",
+      "match": [
+        "dormancy"
+      ],
+      "plain": {
+        "en": "sleeping"
+      },
+      "roots": [
+        {
+          "part": "dorm",
+          "means": {
+            "en": "sleep"
+          }
+        }
+      ],
+      "means": {
+        "en": "Alive but resting, with almost nothing happening. A dry seed can be dormant for years and still sprout."
+      },
+      "lesson": 3,
+      "group": "biology"
+    },
+    {
+      "id": "bacteria",
+      "term": "bacteria",
+      "match": [
+        "bacterium"
+      ],
+      "means": {
+        "en": "Single-celled living things with no nucleus. They live almost everywhere."
+      },
+      "lesson": 4,
+      "group": "biology"
+    },
+    {
+      "id": "phlogiston",
+      "term": "phlogiston",
+      "plain": {
+        "en": "'fire-stuff'"
+      },
+      "roots": [
+        {
+          "part": "phlog",
+          "means": {
+            "en": "flame"
+          }
+        }
+      ],
+      "means": {
+        "en": "An old, wrong idea: a fire-stuff that everything burnable holds and loses when it burns. Weighing showed that burning things gain oxygen instead."
+      },
+      "lesson": 6,
+      "group": "chemistry"
+    },
+    {
+      "id": "conservation-of-mass",
+      "term": "conservation of mass",
+      "match": [
+        "law of conservation of mass"
+      ],
+      "means": {
+        "en": "In a sealed container the total mass never changes. Atoms are only rearranged, never made or destroyed."
+      },
+      "lesson": 6,
+      "group": "chemistry"
+    },
+    {
+      "id": "element",
+      "term": "element",
+      "match": [
+        "elements"
+      ],
+      "means": {
+        "en": "A substance that cannot be split into anything simpler. It is made of one kind of atom."
+      },
+      "lesson": 7,
+      "group": "chemistry"
+    },
+    {
+      "id": "compound",
+      "term": "compound",
+      "match": [
+        "compounds"
+      ],
+      "means": {
+        "en": "A new substance made of elements joined in a fixed way. Water is a compound of hydrogen and oxygen."
+      },
+      "lesson": 7,
+      "group": "chemistry"
+    },
+    {
+      "id": "mixture",
+      "term": "mixture",
+      "match": [
+        "mixtures"
+      ],
+      "means": {
+        "en": "Things only sitting together, not joined. A mixture can be pulled apart without making anything new."
+      },
+      "lesson": 7,
+      "group": "chemistry"
+    },
+    {
+      "id": "evaporation",
+      "term": "evaporation",
+      "match": [
+        "evaporate",
+        "evaporates",
+        "evaporated"
+      ],
+      "means": {
+        "en": "A liquid turning to gas as its fastest molecules escape from the surface."
+      },
+      "lesson": 7,
+      "group": "chemistry"
+    },
+    {
+      "id": "law-of-definite-proportions",
+      "term": "law of definite proportions",
+      "match": [
+        "definite proportions"
+      ],
+      "plain": {
+        "en": "every compound has a fixed recipe"
+      },
+      "means": {
+        "en": "Every compound has the same elements in the same ratio by mass, wherever it comes from."
+      },
+      "lesson": 8,
+      "group": "chemistry"
+    },
+    {
+      "id": "atom",
+      "term": "atom",
+      "match": [
+        "atoms"
+      ],
+      "plain": {
+        "en": "the smallest bit of an element"
+      },
+      "roots": [
+        {
+          "part": "a",
+          "means": {
+            "en": "not"
+          }
+        },
+        {
+          "part": "tom",
+          "means": {
+            "en": "cut"
+          }
+        }
+      ],
+      "means": {
+        "en": "The tiny grain an element is made of. A mostly empty space with a small nucleus and electrons around it."
+      },
+      "lesson": 8,
+      "group": "chemistry"
+    },
+    {
+      "id": "potential-energy",
+      "term": "potential energy",
+      "plain": {
+        "en": "stored energy"
+      },
+      "means": {
+        "en": "Energy stored by position, like a marble held high on a slope."
+      },
+      "lesson": 9,
+      "group": "physics"
+    },
+    {
+      "id": "kinetic-energy",
+      "term": "kinetic energy",
+      "plain": {
+        "en": "energy of movement"
+      },
+      "roots": [
+        {
+          "part": "kine",
+          "means": {
+            "en": "move"
+          }
+        }
+      ],
+      "means": {
+        "en": "The energy something has because it is moving."
+      },
+      "lesson": 9,
+      "group": "physics"
+    },
+    {
+      "id": "conservation-of-energy",
+      "term": "conservation of energy",
+      "means": {
+        "en": "Energy is never made and never destroyed. It only changes form, such as height, speed or warmth."
+      },
+      "lesson": 10,
+      "group": "physics"
+    },
+    {
+      "id": "electrical-potential-energy",
+      "term": "electrical potential energy",
+      "means": {
+        "en": "Energy stored when charges are pushed together or pulled apart. Like height on a hill, made by the pull between charges."
+      },
+      "lesson": 12,
+      "group": "physics"
+    },
+    {
+      "id": "nucleus",
+      "term": "nucleus",
+      "match": [
+        "nuclei"
+      ],
+      "plain": {
+        "en": "the centre"
+      },
+      "means": {
+        "en": "In an atom, the tiny, dense, positive centre that holds the protons and neutrons. In a cell, the room that holds the DNA."
+      },
+      "lesson": 14,
+      "group": "chemistry"
+    },
+    {
+      "id": "electron",
+      "term": "electron",
+      "match": [
+        "electrons"
+      ],
+      "means": {
+        "en": "A very light particle with a negative charge. Electrons sit far out around an atom's nucleus."
+      },
+      "lesson": 14,
+      "group": "chemistry"
+    },
+    {
+      "id": "proton",
+      "term": "proton",
+      "match": [
+        "protons"
+      ],
+      "roots": [
+        {
+          "part": "prot",
+          "means": {
+            "en": "first"
+          }
+        }
+      ],
+      "means": {
+        "en": "A particle with a positive charge, found in the nucleus. A hydrogen ion is a single proton."
+      },
+      "lesson": 14,
+      "group": "chemistry"
+    },
+    {
+      "id": "neutron",
+      "term": "neutron",
+      "match": [
+        "neutrons"
+      ],
+      "roots": [
+        {
+          "part": "neutr",
+          "means": {
+            "en": "neither"
+          }
+        }
+      ],
+      "means": {
+        "en": "A particle with no charge, found in the nucleus. It adds mass and nothing else."
+      },
+      "lesson": 15,
+      "group": "chemistry"
+    },
+    {
+      "id": "atomic-number",
+      "term": "atomic number",
+      "match": [
+        "atomic numbers"
+      ],
+      "plain": {
+        "en": "the proton count"
+      },
+      "means": {
+        "en": "The number of protons in an atom. It decides which element the atom is."
+      },
+      "lesson": 15,
+      "group": "chemistry"
+    },
+    {
+      "id": "mass-number",
+      "term": "mass number",
+      "means": {
+        "en": "The number of protons plus neutrons in an atom's nucleus."
+      },
+      "lesson": 15,
+      "group": "chemistry"
+    },
+    {
+      "id": "isotope",
+      "term": "isotope",
+      "match": [
+        "isotopes"
+      ],
+      "roots": [
+        {
+          "part": "iso",
+          "means": {
+            "en": "same"
+          }
+        },
+        {
+          "part": "tope",
+          "means": {
+            "en": "place"
+          }
+        }
+      ],
+      "means": {
+        "en": "Atoms of the same element with different numbers of neutrons. They behave alike but weigh differently."
+      },
+      "lesson": 15,
+      "group": "chemistry"
+    },
+    {
+      "id": "energy-level",
+      "term": "energy level",
+      "match": [
+        "energy levels"
+      ],
+      "plain": {
+        "en": "a rung"
+      },
+      "means": {
+        "en": "One of the fixed heights where an electron can sit in an atom. The old name is shell."
+      },
+      "lesson": 16,
+      "group": "chemistry"
+    },
+    {
+      "id": "photon",
+      "term": "photon",
+      "match": [
+        "photons"
+      ],
+      "plain": {
+        "en": "a packet of light"
+      },
+      "roots": [
+        {
+          "part": "phot",
+          "means": {
+            "en": "light"
+          }
+        }
+      ],
+      "means": {
+        "en": "One packet of light energy. Its colour shows its energy: red carries the least, violet the most we can see."
+      },
+      "lesson": 16,
+      "group": "physics"
+    },
+    {
+      "id": "electrolyte",
+      "term": "electrolyte",
+      "match": [
+        "electrolytes"
+      ],
+      "roots": [
+        {
+          "part": "electro",
+          "means": {
+            "en": "electric"
+          }
+        },
+        {
+          "part": "lyte",
+          "means": {
+            "en": "loosened"
+          }
+        }
+      ],
+      "means": {
+        "en": "A liquid that carries an electric current because it has ions in it. Salt water is a strong one."
+      },
+      "lesson": 17,
+      "group": "chemistry"
+    },
+    {
+      "id": "ion",
+      "term": "ion",
+      "match": [
+        "ions"
+      ],
+      "plain": {
+        "en": "a charged atom"
+      },
+      "means": {
+        "en": "An atom or group of atoms that has lost or gained electrons, so it carries a charge."
+      },
+      "lesson": 18,
+      "group": "chemistry"
+    },
+    {
+      "id": "molecule",
+      "term": "molecule",
+      "match": [
+        "molecules",
+        "molecular"
+      ],
+      "means": {
+        "en": "Two or more atoms held together by shared electrons, acting as one unit."
+      },
+      "lesson": 18,
+      "group": "chemistry"
+    },
+    {
+      "id": "voltage",
+      "term": "voltage",
+      "plain": {
+        "en": "the push"
+      },
+      "means": {
+        "en": "How hard a battery pushes charge round a circuit. Later in the course: how steep the electrons' drop is."
+      },
+      "lesson": 18,
+      "group": "physics"
+    },
+    {
+      "id": "electrolysis",
+      "term": "electrolysis",
+      "plain": {
+        "en": "splitting with a current"
+      },
+      "roots": [
+        {
+          "part": "electro",
+          "means": {
+            "en": "electric"
+          }
+        },
+        {
+          "part": "lysis",
+          "means": {
+            "en": "splitting"
+          }
+        }
+      ],
+      "means": {
+        "en": "Splitting a compound by passing an electric current through it."
+      },
+      "lesson": 19,
+      "group": "chemistry"
+    },
+    {
+      "id": "periodic-table",
+      "term": "periodic table",
+      "roots": [
+        {
+          "part": "period",
+          "means": {
+            "en": "repeating"
+          }
+        }
+      ],
+      "means": {
+        "en": "The table of all elements in order of proton count, laid out so that look-alike elements fall in the same column."
+      },
+      "lesson": 21,
+      "group": "chemistry"
+    },
+    {
+      "id": "outer-shell",
+      "term": "outer shell",
+      "match": [
+        "outer shells"
+      ],
+      "means": {
+        "en": "The outermost energy level of an atom. Its electrons are the ones that take part in bonding."
+      },
+      "lesson": 22,
+      "group": "chemistry"
+    },
+    {
+      "id": "valence-electron",
+      "term": "valence electron",
+      "match": [
+        "valence electrons"
+      ],
+      "plain": {
+        "en": "an outer electron"
+      },
+      "means": {
+        "en": "An electron in an atom's outermost shell. Only these take part in bonding."
+      },
+      "lesson": 22,
+      "group": "chemistry"
+    },
+    {
+      "id": "ionisation-energy",
+      "term": "ionisation energy",
+      "match": [
+        "ionization energy"
+      ],
+      "means": {
+        "en": "The energy needed to pull an outer electron off an atom. Low for sodium, high for chlorine."
+      },
+      "lesson": 23,
+      "group": "chemistry"
+    },
+    {
+      "id": "electron-affinity",
+      "term": "electron affinity",
+      "means": {
+        "en": "How much energy an atom gives out when it takes in one extra electron."
+      },
+      "lesson": 23,
+      "group": "chemistry"
+    },
+    {
+      "id": "electronegativity",
+      "term": "electronegativity",
+      "match": [
+        "electronegative"
+      ],
+      "plain": {
+        "en": "pull on shared electrons"
+      },
+      "means": {
+        "en": "A number for how hard an atom pulls on electrons it shares. Fluorine pulls hardest."
+      },
+      "lesson": 23,
+      "group": "chemistry"
+    },
+    {
+      "id": "non-metal",
+      "term": "non-metal",
+      "match": [
+        "non-metals",
+        "nonmetal",
+        "nonmetals"
+      ],
+      "means": {
+        "en": "An element that does not shine, bend or carry current well, such as oxygen, sulphur or chlorine."
+      },
+      "lesson": 23,
+      "group": "chemistry"
+    },
+    {
+      "id": "metalloid",
+      "term": "metalloid",
+      "match": [
+        "metalloids"
+      ],
+      "plain": {
+        "en": "half-metal"
+      },
+      "roots": [
+        {
+          "part": "metal",
+          "means": {
+            "en": "metal"
+          }
+        },
+        {
+          "part": "oid",
+          "means": {
+            "en": "like"
+          }
+        }
+      ],
+      "means": {
+        "en": "An element between metals and non-metals, like silicon and boron: shiny but brittle, and conducts a little."
+      },
+      "lesson": 24,
+      "group": "chemistry"
+    },
+    {
+      "id": "valency",
+      "term": "valency",
+      "match": [
+        "valencies"
+      ],
+      "means": {
+        "en": "The number of electrons an atom gives, takes or shares to reach a full outer shell. Carbon's is four."
+      },
+      "lesson": 26,
+      "group": "chemistry"
+    },
+    {
+      "id": "octet",
+      "term": "octet",
+      "plain": {
+        "en": "eight outer electrons"
+      },
+      "roots": [
+        {
+          "part": "oct",
+          "means": {
+            "en": "eight"
+          }
+        }
+      ],
+      "means": {
+        "en": "Eight electrons in the outer shell: the low-energy pattern that atoms reach by bonding."
+      },
+      "lesson": 26,
+      "group": "chemistry"
+    },
+    {
+      "id": "ionic-bond",
+      "term": "ionic bond",
+      "match": [
+        "ionic bonds",
+        "ionic"
+      ],
+      "means": {
+        "en": "The pull between positive and negative ions packed together in a lattice, as in salt."
+      },
+      "lesson": 27,
+      "group": "chemistry"
+    },
+    {
+      "id": "lattice",
+      "term": "lattice",
+      "match": [
+        "lattices"
+      ],
+      "means": {
+        "en": "A pattern of particles that repeats in all three directions, as in a salt crystal."
+      },
+      "lesson": 27,
+      "group": "chemistry"
+    },
+    {
+      "id": "covalent-bond",
+      "term": "covalent bond",
+      "match": [
+        "covalent bonds",
+        "covalent"
+      ],
+      "plain": {
+        "en": "a shared pair"
+      },
+      "roots": [
+        {
+          "part": "co",
+          "means": {
+            "en": "together"
+          }
+        }
+      ],
+      "means": {
+        "en": "A pair of electrons shared between two atoms, holding them tightly together."
+      },
+      "lesson": 28,
+      "group": "chemistry"
+    },
+    {
+      "id": "metallic-bond",
+      "term": "metallic bond",
+      "match": [
+        "metallic bonding",
+        "metallic bonds"
+      ],
+      "means": {
+        "en": "The pull between positive metal ions and the shared sea of loose electrons around them."
+      },
+      "lesson": 29,
+      "group": "chemistry"
+    },
+    {
+      "id": "orbital",
+      "term": "orbital",
+      "match": [
+        "orbitals"
+      ],
+      "plain": {
+        "en": "an electron cloud"
+      },
+      "means": {
+        "en": "The blurry region where an electron pair is most likely to be found."
+      },
+      "lesson": 30,
+      "group": "chemistry"
+    },
+    {
+      "id": "trigonal",
+      "term": "trigonal",
+      "match": [
+        "trigonal planar"
+      ],
+      "plain": {
+        "en": "flat triangle"
+      },
+      "roots": [
+        {
+          "part": "tri",
+          "means": {
+            "en": "three"
+          }
+        },
+        {
+          "part": "gon",
+          "means": {
+            "en": "corner"
+          }
+        }
+      ],
+      "means": {
+        "en": "The shape of three groups around an atom, spread out flat at 120 degrees."
+      },
+      "lesson": 31,
+      "group": "chemistry"
+    },
+    {
+      "id": "tetrahedral",
+      "term": "tetrahedral",
+      "match": [
+        "tetrahedron"
+      ],
+      "roots": [
+        {
+          "part": "tetra",
+          "means": {
+            "en": "four"
+          }
+        },
+        {
+          "part": "hedr",
+          "means": {
+            "en": "face"
+          }
+        }
+      ],
+      "means": {
+        "en": "The shape of four groups around an atom, about 109 degrees apart, like a pyramid with four triangle faces."
+      },
+      "lesson": 31,
+      "group": "chemistry"
+    },
+    {
+      "id": "pyramidal",
+      "term": "pyramidal",
+      "plain": {
+        "en": "pyramid-shaped"
+      },
+      "means": {
+        "en": "The shape of three atoms and one lone pair around a centre atom, like ammonia."
+      },
+      "lesson": 32,
+      "group": "chemistry"
+    },
+    {
+      "id": "lone-pair",
+      "term": "lone pair",
+      "match": [
+        "lone pairs"
+      ],
+      "means": {
+        "en": "A pair of outer electrons that belongs to one atom and is not shared in a bond."
+      },
+      "lesson": 32,
+      "group": "chemistry"
+    },
+    {
+      "id": "bond-angle",
+      "term": "bond angle",
+      "match": [
+        "bond angles"
+      ],
+      "means": {
+        "en": "The angle between two bonds on the same atom. For carbon with four partners it is about 109 degrees."
+      },
+      "lesson": 33,
+      "group": "chemistry"
+    },
+    {
+      "id": "partial-charge",
+      "term": "partial charge",
+      "match": [
+        "partial charges"
+      ],
+      "means": {
+        "en": "A small charge, less than an ion's, at one end of a bond where shared electrons are pulled closer."
+      },
+      "lesson": 34,
+      "group": "chemistry"
+    },
+    {
+      "id": "polar",
+      "term": "polar",
+      "match": [
+        "polarity"
+      ],
+      "plain": {
+        "en": "two-ended"
+      },
+      "roots": [
+        {
+          "part": "pol",
+          "means": {
+            "en": "pole"
+          }
+        }
+      ],
+      "means": {
+        "en": "Having a slightly positive end and a slightly negative end because of uneven sharing of electrons."
+      },
+      "lesson": 34,
+      "group": "chemistry"
+    },
+    {
+      "id": "hydrogen-bond",
+      "term": "hydrogen bond",
+      "match": [
+        "hydrogen bonds",
+        "hydrogen bonding"
+      ],
+      "means": {
+        "en": "A pull between a hydrogen on one molecule and an oxygen or nitrogen on another. Weaker than a real bond."
+      },
+      "lesson": 36,
+      "group": "chemistry"
+    },
+    {
+      "id": "dipole-force",
+      "term": "dipole force",
+      "match": [
+        "dipole forces"
+      ],
+      "roots": [
+        {
+          "part": "di",
+          "means": {
+            "en": "two"
+          }
+        },
+        {
+          "part": "pole",
+          "means": {
+            "en": "pole"
+          }
+        }
+      ],
+      "means": {
+        "en": "The weak pull that lines up polar molecules, positive end to negative end."
+      },
+      "lesson": 36,
+      "group": "chemistry"
+    },
+    {
+      "id": "dispersion-force",
+      "term": "dispersion force",
+      "match": [
+        "dispersion forces"
+      ],
+      "means": {
+        "en": "A weak pull between any molecules, caused by their electrons shifting for a moment."
+      },
+      "lesson": 36,
+      "group": "chemistry"
+    },
+    {
+      "id": "alcohol",
+      "term": "alcohol",
+      "match": [
+        "alcohols"
+      ],
+      "means": {
+        "en": "A molecule with a hydroxyl group on a carbon chain. Ethanol is the best-known one."
+      },
+      "lesson": 36,
+      "group": "chemistry"
+    },
+    {
+      "id": "boiling-point",
+      "term": "boiling point",
+      "match": [
+        "boiling points"
+      ],
+      "means": {
+        "en": "The temperature at which a liquid becomes a gas."
+      },
+      "lesson": 37,
+      "group": "chemistry"
+    },
+    {
+      "id": "melting-point",
+      "term": "melting point",
+      "match": [
+        "melting points"
+      ],
+      "means": {
+        "en": "The temperature at which a solid becomes a liquid."
+      },
+      "lesson": 38,
+      "group": "chemistry"
+    },
+    {
+      "id": "density",
+      "term": "density",
+      "match": [
+        "densities"
+      ],
+      "means": {
+        "en": "How much mass is packed into a given space. Less dense things float on denser ones."
+      },
+      "lesson": 41,
+      "group": "physics"
+    },
+    {
+      "id": "glucose",
+      "term": "glucose",
+      "plain": {
+        "en": "blood sugar"
+      },
+      "roots": [
+        {
+          "part": "gluc",
+          "means": {
+            "en": "sweet"
+          }
+        }
+      ],
+      "means": {
+        "en": "A six-carbon sugar. It is the main fuel of cells."
+      },
+      "lesson": 42,
+      "group": "chemistry"
+    },
+    {
+      "id": "starch",
+      "term": "starch",
+      "means": {
+        "en": "A coiled chain of glucose units that plants use to store food."
+      },
+      "lesson": 42,
+      "group": "biology"
+    },
+    {
+      "id": "reactant",
+      "term": "reactant",
+      "match": [
+        "reactants"
+      ],
+      "plain": {
+        "en": "starting substance"
+      },
+      "means": {
+        "en": "A substance you start with in a chemical reaction."
+      },
+      "lesson": 43,
+      "group": "chemistry"
+    },
+    {
+      "id": "chemical-reaction",
+      "term": "chemical reaction",
+      "match": [
+        "chemical reactions"
+      ],
+      "means": {
+        "en": "A change in which atoms let go of some bonds and make others, forming new substances."
+      },
+      "lesson": 43,
+      "group": "chemistry"
+    },
+    {
+      "id": "acid",
+      "term": "acid",
+      "match": [
+        "acids",
+        "acidic"
+      ],
+      "roots": [
+        {
+          "part": "acid",
+          "means": {
+            "en": "sour"
+          }
+        }
+      ],
+      "means": {
+        "en": "A substance that gives hydrogen ions to water. Acids taste sour."
+      },
+      "lesson": 43,
+      "group": "chemistry"
+    },
+    {
+      "id": "chemical-equation",
+      "term": "chemical equation",
+      "match": [
+        "chemical equations"
+      ],
+      "means": {
+        "en": "A written record of a reaction, with the same number of each atom on both sides."
+      },
+      "lesson": 44,
+      "group": "chemistry"
+    },
+    {
+      "id": "decomposition",
+      "term": "decomposition",
+      "match": [
+        "decompositions"
+      ],
+      "plain": {
+        "en": "splitting up"
+      },
+      "means": {
+        "en": "A reaction in which one substance splits into two or more."
+      },
+      "lesson": 45,
+      "group": "chemistry"
+    },
+    {
+      "id": "displacement",
+      "term": "displacement",
+      "means": {
+        "en": "A reaction in which one element pushes another out of a compound and takes its place."
+      },
+      "lesson": 45,
+      "group": "chemistry"
+    },
+    {
+      "id": "combustion",
+      "term": "combustion",
+      "plain": {
+        "en": "burning"
+      },
+      "means": {
+        "en": "A fast reaction of a fuel with oxygen that gives out heat and light."
+      },
+      "lesson": 45,
+      "group": "chemistry"
+    },
+    {
+      "id": "relative-atomic-mass",
+      "term": "relative atomic mass",
+      "match": [
+        "relative atomic masses"
+      ],
+      "means": {
+        "en": "How heavy an atom is compared with a hydrogen atom. It has no unit."
+      },
+      "lesson": 47,
+      "group": "chemistry"
+    },
+    {
+      "id": "mole",
+      "term": "mole",
+      "match": [
+        "moles"
+      ],
+      "plain": {
+        "en": "the chemist's dozen"
+      },
+      "means": {
+        "en": "Avogadro's number of particles. A mole of an element weighs its relative atomic mass in grams."
+      },
+      "lesson": 48,
+      "group": "chemistry"
+    },
+    {
+      "id": "avogadros-number",
+      "term": "Avogadro's number",
+      "match": [
+        "Avogadro number"
+      ],
+      "means": {
+        "en": "6.022 times ten to the power 23: the number of particles in one mole."
+      },
+      "lesson": 48,
+      "group": "chemistry"
+    },
+    {
+      "id": "molar-mass",
+      "term": "molar mass",
+      "match": [
+        "molar masses"
+      ],
+      "means": {
+        "en": "The mass of one mole of a substance, in grams per mole."
+      },
+      "lesson": 49,
+      "group": "chemistry"
+    },
+    {
+      "id": "limiting-reagent",
+      "term": "limiting reagent",
+      "means": {
+        "en": "The reactant that runs out first and so sets how much product can be made."
+      },
+      "lesson": 50,
+      "group": "chemistry"
+    },
+    {
+      "id": "oxidation",
+      "term": "oxidation",
+      "match": [
+        "oxidised",
+        "oxidized",
+        "oxidise",
+        "oxidises",
+        "oxidising"
+      ],
+      "means": {
+        "en": "First: joining with oxygen. Later in the course: losing electrons."
+      },
+      "lesson": 51,
+      "group": "chemistry"
+    },
+    {
+      "id": "reduction",
+      "term": "reduction",
+      "means": {
+        "en": "Gaining electrons. It always happens together with oxidation."
+      },
+      "lesson": 52,
+      "group": "chemistry"
+    },
+    {
+      "id": "redox",
+      "term": "redox",
+      "roots": [
+        {
+          "part": "red",
+          "means": {
+            "en": "reduction"
+          }
+        },
+        {
+          "part": "ox",
+          "means": {
+            "en": "oxidation"
+          }
+        }
+      ],
+      "means": {
+        "en": "A reaction in which electrons move from one substance to another: reduction and oxidation together."
+      },
+      "lesson": 52,
+      "group": "chemistry"
+    },
+    {
+      "id": "oxidation-number",
+      "term": "oxidation number",
+      "match": [
+        "oxidation numbers"
+      ],
+      "plain": {
+        "en": "electron score"
+      },
+      "means": {
+        "en": "A score for each atom: how many electrons it would have lost or gained if every shared pair went to the stronger puller."
+      },
+      "lesson": 53,
+      "group": "chemistry"
+    },
+    {
+      "id": "oxidant",
+      "term": "oxidant",
+      "match": [
+        "oxidants",
+        "oxidising agent"
+      ],
+      "plain": {
+        "en": "electron taker"
+      },
+      "means": {
+        "en": "A substance that takes electrons from another and so oxidises it, such as oxygen or chlorine."
+      },
+      "lesson": 54,
+      "group": "chemistry"
+    },
+    {
+      "id": "reductant",
+      "term": "reductant",
+      "match": [
+        "reductants",
+        "reducing agent"
+      ],
+      "plain": {
+        "en": "electron giver"
+      },
+      "means": {
+        "en": "A substance that gives electrons to another and so reduces it, such as sodium or zinc."
+      },
+      "lesson": 54,
+      "group": "chemistry"
+    },
+    {
+      "id": "specific-heat-capacity",
+      "term": "specific heat capacity",
+      "match": [
+        "specific heat"
+      ],
+      "means": {
+        "en": "The energy needed to warm one gram of a substance by one degree. Water's is high."
+      },
+      "lesson": 55,
+      "group": "physics"
+    },
+    {
+      "id": "heat-capacity",
+      "term": "heat capacity",
+      "means": {
+        "en": "The energy needed to warm a whole sample by one degree."
+      },
+      "lesson": 55,
+      "group": "physics"
+    },
+    {
+      "id": "internal-energy",
+      "term": "internal energy",
+      "means": {
+        "en": "All the energy inside a substance: the jiggle of its particles plus the energy stored in their grips and bonds."
+      },
+      "lesson": 56,
+      "group": "physics"
+    },
+    {
+      "id": "enthalpy",
+      "term": "enthalpy",
+      "plain": {
+        "en": "heat content"
+      },
+      "roots": [
+        {
+          "part": "en",
+          "means": {
+            "en": "in"
+          }
+        },
+        {
+          "part": "thalp",
+          "means": {
+            "en": "heat"
+          }
+        }
+      ],
+      "means": {
+        "en": "The heat content of a substance at ordinary, steady pressure. It falls when a reaction gives out heat."
+      },
+      "lesson": 56,
+      "group": "chemistry"
+    },
+    {
+      "id": "bond-energy",
+      "term": "bond energy",
+      "match": [
+        "bond energies"
+      ],
+      "means": {
+        "en": "The energy needed to pull two bonded atoms apart. Making the same bond gives the same energy back."
+      },
+      "lesson": 57,
+      "group": "chemistry"
+    },
+    {
+      "id": "exothermic",
+      "term": "exothermic",
+      "plain": {
+        "en": "heat-giving"
+      },
+      "roots": [
+        {
+          "part": "exo",
+          "means": {
+            "en": "out"
+          }
+        },
+        {
+          "part": "therm",
+          "means": {
+            "en": "heat"
+          }
+        }
+      ],
+      "means": {
+        "en": "Giving out heat. Burning and rusting are exothermic."
+      },
+      "lesson": 57,
+      "group": "chemistry"
+    },
+    {
+      "id": "endothermic",
+      "term": "endothermic",
+      "plain": {
+        "en": "heat-taking"
+      },
+      "roots": [
+        {
+          "part": "endo",
+          "means": {
+            "en": "in"
+          }
+        },
+        {
+          "part": "therm",
+          "means": {
+            "en": "heat"
+          }
+        }
+      ],
+      "means": {
+        "en": "Taking in heat. Splitting water is endothermic."
+      },
+      "lesson": 57,
+      "group": "chemistry"
+    },
+    {
+      "id": "solute",
+      "term": "solute",
+      "match": [
+        "solutes"
+      ],
+      "means": {
+        "en": "The substance that dissolves, like salt in salt water."
+      },
+      "lesson": 59,
+      "group": "chemistry"
+    },
+    {
+      "id": "solvent",
+      "term": "solvent",
+      "match": [
+        "solvents"
+      ],
+      "means": {
+        "en": "The liquid that something dissolves in, like the water in salt water."
+      },
+      "lesson": 59,
+      "group": "chemistry"
+    },
+    {
+      "id": "saturated",
+      "term": "saturated",
+      "plain": {
+        "en": "full up"
+      },
+      "means": {
+        "en": "Holding as much as it can. A saturated solution can dissolve no more; a saturated fat has no double bonds, so it holds all the hydrogen it can."
+      },
+      "lesson": 60,
+      "group": "chemistry"
+    },
+    {
+      "id": "concentration",
+      "term": "concentration",
+      "match": [
+        "concentrations"
+      ],
+      "plain": {
+        "en": "strength"
+      },
+      "means": {
+        "en": "How much solute there is in a given amount of solution."
+      },
+      "lesson": 60,
+      "group": "chemistry"
+    },
+    {
+      "id": "molarity",
+      "term": "molarity",
+      "means": {
+        "en": "Concentration counted in moles per litre."
+      },
+      "lesson": 60,
+      "group": "chemistry"
+    },
+    {
+      "id": "diffusion",
+      "term": "diffusion",
+      "match": [
+        "diffuse",
+        "diffuses"
+      ],
+      "plain": {
+        "en": "spreading out"
+      },
+      "means": {
+        "en": "Particles spreading from where they are crowded to where they are not, by random movement."
+      },
+      "lesson": 61,
+      "group": "chemistry"
+    },
+    {
+      "id": "random-walk",
+      "term": "random walk",
+      "means": {
+        "en": "Movement made of many steps, each in a random direction. It gets somewhere, but slowly."
+      },
+      "lesson": 61,
+      "group": "physics"
+    },
+    {
+      "id": "osmosis",
+      "term": "osmosis",
+      "roots": [
+        {
+          "part": "osmo",
+          "means": {
+            "en": "push"
+          }
+        }
+      ],
+      "means": {
+        "en": "Water moving through a wall that lets water pass but not what is dissolved in it, toward the saltier side."
+      },
+      "lesson": 62,
+      "group": "biology"
+    },
+    {
+      "id": "semi-permeable",
+      "term": "semi-permeable",
+      "match": [
+        "semipermeable"
+      ],
+      "plain": {
+        "en": "partly passable"
+      },
+      "roots": [
+        {
+          "part": "semi",
+          "means": {
+            "en": "half"
+          }
+        },
+        {
+          "part": "permeable",
+          "means": {
+            "en": "passable"
+          }
+        }
+      ],
+      "means": {
+        "en": "Letting some things through and not others."
+      },
+      "lesson": 62,
+      "group": "biology"
+    },
+    {
+      "id": "rate-of-reaction",
+      "term": "rate of reaction",
+      "match": [
+        "reaction rate",
+        "reaction rates"
+      ],
+      "plain": {
+        "en": "reaction speed"
+      },
+      "means": {
+        "en": "How many successful collisions happen per second: how fast a reaction goes."
+      },
+      "lesson": 63,
+      "group": "chemistry"
+    },
+    {
+      "id": "activation-energy",
+      "term": "activation energy",
+      "plain": {
+        "en": "the hump"
+      },
+      "means": {
+        "en": "The energy a collision must bring to get a reaction over its hump."
+      },
+      "lesson": 64,
+      "group": "chemistry"
+    },
+    {
+      "id": "catalyst",
+      "term": "catalyst",
+      "match": [
+        "catalysts"
+      ],
+      "means": {
+        "en": "A substance that speeds up a reaction by lowering the hump, and is not used up."
+      },
+      "lesson": 65,
+      "group": "chemistry"
+    },
+    {
+      "id": "reversible-reaction",
+      "term": "reversible reaction",
+      "match": [
+        "reversible reactions",
+        "reversible"
+      ],
+      "means": {
+        "en": "A reaction that can run both forwards and backwards."
+      },
+      "lesson": 66,
+      "group": "chemistry"
+    },
+    {
+      "id": "equilibrium",
+      "term": "equilibrium",
+      "match": [
+        "dynamic equilibrium",
+        "equilibria"
+      ],
+      "plain": {
+        "en": "balance"
+      },
+      "roots": [
+        {
+          "part": "equi",
+          "means": {
+            "en": "equal"
+          }
+        },
+        {
+          "part": "libr",
+          "means": {
+            "en": "balance"
+          }
+        }
+      ],
+      "means": {
+        "en": "The state where a reaction runs both ways at equal rates, so nothing changes on the outside."
+      },
+      "lesson": 66,
+      "group": "chemistry"
+    },
+    {
+      "id": "le-chateliers-principle",
+      "term": "Le Chatelier's principle",
+      "means": {
+        "en": "Push a reaction at equilibrium and it shifts in the direction that partly undoes the push."
+      },
+      "lesson": 67,
+      "group": "chemistry"
+    },
+    {
+      "id": "hydroxide",
+      "term": "hydroxide",
+      "match": [
+        "hydroxides"
+      ],
+      "means": {
+        "en": "An ion made of one oxygen and one hydrogen, with a negative charge. Bases make it in water."
+      },
+      "lesson": 68,
+      "group": "chemistry"
+    },
+    {
+      "id": "indicator",
+      "term": "indicator",
+      "match": [
+        "indicators"
+      ],
+      "means": {
+        "en": "A dye that changes colour with acid or base, like turmeric."
+      },
+      "lesson": 68,
+      "group": "chemistry"
+    },
+    {
+      "id": "lactate",
+      "term": "lactate",
+      "match": [
+        "lactic acid"
+      ],
+      "roots": [
+        {
+          "part": "lact",
+          "means": {
+            "en": "milk"
+          }
+        }
+      ],
+      "means": {
+        "en": "The waste of fermentation in muscles and in curd. It makes things sour."
+      },
+      "lesson": 68,
+      "group": "biology"
+    },
+    {
+      "id": "ph",
+      "term": "pH",
+      "cs": true,
+      "means": {
+        "en": "A scale of how acid or basic a liquid is. 7 is neutral, lower is acid. Each step is ten times."
+      },
+      "lesson": 69,
+      "group": "chemistry"
+    },
+    {
+      "id": "strong-acid",
+      "term": "strong acid",
+      "match": [
+        "strong acids"
+      ],
+      "means": {
+        "en": "An acid that gives up every hydrogen ion it has in water."
+      },
+      "lesson": 69,
+      "group": "chemistry"
+    },
+    {
+      "id": "weak-acid",
+      "term": "weak acid",
+      "match": [
+        "weak acids"
+      ],
+      "means": {
+        "en": "An acid that gives up only a few of its hydrogen ions, like the acid in vinegar."
+      },
+      "lesson": 69,
+      "group": "chemistry"
+    },
+    {
+      "id": "neutralisation",
+      "term": "neutralisation",
+      "match": [
+        "neutralization",
+        "neutralise",
+        "neutralises"
+      ],
+      "plain": {
+        "en": "cancelling"
+      },
+      "means": {
+        "en": "An acid and a base cancelling each other: hydrogen ions and hydroxide ions join into water."
+      },
+      "lesson": 70,
+      "group": "chemistry"
+    },
+    {
+      "id": "titration",
+      "term": "titration",
+      "match": [
+        "titrations"
+      ],
+      "means": {
+        "en": "Adding one solution drop by drop to another to find exactly when they cancel."
+      },
+      "lesson": 70,
+      "group": "chemistry"
+    },
+    {
+      "id": "alkali",
+      "term": "alkali",
+      "match": [
+        "alkalis",
+        "alkaline"
+      ],
+      "means": {
+        "en": "A base that dissolves in water. Alkaline water has more hydroxide ions than hydrogen ions."
+      },
+      "lesson": 71,
+      "group": "chemistry"
+    },
+    {
+      "id": "basic-oxide",
+      "term": "basic oxide",
+      "match": [
+        "basic oxides"
+      ],
+      "means": {
+        "en": "A metal oxide that acts as a base, like lime (chuna)."
+      },
+      "lesson": 71,
+      "group": "chemistry"
+    },
+    {
+      "id": "buffer",
+      "term": "buffer",
+      "match": [
+        "buffers"
+      ],
+      "means": {
+        "en": "A mixture that holds the pH steady by taking up or giving out hydrogen ions."
+      },
+      "lesson": 72,
+      "group": "chemistry"
+    },
+    {
+      "id": "entropy",
+      "term": "entropy",
+      "roots": [
+        {
+          "part": "tropy",
+          "means": {
+            "en": "turning"
+          }
+        }
+      ],
+      "means": {
+        "en": "A count of the number of ways a state can be arranged. More ways, higher entropy."
+      },
+      "lesson": 73,
+      "group": "chemistry"
+    },
+    {
+      "id": "free-energy",
+      "term": "free energy",
+      "means": {
+        "en": "One number for how far downhill a change is, counting heat and number of ways. If it falls, the change runs by itself."
+      },
+      "lesson": 74,
+      "group": "chemistry"
+    },
+    {
+      "id": "exergonic",
+      "term": "exergonic",
+      "plain": {
+        "en": "runs by itself"
+      },
+      "roots": [
+        {
+          "part": "ex",
+          "means": {
+            "en": "out"
+          }
+        },
+        {
+          "part": "erg",
+          "means": {
+            "en": "work"
+          }
+        }
+      ],
+      "means": {
+        "en": "A reaction whose free energy falls, so it runs by itself."
+      },
+      "lesson": 75,
+      "group": "chemistry"
+    },
+    {
+      "id": "endergonic",
+      "term": "endergonic",
+      "plain": {
+        "en": "needs a push"
+      },
+      "roots": [
+        {
+          "part": "end",
+          "means": {
+            "en": "in"
+          }
+        },
+        {
+          "part": "erg",
+          "means": {
+            "en": "work"
+          }
+        }
+      ],
+      "means": {
+        "en": "A reaction whose free energy would rise, so it does not run by itself unless it is paid for."
+      },
+      "lesson": 75,
+      "group": "chemistry"
+    },
+    {
+      "id": "protein",
+      "term": "protein",
+      "match": [
+        "proteins"
+      ],
+      "means": {
+        "en": "A chain of amino acids folded into a shape. Its shape decides its job."
+      },
+      "lesson": 77,
+      "group": "biology"
+    },
+    {
+      "id": "volt",
+      "term": "volt",
+      "match": [
+        "volts"
+      ],
+      "means": {
+        "en": "The unit of voltage. One Daniell cell gives about 1.1 volts."
+      },
+      "lesson": 78,
+      "group": "unit"
+    },
+    {
+      "id": "half-reaction",
+      "term": "half-reaction",
+      "match": [
+        "half-reactions",
+        "half reaction",
+        "half reactions"
+      ],
+      "means": {
+        "en": "One half of a redox reaction: only the losing of electrons, or only the gaining."
+      },
+      "lesson": 78,
+      "group": "chemistry"
+    },
+    {
+      "id": "electrode",
+      "term": "electrode",
+      "match": [
+        "electrodes"
+      ],
+      "roots": [
+        {
+          "part": "electr",
+          "means": {
+            "en": "electric"
+          }
+        },
+        {
+          "part": "ode",
+          "means": {
+            "en": "way"
+          }
+        }
+      ],
+      "means": {
+        "en": "A metal strip where electrons enter or leave a cell."
+      },
+      "lesson": 78,
+      "group": "chemistry"
+    },
+    {
+      "id": "electrochemical-cell",
+      "term": "electrochemical cell",
+      "match": [
+        "electrochemical cells"
+      ],
+      "plain": {
+        "en": "a battery cell"
+      },
+      "means": {
+        "en": "Two half-reactions joined by a wire and a liquid, so that electrons flow through the wire."
+      },
+      "lesson": 78,
+      "group": "chemistry"
+    },
+    {
+      "id": "reactivity-series",
+      "term": "reactivity series",
+      "means": {
+        "en": "A list of metals in order of how easily they give up electrons."
+      },
+      "lesson": 79,
+      "group": "chemistry"
+    },
+    {
+      "id": "membrane",
+      "term": "membrane",
+      "match": [
+        "membranes"
+      ],
+      "means": {
+        "en": "A thin wall made of a lipid bilayer that wraps a cell or a room inside it."
+      },
+      "lesson": 79,
+      "group": "biology"
+    },
+    {
+      "id": "daniell-cell",
+      "term": "Daniell cell",
+      "match": [
+        "Daniell cells"
+      ],
+      "means": {
+        "en": "A zinc and copper cell, each metal in its own beaker, joined by a salt bridge. It gives about 1.1 volts."
+      },
+      "lesson": 80,
+      "group": "chemistry"
+    },
+    {
+      "id": "salt-bridge",
+      "term": "salt bridge",
+      "match": [
+        "salt bridges"
+      ],
+      "means": {
+        "en": "A link of salt solution between the two halves of a cell, letting ions move so the current keeps flowing."
+      },
+      "lesson": 80,
+      "group": "chemistry"
+    },
+    {
+      "id": "short-circuit",
+      "term": "short circuit",
+      "match": [
+        "short circuits",
+        "short-circuit"
+      ],
+      "means": {
+        "en": "A wire straight across a cell, with no job on the way. The same metal is used up, but all the energy turns into heat."
+      },
+      "lesson": 82,
+      "group": "chemistry"
+    },
+    {
+      "id": "corrosion",
+      "term": "corrosion",
+      "match": [
+        "corrode",
+        "corrodes",
+        "corroded"
+      ],
+      "means": {
+        "en": "A metal slowly oxidised by its surroundings, like iron rusting."
+      },
+      "lesson": 81,
+      "group": "chemistry"
+    },
+    {
+      "id": "carbohydrate",
+      "term": "carbohydrate",
+      "match": [
+        "carbohydrates"
+      ],
+      "roots": [
+        {
+          "part": "carbo",
+          "means": {
+            "en": "carbon"
+          }
+        },
+        {
+          "part": "hydrate",
+          "means": {
+            "en": "water"
+          }
+        }
+      ],
+      "means": {
+        "en": "Sugars, starch and cellulose: molecules of carbon, hydrogen and oxygen."
+      },
+      "lesson": 83,
+      "group": "chemistry"
+    },
+    {
+      "id": "kilojoule",
+      "term": "kilojoule",
+      "match": [
+        "kilojoules"
+      ],
+      "roots": [
+        {
+          "part": "kilo",
+          "means": {
+            "en": "thousand"
+          }
+        }
+      ],
+      "means": {
+        "en": "A thousand joules: the unit of energy used for food and reactions."
+      },
+      "lesson": 83,
+      "group": "unit"
+    },
+    {
+      "id": "organic-compound",
+      "term": "organic compound",
+      "match": [
+        "organic compounds"
+      ],
+      "means": {
+        "en": "A compound built around carbon, whoever or whatever made it."
+      },
+      "lesson": 84,
+      "group": "chemistry"
+    },
+    {
+      "id": "hydrocarbon",
+      "term": "hydrocarbon",
+      "match": [
+        "hydrocarbons"
+      ],
+      "roots": [
+        {
+          "part": "hydro",
+          "means": {
+            "en": "hydrogen"
+          }
+        },
+        {
+          "part": "carbon",
+          "means": {
+            "en": "carbon"
+          }
+        }
+      ],
+      "means": {
+        "en": "A molecule made of carbon and hydrogen only."
+      },
+      "lesson": 88,
+      "group": "chemistry"
+    },
+    {
+      "id": "alkane",
+      "term": "alkane",
+      "match": [
+        "alkanes"
+      ],
+      "means": {
+        "en": "A hydrocarbon with only single bonds, like methane."
+      },
+      "lesson": 88,
+      "group": "chemistry"
+    },
+    {
+      "id": "alkene",
+      "term": "alkene",
+      "match": [
+        "alkenes"
+      ],
+      "means": {
+        "en": "A hydrocarbon with a double bond, like ethene."
+      },
+      "lesson": 89,
+      "group": "chemistry"
+    },
+    {
+      "id": "alkyne",
+      "term": "alkyne",
+      "match": [
+        "alkynes"
+      ],
+      "means": {
+        "en": "A hydrocarbon with a triple bond, like ethyne."
+      },
+      "lesson": 89,
+      "group": "chemistry"
+    },
+    {
+      "id": "isomer",
+      "term": "isomer",
+      "match": [
+        "isomers"
+      ],
+      "roots": [
+        {
+          "part": "iso",
+          "means": {
+            "en": "same"
+          }
+        },
+        {
+          "part": "mer",
+          "means": {
+            "en": "part"
+          }
+        }
+      ],
+      "means": {
+        "en": "Molecules with the same atoms but arranged differently."
+      },
+      "lesson": 89,
+      "group": "chemistry"
+    },
+    {
+      "id": "functional-group",
+      "term": "functional group",
+      "match": [
+        "functional groups"
+      ],
+      "means": {
+        "en": "A small cluster of atoms that gives a molecule a particular behaviour, wherever it sits."
+      },
+      "lesson": 92,
+      "group": "chemistry"
+    },
+    {
+      "id": "hydroxyl",
+      "term": "hydroxyl",
+      "match": [
+        "hydroxyls",
+        "hydroxyl group",
+        "hydroxyl groups"
+      ],
+      "plain": {
+        "en": "an O-H group"
+      },
+      "roots": [
+        {
+          "part": "hydr",
+          "means": {
+            "en": "hydrogen"
+          }
+        },
+        {
+          "part": "oxyl",
+          "means": {
+            "en": "oxygen"
+          }
+        }
+      ],
+      "means": {
+        "en": "An oxygen and hydrogen (O-H) on a carbon chain. It is polar and likes water."
+      },
+      "lesson": 92,
+      "group": "chemistry"
+    },
+    {
+      "id": "carboxyl",
+      "term": "carboxyl",
+      "match": [
+        "carboxyls",
+        "carboxyl group",
+        "carboxyl groups"
+      ],
+      "plain": {
+        "en": "an acid group"
+      },
+      "roots": [
+        {
+          "part": "carb",
+          "means": {
+            "en": "carbon"
+          }
+        },
+        {
+          "part": "oxyl",
+          "means": {
+            "en": "oxygen"
+          }
+        }
+      ],
+      "means": {
+        "en": "A carbon with a double-bonded oxygen and an O-H. It gives up a hydrogen ion, so it is sour."
+      },
+      "lesson": 92,
+      "group": "chemistry"
+    },
+    {
+      "id": "glycerol",
+      "term": "glycerol",
+      "roots": [
+        {
+          "part": "glycer",
+          "means": {
+            "en": "sweet"
+          }
+        }
+      ],
+      "means": {
+        "en": "A small molecule with three carbons and three hydroxyl groups. It is the backbone of a fat."
+      },
+      "lesson": 92,
+      "group": "chemistry"
+    },
+    {
+      "id": "ester",
+      "term": "ester",
+      "match": [
+        "esters"
+      ],
+      "means": {
+        "en": "A link made by joining a carboxyl to a hydroxyl, with a water molecule leaving."
+      },
+      "lesson": 93,
+      "group": "chemistry"
+    },
+    {
+      "id": "fatty-acid",
+      "term": "fatty acid",
+      "match": [
+        "fatty acids"
+      ],
+      "means": {
+        "en": "A long hydrocarbon chain with a carboxyl on one end."
+      },
+      "lesson": 93,
+      "group": "chemistry"
+    },
+    {
+      "id": "triglyceride",
+      "term": "triglyceride",
+      "match": [
+        "triglycerides"
+      ],
+      "plain": {
+        "en": "a fat"
+      },
+      "roots": [
+        {
+          "part": "tri",
+          "means": {
+            "en": "three"
+          }
+        },
+        {
+          "part": "glyceride",
+          "means": {
+            "en": "glycerol"
+          }
+        }
+      ],
+      "means": {
+        "en": "A glycerol joined to three fatty acids. Ghee and oils are triglycerides."
+      },
+      "lesson": 93,
+      "group": "chemistry"
+    },
+    {
+      "id": "unsaturated",
+      "term": "unsaturated",
+      "means": {
+        "en": "Not full. An unsaturated fat has double bonds, so its tails are kinked and it is usually a liquid oil."
+      },
+      "lesson": 94,
+      "group": "chemistry"
+    },
+    {
+      "id": "micelle",
+      "term": "micelle",
+      "match": [
+        "micelles"
+      ],
+      "means": {
+        "en": "A small ball of soap molecules in water, oily tails in and charged heads out."
+      },
+      "lesson": 95,
+      "group": "chemistry"
+    },
+    {
+      "id": "condensation",
+      "term": "condensation",
+      "means": {
+        "en": "Joining two molecules by squeezing out a water molecule. (Water vapour turning to liquid is also called condensation.)"
+      },
+      "lesson": 97,
+      "group": "chemistry"
+    },
+    {
+      "id": "hydrolysis",
+      "term": "hydrolysis",
+      "match": [
+        "hydrolyse",
+        "hydrolyses",
+        "hydrolysed"
+      ],
+      "plain": {
+        "en": "water-splitting"
+      },
+      "roots": [
+        {
+          "part": "hydro",
+          "means": {
+            "en": "water"
+          }
+        },
+        {
+          "part": "lysis",
+          "means": {
+            "en": "splitting"
+          }
+        }
+      ],
+      "means": {
+        "en": "Splitting a molecule by putting a water molecule in at the link."
+      },
+      "lesson": 97,
+      "group": "chemistry"
+    },
+    {
+      "id": "disaccharide",
+      "term": "disaccharide",
+      "match": [
+        "disaccharides"
+      ],
+      "plain": {
+        "en": "a two-sugar"
+      },
+      "roots": [
+        {
+          "part": "di",
+          "means": {
+            "en": "two"
+          }
+        },
+        {
+          "part": "sacchar",
+          "means": {
+            "en": "sugar"
+          }
+        }
+      ],
+      "means": {
+        "en": "Two sugar rings joined into one molecule, like sucrose."
+      },
+      "lesson": 97,
+      "group": "chemistry"
+    },
+    {
+      "id": "enzyme",
+      "term": "enzyme",
+      "match": [
+        "enzymes"
+      ],
+      "roots": [
+        {
+          "part": "en",
+          "means": {
+            "en": "in"
+          }
+        },
+        {
+          "part": "zyme",
+          "means": {
+            "en": "yeast"
+          }
+        }
+      ],
+      "means": {
+        "en": "A protein catalyst. Its pocket fits one substrate and lowers the hump for one reaction."
+      },
+      "lesson": 97,
+      "group": "biology"
+    },
+    {
+      "id": "substrate",
+      "term": "substrate",
+      "match": [
+        "substrates"
+      ],
+      "means": {
+        "en": "The molecule that fits an enzyme's pocket and is changed by it."
+      },
+      "lesson": 97,
+      "group": "biology"
+    },
+    {
+      "id": "cellulose",
+      "term": "cellulose",
+      "means": {
+        "en": "A straight chain of glucose units that makes plant walls. Humans cannot digest it."
+      },
+      "lesson": 98,
+      "group": "biology"
+    },
+    {
+      "id": "glycogen",
+      "term": "glycogen",
+      "plain": {
+        "en": "animal starch"
+      },
+      "roots": [
+        {
+          "part": "glyco",
+          "means": {
+            "en": "sugar"
+          }
+        },
+        {
+          "part": "gen",
+          "means": {
+            "en": "maker"
+          }
+        }
+      ],
+      "means": {
+        "en": "A bushy, branched chain of glucose that animals store in liver and muscle."
+      },
+      "lesson": 98,
+      "group": "biology"
+    },
+    {
+      "id": "helix",
+      "term": "helix",
+      "match": [
+        "helices"
+      ],
+      "plain": {
+        "en": "a spiral"
+      },
+      "means": {
+        "en": "A spiral, like a spring."
+      },
+      "lesson": 98,
+      "group": "chemistry"
+    },
+    {
+      "id": "amino-acid",
+      "term": "amino acid",
+      "match": [
+        "amino acids"
+      ],
+      "means": {
+        "en": "A small molecule with an amine group and a carboxyl group. Proteins are chains of twenty kinds of them."
+      },
+      "lesson": 100,
+      "group": "biology"
+    },
+    {
+      "id": "amine-group",
+      "term": "amine group",
+      "match": [
+        "amine groups"
+      ],
+      "means": {
+        "en": "A nitrogen with hydrogens on it. It takes a hydrogen ion, so it acts as a base."
+      },
+      "lesson": 100,
+      "group": "chemistry"
+    },
+    {
+      "id": "side-chain",
+      "term": "side chain",
+      "match": [
+        "side chains"
+      ],
+      "means": {
+        "en": "The part that differs between amino acids. It gives each bead its personality."
+      },
+      "lesson": 100,
+      "group": "biology"
+    },
+    {
+      "id": "peptide-bond",
+      "term": "peptide bond",
+      "match": [
+        "peptide bonds"
+      ],
+      "means": {
+        "en": "The link that joins two amino acids, made by condensation."
+      },
+      "lesson": 101,
+      "group": "biology"
+    },
+    {
+      "id": "denature",
+      "term": "denature",
+      "match": [
+        "denatured",
+        "denatures",
+        "denaturing"
+      ],
+      "means": {
+        "en": "To lose a protein's folded shape, for example by heat or acid. The chain stays whole but the job is lost."
+      },
+      "lesson": 103,
+      "group": "biology"
+    },
+    {
+      "id": "phosphate",
+      "term": "phosphate",
+      "match": [
+        "phosphates"
+      ],
+      "means": {
+        "en": "A phosphorus atom with four oxygens around it. It is part of ATP, DNA and RNA."
+      },
+      "lesson": 105,
+      "group": "chemistry"
+    },
+    {
+      "id": "nucleotide",
+      "term": "nucleotide",
+      "match": [
+        "nucleotides"
+      ],
+      "means": {
+        "en": "A unit of a base, a sugar and a phosphate. DNA and RNA are chains of them."
+      },
+      "lesson": 106,
+      "group": "biology"
+    },
+    {
+      "id": "atp",
+      "term": "ATP",
+      "cs": true,
+      "plain": {
+        "en": "the energy coin"
+      },
+      "means": {
+        "en": "A nucleotide with three phosphates. Breaking off its end phosphate pays for small uphill jobs in the cell."
+      },
+      "lesson": 107,
+      "group": "biology"
+    },
+    {
+      "id": "adp",
+      "term": "ADP",
+      "cs": true,
+      "means": {
+        "en": "ATP with one phosphate removed. The cell recharges it back to ATP."
+      },
+      "lesson": 107,
+      "group": "biology"
+    },
+    {
+      "id": "ribose",
+      "term": "ribose",
+      "means": {
+        "en": "The five-carbon sugar in RNA."
+      },
+      "lesson": 109,
+      "group": "biology"
+    },
+    {
+      "id": "rna",
+      "term": "RNA",
+      "cs": true,
+      "means": {
+        "en": "Ribonucleic acid: a single chain of nucleotides built on the sugar ribose."
+      },
+      "lesson": 109,
+      "group": "biology"
+    },
+    {
+      "id": "base-pairing",
+      "term": "base pairing",
+      "match": [
+        "base pair",
+        "base pairs"
+      ],
+      "means": {
+        "en": "The fixed matching of bases by hydrogen bonds: A with U or T, G with C."
+      },
+      "lesson": 110,
+      "group": "biology"
+    },
+    {
+      "id": "template",
+      "term": "template",
+      "match": [
+        "templates"
+      ],
+      "means": {
+        "en": "A strand that is read to build its partner strand, letter for letter."
+      },
+      "lesson": 110,
+      "group": "biology"
+    },
+    {
+      "id": "dna",
+      "term": "DNA",
+      "cs": true,
+      "means": {
+        "en": "Deoxyribonucleic acid: two chains of nucleotides wound into a double helix. It holds the cell's instructions."
+      },
+      "lesson": 113,
+      "group": "biology"
+    },
+    {
+      "id": "double-helix",
+      "term": "double helix",
+      "means": {
+        "en": "Two strands wound round each other into a spiral, the shape of DNA."
+      },
+      "lesson": 113,
+      "group": "biology"
+    },
+    {
+      "id": "deoxyribose",
+      "term": "deoxyribose",
+      "roots": [
+        {
+          "part": "deoxy",
+          "means": {
+            "en": "one oxygen fewer"
+          }
+        },
+        {
+          "part": "ribose",
+          "means": {
+            "en": "ribose"
+          }
+        }
+      ],
+      "means": {
+        "en": "The sugar in DNA: ribose with one oxygen fewer."
+      },
+      "lesson": 114,
+      "group": "biology"
+    },
+    {
+      "id": "chargaffs-rule",
+      "term": "Chargaff's rule",
+      "means": {
+        "en": "In DNA, the amount of A equals T, and G equals C."
+      },
+      "lesson": 115,
+      "group": "biology"
+    },
+    {
+      "id": "complementary",
+      "term": "complementary",
+      "plain": {
+        "en": "matching"
+      },
+      "means": {
+        "en": "Two strands where each letter faces its pairing partner."
+      },
+      "lesson": 115,
+      "group": "biology"
+    },
+    {
+      "id": "species",
+      "term": "species",
+      "means": {
+        "en": "A group of living things that can breed with each other."
+      },
+      "lesson": 115,
+      "group": "biology"
+    },
+    {
+      "id": "antiparallel",
+      "term": "antiparallel",
+      "roots": [
+        {
+          "part": "anti",
+          "means": {
+            "en": "opposite"
+          }
+        },
+        {
+          "part": "parallel",
+          "means": {
+            "en": "side by side"
+          }
+        }
+      ],
+      "means": {
+        "en": "Running side by side in opposite directions, like DNA's two strands."
+      },
+      "lesson": 116,
+      "group": "biology"
+    },
+    {
+      "id": "nanometre",
+      "term": "nanometre",
+      "match": [
+        "nanometres"
+      ],
+      "roots": [
+        {
+          "part": "nano",
+          "means": {
+            "en": "billionth"
+          }
+        }
+      ],
+      "means": {
+        "en": "A billionth of a metre."
+      },
+      "lesson": 117,
+      "group": "unit"
+    },
+    {
+      "id": "phospholipid",
+      "term": "phospholipid",
+      "match": [
+        "phospholipids"
+      ],
+      "roots": [
+        {
+          "part": "phospho",
+          "means": {
+            "en": "phosphate"
+          }
+        },
+        {
+          "part": "lipid",
+          "means": {
+            "en": "fat"
+          }
+        }
+      ],
+      "means": {
+        "en": "A fat with two oily tails and a charged phosphate head. Cell walls are built from it."
+      },
+      "lesson": 119,
+      "group": "biology"
+    },
+    {
+      "id": "bilayer",
+      "term": "bilayer",
+      "match": [
+        "bilayers"
+      ],
+      "plain": {
+        "en": "double layer"
+      },
+      "roots": [
+        {
+          "part": "bi",
+          "means": {
+            "en": "two"
+          }
+        }
+      ],
+      "means": {
+        "en": "Two layers of phospholipids, tails inside, heads facing water on both faces."
+      },
+      "lesson": 119,
+      "group": "biology"
+    },
+    {
+      "id": "cell-theory",
+      "term": "cell theory",
+      "means": {
+        "en": "All living things are made of cells, the cell is the smallest unit of life, and every cell comes from a cell."
+      },
+      "lesson": 120,
+      "group": "biology"
+    },
+    {
+      "id": "prokaryote",
+      "term": "prokaryote",
+      "match": [
+        "prokaryotes",
+        "prokaryotic"
+      ],
+      "roots": [
+        {
+          "part": "pro",
+          "means": {
+            "en": "before"
+          }
+        },
+        {
+          "part": "karyote",
+          "means": {
+            "en": "kernel"
+          }
+        }
+      ],
+      "means": {
+        "en": "A cell with no inner rooms and no nucleus, like a bacterium."
+      },
+      "lesson": 120,
+      "group": "biology"
+    },
+    {
+      "id": "eukaryote",
+      "term": "eukaryote",
+      "match": [
+        "eukaryotes",
+        "eukaryotic"
+      ],
+      "roots": [
+        {
+          "part": "eu",
+          "means": {
+            "en": "true"
+          }
+        },
+        {
+          "part": "karyote",
+          "means": {
+            "en": "kernel"
+          }
+        }
+      ],
+      "means": {
+        "en": "A cell with inner rooms, including a nucleus that holds its DNA. Plants, animals and fungi are eukaryotes."
+      },
+      "lesson": 120,
+      "group": "biology"
+    },
+    {
+      "id": "haemoglobin",
+      "term": "haemoglobin",
+      "match": [
+        "hemoglobin"
+      ],
+      "roots": [
+        {
+          "part": "haemo",
+          "means": {
+            "en": "blood"
+          }
+        },
+        {
+          "part": "globin",
+          "means": {
+            "en": "ball-shaped protein"
+          }
+        }
+      ],
+      "means": {
+        "en": "The red protein in red blood cells that carries oxygen."
+      },
+      "lesson": 120,
+      "group": "biology"
+    },
+    {
+      "id": "organelle",
+      "term": "organelle",
+      "match": [
+        "organelles"
+      ],
+      "plain": {
+        "en": "a little organ"
+      },
+      "roots": [
+        {
+          "part": "organ",
+          "means": {
+            "en": "organ"
+          }
+        },
+        {
+          "part": "elle",
+          "means": {
+            "en": "little"
+          }
+        }
+      ],
+      "means": {
+        "en": "A room inside a cell, wrapped in its own membrane, with its own job."
+      },
+      "lesson": 121,
+      "group": "biology"
+    },
+    {
+      "id": "mitochondrion",
+      "term": "mitochondrion",
+      "match": [
+        "mitochondria",
+        "mitochondrial"
+      ],
+      "plain": {
+        "en": "the powerhouse"
+      },
+      "roots": [
+        {
+          "part": "mito",
+          "means": {
+            "en": "thread"
+          }
+        },
+        {
+          "part": "chondr",
+          "means": {
+            "en": "grain"
+          }
+        }
+      ],
+      "means": {
+        "en": "The organelle that burns sugar in steps and recharges ATP. It has two membranes."
+      },
+      "lesson": 121,
+      "group": "biology"
+    },
+    {
+      "id": "chloroplast",
+      "term": "chloroplast",
+      "match": [
+        "chloroplasts"
+      ],
+      "roots": [
+        {
+          "part": "chloro",
+          "means": {
+            "en": "green"
+          }
+        },
+        {
+          "part": "plast",
+          "means": {
+            "en": "formed"
+          }
+        }
+      ],
+      "means": {
+        "en": "The green organelle in plant cells that catches light and makes sugar."
+      },
+      "lesson": 121,
+      "group": "biology"
+    },
+    {
+      "id": "cyclic-amp",
+      "term": "cyclic AMP",
+      "match": [
+        "cAMP"
+      ],
+      "means": {
+        "en": "A small ring made from ATP that carries a signal inside the cell."
+      },
+      "lesson": 123,
+      "group": "biology"
+    },
+    {
+      "id": "permeability",
+      "term": "permeability",
+      "match": [
+        "permeable"
+      ],
+      "means": {
+        "en": "How easily a substance crosses a wall."
+      },
+      "lesson": 124,
+      "group": "biology"
+    },
+    {
+      "id": "channel-protein",
+      "term": "channel protein",
+      "match": [
+        "channel proteins"
+      ],
+      "means": {
+        "en": "A protein with a tube through it that lets water or small ions cross a membrane, downhill only."
+      },
+      "lesson": 125,
+      "group": "biology"
+    },
+    {
+      "id": "carrier-protein",
+      "term": "carrier protein",
+      "match": [
+        "carrier proteins"
+      ],
+      "means": {
+        "en": "A protein with a pocket that fits one molecule and changes shape to carry it across a membrane."
+      },
+      "lesson": 125,
+      "group": "biology"
+    },
+    {
+      "id": "millivolt",
+      "term": "millivolt",
+      "match": [
+        "millivolts"
+      ],
+      "plain": {
+        "en": "a thousandth of a volt"
+      },
+      "roots": [
+        {
+          "part": "milli",
+          "means": {
+            "en": "thousandth"
+          }
+        }
+      ],
+      "means": {
+        "en": "A thousandth of a volt. A resting nerve cell sits at about minus seventy millivolts."
+      },
+      "lesson": 126,
+      "group": "unit"
+    },
+    {
+      "id": "gradient",
+      "term": "gradient",
+      "match": [
+        "gradients",
+        "concentration gradient",
+        "concentration gradients"
+      ],
+      "means": {
+        "en": "A difference in concentration from one side of a wall to the other."
+      },
+      "lesson": 126,
+      "group": "biology"
+    },
+    {
+      "id": "sodium-potassium-pump",
+      "term": "sodium-potassium pump",
+      "match": [
+        "sodium-potassium pumps"
+      ],
+      "means": {
+        "en": "A membrane protein that spends one ATP to push three sodium ions out and two potassium ions in."
+      },
+      "lesson": 126,
+      "group": "biology"
+    },
+    {
+      "id": "turgor",
+      "term": "turgor",
+      "plain": {
+        "en": "firmness"
+      },
+      "roots": [
+        {
+          "part": "turg",
+          "means": {
+            "en": "swollen"
+          }
+        }
+      ],
+      "means": {
+        "en": "The firmness of a plant cell pumped full of water against its cell wall."
+      },
+      "lesson": 127,
+      "group": "biology"
+    },
+    {
+      "id": "plasmolysis",
+      "term": "plasmolysis",
+      "roots": [
+        {
+          "part": "plasmo",
+          "means": {
+            "en": "formed stuff"
+          }
+        },
+        {
+          "part": "lysis",
+          "means": {
+            "en": "loosening"
+          }
+        }
+      ],
+      "means": {
+        "en": "A plant cell in strong salt water losing so much water that its inside shrinks away from the wall."
+      },
+      "lesson": 127,
+      "group": "biology"
+    },
+    {
+      "id": "endocytosis",
+      "term": "endocytosis",
+      "roots": [
+        {
+          "part": "endo",
+          "means": {
+            "en": "into"
+          }
+        },
+        {
+          "part": "cyt",
+          "means": {
+            "en": "cell"
+          }
+        }
+      ],
+      "means": {
+        "en": "A cell taking in something large by wrapping its membrane around it."
+      },
+      "lesson": 129,
+      "group": "biology"
+    },
+    {
+      "id": "macrophage",
+      "term": "macrophage",
+      "match": [
+        "macrophages"
+      ],
+      "plain": {
+        "en": "big eater"
+      },
+      "roots": [
+        {
+          "part": "macro",
+          "means": {
+            "en": "big"
+          }
+        },
+        {
+          "part": "phage",
+          "means": {
+            "en": "eater"
+          }
+        }
+      ],
+      "means": {
+        "en": "A white blood cell that hunts and swallows bacteria."
+      },
+      "lesson": 129,
+      "group": "biology"
+    },
+    {
+      "id": "vesicle",
+      "term": "vesicle",
+      "match": [
+        "vesicles"
+      ],
+      "plain": {
+        "en": "a little bubble"
+      },
+      "roots": [
+        {
+          "part": "vesic",
+          "means": {
+            "en": "bladder"
+          }
+        }
+      ],
+      "means": {
+        "en": "A small bubble of membrane pinched off inside a cell, used to carry things."
+      },
+      "lesson": 130,
+      "group": "biology"
+    },
+    {
+      "id": "receptor",
+      "term": "receptor",
+      "match": [
+        "receptors"
+      ],
+      "means": {
+        "en": "A protein with a pocket shaped for one molecule. It receives that molecule and no other."
+      },
+      "lesson": 130,
+      "group": "biology"
+    },
+    {
+      "id": "exocytosis",
+      "term": "exocytosis",
+      "roots": [
+        {
+          "part": "exo",
+          "means": {
+            "en": "out of"
+          }
+        },
+        {
+          "part": "cyt",
+          "means": {
+            "en": "cell"
+          }
+        }
+      ],
+      "means": {
+        "en": "A cell sending things out: a vesicle fuses with the outer membrane and spills its contents outside."
+      },
+      "lesson": 131,
+      "group": "biology"
+    },
+    {
+      "id": "lysosome",
+      "term": "lysosome",
+      "match": [
+        "lysosomes"
+      ],
+      "plain": {
+        "en": "splitting body"
+      },
+      "roots": [
+        {
+          "part": "lyso",
+          "means": {
+            "en": "splitting"
+          }
+        },
+        {
+          "part": "some",
+          "means": {
+            "en": "body"
+          }
+        }
+      ],
+      "means": {
+        "en": "An acid-filled bag inside a cell that breaks down what the cell has swallowed."
+      },
+      "lesson": 131,
+      "group": "biology"
+    },
+    {
+      "id": "hormone",
+      "term": "hormone",
+      "match": [
+        "hormones"
+      ],
+      "means": {
+        "en": "A signal made by a gland and carried by the blood to cells elsewhere."
+      },
+      "lesson": 131,
+      "group": "biology"
+    },
+    {
+      "id": "metabolism",
+      "term": "metabolism",
+      "match": [
+        "metabolic"
+      ],
+      "roots": [
+        {
+          "part": "meta",
+          "means": {
+            "en": "change"
+          }
+        }
+      ],
+      "means": {
+        "en": "All the reactions running in a cell: taking things apart and building them up."
+      },
+      "lesson": 133,
+      "group": "biology"
+    },
+    {
+      "id": "catabolic",
+      "term": "catabolic",
+      "match": [
+        "catabolism"
+      ],
+      "plain": {
+        "en": "breaking down"
+      },
+      "roots": [
+        {
+          "part": "cata",
+          "means": {
+            "en": "down"
+          }
+        }
+      ],
+      "means": {
+        "en": "Reactions that take molecules apart and run downhill, giving energy."
+      },
+      "lesson": 133,
+      "group": "biology"
+    },
+    {
+      "id": "anabolic",
+      "term": "anabolic",
+      "match": [
+        "anabolism"
+      ],
+      "plain": {
+        "en": "building up"
+      },
+      "roots": [
+        {
+          "part": "ana",
+          "means": {
+            "en": "up"
+          }
+        }
+      ],
+      "means": {
+        "en": "Reactions that build bigger molecules and run uphill, paid for by ATP."
+      },
+      "lesson": 133,
+      "group": "biology"
+    },
+    {
+      "id": "active-site",
+      "term": "active site",
+      "match": [
+        "active sites"
+      ],
+      "means": {
+        "en": "The pocket on an enzyme where the substrate fits."
+      },
+      "lesson": 134,
+      "group": "biology"
+    },
+    {
+      "id": "optimum",
+      "term": "optimum",
+      "plain": {
+        "en": "best"
+      },
+      "means": {
+        "en": "The temperature or pH at which an enzyme works fastest."
+      },
+      "lesson": 135,
+      "group": "biology"
+    },
+    {
+      "id": "inhibitor",
+      "term": "inhibitor",
+      "match": [
+        "inhibitors"
+      ],
+      "plain": {
+        "en": "a blocker"
+      },
+      "means": {
+        "en": "A molecule that slows or stops an enzyme."
+      },
+      "lesson": 135,
+      "group": "biology"
+    },
+    {
+      "id": "induced-fit",
+      "term": "induced fit",
+      "means": {
+        "en": "An enzyme's pocket changing shape to close around the substrate as it enters."
+      },
+      "lesson": 135,
+      "group": "biology"
+    },
+    {
+      "id": "amylase",
+      "term": "amylase",
+      "roots": [
+        {
+          "part": "amyl",
+          "means": {
+            "en": "starch"
+          }
+        },
+        {
+          "part": "ase",
+          "means": {
+            "en": "enzyme"
+          }
+        }
+      ],
+      "means": {
+        "en": "The enzyme in saliva and the gut that cuts starch into sugars."
+      },
+      "lesson": 136,
+      "group": "biology"
+    },
+    {
+      "id": "pepsin",
+      "term": "pepsin",
+      "roots": [
+        {
+          "part": "peps",
+          "means": {
+            "en": "digestion"
+          }
+        }
+      ],
+      "means": {
+        "en": "The stomach enzyme that cuts proteins. It works best in strong acid, near pH 2."
+      },
+      "lesson": 136,
+      "group": "biology"
+    },
+    {
+      "id": "hexokinase",
+      "term": "hexokinase",
+      "roots": [
+        {
+          "part": "hexo",
+          "means": {
+            "en": "six"
+          }
+        },
+        {
+          "part": "kinase",
+          "means": {
+            "en": "phosphate-mover"
+          }
+        }
+      ],
+      "means": {
+        "en": "The enzyme that moves a phosphate from ATP onto glucose: the first step of burning glucose."
+      },
+      "lesson": 136,
+      "group": "biology"
+    },
+    {
+      "id": "allosteric",
+      "term": "allosteric",
+      "match": [
+        "allostery"
+      ],
+      "plain": {
+        "en": "other shape"
+      },
+      "roots": [
+        {
+          "part": "allo",
+          "means": {
+            "en": "other"
+          }
+        },
+        {
+          "part": "steric",
+          "means": {
+            "en": "shape"
+          }
+        }
+      ],
+      "means": {
+        "en": "Describes an enzyme whose shape and speed change when a molecule binds away from its active site."
+      },
+      "lesson": 137,
+      "group": "biology"
+    },
+    {
+      "id": "feedback-inhibition",
+      "term": "feedback inhibition",
+      "means": {
+        "en": "The product of a chain of reactions slowing the enzyme at its start, so the chain controls itself."
+      },
+      "lesson": 137,
+      "group": "biology"
+    },
+    {
+      "id": "glycogenin",
+      "term": "glycogenin",
+      "means": {
+        "en": "A protein that starts a new glycogen by attaching the first few glucoses to itself."
+      },
+      "lesson": 139,
+      "group": "biology"
+    },
+    {
+      "id": "glycogen-synthase",
+      "term": "glycogen synthase",
+      "means": {
+        "en": "The enzyme that adds glucose units to a glycogen chain end."
+      },
+      "lesson": 139,
+      "group": "biology"
+    },
+    {
+      "id": "branching-enzyme",
+      "term": "branching enzyme",
+      "means": {
+        "en": "The enzyme that moves a short piece of a glycogen chain to its side, making a branch."
+      },
+      "lesson": 139,
+      "group": "biology"
+    },
+    {
+      "id": "glycogen-phosphorylase",
+      "term": "glycogen phosphorylase",
+      "match": [
+        "phosphorylase"
+      ],
+      "means": {
+        "en": "The enzyme that takes glucose units off glycogen chain ends, using a phosphate instead of water."
+      },
+      "lesson": 140,
+      "group": "biology"
+    },
+    {
+      "id": "debranching-enzyme",
+      "term": "debranching enzyme",
+      "means": {
+        "en": "The enzyme that clears the branch points of glycogen so that phosphorylase can keep working."
+      },
+      "lesson": 140,
+      "group": "biology"
+    },
+    {
+      "id": "myosin",
+      "term": "myosin",
+      "roots": [
+        {
+          "part": "myo",
+          "means": {
+            "en": "muscle"
+          }
+        }
+      ],
+      "means": {
+        "en": "The motor protein in muscle that walks along actin, one ATP per step."
+      },
+      "lesson": 141,
+      "group": "biology"
+    },
+    {
+      "id": "actin",
+      "term": "actin",
+      "means": {
+        "en": "The protein track that myosin heads pull on in muscle."
+      },
+      "lesson": 141,
+      "group": "biology"
+    },
+    {
+      "id": "cellular-respiration",
+      "term": "cellular respiration",
+      "match": [
+        "respiration"
+      ],
+      "means": {
+        "en": "Burning glucose in many small steps inside a cell, with the energy caught as ATP."
+      },
+      "lesson": 143,
+      "group": "biology"
+    },
+    {
+      "id": "nad-plus",
+      "term": "NAD+",
+      "cs": true,
+      "plain": {
+        "en": "the empty bucket"
+      },
+      "means": {
+        "en": "An electron carrier in its empty form. It picks up two electrons and becomes NADH."
+      },
+      "lesson": 144,
+      "group": "biology"
+    },
+    {
+      "id": "nadh",
+      "term": "NADH",
+      "cs": true,
+      "plain": {
+        "en": "the full bucket"
+      },
+      "means": {
+        "en": "The electron carrier NAD+ in its full form, carrying two electrons."
+      },
+      "lesson": 144,
+      "group": "biology"
+    },
+    {
+      "id": "electron-carrier",
+      "term": "electron carrier",
+      "match": [
+        "electron carriers"
+      ],
+      "means": {
+        "en": "A molecule that carries electrons from one place to another in the cell, like NADH."
+      },
+      "lesson": 144,
+      "group": "biology"
+    },
+    {
+      "id": "cytosol",
+      "term": "cytosol",
+      "roots": [
+        {
+          "part": "cyto",
+          "means": {
+            "en": "cell"
+          }
+        }
+      ],
+      "means": {
+        "en": "The watery fluid inside a cell, outside all the organelles."
+      },
+      "lesson": 145,
+      "group": "biology"
+    },
+    {
+      "id": "glycolysis",
+      "term": "glycolysis",
+      "plain": {
+        "en": "sugar splitting"
+      },
+      "roots": [
+        {
+          "part": "glyco",
+          "means": {
+            "en": "sugar"
+          }
+        },
+        {
+          "part": "lysis",
+          "means": {
+            "en": "splitting"
+          }
+        }
+      ],
+      "means": {
+        "en": "The ten-step pipeline in the cytosol that splits glucose into two pyruvates and makes a little ATP."
+      },
+      "lesson": 145,
+      "group": "biology"
+    },
+    {
+      "id": "pyruvate",
+      "term": "pyruvate",
+      "means": {
+        "en": "The three-carbon molecule left at the end of glycolysis."
+      },
+      "lesson": 145,
+      "group": "biology"
+    },
+    {
+      "id": "acetyl-coa",
+      "term": "acetyl-CoA",
+      "match": [
+        "acetyl CoA"
+      ],
+      "means": {
+        "en": "A two-carbon piece attached to a carrier, coenzyme A, ready to enter the Krebs cycle."
+      },
+      "lesson": 147,
+      "group": "biology"
+    },
+    {
+      "id": "krebs-cycle",
+      "term": "Krebs cycle",
+      "means": {
+        "en": "The wheel of reactions in the mitochondrion that strips carbons off as carbon dioxide and fills electron carriers."
+      },
+      "lesson": 148,
+      "group": "biology"
+    },
+    {
+      "id": "electron-transport-chain",
+      "term": "electron transport chain",
+      "means": {
+        "en": "A line of proteins in the mitochondrion's inner membrane that pass electrons down to oxygen and pump ions across."
+      },
+      "lesson": 149,
+      "group": "biology"
+    },
+    {
+      "id": "proton-gradient",
+      "term": "proton gradient",
+      "means": {
+        "en": "A difference in hydrogen ions and charge across a membrane, used like a battery."
+      },
+      "lesson": 150,
+      "group": "biology"
+    },
+    {
+      "id": "atp-synthase",
+      "term": "ATP synthase",
+      "means": {
+        "en": "A spinning protein that lets hydrogen ions flow back through it and uses the fall to make ATP."
+      },
+      "lesson": 150,
+      "group": "biology"
+    },
+    {
+      "id": "fermentation",
+      "term": "fermentation",
+      "roots": [
+        {
+          "part": "ferment",
+          "means": {
+            "en": "boil, bubble"
+          }
+        }
+      ],
+      "means": {
+        "en": "Running glycolysis without oxygen and emptying the carriers into a waste, like lactate or ethanol."
+      },
+      "lesson": 153,
+      "group": "biology"
+    },
+    {
+      "id": "ethanol",
+      "term": "ethanol",
+      "means": {
+        "en": "The two-carbon alcohol made by yeast in fermentation."
+      },
+      "lesson": 154,
+      "group": "chemistry"
+    },
+    {
+      "id": "aerobic",
+      "term": "aerobic",
+      "plain": {
+        "en": "with air"
+      },
+      "roots": [
+        {
+          "part": "aero",
+          "means": {
+            "en": "air"
+          }
+        }
+      ],
+      "means": {
+        "en": "Using oxygen."
+      },
+      "lesson": 155,
+      "group": "biology"
+    },
+    {
+      "id": "anaerobic",
+      "term": "anaerobic",
+      "plain": {
+        "en": "without air"
+      },
+      "roots": [
+        {
+          "part": "an",
+          "means": {
+            "en": "without"
+          }
+        },
+        {
+          "part": "aero",
+          "means": {
+            "en": "air"
+          }
+        }
+      ],
+      "means": {
+        "en": "Not using oxygen."
+      },
+      "lesson": 155,
+      "group": "biology"
+    },
+    {
+      "id": "thylakoid",
+      "term": "thylakoid",
+      "match": [
+        "thylakoids"
+      ],
+      "roots": [
+        {
+          "part": "thylak",
+          "means": {
+            "en": "sac"
+          }
+        }
+      ],
+      "means": {
+        "en": "A flat disc of membrane inside a chloroplast. Discs are stacked in piles."
+      },
+      "lesson": 158,
+      "group": "biology"
+    },
+    {
+      "id": "chlorophyll",
+      "term": "chlorophyll",
+      "roots": [
+        {
+          "part": "chloro",
+          "means": {
+            "en": "green"
+          }
+        },
+        {
+          "part": "phyll",
+          "means": {
+            "en": "leaf"
+          }
+        }
+      ],
+      "means": {
+        "en": "The green molecule in chloroplasts that absorbs light."
+      },
+      "lesson": 158,
+      "group": "biology"
+    },
+    {
+      "id": "light-reactions",
+      "term": "light reactions",
+      "match": [
+        "light reaction"
+      ],
+      "means": {
+        "en": "The steps of photosynthesis that use light to split water and fill NADPH and ATP."
+      },
+      "lesson": 159,
+      "group": "biology"
+    },
+    {
+      "id": "nadph",
+      "term": "NADPH",
+      "match": [
+        "NADP+"
+      ],
+      "cs": true,
+      "means": {
+        "en": "An electron carrier like NADH with one extra phosphate. Its electrons push carbon dioxide into sugar."
+      },
+      "lesson": 159,
+      "group": "biology"
+    },
+    {
+      "id": "calvin-cycle",
+      "term": "Calvin cycle",
+      "means": {
+        "en": "The wheel of reactions that fixes carbon dioxide into sugar, using ATP and NADPH."
+      },
+      "lesson": 162,
+      "group": "biology"
+    },
+    {
+      "id": "rubisco",
+      "term": "rubisco",
+      "means": {
+        "en": "The enzyme that attaches carbon dioxide in the Calvin cycle. It is slow, and the most common enzyme on Earth."
+      },
+      "lesson": 162,
+      "group": "biology"
+    },
+    {
+      "id": "g3p",
+      "term": "G3P",
+      "cs": true,
+      "means": {
+        "en": "A three-carbon sugar with a phosphate. Two of them make one glucose."
+      },
+      "lesson": 163,
+      "group": "biology"
+    },
+    {
+      "id": "photosynthesis",
+      "term": "photosynthesis",
+      "roots": [
+        {
+          "part": "photo",
+          "means": {
+            "en": "light"
+          }
+        },
+        {
+          "part": "synthesis",
+          "means": {
+            "en": "putting together"
+          }
+        }
+      ],
+      "means": {
+        "en": "Plants using light to make sugar from carbon dioxide and water, giving out oxygen."
+      },
+      "lesson": 165,
+      "group": "biology"
+    },
+    {
+      "id": "bacteriophage",
+      "term": "bacteriophage",
+      "match": [
+        "bacteriophages"
+      ],
+      "plain": {
+        "en": "bacteria-eater"
+      },
+      "roots": [
+        {
+          "part": "bacterio",
+          "means": {
+            "en": "bacteria"
+          }
+        },
+        {
+          "part": "phage",
+          "means": {
+            "en": "eater"
+          }
+        }
+      ],
+      "means": {
+        "en": "A virus that infects bacteria."
+      },
+      "lesson": 169,
+      "group": "biology"
+    },
+    {
+      "id": "gene",
+      "term": "gene",
+      "match": [
+        "genes"
+      ],
+      "plain": {
+        "en": "one recipe"
+      },
+      "means": {
+        "en": "A stretch of DNA that carries the recipe for one protein or one RNA."
+      },
+      "lesson": 170,
+      "group": "biology"
+    },
+    {
+      "id": "chromosome",
+      "term": "chromosome",
+      "match": [
+        "chromosomes"
+      ],
+      "roots": [
+        {
+          "part": "chromo",
+          "means": {
+            "en": "colour"
+          }
+        },
+        {
+          "part": "some",
+          "means": {
+            "en": "body"
+          }
+        }
+      ],
+      "means": {
+        "en": "One long piece of DNA, wound and packed with proteins. Humans have forty-six."
+      },
+      "lesson": 170,
+      "group": "biology"
+    },
+    {
+      "id": "genome",
+      "term": "genome",
+      "match": [
+        "genomes"
+      ],
+      "means": {
+        "en": "All the DNA of a living thing: every gene and the stretches between."
+      },
+      "lesson": 170,
+      "group": "biology"
+    },
+    {
+      "id": "trait",
+      "term": "trait",
+      "match": [
+        "traits"
+      ],
+      "means": {
+        "en": "A feature that can be passed from parents to children, like height or seed shape."
+      },
+      "lesson": 170,
+      "group": "biology"
+    },
+    {
+      "id": "micrometre",
+      "term": "micrometre",
+      "match": [
+        "micrometres"
+      ],
+      "roots": [
+        {
+          "part": "micro",
+          "means": {
+            "en": "millionth"
+          }
+        }
+      ],
+      "means": {
+        "en": "A millionth of a metre."
+      },
+      "lesson": 170,
+      "group": "unit"
+    },
+    {
+      "id": "transcription",
+      "term": "transcription",
+      "plain": {
+        "en": "writing across"
+      },
+      "roots": [
+        {
+          "part": "trans",
+          "means": {
+            "en": "across"
+          }
+        },
+        {
+          "part": "cript",
+          "means": {
+            "en": "writing"
+          }
+        }
+      ],
+      "means": {
+        "en": "Copying a gene from DNA into RNA."
+      },
+      "lesson": 172,
+      "group": "biology"
+    },
+    {
+      "id": "mrna",
+      "term": "mRNA",
+      "cs": true,
+      "plain": {
+        "en": "messenger RNA"
+      },
+      "means": {
+        "en": "The RNA copy of a gene that carries its message to the ribosome."
+      },
+      "lesson": 172,
+      "group": "biology"
+    },
+    {
+      "id": "rna-polymerase",
+      "term": "RNA polymerase",
+      "roots": [
+        {
+          "part": "poly",
+          "means": {
+            "en": "many"
+          }
+        },
+        {
+          "part": "mer",
+          "means": {
+            "en": "part"
+          }
+        }
+      ],
+      "means": {
+        "en": "The enzyme that reads a gene's DNA and builds its RNA copy."
+      },
+      "lesson": 172,
+      "group": "biology"
+    },
+    {
+      "id": "promoter",
+      "term": "promoter",
+      "match": [
+        "promoters"
+      ],
+      "plain": {
+        "en": "start sign"
+      },
+      "means": {
+        "en": "A short DNA sequence just before a gene, where RNA polymerase grips to start copying."
+      },
+      "lesson": 173,
+      "group": "biology"
+    },
+    {
+      "id": "template-strand",
+      "term": "template strand",
+      "means": {
+        "en": "The DNA strand that RNA polymerase reads to build its copy."
+      },
+      "lesson": 173,
+      "group": "biology"
+    },
+    {
+      "id": "codon",
+      "term": "codon",
+      "match": [
+        "codons"
+      ],
+      "means": {
+        "en": "A three-letter word on mRNA that names one amino acid, or says stop."
+      },
+      "lesson": 176,
+      "group": "biology"
+    },
+    {
+      "id": "genetic-code",
+      "term": "genetic code",
+      "means": {
+        "en": "The table of which codon names which amino acid. Nearly all life shares it."
+      },
+      "lesson": 177,
+      "group": "biology"
+    },
+    {
+      "id": "start-codon",
+      "term": "start codon",
+      "means": {
+        "en": "AUG: the codon where reading begins. It names methionine."
+      },
+      "lesson": 178,
+      "group": "biology"
+    },
+    {
+      "id": "stop-codon",
+      "term": "stop codon",
+      "match": [
+        "stop codons"
+      ],
+      "means": {
+        "en": "A codon that names no amino acid and ends the chain."
+      },
+      "lesson": 178,
+      "group": "biology"
+    },
+    {
+      "id": "trna",
+      "term": "tRNA",
+      "cs": true,
+      "plain": {
+        "en": "transfer RNA"
+      },
+      "means": {
+        "en": "A small folded RNA that carries one amino acid and reads one codon."
+      },
+      "lesson": 180,
+      "group": "biology"
+    },
+    {
+      "id": "anticodon",
+      "term": "anticodon",
+      "match": [
+        "anticodons"
+      ],
+      "roots": [
+        {
+          "part": "anti",
+          "means": {
+            "en": "opposite"
+          }
+        }
+      ],
+      "means": {
+        "en": "The three letters on a tRNA that pair with a codon."
+      },
+      "lesson": 180,
+      "group": "biology"
+    },
+    {
+      "id": "translation",
+      "term": "translation",
+      "means": {
+        "en": "Turning a codon message into a chain of amino acids at the ribosome."
+      },
+      "lesson": 180,
+      "group": "biology"
+    },
+    {
+      "id": "ribosome",
+      "term": "ribosome",
+      "match": [
+        "ribosomes"
+      ],
+      "roots": [
+        {
+          "part": "ribo",
+          "means": {
+            "en": "ribose (RNA)"
+          }
+        },
+        {
+          "part": "some",
+          "means": {
+            "en": "body"
+          }
+        }
+      ],
+      "means": {
+        "en": "The machine that reads mRNA and joins amino acids into a protein."
+      },
+      "lesson": 180,
+      "group": "biology"
+    },
+    {
+      "id": "mutation",
+      "term": "mutation",
+      "match": [
+        "mutations"
+      ],
+      "roots": [
+        {
+          "part": "mut",
+          "means": {
+            "en": "change"
+          }
+        }
+      ],
+      "means": {
+        "en": "Any change to the letters of DNA."
+      },
+      "lesson": 182,
+      "group": "biology"
+    },
+    {
+      "id": "frameshift",
+      "term": "frameshift",
+      "match": [
+        "frameshifts"
+      ],
+      "means": {
+        "en": "A mutation that adds or removes a letter, so every codon after it is read wrongly."
+      },
+      "lesson": 182,
+      "group": "biology"
+    },
+    {
+      "id": "sickle-cell",
+      "term": "sickle cell",
+      "match": [
+        "sickle-cell"
+      ],
+      "means": {
+        "en": "A disease in which a one-letter change in haemoglobin bends red cells into stiff crescents."
+      },
+      "lesson": 183,
+      "group": "biology"
+    },
+    {
+      "id": "antibiotic",
+      "term": "antibiotic",
+      "match": [
+        "antibiotics"
+      ],
+      "roots": [
+        {
+          "part": "anti",
+          "means": {
+            "en": "against"
+          }
+        },
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        }
+      ],
+      "means": {
+        "en": "A medicine that kills bacteria or stops them growing."
+      },
+      "lesson": 184,
+      "group": "biology"
+    },
+    {
+      "id": "chromatin",
+      "term": "chromatin",
+      "roots": [
+        {
+          "part": "chroma",
+          "means": {
+            "en": "colour"
+          }
+        }
+      ],
+      "means": {
+        "en": "DNA wound on its protein spools inside the nucleus."
+      },
+      "lesson": 185,
+      "group": "biology"
+    },
+    {
+      "id": "nuclear-envelope",
+      "term": "nuclear envelope",
+      "means": {
+        "en": "The double membrane that wraps the nucleus."
+      },
+      "lesson": 185,
+      "group": "biology"
+    },
+    {
+      "id": "nuclear-pore",
+      "term": "nuclear pore",
+      "match": [
+        "nuclear pores"
+      ],
+      "means": {
+        "en": "A ring-shaped protein gate through the nuclear envelope."
+      },
+      "lesson": 185,
+      "group": "biology"
+    },
+    {
+      "id": "exon",
+      "term": "exon",
+      "match": [
+        "exons"
+      ],
+      "roots": [
+        {
+          "part": "ex",
+          "means": {
+            "en": "out (expressed)"
+          }
+        }
+      ],
+      "means": {
+        "en": "A piece of a gene that is kept and read as recipe."
+      },
+      "lesson": 186,
+      "group": "biology"
+    },
+    {
+      "id": "intron",
+      "term": "intron",
+      "match": [
+        "introns"
+      ],
+      "roots": [
+        {
+          "part": "in",
+          "means": {
+            "en": "in between"
+          }
+        }
+      ],
+      "means": {
+        "en": "A stretch inside a gene that is copied and then cut out before the message is read."
+      },
+      "lesson": 186,
+      "group": "biology"
+    },
+    {
+      "id": "splicing",
+      "term": "splicing",
+      "match": [
+        "spliced",
+        "splice",
+        "splices"
+      ],
+      "means": {
+        "en": "Cutting the introns out of an RNA copy and joining the exons."
+      },
+      "lesson": 186,
+      "group": "biology"
+    },
+    {
+      "id": "alternative-splicing",
+      "term": "alternative splicing",
+      "means": {
+        "en": "Splicing one gene's copy in different ways, so that it makes more than one protein."
+      },
+      "lesson": 187,
+      "group": "biology"
+    },
+    {
+      "id": "tissue",
+      "term": "tissue",
+      "match": [
+        "tissues"
+      ],
+      "means": {
+        "en": "A group of similar cells that work together on one job."
+      },
+      "lesson": 187,
+      "group": "biology"
+    },
+    {
+      "id": "operon",
+      "term": "operon",
+      "match": [
+        "operons"
+      ],
+      "means": {
+        "en": "A group of genes with one shared promoter and switch, turned on and off together."
+      },
+      "lesson": 190,
+      "group": "biology"
+    },
+    {
+      "id": "repressor",
+      "term": "repressor",
+      "match": [
+        "repressors"
+      ],
+      "means": {
+        "en": "A protein that sits on DNA and stops a gene from being copied."
+      },
+      "lesson": 190,
+      "group": "biology"
+    },
+    {
+      "id": "transcription-factor",
+      "term": "transcription factor",
+      "match": [
+        "transcription factors"
+      ],
+      "means": {
+        "en": "A protein that binds DNA and changes how much a gene is copied."
+      },
+      "lesson": 192,
+      "group": "biology"
+    },
+    {
+      "id": "enhancer",
+      "term": "enhancer",
+      "match": [
+        "enhancers"
+      ],
+      "means": {
+        "en": "A control sequence of DNA, often far from its gene, that raises how much the gene is copied."
+      },
+      "lesson": 192,
+      "group": "biology"
+    },
+    {
+      "id": "amplification",
+      "term": "amplification",
+      "means": {
+        "en": "Each step of a relay switching on many of the next, so one signal becomes a huge response."
+      },
+      "lesson": 195,
+      "group": "biology"
+    },
+    {
+      "id": "adrenaline",
+      "term": "adrenaline",
+      "roots": [
+        {
+          "part": "ad",
+          "means": {
+            "en": "at"
+          }
+        },
+        {
+          "part": "renal",
+          "means": {
+            "en": "kidney"
+          }
+        }
+      ],
+      "means": {
+        "en": "The hormone released in a fright. It tells the liver to release glucose fast."
+      },
+      "lesson": 196,
+      "group": "biology"
+    },
+    {
+      "id": "insulin",
+      "term": "insulin",
+      "means": {
+        "en": "The hormone released when blood glucose is high. It makes cells take glucose in."
+      },
+      "lesson": 197,
+      "group": "biology"
+    },
+    {
+      "id": "glucagon",
+      "term": "glucagon",
+      "means": {
+        "en": "The hormone released when blood glucose is low. It makes the liver release glucose."
+      },
+      "lesson": 197,
+      "group": "biology"
+    },
+    {
+      "id": "diabetes",
+      "term": "diabetes",
+      "means": {
+        "en": "A disease in which blood sugar stays high because insulin is missing or not working."
+      },
+      "lesson": 198,
+      "group": "biology"
+    },
+    {
+      "id": "neuron",
+      "term": "neuron",
+      "match": [
+        "neurons"
+      ],
+      "plain": {
+        "en": "nerve cell"
+      },
+      "means": {
+        "en": "A nerve cell, with branches that receive and one long cable that carries signals."
+      },
+      "lesson": 199,
+      "group": "biology"
+    },
+    {
+      "id": "resting-voltage",
+      "term": "resting voltage",
+      "means": {
+        "en": "The steady voltage across a resting neuron's membrane, about minus seventy millivolts."
+      },
+      "lesson": 199,
+      "group": "biology"
+    },
+    {
+      "id": "action-potential",
+      "term": "action potential",
+      "match": [
+        "action potentials"
+      ],
+      "plain": {
+        "en": "a nerve signal"
+      },
+      "means": {
+        "en": "A wave of voltage flip that travels along a nerve cable. It is all or none."
+      },
+      "lesson": 200,
+      "group": "biology"
+    },
+    {
+      "id": "voltage-gated-channel",
+      "term": "voltage-gated channel",
+      "match": [
+        "voltage-gated channels"
+      ],
+      "means": {
+        "en": "A channel protein that opens or closes when the voltage across the membrane changes."
+      },
+      "lesson": 200,
+      "group": "biology"
+    },
+    {
+      "id": "refractory-period",
+      "term": "refractory period",
+      "plain": {
+        "en": "lockout"
+      },
+      "means": {
+        "en": "The short time after a spot on a nerve fires when it cannot fire again."
+      },
+      "lesson": 201,
+      "group": "biology"
+    },
+    {
+      "id": "myelin",
+      "term": "myelin",
+      "match": [
+        "myelinated"
+      ],
+      "means": {
+        "en": "A fatty wrapping on nerve cables that makes signals jump and travel faster."
+      },
+      "lesson": 201,
+      "group": "biology"
+    },
+    {
+      "id": "synapse",
+      "term": "synapse",
+      "match": [
+        "synapses"
+      ],
+      "roots": [
+        {
+          "part": "syn",
+          "means": {
+            "en": "together"
+          }
+        }
+      ],
+      "means": {
+        "en": "The junction, with a tiny gap, between one neuron and the next cell."
+      },
+      "lesson": 202,
+      "group": "biology"
+    },
+    {
+      "id": "neurotransmitter",
+      "term": "neurotransmitter",
+      "match": [
+        "neurotransmitters"
+      ],
+      "roots": [
+        {
+          "part": "neuro",
+          "means": {
+            "en": "nerve"
+          }
+        },
+        {
+          "part": "transmitter",
+          "means": {
+            "en": "sender"
+          }
+        }
+      ],
+      "means": {
+        "en": "A molecule released across a synapse to start a signal in the next cell."
+      },
+      "lesson": 202,
+      "group": "biology"
+    },
+    {
+      "id": "reflex-arc",
+      "term": "reflex arc",
+      "match": [
+        "reflex arcs"
+      ],
+      "means": {
+        "en": "The short nerve loop from a sense to the spinal cord to a muscle, which acts before the brain knows."
+      },
+      "lesson": 202,
+      "group": "biology"
+    },
+    {
+      "id": "quorum-sensing",
+      "term": "quorum sensing",
+      "roots": [
+        {
+          "part": "quorum",
+          "means": {
+            "en": "enough members"
+          }
+        }
+      ],
+      "means": {
+        "en": "Bacteria sensing how many of their kind are near by reading the level of a shared molecule."
+      },
+      "lesson": 204,
+      "group": "biology"
+    },
+    {
+      "id": "biofilm",
+      "term": "biofilm",
+      "match": [
+        "biofilms"
+      ],
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        }
+      ],
+      "means": {
+        "en": "A community of bacteria living together in a shared slime on a surface. Tooth plaque is one."
+      },
+      "lesson": 206,
+      "group": "biology"
+    },
+    {
+      "id": "pheromone",
+      "term": "pheromone",
+      "match": [
+        "pheromones"
+      ],
+      "roots": [
+        {
+          "part": "phero",
+          "means": {
+            "en": "carry"
+          }
+        }
+      ],
+      "means": {
+        "en": "A molecule released by one animal that changes the behaviour of others of its kind."
+      },
+      "lesson": 208,
+      "group": "biology"
+    },
+    {
+      "id": "mycorrhiza",
+      "term": "mycorrhiza",
+      "match": [
+        "mycorrhizae",
+        "mycorrhizal"
+      ],
+      "plain": {
+        "en": "fungus-root"
+      },
+      "roots": [
+        {
+          "part": "myco",
+          "means": {
+            "en": "fungus"
+          }
+        },
+        {
+          "part": "rhiza",
+          "means": {
+            "en": "root"
+          }
+        }
+      ],
+      "means": {
+        "en": "A partnership between a plant root and a fungus: sugar for minerals."
+      },
+      "lesson": 210,
+      "group": "biology"
+    },
+    {
+      "id": "multicellular",
+      "term": "multicellular",
+      "roots": [
+        {
+          "part": "multi",
+          "means": {
+            "en": "many"
+          }
+        }
+      ],
+      "means": {
+        "en": "Made of many cells that stick together, signal and share jobs."
+      },
+      "lesson": 212,
+      "group": "biology"
+    },
+    {
+      "id": "meristem",
+      "term": "meristem",
+      "match": [
+        "meristems"
+      ],
+      "roots": [
+        {
+          "part": "merist",
+          "means": {
+            "en": "divided"
+          }
+        }
+      ],
+      "means": {
+        "en": "A group of dividing cells at a plant's growing tips."
+      },
+      "lesson": 213,
+      "group": "biology"
+    },
+    {
+      "id": "xylem",
+      "term": "xylem",
+      "roots": [
+        {
+          "part": "xyl",
+          "means": {
+            "en": "wood"
+          }
+        }
+      ],
+      "means": {
+        "en": "Plant tissue of dead, hollow cells that carries water and minerals up from the root."
+      },
+      "lesson": 213,
+      "group": "biology"
+    },
+    {
+      "id": "phloem",
+      "term": "phloem",
+      "roots": [
+        {
+          "part": "phloe",
+          "means": {
+            "en": "bark"
+          }
+        }
+      ],
+      "means": {
+        "en": "Plant tissue of living cells that carries sugar from the leaf to the rest of the plant."
+      },
+      "lesson": 213,
+      "group": "biology"
+    },
+    {
+      "id": "epithelial",
+      "term": "epithelial",
+      "match": [
+        "epithelium"
+      ],
+      "means": {
+        "en": "Describes the tissue that lines surfaces, such as skin and the gut lining."
+      },
+      "lesson": 213,
+      "group": "biology"
+    },
+    {
+      "id": "connective-tissue",
+      "term": "connective tissue",
+      "means": {
+        "en": "Tissue that supports and joins other tissues, such as bone, blood and the layer under a lining."
+      },
+      "lesson": 214,
+      "group": "biology"
+    },
+    {
+      "id": "stem-cell",
+      "term": "stem cell",
+      "match": [
+        "stem cells"
+      ],
+      "means": {
+        "en": "A cell that can keep dividing and become several kinds of cell."
+      },
+      "lesson": 215,
+      "group": "biology"
+    },
+    {
+      "id": "replication",
+      "term": "replication",
+      "means": {
+        "en": "The copying of DNA: the helix unzips and a new strand is built on each old one."
+      },
+      "lesson": 218,
+      "group": "biology"
+    },
+    {
+      "id": "semi-conservative",
+      "term": "semi-conservative",
+      "plain": {
+        "en": "half-kept"
+      },
+      "roots": [
+        {
+          "part": "semi",
+          "means": {
+            "en": "half"
+          }
+        }
+      ],
+      "means": {
+        "en": "Describes DNA copying: each new helix keeps one old strand and gets one new strand."
+      },
+      "lesson": 218,
+      "group": "biology"
+    },
+    {
+      "id": "dna-polymerase",
+      "term": "DNA polymerase",
+      "means": {
+        "en": "The enzyme that copies DNA, adding the matching nucleotide at each step."
+      },
+      "lesson": 219,
+      "group": "biology"
+    },
+    {
+      "id": "proofreading",
+      "term": "proofreading",
+      "means": {
+        "en": "Checking each new pair while copying and clipping out a wrong one before moving on."
+      },
+      "lesson": 219,
+      "group": "biology"
+    },
+    {
+      "id": "cell-cycle",
+      "term": "cell cycle",
+      "means": {
+        "en": "A cell's life loop: grow, copy the DNA, grow more, divide."
+      },
+      "lesson": 220,
+      "group": "biology"
+    },
+    {
+      "id": "mitosis",
+      "term": "mitosis",
+      "roots": [
+        {
+          "part": "mito",
+          "means": {
+            "en": "thread"
+          }
+        }
+      ],
+      "means": {
+        "en": "Cell division that gives two daughter cells, each with exactly the parent's chromosomes."
+      },
+      "lesson": 220,
+      "group": "biology"
+    },
+    {
+      "id": "clone",
+      "term": "clone",
+      "match": [
+        "clones"
+      ],
+      "means": {
+        "en": "A living thing made by mitosis alone, carrying an exact copy of its parent's DNA."
+      },
+      "lesson": 221,
+      "group": "biology"
+    },
+    {
+      "id": "pure-line",
+      "term": "pure line",
+      "match": [
+        "pure lines",
+        "pure-line"
+      ],
+      "plain": {
+        "en": "true-breeding"
+      },
+      "means": {
+        "en": "Parents that always give children like themselves, generation after generation."
+      },
+      "lesson": 223,
+      "group": "biology"
+    },
+    {
+      "id": "hybrid",
+      "term": "hybrid",
+      "match": [
+        "hybrids"
+      ],
+      "means": {
+        "en": "A child of two different pure lines."
+      },
+      "lesson": 223,
+      "group": "biology"
+    },
+    {
+      "id": "dominant",
+      "term": "dominant",
+      "means": {
+        "en": "The version of a trait that shows in a hybrid. It does not mean common or strong."
+      },
+      "lesson": 224,
+      "group": "biology"
+    },
+    {
+      "id": "recessive",
+      "term": "recessive",
+      "means": {
+        "en": "The version of a trait that hides in a hybrid and shows only when a child has two copies."
+      },
+      "lesson": 224,
+      "group": "biology"
+    },
+    {
+      "id": "punnett-square",
+      "term": "Punnett square",
+      "match": [
+        "Punnett squares"
+      ],
+      "means": {
+        "en": "A grid of all the ways two parents' gametes can combine."
+      },
+      "lesson": 224,
+      "group": "biology"
+    },
+    {
+      "id": "gamete",
+      "term": "gamete",
+      "match": [
+        "gametes"
+      ],
+      "plain": {
+        "en": "sex cell"
+      },
+      "roots": [
+        {
+          "part": "gamete",
+          "means": {
+            "en": "spouse"
+          }
+        }
+      ],
+      "means": {
+        "en": "A sex cell, such as sperm, egg or pollen. It carries one chromosome from each pair."
+      },
+      "lesson": 227,
+      "group": "biology"
+    },
+    {
+      "id": "homologous-pair",
+      "term": "homologous pair",
+      "match": [
+        "homologous pairs",
+        "homologous chromosomes"
+      ],
+      "plain": {
+        "en": "matching pair"
+      },
+      "roots": [
+        {
+          "part": "homo",
+          "means": {
+            "en": "same"
+          }
+        },
+        {
+          "part": "logous",
+          "means": {
+            "en": "agreeing"
+          }
+        }
+      ],
+      "means": {
+        "en": "Two chromosomes that carry the same genes in the same order, one from each parent."
+      },
+      "lesson": 227,
+      "group": "biology"
+    },
+    {
+      "id": "meiosis",
+      "term": "meiosis",
+      "plain": {
+        "en": "lessening"
+      },
+      "roots": [
+        {
+          "part": "meio",
+          "means": {
+            "en": "less"
+          }
+        }
+      ],
+      "means": {
+        "en": "The cell division that makes gametes, halving the chromosome count."
+      },
+      "lesson": 227,
+      "group": "biology"
+    },
+    {
+      "id": "fertilisation",
+      "term": "fertilisation",
+      "match": [
+        "fertilization",
+        "fertilise",
+        "fertilised"
+      ],
+      "means": {
+        "en": "Two gametes joining, restoring the full set of chromosome pairs."
+      },
+      "lesson": 227,
+      "group": "biology"
+    },
+    {
+      "id": "crossing-over",
+      "term": "crossing over",
+      "match": [
+        "crossing-over"
+      ],
+      "means": {
+        "en": "Two members of a chromosome pair swapping matching stretches of DNA during meiosis."
+      },
+      "lesson": 228,
+      "group": "biology"
+    },
+    {
+      "id": "embryo",
+      "term": "embryo",
+      "match": [
+        "embryos"
+      ],
+      "means": {
+        "en": "A living thing at its earliest stage, growing from one cell."
+      },
+      "lesson": 229,
+      "group": "biology"
+    },
+    {
+      "id": "sex-chromosome",
+      "term": "sex chromosome",
+      "match": [
+        "sex chromosomes"
+      ],
+      "means": {
+        "en": "The X and Y chromosomes. A girl is XX and a boy is XY."
+      },
+      "lesson": 230,
+      "group": "biology"
+    },
+    {
+      "id": "nondisjunction",
+      "term": "nondisjunction",
+      "roots": [
+        {
+          "part": "non",
+          "means": {
+            "en": "not"
+          }
+        },
+        {
+          "part": "disjunction",
+          "means": {
+            "en": "separating"
+          }
+        }
+      ],
+      "means": {
+        "en": "A chromosome pair failing to separate in meiosis, so a gamete gets one too many or one too few."
+      },
+      "lesson": 230,
+      "group": "biology"
+    },
+    {
+      "id": "allele",
+      "term": "allele",
+      "match": [
+        "alleles"
+      ],
+      "plain": {
+        "en": "one spelling"
+      },
+      "roots": [
+        {
+          "part": "allel",
+          "means": {
+            "en": "each other"
+          }
+        }
+      ],
+      "means": {
+        "en": "One version (spelling) of a gene."
+      },
+      "lesson": 231,
+      "group": "biology"
+    },
+    {
+      "id": "genotype",
+      "term": "genotype",
+      "match": [
+        "genotypes"
+      ],
+      "roots": [
+        {
+          "part": "geno",
+          "means": {
+            "en": "gene"
+          }
+        },
+        {
+          "part": "type",
+          "means": {
+            "en": "type"
+          }
+        }
+      ],
+      "means": {
+        "en": "Which alleles a living thing carries, like RR, Rr or rr."
+      },
+      "lesson": 231,
+      "group": "biology"
+    },
+    {
+      "id": "phenotype",
+      "term": "phenotype",
+      "match": [
+        "phenotypes"
+      ],
+      "roots": [
+        {
+          "part": "pheno",
+          "means": {
+            "en": "show"
+          }
+        },
+        {
+          "part": "type",
+          "means": {
+            "en": "type"
+          }
+        }
+      ],
+      "means": {
+        "en": "What a living thing shows, like round or wrinkled seeds."
+      },
+      "lesson": 231,
+      "group": "biology"
+    },
+    {
+      "id": "incomplete-dominance",
+      "term": "incomplete dominance",
+      "means": {
+        "en": "A hybrid in between the two pure types, like pink from red and white."
+      },
+      "lesson": 233,
+      "group": "biology"
+    },
+    {
+      "id": "codominance",
+      "term": "codominance",
+      "match": [
+        "codominant"
+      ],
+      "roots": [
+        {
+          "part": "co",
+          "means": {
+            "en": "together"
+          }
+        }
+      ],
+      "means": {
+        "en": "Both alleles showing fully and separately in a hybrid, as in blood group AB."
+      },
+      "lesson": 233,
+      "group": "biology"
+    },
+    {
+      "id": "parasite",
+      "term": "parasite",
+      "match": [
+        "parasites",
+        "parasitism"
+      ],
+      "roots": [
+        {
+          "part": "para",
+          "means": {
+            "en": "beside"
+          }
+        },
+        {
+          "part": "site",
+          "means": {
+            "en": "food"
+          }
+        }
+      ],
+      "means": {
+        "en": "A living thing that lives on or in another and harms it."
+      },
+      "lesson": 234,
+      "group": "biology"
+    },
+    {
+      "id": "artificial-selection",
+      "term": "artificial selection",
+      "means": {
+        "en": "People choosing which animals or plants breed."
+      },
+      "lesson": 235,
+      "group": "biology"
+    },
+    {
+      "id": "natural-selection",
+      "term": "natural selection",
+      "means": {
+        "en": "Nature, not a person, deciding who survives to breed, so helpful inherited features become more common."
+      },
+      "lesson": 235,
+      "group": "biology"
+    },
+    {
+      "id": "fossil",
+      "term": "fossil",
+      "match": [
+        "fossils"
+      ],
+      "roots": [
+        {
+          "part": "foss",
+          "means": {
+            "en": "dug up"
+          }
+        }
+      ],
+      "means": {
+        "en": "The remains or traces of a living thing kept in rock."
+      },
+      "lesson": 236,
+      "group": "biology"
+    },
+    {
+      "id": "homologous-structure",
+      "term": "homologous structure",
+      "match": [
+        "homologous structures"
+      ],
+      "roots": [
+        {
+          "part": "homo",
+          "means": {
+            "en": "same"
+          }
+        },
+        {
+          "part": "logous",
+          "means": {
+            "en": "agreeing"
+          }
+        }
+      ],
+      "means": {
+        "en": "A body part shared by different species from a common ancestor, even if used differently."
+      },
+      "lesson": 236,
+      "group": "biology"
+    },
+    {
+      "id": "antibiotic-resistance",
+      "term": "antibiotic resistance",
+      "means": {
+        "en": "Bacteria no longer being harmed by an antibiotic, because resistant ones survived and bred."
+      },
+      "lesson": 237,
+      "group": "biology"
+    },
+    {
+      "id": "genetic-drift",
+      "term": "genetic drift",
+      "means": {
+        "en": "A change in how common an allele is, by chance rather than selection."
+      },
+      "lesson": 238,
+      "group": "biology"
+    },
+    {
+      "id": "common-descent",
+      "term": "common descent",
+      "means": {
+        "en": "All living things being related, traced back to one shared root."
+      },
+      "lesson": 238,
+      "group": "biology"
+    },
+    {
+      "id": "classification",
+      "term": "classification",
+      "means": {
+        "en": "Sorting living things into nested groups by shared features."
+      },
+      "lesson": 241,
+      "group": "biology"
+    },
+    {
+      "id": "binomial-name",
+      "term": "binomial name",
+      "match": [
+        "binomial names"
+      ],
+      "plain": {
+        "en": "two-word name"
+      },
+      "roots": [
+        {
+          "part": "bi",
+          "means": {
+            "en": "two"
+          }
+        },
+        {
+          "part": "nomial",
+          "means": {
+            "en": "name"
+          }
+        }
+      ],
+      "means": {
+        "en": "A species' scientific name: genus then species, like Homo sapiens."
+      },
+      "lesson": 241,
+      "group": "biology"
+    },
+    {
+      "id": "archaea",
+      "term": "Archaea",
+      "cs": true,
+      "plain": {
+        "en": "single cells first found in hot springs"
+      },
+      "roots": [
+        {
+          "part": "archae",
+          "means": {
+            "en": "ancient"
+          }
+        }
+      ],
+      "means": {
+        "en": "One of the three domains of life: single cells with no nucleus, as different from bacteria as bacteria are from us."
+      },
+      "lesson": 242,
+      "group": "domain"
+    },
+    {
+      "id": "eukarya",
+      "term": "Eukarya",
+      "cs": true,
+      "plain": {
+        "en": "everything with a nucleus"
+      },
+      "roots": [
+        {
+          "part": "eu",
+          "means": {
+            "en": "true"
+          }
+        },
+        {
+          "part": "karya",
+          "means": {
+            "en": "kernel"
+          }
+        }
+      ],
+      "means": {
+        "en": "The domain of all living things whose cells have a nucleus: plants, animals, fungi and more."
+      },
+      "lesson": 242,
+      "group": "domain"
+    },
+    {
+      "id": "chordate",
+      "term": "chordate",
+      "match": [
+        "chordates"
+      ],
+      "roots": [
+        {
+          "part": "chord",
+          "means": {
+            "en": "string"
+          }
+        }
+      ],
+      "means": {
+        "en": "An animal with a backbone, or the rod that comes before one in an embryo."
+      },
+      "lesson": 243,
+      "group": "biology"
+    },
+    {
+      "id": "legume",
+      "term": "legume",
+      "match": [
+        "legumes"
+      ],
+      "means": {
+        "en": "A plant of the pea and bean family, like moong. Its roots host nitrogen-fixing bacteria."
+      },
+      "lesson": 245,
+      "group": "biology"
+    },
+    {
+      "id": "mutualism",
+      "term": "mutualism",
+      "means": {
+        "en": "A partnership in which both sides gain."
+      },
+      "lesson": 245,
+      "group": "biology"
+    },
+    {
+      "id": "nitrogen-fixation",
+      "term": "nitrogen fixation",
+      "means": {
+        "en": "Turning nitrogen gas from the air into a form plants can use."
+      },
+      "lesson": 245,
+      "group": "biology"
+    },
+    {
+      "id": "rhizobia",
+      "term": "rhizobia",
+      "match": [
+        "rhizobium"
+      ],
+      "roots": [
+        {
+          "part": "rhizo",
+          "means": {
+            "en": "root"
+          }
+        },
+        {
+          "part": "bia",
+          "means": {
+            "en": "life"
+          }
+        }
+      ],
+      "means": {
+        "en": "Bacteria that live in legume roots and fix nitrogen."
+      },
+      "lesson": 245,
+      "group": "biology"
+    },
+    {
+      "id": "commensalism",
+      "term": "commensalism",
+      "roots": [
+        {
+          "part": "com",
+          "means": {
+            "en": "together"
+          }
+        },
+        {
+          "part": "mensal",
+          "means": {
+            "en": "table"
+          }
+        }
+      ],
+      "means": {
+        "en": "A partnership in which one side gains and the other is unaffected."
+      },
+      "lesson": 246,
+      "group": "biology"
+    },
+    {
+      "id": "alphaproteobacteria",
+      "term": "alphaproteobacteria",
+      "plain": {
+        "en": "the purple bacteria line"
+      },
+      "means": {
+        "en": "A large family of bacteria. Mitochondrial DNA sits inside this family on the tree of life."
+      },
+      "lesson": 248,
+      "group": "biology"
+    },
+    {
+      "id": "cyanobacteria",
+      "term": "cyanobacteria",
+      "plain": {
+        "en": "blue-green bacteria"
+      },
+      "roots": [
+        {
+          "part": "cyano",
+          "means": {
+            "en": "blue"
+          }
+        },
+        {
+          "part": "bacteria",
+          "means": {
+            "en": "bacteria"
+          }
+        }
+      ],
+      "means": {
+        "en": "Bacteria that make sugar from light. Chloroplast DNA sits inside this family on the tree of life."
+      },
+      "lesson": 248,
+      "group": "biology"
+    },
+    {
+      "id": "endosymbiosis",
+      "term": "endosymbiosis",
+      "roots": [
+        {
+          "part": "endo",
+          "means": {
+            "en": "inside"
+          }
+        },
+        {
+          "part": "sym",
+          "means": {
+            "en": "together"
+          }
+        },
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        }
+      ],
+      "means": {
+        "en": "One living thing living permanently inside another's cells as a partner. Mitochondria began this way."
+      },
+      "lesson": 248,
+      "group": "biology"
+    },
+    {
+      "id": "carbon-cycle",
+      "term": "carbon cycle",
+      "means": {
+        "en": "The loop of carbon through air, plants, animals, the sea and rock."
+      },
+      "lesson": 249,
+      "group": "biology"
+    },
+    {
+      "id": "producer",
+      "term": "producer",
+      "match": [
+        "producers"
+      ],
+      "means": {
+        "en": "A living thing that makes its own food from light, like a plant."
+      },
+      "lesson": 250,
+      "group": "biology"
+    },
+    {
+      "id": "consumer",
+      "term": "consumer",
+      "match": [
+        "consumers"
+      ],
+      "means": {
+        "en": "A living thing that gets food by eating others."
+      },
+      "lesson": 250,
+      "group": "biology"
+    },
+    {
+      "id": "food-web",
+      "term": "food web",
+      "match": [
+        "food webs"
+      ],
+      "means": {
+        "en": "The whole tangle of who eats whom."
+      },
+      "lesson": 250,
+      "group": "biology"
+    },
+    {
+      "id": "decomposer",
+      "term": "decomposer",
+      "match": [
+        "decomposers"
+      ],
+      "means": {
+        "en": "A living thing that breaks down dead matter and returns it to the soil."
+      },
+      "lesson": 251,
+      "group": "biology"
+    },
+    {
+      "id": "nitrogen-cycle",
+      "term": "nitrogen cycle",
+      "means": {
+        "en": "The loop of nitrogen through air, soil, plants and animals."
+      },
+      "lesson": 251,
+      "group": "biology"
+    },
+    {
+      "id": "biome",
+      "term": "biome",
+      "match": [
+        "biomes"
+      ],
+      "roots": [
+        {
+          "part": "bio",
+          "means": {
+            "en": "life"
+          }
+        }
+      ],
+      "means": {
+        "en": "A large region with its own climate and the living things fitted to it."
+      },
+      "lesson": 252,
+      "group": "biology"
+    },
+    {
+      "id": "fossil-fuel",
+      "term": "fossil fuel",
+      "match": [
+        "fossil fuels"
+      ],
+      "means": {
+        "en": "Coal, oil or gas: carbon from ancient living things, buried and never returned to the air."
+      },
+      "lesson": 253,
+      "group": "biology"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0509-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "light-reactions-three-setups-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Three leaves sit in bright red light: an intact two-tower leaf, a leaf with leaky thylakoid discs, and Kabir's smooth-ladder black leaf. Predict what each setup does during the light reactions."
+  },
+  "columns": [
+    {
+      "id": "two-tower",
+      "label": { "en": "Intact two-tower leaf" },
+      "note": { "en": "Fixed chlorophyll rungs, both towers, and an intact thylakoid membrane sit in steady red light." }
+    },
+    {
+      "id": "leaky",
+      "label": { "en": "Leaky-thylakoid leaf" },
+      "note": { "en": "Fixed rungs and both towers work in red light, but holes in the thylakoid membrane let hydrogen ions leak out." }
+    },
+    {
+      "id": "smooth-ladder",
+      "label": { "en": "Smooth-ladder black leaf" },
+      "note": { "en": "Kabir's smooth-ladder leaf in red light: it absorbs every photon with no fixed rungs, inside an intact membrane." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Water splits and oxygen gas bubbles off." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Electrons reach NADP+ to fill NADPH." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Hydrogen ions build up in the disc to spin ATP synthase." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "All absorbed light slides straight into heat, making neither NADPH nor ATP." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "two-tower": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "no" },
+    "leaky": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" },
+    "smooth-ladder": { "r1": "no", "r2": "no", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "two-tower": { "en": "Fixed rungs hold lifted electrons long enough for both towers to split water and fill NADPH, while the intact membrane holds the ion dam to spin ATP synthase." },
+    "leaky": { "en": "Fixed rungs and both towers still split water and fill NADPH, but ions escape through the holes instead of spinning ATP synthase, leaving ATP missing." },
+    "smooth-ladder": { "en": "Without fixed rungs, every lifted electron slides straight back down into heat before anything can catch it, so no water splits, no ion dam builds, and neither NADPH nor ATP forms." }
+  },
+  "explanation": {
+    "en": "Making both NADPH and ATP requires fixed rungs to hold lifted electrons long enough to be caught, two light lifts to split water and fill NADPH, and an intact thylakoid membrane to hold the ion dam for ATP synthase."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

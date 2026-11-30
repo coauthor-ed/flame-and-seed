@@ -1,0 +1,125 @@
+{
+  "lesson": "03-05-04",
+  "name": "SieveOpener",
+  "kind": "POE",
+  "motif": "limp-fat",
+  "lighting": "day",
+  "question": "Why does salt make a cucumber go limp?",
+  "hook": "One slice shrinks in salt while a raisin swells in water.",
+  "alt": "A shady courtyard in the morning, a plain stone washing platform.",
+  "aria": "Opening film. Two small dishes sit side by side. The cucumber slice in salt goes limp and the raisin in water swells fat. Kabir kneels to look. The question appears: Why does salt make a cucumber go limp?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian shady courtyard in the morning, a charpai bed at the far left, a green creeper on the wall behind. A plain stone washing platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, creeper green, rope brown, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-kneel-look"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a cucumber slice and a raisin"
+    ],
+    [
+      2.0,
+      "the cucumber shrinks"
+    ],
+    [
+      2.0,
+      "the raisin swells"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "left",
+      [
+        520,
+        575
+      ],
+      {
+        "w": 170,
+        "h": 100,
+        "level": 0.6,
+        "tone": "lite"
+      }
+    ],
+    [
+      "vessel",
+      "right",
+      [
+        830,
+        575
+      ],
+      {
+        "w": 170,
+        "h": 100,
+        "level": 0.6,
+        "tone": "water"
+      }
+    ],
+    [
+      "ring",
+      [
+        830,
+        493
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-kneel-look",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.4
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a round slice in the left dish that droops and shrinks, a raisin in the right dish that swells, 2.0 s to 4.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      463,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      463,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 23
+}

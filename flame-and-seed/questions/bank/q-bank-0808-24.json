@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0808-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "life-runs-all-ledger-processes-together",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A live moong seed and a boiled one hold the same atoms and DNA sequence. What separates the live seed from the boiled one and the flame?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "An invisible vital spark powers the live seed without changing its atom counts or molecules." },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "No spark has ever been found or measured. The live seed differs from the boiled one in how its folded tools work together." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Folded proteins, ATP steps, sensors, and tape reading all run together inside its cells." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Boiled seeds lose key body parts under boiling water, whereas live seeds keep every piece." },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "The boiled seed keeps all its parts and atoms. What it loses is the working shape of its proteins, so cell processes stop." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A special life element inside the live seed is missing from boiled seeds and candle flames." },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Live and boiled seeds hold the same atoms, and burning a seed shows only ordinary elements. No special life element exists." },
+      "probe": { "en": "Earlier, when a live moong seed and a boiled dead seed were burned, what elements did the ash and gas report?" }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Cell processes stay active together because live seeds hold special elements missing from flames." },
+      "feedback": { "en": "Live seeds carry no special elements. Their atoms are ordinary ones, and what matters is how the folded tools and cell processes work together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Folded proteins, ATP steps, sensors, and tape reading run together inside its walled cells." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Live seeds keep those processes running since flames lack carbon and oxygen atoms." },
+      "feedback": { "en": "A flame uses carbon and oxygen atoms too. It lacks walled cells, folded proteins, ATP steps, sensors, and a DNA tape, not those atoms." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "No single line, atom, or spark separates life from non-life. A live seed keeps folded proteins, ATP energy steps, sensors, and tape reading running together inside walled cells, while the boiled seed and the flame do not."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0704-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "fine-hyphae-reach-poor-soil-better-than-roots",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two identical saplings grow in poor soil; only one has mycorrhiza. Why does the partnered sapling take up far more phosphate?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Phosphorus atoms form in fungi" },
+      "isCorrect": false,
+      "feedback": { "en": "Fungi cannot create phosphorus atoms. They collect existing phosphate from tiny soil spaces that thick root hairs miss." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Tree roots turn into fungi" },
+      "isCorrect": false,
+      "feedback": { "en": "Tree roots and fungal threads stay two separate organisms trading through carriers where their walls meet." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Finer threads reach more soil" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fungi pull phosphate from air" },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphate stays in soil minerals, not in the air. Fungal threads spread through soil pockets around the root to gather it." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Fungal threads are far finer than any root hair, so they weave through tiny soil spaces and mine phosphate and nitrogen that bare roots cannot reach."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0306-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "heating-favours-endothermic-direction",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Gas dissolving in water gives out heat. By Le Chatelier's principle, why does warming a sealed fizzy bottle push gas out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heating always shifts forward" },
+      "isCorrect": false,
+      "misconception": "heating-always-shifts-forward",
+      "feedback": { "en": "Heating does not always push toward products. It favours whichever direction absorbs heat, which here is gas escaping back out of the water." },
+      "probe": { "en": "Gas dissolving in water gives out heat. When you warm a sealed fizzy bottle, how does Le Chatelier's principle tell you which direction gets favoured?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Warmer water holds more gas" },
+      "isCorrect": false,
+      "misconception": "hotter-always-dissolves-more",
+      "feedback": { "en": "Warming helps many solids dissolve, not gases. Warm water holds less carbon dioxide, which is why a warm fizzy bottle foams over." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Escaping gas takes in the heat" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Heat stops gas entering water" },
+      "isCorrect": false,
+      "feedback": { "en": "Gas molecules still cross both ways in a warm bottle. Warming boosts the escaping direction more than the dissolving direction until rates match again." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Gas dissolving gives out heat, so the reverse escape absorbs heat and is favoured." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every gas leaving any liquid always takes in heat regardless of the mix." },
+      "feedback": { "en": "Here escaping takes in heat specifically because dissolving gives out heat; you always check which direction absorbs heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warming creates a force that pushes gas bubbles out to cool the bottle." },
+      "feedback": { "en": "Le Chatelier's principle is not a force. Heating simply shifts the crossing rates in favour of the direction that absorbs heat." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Heating shifts an equilibrium toward whichever direction takes in heat. Because gas dissolving in water gives out heat, the reverse direction absorbs heat, so warming pushes more gas out of the drink."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

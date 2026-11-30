@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0102-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "hump-blocks-lower-valley",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "A ball sits still in a shallow dip. Just past a small hump, the ground drops much deeper. Will it roll there by itself?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, downhill always happens" },
+      "isCorrect": false,
+      "feedback": { "en": "Reaching the deep valley means climbing the hump first. Downhill happens by itself, but going uphill over a hump does not." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, if it waits long enough" },
+      "isCorrect": false,
+      "feedback": { "en": "Waiting adds no energy. Without a push to lift the ball over the hump, it stays in the dip no matter how long you wait." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No, deeper ground pulls less" },
+      "isCorrect": false,
+      "feedback": { "en": "The Earth still pulls the ball downward just as hard. The ball stays put because it cannot climb the hump on its own." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No, the hump blocks the way" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "On the Hill, a hump blocks the way even when the valley beyond is much lower. Because the ball is resting in the dip, it has no energy to climb the hump by itself."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

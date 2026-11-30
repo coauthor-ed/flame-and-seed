@@ -1,0 +1,32 @@
+{
+  "id": "blk-l04-01-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-01-03/blk-l04-01-03-s06.md",
+  "image": {
+    "src": "media/L04-01-03/blk-l04-01-03-s06.jpg",
+    "alt": "A carbon chain strong at every link beside a silicon chain with a weak oxygen link, and carbon's ash floating away as gas while silicon's ash sits as sand."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-everything-in": {
+        "x": 0.037,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "nearly-everything-apart": {
+        "x": 0.1,
+        "y": 0.15,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

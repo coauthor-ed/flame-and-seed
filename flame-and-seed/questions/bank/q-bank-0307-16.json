@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-0307-16",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "oxide-behaviour-periodic-table-sort",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each substance below is an oxide made from an element on the periodic table. Sort each oxide by how it behaves in water."
+  },
+  "categories": [
+    { "id": "basic", "label": { "en": "Turns water basic (leaves OH-)" } },
+    { "id": "acidic", "label": { "en": "Turns water acidic (frees H+)" } },
+    { "id": "borderline", "label": { "en": "Exceptions near the staircase (both or neither)" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Chuna (calcium oxide)" }, "correctCategoryId": "basic" },
+    { "id": "chip-2", "text": { "en": "White powder from burning magnesium" }, "correctCategoryId": "basic" },
+    { "id": "chip-3", "text": { "en": "Carbon dioxide from a breath" }, "correctCategoryId": "acidic" },
+    { "id": "chip-4", "text": { "en": "Phosphorus oxide from burning phosphorus" }, "correctCategoryId": "acidic" },
+    { "id": "chip-5", "text": { "en": "Aluminium oxide" }, "correctCategoryId": "borderline" },
+    { "id": "chip-6", "text": { "en": "Clean grains of sand (silicon oxide)" }, "correctCategoryId": "borderline" }
+  ],
+  "explanation": {
+    "en": "Metal oxides on the left of the table, like calcium oxide (chuna) and magnesium oxide, form ionic lattices whose oxide ions turn water basic. Non-metal oxides on the right, like carbon dioxide and phosphorus oxide, are covalent molecules that turn water acidic, while aluminium oxide and silicon oxide (sand) sit by the staircase as exceptions."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

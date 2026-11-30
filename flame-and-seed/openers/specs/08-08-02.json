@@ -1,0 +1,104 @@
+{
+ "lesson": "08-08-02",
+ "kind": "biology (L05)",
+ "name": "WebsOpener",
+ "motif": "arrows-web",
+ "lighting": "day",
+ "question": "Where does the energy go along the arrows?",
+ "hook": "Arrows draw themselves from eaten to eater and a spark fades along them.",
+ "alt": "A kitchen garden in the morning, a plain low brick border wall across the width.",
+ "aria": "Opening film. By the pond stand grass, a grasshopper, a frog and a snake, in a row along the wall, and arrows draw from each one to the next. A big gold spark starts in the grass and follows the arrows; at each step it shrinks, and red heat dots drift off into the air. By the snake it is a tiny spark. Ajji leans in. The question appears: Where does the energy go along the arrows?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A soft blue morning sky. A kitchen garden in the middle distance: neat low beds of leafy greens, a few bamboo poles with plain climbing beans, a distant neem tree at the far left. In the foreground a low brick border wall, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of plain red-brown bricks in even rows. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: leaf green, brick red, morning blue, warm earth. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "eight shapes in three rows"
+  ],
+  [
+   0.8,
+   "arrows draw themselves upward"
+  ],
+  [
+   3.4,
+   "a spark runs up the arrows"
+  ],
+  [
+   4.0,
+   "it dims at each step"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    438
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: eight small nodes (leaf bottom row of three at y 500, warm middle row of three at y 400, water top row of two at y 300) with arrows (lite lines) appearing one by one from the bottom up at 0.8 s intervals; a gold spark runs from the bottom to the top and dims at each step",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": 58,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

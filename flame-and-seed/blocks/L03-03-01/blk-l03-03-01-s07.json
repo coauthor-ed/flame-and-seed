@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-03-01-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-03-01/blk-l03-03-01-s07.md",
+  "image": {
+    "src": "media/L03-03-01/blk-l03-03-01-s07.jpg",
+    "alt": "A lump of sodium burning with a yellow flame inside a jar of pale green gas, white smoke pouring out, with no oxygen anywhere."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "then-someone-burned": {
+        "x": 0.167,
+        "y": 0.017,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "so-either-it": {
+        "x": 0.222,
+        "y": 0.402,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

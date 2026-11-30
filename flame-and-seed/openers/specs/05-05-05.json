@@ -1,0 +1,153 @@
+{
+ "lesson": "05-05-05",
+ "kind": "biology (L05)",
+ "name": "RigorOpener",
+ "motif": "stuck-feet",
+ "lighting": "day",
+ "question": "What happens to muscle when the coins run out?",
+ "hook": "Coins make little feet pull a rod along; when the coins stop, the feet lock and the rod is stuck.",
+ "alt": "A back courtyard washing area at dawn, a long stone slab across the wall.",
+ "aria": "Opening film. On the courtyard floor a thick warm bar lies on two blocks, with a row of small feet; a pale rod rests on the feet. Gold coins drop onto the feet: each time they grab the rod, pull and let go, and the rod slides along. Then the coins stop. The feet grab once more and stay locked, and a tug on the rod only makes it shake. Kabir looks glum. The question appears: What happens to muscle when the coins run out?",
+ "backdropFrom": "media/L01-01-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian back courtyard at dawn, a washing area with a brass water pot and a rolled mat against a pale blue-washed wall, a neem branch over the wall at the top left. A plain long grey stone slab runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dawn pink, pale blue wash, grey stone, brass. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "coins fall, feet walk the rod"
+  ],
+  [
+   2.4,
+   "the coins stop"
+  ],
+  [
+   2.8,
+   "the feet lock and the rod will not move"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "c1",
+   [
+    560,
+    390
+   ],
+   [
+    580,
+    520
+   ],
+   {
+    "t0": 0.8,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "c2",
+   [
+    760,
+    390
+   ],
+   [
+    740,
+    520
+   ],
+   {
+    "t0": 1.4,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "c3",
+   [
+    660,
+    390
+   ],
+   [
+    670,
+    520
+   ],
+   {
+    "t0": 2.0,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    530
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a long rod (lite, 480 wide) at y 420 with two rows of small feet (warm) above and below; the rod slides right slowly and the feet step until 2.4 s, then the feet freeze locked and the rod stops with a small shake",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 120,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

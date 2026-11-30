@@ -1,0 +1,95 @@
+{
+  "id": "q-bank-0101-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "fixed-recipe-extra-left-over",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Riya sparks a flask of hydrogen and oxygen. Water forms, but some oxygen is still left. What best explains the leftover?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The water was full of oxygen"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Water is not oxygen dissolved in something. Its hydrogen and oxygen are joined in a fixed ratio, so oxygen with no hydrogen to join stays a gas."
+      },
+      "misconception": "mixture-is-compound",
+      "whatIf": {
+        "text": {
+          "en": "Suppose water could hold only so much oxygen, like water holding salt. Then adding more hydrogen would not use up the leftover. That does not happen: add hydrogen, spark again, and the leftover oxygen becomes more water."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No hydrogen left to join it"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The spark was too short"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A longer spark makes no more water. Once the hydrogen is used up, nothing is left for the oxygen to join."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "That oxygen did not want to join"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oxygen does not choose. It joins whenever there is hydrogen for it, and here the hydrogen was all used."
+      },
+      "misconception": "atoms-want-things"
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Water always takes hydrogen and oxygen in the same ratio, so oxygen beyond that ratio has no partner."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Too much oxygen stops the gases from joining at all."
+      },
+      "feedback": {
+        "en": "The water still forms. Only the oxygen beyond the recipe stays unused."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each spark can join only a little gas at a time."
+      },
+      "feedback": {
+        "en": "One spark joins all the gas the recipe allows. The oxygen stays because the hydrogen is gone, not because the spark was small."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The hydrogen sets how much water can form. Oxygen beyond the fixed recipe is left over, still a gas, just like the extra cup of rice in Ajji's batter."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

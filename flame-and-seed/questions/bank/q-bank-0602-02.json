@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0602-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "dna-zips-shut-intact-after-transcription",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "RNA polymerase unzips a gene to write an mRNA copy. What happens to that DNA stretch once copying ends?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It zips shut completely intact" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It breaks apart and fades away" },
+      "isCorrect": false,
+      "feedback": { "en": "The mRNA copy is what enzymes later cut up and fade. The master DNA stretch stays intact in the nucleus." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both strands peel off as mRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither DNA strand turns into mRNA or peels away. Only a newly paired single RNA strand peels off while both DNA strands stay behind." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The DNA leaves for the workshop" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "The master DNA stays safely inside the nucleus. Only the single-stranded mRNA copy goes out through the pores." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Once RNA polymerase finishes writing the mRNA strip, the DNA double helix zips right back shut behind it with every letter unchanged."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0501-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "edge-water-release-closes-bubble",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A flat phospholipid bilayer sheet curls around and seals into a closed bubble in water. What drives it to close?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water pushes oily tails inward" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": {
+        "en": "Water does not actively push or repel oil. Water molecules pull strongly on one another, which squeezes exposed oily edges out of the tidy water shells."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hiding edges frees tidy water" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Phosphate heads pull edges shut" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Charged phosphate heads already face water happily on the flat sheet. Closing is driven by hiding the exposed oily tails along the sheet's edge."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cell proteins stitch edges shut" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No proteins are needed. A bare phospholipid sheet in pure water curls and seals into a bubble entirely on its own."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Along the edge of a flat bilayer sheet, oily tails touch water, forcing water into tidy shells. Curling until the edges seal hides those tails and lets the tidy water loosen back into the crowd."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

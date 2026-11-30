@@ -1,0 +1,32 @@
+{
+  "id": "blk-l01-03-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-03-01/blk-l01-03-01-s06.md",
+  "image": {
+    "src": "media/L01-03-01/blk-l01-03-01-s06.jpg",
+    "alt": "A grain of salt on a wet fingertip seen through a brass lens as a stack of tiny perfect cubes."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-picks-up": {
+        "x": 0.202,
+        "y": 0.342,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "to-find-what": {
+        "x": 0.176,
+        "y": 0.036,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

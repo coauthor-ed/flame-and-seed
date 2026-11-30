@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0602-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "transcription-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Put these four steps of transcribing one gene into mRNA in order, from start to release. Set aside any card that does not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "RNA polymerase's pocket grips the promoter just before the gene." } },
+    { "id": "b", "text": { "en": "The enzyme unzips a short stretch of the DNA double helix." } },
+    { "id": "c", "text": { "en": "Moving one way, it reads the template 3'-to-5' and pairs RNA letters onto the copy's 3' end." } },
+    { "id": "d", "text": { "en": "At the end signal, the single-stranded mRNA peels off and the DNA zips shut." } }
+  ],
+  "correctOrder": ["a", "b", "c", "d"],
+  "decoys": [
+    { "id": "e", "text": { "en": "RNA polymerase reads both DNA strands at once and sends out a double-stranded mRNA." } },
+    { "id": "f", "text": { "en": "The enzyme cuts the gene out of the chromosome so the workshop can use it directly." } }
+  ],
+  "explanation": {
+    "en": "Transcription starts when RNA polymerase's pocket grips the promoter, unzips the helix, reads one 3'-to-5' template strand to add RNA letters at the 3' end, and releases a single-stranded mRNA while the DNA zips shut. It never copies both strands at once and never cuts the gene out of the chromosome."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

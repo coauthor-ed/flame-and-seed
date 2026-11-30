@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0702-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "thresholdless-cable-fades-within-millimetres",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Kabir removes voltage-gated sodium channels from a metre-long nerve cable and pokes one end. Why does nothing reach the spine?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The cable has zero stored charge" },
+      "isCorrect": false,
+      "feedback": { "en": "The resting pumps and leak channels still hold the minus seventy millivolt battery. Without voltage-gated sodium channels, the cable cannot refire the bump." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ions leak straight across oil" },
+      "isCorrect": false,
+      "misconception": "small-ions-cross-bare-bilayer",
+      "feedback": { "en": "Ions cannot cross the bare oily bilayer. The voltage bump fades because the leaky cable has no threshold gates to refire it along the metre." },
+      "probe": { "en": "If ions flooded straight across a bare lipid bilayer, what would happen to the resting voltage even before any poke?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Potassium gates cancel the poke" },
+      "isCorrect": false,
+      "feedback": { "en": "Without voltage-gated sodium channels, no spike ever starts in the first place. The small poke simply leaks away within millimetres." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The ripple fades in millimetres" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The bump fades quickly because a resting nerve cable holds no stored battery." },
+      "feedback": { "en": "A resting nerve cable still holds its resting battery. The bump fades because no voltage-gated channels fire new flips along the cable." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without voltage-gated channels, the ripple dies fast because pumps push the voltage down." },
+      "feedback": { "en": "Pumps maintain the resting gradient slowly; the bump fades in millimetres because open leak channels let the small voltage change spread and die." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The leaky cable loses the bump fast because no gates refire a full flip at each spot." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A nerve cable is leaky, so a passive bump fades like a ripple within millimetres. Voltage-gated sodium channels are needed to refire a full-sized flip at every spot along the metre."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

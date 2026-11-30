@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-02-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-02-02/blk-l05-02-02-s01.md",
+  "image": {
+    "src": "media/L05-02-02/blk-l05-02-02-s01.jpg",
+    "alt": "A wall with a plain hole letting everything through beside a wall with a shaped protein gate that only lets certain ions pass."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "a-hole-says": {
+        "x": 0.386,
+        "y": 0.412,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "a-hole-lets": {
+        "x": 0.286,
+        "y": 0.023,
+        "w": 0.714,
+        "h": 0.714
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

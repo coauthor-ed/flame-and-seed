@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0808-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "removing-one-web-member-ripples-across",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In a garden web, frogs eat grasshoppers and aphids, and grasshoppers eat grass. All grasshoppers vanish. What changes next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only grasshoppers are affected" },
+      "isCorrect": false,
+      "misconception": "one-species-gone-affects-only-it",
+      "feedback": { "en": "Every arrow connects species together. Losing grasshoppers changes both what eats them and what they used to eat." },
+      "probe": { "en": "In this garden web, what did grasshoppers eat, and what other prey do frogs rely on now that grasshoppers are gone?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Frogs start making leaf sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Only producers with chlorophyll can capture light to build sugar. Frogs are consumers and must eat other organisms." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Aphids drop as grass grows tall" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "All frogs starve within an hour" },
+      "isCorrect": false,
+      "feedback": { "en": "Because the web is tangled, frogs still have aphids to eat and shift their hunting onto them." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With grasshoppers gone, frogs eat more aphids and grass faces less grazing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Aphids drop and grass spreads because grasshoppers used to hunt frogs." },
+      "feedback": { "en": "Frogs eat grasshoppers, not the reverse. Grasshoppers ate grass, and frogs shift onto aphids when grasshoppers vanish." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Frogs eat more aphids and grass grows because fast-growing grass crowds aphids out." },
+      "feedback": { "en": "Aphid numbers drop because hungry frogs eat more of them, not because tall grass crowds them out." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Removing one species ripples along its arrows: frogs turn to eating more aphids so aphid numbers fall, while grass grows taller with grasshoppers gone."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

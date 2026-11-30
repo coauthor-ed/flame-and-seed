@@ -1,0 +1,99 @@
+{
+ "lesson": "08-04-03",
+ "kind": "biology (L05)",
+ "name": "PinkFlowersOpener",
+ "motif": "blend-flowers",
+ "lighting": "day",
+ "question": "Is every trait one gene and one winner?",
+ "hook": "A red and a white flower give a pink one.",
+ "alt": "A garden bench at morning with a first flower behind, a plain stone bench top.",
+ "aria": "Opening film. On the garden bench stand a red flower and a white flower. Gold pollen crosses between them, and a pink flower rises in the middle: neither colour won. Then four small flowers come up: one red, two pink and one white. Ajji watches. The question appears: Is every trait one gene and one winner?",
+ "backdropFrom": "media/L03-02-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garden at morning, a single open flower on a green bush at the far left, a clay pot at the far right. A plain stone bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: leaf green, flower pink, stone grey, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a red and a white flower"
+  ],
+  [
+   3.0,
+   "a pink flower rises between them"
+  ],
+  [
+   4.2,
+   "a row of drops in four colours"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    463
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a red flower (flame, r 34) at [450,480] and a white flower (lite, r 34) at [894,480], each on a green stem; between them a pink flower (warm, r 34) rises on a stem at 3.0 s; at 4.2 s a row of four small drops (flame, lite, warm, leaf) appears at y 540",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 63,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

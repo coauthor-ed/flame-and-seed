@@ -1,0 +1,44 @@
+{
+  "id": "blk-l03-09-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-09-01/blk-l03-09-01-s01.md",
+  "image": {
+    "src": "media/L03-09-01/blk-l03-09-01-s01.jpg",
+    "alt": "A grandmother with the cover off a big lead-acid inverter battery under the stairs, handing a boy a copper coin, a galvanised nail, a lemon and two wires."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "you-have-seen": {
+        "x": 0.006,
+        "y": 0.156,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "straight-from-the": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "what-if-they": {
+        "x": 0.12,
+        "y": 0.35,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "she-hands-kabir": {
+        "x": 0.015,
+        "y": 0.115,
+        "w": 0.769,
+        "h": 0.769
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

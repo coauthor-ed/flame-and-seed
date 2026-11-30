@@ -1,0 +1,38 @@
+{
+  "id": "blk-l04-05-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-05-04/blk-l04-05-04-s01.md",
+  "image": {
+    "src": "media/L04-05-04/blk-l04-05-04-s01.jpg",
+    "alt": "An egg cracked into a hot pan, its clear white turning white and solid, with a folded protein unravelling above it."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "egg-white-is": {
+        "x": 0.167,
+        "y": 0.117,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "kabir-looks-at": {
+        "x": 0.1,
+        "y": 0.35,
+        "w": 0.65,
+        "h": 0.65
+      },
+      "yes-now-you": {
+        "x": 0.083,
+        "y": 0.083,
+        "w": 0.833,
+        "h": 0.833
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

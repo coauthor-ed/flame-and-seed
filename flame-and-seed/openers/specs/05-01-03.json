@@ -1,0 +1,147 @@
+{
+ "lesson": "05-01-03",
+ "kind": "biology (L05)",
+ "name": "RoomsOpener",
+ "motif": "probe-rooms",
+ "lighting": "day",
+ "question": "What tells one room of a cell apart?",
+ "hook": "A probe touches three rooms of one cell; the first two read the same, the third makes the meter jump.",
+ "alt": "A school laboratory bench in daylight, a plain bench top under a window.",
+ "aria": "Opening film. A big green cell hangs over the lab bench with three rooms inside it. A gold probe on a wire from a meter touches the first room and the second: the meter stays low. At the third room the meter jumps up. Ajji points. The question appears: What tells one room of a cell apart?",
+ "backdropFrom": "media/L02-03-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian school laboratory, a big window with a green courtyard beyond, plain empty shelves on the back wall at the far right. A plain wide laboratory bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: white, pale blue, leaf green, steel grey. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "one big cell with three rooms"
+  ],
+  [
+   1.6,
+   "a probe touches the first room"
+  ],
+  [
+   3.0,
+   "the second room"
+  ],
+  [
+   3.5,
+   "the thermometer jumps at the third"
+  ],
+  [
+   4.6,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    333
+   ],
+   {
+    "r": 160,
+    "splits": [],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "thermo",
+   [
+    940,
+    525
+   ],
+   {
+    "h": 210,
+    "level": [
+     [
+      1.0,
+      0.2
+     ],
+     [
+      3.0,
+      0.2
+     ],
+     [
+      3.5,
+      0.65
+     ],
+     [
+      5.0,
+      0.65
+     ]
+    ],
+    "tone": "flame",
+    "mark": 0.4,
+    "id": "thermo"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    333
+   ],
+   {
+    "t0": 5.6,
+    "r": 170,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer inside the cell: three rooms (rounded shapes in leaf, water, warm tones) at [610,340], [700,300], [725,410]; a gold probe tip touches each in turn at 1.6, 3.0 and 4.4 s and the touched room glows; the thermometer jump is on the third touch",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   373,
+   1.2
+  ],
+  [
+   6.5,
+   700,
+   378,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -27,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

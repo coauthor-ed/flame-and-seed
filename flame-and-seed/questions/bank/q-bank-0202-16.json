@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0202-16",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "atta-stick-model-vs-reality",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Kabir builds a five-carbon chain using atta balls and matchsticks. Which part of his model matches a real carbon chain?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Solid balls for carbon atoms" },
+      "isCorrect": false,
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": { "en": "Atoms are not solid little balls like lumps of dough. They have a tiny core surrounded by blurry electron clouds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rigid sticks holding the atoms" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "Real covalent bonds are not wooden sticks or rods. They are blurry regions of shared electrons holding the atoms together." },
+      "probe": { "en": "What holds two carbon atoms together in a real molecule: a stiff physical rod, or a blurry cloud of shared electrons?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Flat crosses of sticks" },
+      "isCorrect": false,
+      "misconception": "molecules-are-flat",
+      "feedback": { "en": "Even in Kabir's model, four matchsticks point to four 3D corners of a tetrahedron, not a flat 90-degree cross." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The 109-degree bond angles" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Carbon atoms are shaped like tiny pyramids, so any bonds attached to carbon must sit at 109 degrees." },
+      "feedback": { "en": "Carbon atoms are not tiny solid pyramids. The 109-degree angle comes from four negative electron clouds pushing as far apart as they can." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Balls and sticks only stand in for clouds, while four repelling pairs truly sit near 109 degrees." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every carbon atom in every molecule always keeps 109-degree angles, even when it forms double bonds." },
+      "feedback": { "en": "Carbon keeps 109 degrees only when it has four cloud groups. With two double bonds, as in carbon dioxide, it has two groups and sits at 180 degrees." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Atta balls and matchsticks are stand-ins for blurry atoms and shared electron clouds. The real feature the model captures is the tetrahedral angle of about 109 degrees at each four-bonded carbon."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

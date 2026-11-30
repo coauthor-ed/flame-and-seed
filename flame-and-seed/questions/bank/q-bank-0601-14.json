@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0601-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "dna-lacks-hydroxyl-so-dry-seeds-last",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A dry moong seed waits four years in a jar and still sprouts. Why does DNA survive that wait intact?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No hydroxyl attacks its links" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "No air can reach inside a seed" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Air can reach dry stored seeds, and an unstable backbone would still break on its own. DNA lasts because its sugar lacks a reactive hydroxyl."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its folds keep every gene safe" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A molecule that relied on a delicate fold would drift and tangle over four dry years; DNA's chemical backbone keeps it stable."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its twenty beads resist drying" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "DNA is built from four nucleotide letters, not twenty amino-acid beads, and protein folds drift during long dry storage."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "DNA's sugar lacks the reactive hydroxyl group that would attack its own backbone links, so dry seeds keep their instructions intact for years."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

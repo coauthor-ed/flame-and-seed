@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0303-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-elements-score-zero",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Hydrogen atoms in H2, oxygen atoms in O2, and iron atoms in a nail all have oxidation number zero. Why zero?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They hold no bonds at all" },
+      "isCorrect": false,
+      "feedback": { "en": "H2 and O2 do have covalent bonds between their atoms. They score zero because both atoms in each bond pull equally, so neither atom wins electrons from the other." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No new oxygen has joined them" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "An element can get a non-zero score without oxygen, as sodium does in chlorine. These score zero because identical atoms tie in the Tug-of-War." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Identical atoms tie in pull" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Non-metals never shift score" },
+      "isCorrect": false,
+      "feedback": { "en": "Iron is a metal, and non-metals do shift score when bonded to different elements, such as hydrogen scoring plus 1 in water." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In a pure element, every atom meets only identical atoms with the exact same pull. Because they tie in the Tug-of-War, no atom wins electrons from another and every atom has oxidation number zero."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

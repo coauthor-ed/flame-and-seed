@@ -1,0 +1,129 @@
+{
+ "lesson": "06-01-02",
+ "kind": "biology (L05)",
+ "name": "TwoLabelsOpener",
+ "motif": "two-labels",
+ "lighting": "day",
+ "question": "Which goes inside, the coat or the DNA?",
+ "hook": "A virus lands on a germ, its thread slips in and its coat stays outside.",
+ "alt": "A laboratory in daylight, a plain tiled bench across the width, a tall window and a glass cabinet.",
+ "aria": "Opening film. A round germ rests on the lab bench. A small virus with a six-sided coat and a warm thread curled in its head drops onto it. The thread runs down into the germ and curls up inside it. The coat stays outside on the skin, empty and pale. Ajji holds up a finger. The question appears: Which goes inside, the coat or the DNA?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A mid-century laboratory in daylight, a tall window, a plain tiled wall, a glass-fronted cabinet at the far right. A plain tiled laboratory bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: tile cream, pale green, window light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a germ and a small virus"
+  ],
+  [
+   1.8,
+   "the virus lands"
+  ],
+  [
+   2.6,
+   "its thread slips in, the coat stays out"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    860,
+    438
+   ],
+   {
+    "r": 90,
+    "splits": [],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "zip",
+   "inj",
+   [
+    720,
+    318
+   ],
+   [
+    820,
+    418
+   ],
+   {
+    "t0": 2.6,
+    "dur": 0.7,
+    "tone": "warm",
+    "bend": -20
+   }
+  ],
+  [
+   "ring",
+   [
+    780,
+    438
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small virus (lite six-sided coat, warm thread curled inside) falls to the germ at [790,330] by 1.8 s; at 2.6 s the thread slips into the germ and the coat stays on its skin, empty and pale",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   780,
+   448,
+   1.3
+  ],
+  [
+   6.5,
+   780,
+   453,
+   1.3
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 38,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

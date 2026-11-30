@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0502-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "potassium-leak-sets-resting-voltage",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A resting cell sits near minus seventy millivolts inside. What produces most of that negative charge across the wall?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Positive potassium leaks out" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Negative chloride pumps out" },
+      "isCorrect": false,
+      "feedback": { "en": "If negative chloride left the cell, the inside would become more positive, not negative." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sodium rushes into the cell" },
+      "isCorrect": false,
+      "feedback": { "en": "Positive sodium entering makes the inside less negative, not more negative." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Glucose carries minus charge" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is an uncharged molecule, so it carries no electric charge across the cell skin." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Potassium is thirty times more crowded inside, so positive potassium ions constantly drift out through open channels. The negative charge left behind creates most of the minus seventy millivolt charge across the wall."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

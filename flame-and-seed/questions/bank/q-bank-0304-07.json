@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0304-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "boiling-grips-bin-not-covalent",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A pot of water boils steadily at 100 degrees on a lit stove, and the thermometer never rises above 100. Kabir says the stove is no longer adding to the water's internal energy, because the temperature has stopped climbing. What is actually happening to the water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Kabir is right: once the thermometer stops climbing, the water stops taking in energy." },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": { "en": "A flat thermometer only means jiggle is steady. Internal energy still climbs as the stove's heat fills the grips bin and turns liquid water into steam." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stove heat keeps filling the grips bin, pulling whole H2O molecules apart into steam." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stove energy keeps entering and breaks the O-H covalent bonds inside each H2O molecule." },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": { "en": "Boiling does not break covalent O-H bonds inside water molecules. It only overcomes the hydrogen bonds between whole H2O molecules." },
+      "whatIf": { "text": { "en": "Suppose boiling at 100 degrees broke the covalent O-H bonds inside every water molecule. Then a boiling kettle would fill the kitchen with hydrogen and oxygen gas instead of steam. That does not happen: kettle vapour condenses right back into liquid water." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flame energy escapes unused inside the bubbles of trapped air rising out of the pot." },
+      "isCorrect": false,
+      "misconception": "bubbles-in-boiling-are-air",
+      "feedback": { "en": "The bubbles in boiling water are water vapour, not trapped air, and the stove's energy is not wasted: it goes into pulling liquid water molecules apart into steam." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pulling whole H2O molecules apart into steam fills the grips bin while molecule jiggle stays steady." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pulling whole H2O molecules apart drains their jiggle into grips, so the molecules slow down while boiling." },
+      "feedback": { "en": "Molecules do not slow down while boiling; their jiggle stays steady at 100 degrees, and the stove's incoming heat supplies the grip energy to pull them apart." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pulling whole H2O molecules apart works because hydrogen bonds are stronger than O-H bonds." },
+      "feedback": { "en": "Hydrogen bonds between molecules are much weaker than covalent O-H bonds inside a molecule, which is why boiling separates whole H2O molecules first." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At 100 degrees, heat from the stove keeps increasing water's internal energy by filling the grips bin. That energy overcomes the hydrogen-bond grips between molecules to pull whole H2O molecules apart into steam without raising the temperature."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

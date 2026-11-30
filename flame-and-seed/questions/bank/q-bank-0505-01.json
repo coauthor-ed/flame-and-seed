@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-0505-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "uncoupled-atp-breaks-as-heat",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "ATP and glucose sit together in water with no enzyme. What happens to the energy from ATP breaking?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It tags glucose on its own" },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": {
+        "en": "ATP breaking nearby cannot lift glucose without an enzyme pocket linking them. With no enzyme, glucose stays untagged."
+      },
+      "probe": {
+        "en": "In Book 3's waterwheel sim, when the wheel was disconnected from the bucket, where did the falling stream's energy go?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It escapes into water as heat" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It vanishes once ATP breaks" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": {
+        "en": "Energy cannot vanish. When ATP splits without an enzyme to couple the step, its free-energy fall spreads out as heat."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose the energy from breaking ATP vanished once the coin split. Then a glass of ATP breaking in water would stay at the exact same temperature. That does not happen: uncoupled ATP breaking warms the water as heat."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It pushes glucose out of water" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Uncoupled ATP breaking warms the water slightly, and glucose simply stays dissolved and unchanged."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Glucose blocks ATP from reaching water, so ATP dumps its falling energy straight as heat."
+      },
+      "feedback": {
+        "en": "Glucose does not block ATP. The fall goes to heat simply because no enzyme pocket couples ATP breaking to glucose tagging."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "No enzyme pocket links ATP breaking to glucose, so the falling energy spreads into the water."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "ATP always releases its entire energy fall purely as heat whenever it breaks, even in an enzyme."
+      },
+      "feedback": {
+        "en": "Inside hexokinase, part of ATP's energy fall pays to lift glucose onto a phosphate tag rather than going all to heat."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Without an enzyme pocket to hold ATP and glucose together, ATP breaking is uncoupled. Its free-energy fall spreads into the surrounding water as heat, and glucose stays untagged."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

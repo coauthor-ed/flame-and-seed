@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0808-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "ninety-percent-loss-leaves-as-heat",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Only about a tenth of a leaf's energy becomes caterpillar body mass. Where does the other nine-tenths mostly go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Burned for life, lost as heat" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Recycled back to green leaves" },
+      "isCorrect": false,
+      "misconception": "energy-cycles-in-webs",
+      "feedback": { "en": "Atoms cycle back to leaves, not energy. Once the caterpillar burns sugar for movement and growth, that heat leaves the web for good." },
+      "whatIf": { "text": { "en": "Suppose spent heat energy cycled back into green leaves. Then a sealed jar kept in the dark could keep running on recycled heat, yet without sunlight energy stops flowing and everything dies." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Used up and destroyed forever" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy is conserved, never destroyed. It leaves the caterpillar's body as warmth rather than vanishing." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Turned into new oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Caterpillars breathe in oxygen and breathe out carbon dioxide; energy from food is released as heat, not turned into oxygen." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Caterpillars burn food to heat because eating destroys most carbon atoms." },
+      "feedback": { "en": "Eating never destroys carbon atoms. Caterpillars breathe those carbon atoms out as carbon dioxide while burning sugar to stay alive." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Most meal energy is burned as heat because caterpillars only use energy while asleep." },
+      "feedback": { "en": "Caterpillars burn energy whenever they move, digest, grow, and repair cells, releasing about nine-tenths of meal energy as heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every eater burns most of its meal to stay alive, releasing that energy as heat." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Every consumer burns most of its food in respiration to stay alive, releasing roughly nine-tenths as heat and passing only about a tenth up to the next step."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

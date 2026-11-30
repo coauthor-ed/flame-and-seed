@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0303-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "salt-speeds-electrical-rust",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A wet iron nail rusts much faster in salt water than in plain water. What does the salt do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Adds extra oxygen to the water" },
+      "isCorrect": false,
+      "feedback": { "en": "Dissolved salt adds ions, not oxygen. Plain water under the same room air has the same air above it, yet rusts the nail much more slowly." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lets the water conduct charge" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Eats the iron away to nothing" },
+      "isCorrect": false,
+      "misconception": "rust-weighs-less",
+      "feedback": { "en": "Salt does not destroy the iron. Rust is iron joined to oxygen, so the rusted nail actually has more mass than the clean iron did." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Scratches the nail's surface" },
+      "isCorrect": false,
+      "feedback": { "en": "Dissolved salt is spread evenly in the liquid and does not scrape the metal. It speeds rusting by letting electric charge move easily through the water." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Rusting is partly an electrical process, so charge has to move through the water. Dissolved salt makes water conduct electricity much better, which speeds up the rusting."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

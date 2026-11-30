@@ -1,0 +1,99 @@
+{
+ "lesson": "07-05-02",
+ "kind": "biology (L05)",
+ "name": "StaffLeafOpener",
+ "motif": "layers",
+ "lighting": "day",
+ "question": "Which cell goes in which layer of a leaf?",
+ "hook": "A leaf cut across shows five layers, each a different kind of cell.",
+ "alt": "A kitchen corner by the sink in morning light, a stone ledge across.",
+ "aria": "Opening film. Over the kitchen counter a big lens opens on a leaf cut across. Inside it the layers slide into place one after another: a waxy skin, an upper skin, tall green cells, a loose green layer with gaps and a vein, and a lower skin with three tiny mouths. Ajji holds up a finger. The question appears: Which cell goes in which layer of a leaf?",
+ "backdropFrom": "media/L01-04-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian kitchen corner by a steel sink in fresh morning light, a small window with a tulsi plant on its sill at the top left, a row of steel tumblers on a rack at the far right. A plain grey stone kitchen ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: fresh morning blue, white tile, grey stone, steel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a leaf cut across"
+  ],
+  [
+   1,
+   "the layers slide in one by one"
+  ],
+  [
+   3.4,
+   "five layers in place"
+  ],
+  [
+   4.8,
+   "Ajji slides in, holding the lens"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    426
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: five stacked bands from y 330 to y 520 across x 440 to x 900 sliding in from the left one after another between 1.0 and 3.4 s: waxy skin (lite), tall palisade cells (leaf), spongy layer with gaps (warm), a vein circle (water), a lower skin with three small mouths (lite)",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   456,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 26,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0103-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "rungs-vs-smooth-ladder",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Two models of how electrons sit inside an atom, tested on copper and potassium flames instead of sodium. For each test, fill in what each model predicts."
+  },
+  "columns": [
+    {
+      "id": "rungs",
+      "label": { "en": "Fixed rungs (real world)" },
+      "note": { "en": "Electrons can sit only on fixed energy levels, not between them." }
+    },
+    {
+      "id": "smooth",
+      "label": { "en": "Smooth ladder (Kabir's world)" },
+      "note": { "en": "Electrons can sit at any height, so drops of every size happen." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Light from a copper flame is spread out into its colours." },
+      "outcomes": ["sharp-lines", "smooth-rainbow"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Copper and potassium powders are sprinkled into flames side by side. Do the two flames show the same colour?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Can a flame test tell which element is in an unknown powder?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "sharp-lines", "text": { "en": "A few sharp lines" } },
+    { "id": "smooth-rainbow", "text": { "en": "A smooth rainbow" } },
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "rungs": { "r1": "sharp-lines", "r2": "no", "r3": "yes" },
+    "smooth": { "r1": "smooth-rainbow", "r2": "yes", "r3": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "rungs": { "en": "Because electrons sit only on fixed energy levels, copper's spread-out light shows only a few sharp lines, potassium (lilac) and copper (green-blue) give different flame colours, and each element keeps its own fingerprint so the flame test works." },
+    "smooth": { "en": "If electrons could sit at any height on a smooth ladder, drops of every size would happen in every atom. Spread-out copper light would form a smooth rainbow, potassium and copper would both give white flames, and the flame test could not tell elements apart." }
+  },
+  "explanation": {
+    "en": "Fixed energy levels explain why each element has its own flame colour and sharp colour lines. On a smooth ladder every element would give all colours at once and look white, so no flame test could work."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

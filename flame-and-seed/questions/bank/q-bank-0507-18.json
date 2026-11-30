@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0507-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cyanide-vs-oligomycin-dam-state",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Cyanide blocks the last puller; oligomycin jams the turbine. Both stop oxygen use and ATP. How does the proton dam differ right after?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cyanide fills; oligomycin drains" },
+      "isCorrect": false,
+      "feedback": { "en": "That is backwards. Blocking the puller stops pumping while the turbine stays open, so cyanide drains the dam and oligomycin fills it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cyanide drains; oligomycin fills" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both leave the proton dam full" },
+      "isCorrect": false,
+      "feedback": { "en": "With cyanide, the turbine channel is still open while pumping stops, so remaining protons drain back into the matrix." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both drain the proton dam dry" },
+      "isCorrect": false,
+      "feedback": { "en": "Oligomycin blocks the exit through the turbine, so pumped protons stay trapped in the gap and the dam fills until it backs up." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Cyanide halts pumping while the turbine stays open, so the proton dam drains. Oligomycin blocks the turbine exit, so protons pile up until the dam is too full to pump against."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

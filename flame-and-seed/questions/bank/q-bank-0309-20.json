@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0309-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "motor-diya-seed-redox-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare three downhill redox systems from the lesson: a zinc-copper cell wired to a motor, a burning oil diya, and a sprouting moong seed. For each observation, predict whether it happens in each system."
+  },
+  "columns": [
+    {
+      "id": "motor",
+      "label": { "en": "Cell with motor" },
+      "note": { "en": "Zinc and copper strips wired through a motor lifting a weight." }
+    },
+    {
+      "id": "diya",
+      "label": { "en": "Burning oil diya" },
+      "note": { "en": "Oil wick burning steadily in open air." }
+    },
+    {
+      "id": "seed",
+      "label": { "en": "Sprouting moong seed" },
+      "note": { "en": "Live damp seed growing a shoot and root in air." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Electrons fall downhill in a redox reaction that releases energy." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Electrons travel along an outer metal wire between two separate strips." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Part of the energy drop is caught by a load to do useful work or growth." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "The entire energy drop leaves straight as heat and light, with zero work done." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "motor": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "no" },
+    "diya": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "seed": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "motor": { "en": "In the motor cell, zinc gives electrons to copper along an outer metal wire, and the motor catches part of the downhill redox drop to lift a weight as work while the rest becomes heat." },
+    "diya": { "en": "A burning diya runs a downhill redox reaction between oil and oxygen with no metal wire and no load, so every bit of the fall leaves straight as heat and light, doing zero work." },
+    "seed": { "en": "A sprouting seed runs a downhill redox reaction between sugar and oxygen without any metal wire, yet catches part of the fall through an internal load to grow while releasing the rest as gentle warmth." }
+  },
+  "explanation": {
+    "en": "All three systems run downhill redox reactions. Only the motor cell uses an outer metal wire, yet both the motor cell and the sprouting seed catch part of the drop as useful work, whereas the diya is a chemical short circuit that turns the whole drop into heat and light."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

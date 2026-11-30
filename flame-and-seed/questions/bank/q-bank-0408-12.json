@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0408-12",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "complementary-strands-carry-same-recipe-reversed",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Starting from one strand written five-prime to three-prime, how do you get the partner sequence, also written five-prime to three-prime?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Copy the same letters in order" },
+      "isCorrect": false,
+      "feedback": { "en": "A strand does not face an identical copy of itself; each A faces T and each G faces C, running in the opposite direction." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Swap pairs and keep direction" },
+      "isCorrect": false,
+      "misconception": "antiparallel-not-needed",
+      "feedback": { "en": "Paired DNA strands are complementary and run in opposite directions, so you must both swap A with T and G with C and reverse the reading order." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Reverse order without pairing" },
+      "isCorrect": false,
+      "feedback": { "en": "Reversing the order alone leaves the same base letters facing themselves; each base must also swap to its complementary partner." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Swap pairs and reverse order" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Because DNA strands are complementary and run in opposite directions, finding the partner sequence means swapping A with T and G with C and reversing the direction."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

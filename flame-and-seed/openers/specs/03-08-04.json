@@ -1,0 +1,123 @@
+{
+  "lesson": "03-08-04",
+  "name": "WheelOpener",
+  "kind": "BLD",
+  "motif": "wheel-lift",
+  "lighting": "day",
+  "question": "How can falling water lift a weight?",
+  "hook": "A small wheel spins and a paperclip rises.",
+  "alt": "A garden tap at midday, a plain stone sink slab.",
+  "aria": "Opening film. Water falls from a tap onto a small wheel. The wheel spins and a thread lifts a paperclip. Kabir kneels to look. The question appears: How can falling water lift a weight?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garden tap at midday, a plain wall with a steel tap at the top centre, green bushes at the far left. A plain stone sink slab runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, tap steel, bush green, midday gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-kneel-look"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a tap and a small wheel"
+    ],
+    [
+      1.2,
+      "water falls on the vanes"
+    ],
+    [
+      2.0,
+      "the wheel spins"
+    ],
+    [
+      3.5,
+      "the clip has risen"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "pour",
+      "water",
+      [
+        672,
+        338
+      ],
+      [
+        672,
+        508
+      ],
+      {
+        "on": [
+          [
+            1.2,
+            4.5
+          ]
+        ],
+        "tone": "water",
+        "liquid": true
+      }
+    ],
+    [
+      "ring",
+      [
+        800,
+        338
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-kneel-look",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.4
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a small wheel at [672,470] that spins from 1.2 s and winds a thread that lifts a paperclip at [800,520] up to [800,330] by 3.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      478,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      478,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 38
+}

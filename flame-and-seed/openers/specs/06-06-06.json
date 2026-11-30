@@ -1,0 +1,135 @@
+{
+ "lesson": "06-06-06",
+ "kind": "biology (L05)",
+ "name": "CookbookOpener",
+ "motif": "book-vs-seed",
+ "lighting": "dusk",
+ "question": "Is a cookbook alive by our Ledger?",
+ "hook": "A cookbook, a boiled seed and a live seed sit side by side.",
+ "alt": "A village kitchen veranda in the evening, a plain stone shelf against a mud wall.",
+ "aria": "Opening film. On the window sill at dusk, by a lit diya, sit a cookbook, a boiled seed and a live seed. A page of the cookbook lifts in the draught and falls back; nothing else happens to it, and the boiled seed stays as it is. The live seed swells, splits, and a sprout grows up out of it. Ajji points. The question appears: Is a cookbook alive by our Ledger?",
+ "backdropFrom": "media/L04-03-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A village kitchen veranda at dusk, a mud wall with a small niche on the left, a red-oxide floor line below. A plain stone shelf top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: mud brown, red-oxide, cream, dusk gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [
+  "prop-diya",
+  "prop-moong-sprout"
+ ],
+ "beats": [
+  [
+   0.5,
+   "a cookbook and two seeds"
+  ],
+  [
+   2.4,
+   "the live seed splits, a sprout"
+  ],
+  [
+   3.4,
+   "the cookbook and boiled seed stay as they are"
+  ],
+  [
+   4.8,
+   "Ajji slides in, opening the cookbook"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-diya",
+   [
+    440,
+    604
+   ],
+   {
+    "h": 90
+   }
+  ],
+  [
+   "flame",
+   [
+    440,
+    572
+   ],
+   {
+    "t0": 0.4,
+    "h": 70
+   }
+  ],
+  [
+   "prop",
+   "prop-moong-sprout",
+   [
+    870,
+    604
+   ],
+   {
+    "h": 170
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    452
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a cookbook (warm cover, lite pages) at [560,540] width 150, a boiled seed (glass tone) at [680,545] and a live seed (leaf) at [780,545]; from 2.4 s the live seed splits and the sprout prop above it fades in",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 52,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

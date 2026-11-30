@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-0601-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "protein-tape-fails-copying-and-stability",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Many 1952 scientists expected proteins to be the genetic tape. What actually settles protein versus DNA as the tape?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Proteins survive boiling best" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Boiling unfolds proteins while DNA survives heat. Even more importantly, protein chains cannot template copies of themselves."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Twenty beads hold richer recipes" },
+      "isCorrect": false,
+      "misconception": "richer-alphabet-means-tape",
+      "feedback": {
+        "en": "Alphabet richness is not enough for a genetic tape; the tape must also be copyable and chemically stable across generations."
+      },
+      "probe": {
+        "en": "If having twenty beads were enough to make a good tape, how would a cell make an exact second copy of a protein chain?"
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Paired DNA copies and lasts long" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA alone does all the cell work" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": {
+        "en": "Proteins do almost all the cell's work; DNA won as the genetic tape because paired strands copy cleanly and deoxyribose lasts."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "A tape must be copied and kept intact, and only paired DNA strands with deoxyribose meet both needs."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Paired DNA wins because four letters copy and also fold into faster enzymes than twenty amino-acid beads."
+      },
+      "feedback": {
+        "en": "DNA stores recipes rather than folding into enzymes; proteins are the folded machines that do cell work."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A tape must store recipes, and twenty amino-acid beads carry no information, leaving DNA."
+      },
+      "feedback": {
+        "en": "A protein chain can carry information in bead order; it fails as a genetic tape because it cannot pair to template a copy or stay stable over years."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Both protein and DNA can carry information in order, but only DNA's paired strands copy cleanly and only DNA's sugar backbone resists breaking over years."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

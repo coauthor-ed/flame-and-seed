@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0307-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "neutralisation-removes-both-ions",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Hydrochloric acid and sodium hydroxide mix in a beaker until the indicator shows neutral. Why are both sour and slippery gone?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The ions just hide each other" },
+      "isCorrect": false,
+      "misconception": "neutralisation-leaves-acid-base-intact",
+      "feedback": { "en": "Hydrogen and hydroxide ions do not sit side by side hiding each other. They react downhill to form neutral water molecules, removing both." },
+      "probe": { "en": "In Kabir's no-cancel world, baking soda entered the stomach without reacting with the acid. What happened to the acid and to Kabir's heartburn?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "H+ and OH- join into water" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both liquids turned into air" },
+      "isCorrect": false,
+      "feedback": { "en": "No gas escapes when hydrochloric acid meets sodium hydroxide. The liquid stays in the beaker as water with dissolved salt ions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Plain water deleted every ion" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding plain water only dilutes an acid rather than erasing its ions. It takes hydroxide ions joining with hydrogen ions to cancel both." },
+      "whatIf": { "text": { "en": "Suppose plain water alone could delete hydrogen ions. Then pouring water into an acid would erase its ions instead of spreading them out, and heartburn would need no base. That does not happen: diluting an acid only spreads H+ ions thinner toward pH 7, whereas neutralisation uses OH- to join with H+ into water." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water forms only because stirring forces acid and base to hide together." },
+      "feedback": { "en": "Stirring only mixes the liquids; neutralisation happens because H+ and OH- react downhill to form water molecules." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The indicator dye pulls H+ and OH- together to make water, and without dye no neutralisation happens." },
+      "feedback": { "en": "An indicator only shows the pH by changing colour. Hydrogen and hydroxide ions react to form water even with no indicator present." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each H+ ion combines with an OH- ion in a downhill reaction to form neutral water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Neutralisation is a downhill reaction where hydrogen ions (H+) and hydroxide ions (OH-) combine into neutral water molecules. Both ions are used up rather than hidden, so both sourness and slipperiness disappear."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

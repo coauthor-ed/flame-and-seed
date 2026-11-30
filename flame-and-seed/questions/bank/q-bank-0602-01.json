@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0602-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "mrna-copies-protect-master-and-parallelise",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In Kabir's simulation, lending master DNA out to workshops damaged a gene. How does a real cell supply recipes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "DNA builds the proteins inside" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA is only a stored tape; it does not build proteins by itself. RNA polymerase copies a gene into mRNA, which goes out to the workshop." },
+      "whatIf": { "text": { "en": "Suppose DNA stayed inside the nucleus and built all proteins by itself. Then no mRNA would need to travel to the workshop, yet RNA polymerase copies genes into mRNA and sends them out." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "DNA leaves only after copying" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "Master DNA never leaves the nucleus at all. Only mRNA copies travel through the pores to the workshop." },
+      "probe": { "en": "In Kabir's simulation, when the master DNA travelled out through the pores to the workshop, what happened to its genes and to the other workshops?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Copies carry whole DNA outside" },
+      "isCorrect": false,
+      "feedback": { "en": "An mRNA copy carries only one gene's message, not the whole DNA molecule. The DNA helix zips right back shut inside the nucleus." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Copies supply many workshops" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Keeping DNA inside shields it and feeds workshops because mRNA copies last far longer than DNA." },
+      "feedback": { "en": "mRNA copies are actually short-lived and cut down by enzymes, whereas DNA's backbone lacks the hydroxyl and lasts." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Keeping DNA inside shields it from cuts, while multiple copies let many workshops read one recipe together." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Exporting mRNA copies protects the master because RNA polymerase folds each protein right inside the nucleus before it leaves." },
+      "feedback": { "en": "RNA polymerase writes an mRNA strip by base pairing; proteins are built outside on the workshop floor, not inside the nucleus." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Keeping master DNA inside the nucleus protects it from workshop enzymes, while sending out mRNA copies lets many workshops read the same recipe at once."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

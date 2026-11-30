@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0305-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "warm-vs-cold-fizzy-drink-jiggle",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Two identical fizzy bottles are opened, one cold and one warm. Why does the warm one fizz over more?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Warm water holds more gas in" },
+      "isCorrect": false,
+      "misconception": "hotter-always-dissolves-more",
+      "feedback": { "en": "Warm water holds less carbon dioxide, not more. If it held more gas tightly, opening the warm bottle would fizz less, not more." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cold makes gas particles stop" },
+      "isCorrect": false,
+      "feedback": { "en": "Particles never stop moving in cold liquid water. They only jiggle slower, so more gas stays dissolved." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Warm water holds less gas in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cold flows in to trap the gas" },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a substance that flows in to trap anything. Slower jiggle in cold water simply lets water keep its loose hold on carbon dioxide." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Carbon dioxide is held loosely in water, so the faster jiggle in a warm bottle shakes gas out more easily. Cold water keeps more gas dissolved, so a cold bottle fizzes less."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

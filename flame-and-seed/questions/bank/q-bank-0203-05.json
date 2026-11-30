@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0203-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "co2-straight-cancels-polar-bonds",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Carbon dioxide has two polar C-O bonds in a straight line. Is the whole molecule polar, with a positive side and a negative side?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: opposite pulls cancel out" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: two polar bonds double it" },
+      "isCorrect": false,
+      "misconception": "polar-bonds-always-polar-molecule",
+      "feedback": { "en": "Polar bonds do not always add up. Because carbon dioxide is straight, the two equal pulls point in exact opposite directions and cancel to zero." },
+      "probe": { "en": "When two people pull a rope equally hard in exact opposite directions, which way does the middle knot move?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: oxygen sits at both ends" },
+      "isCorrect": false,
+      "misconception": "polar-bonds-always-polar-molecule",
+      "feedback": { "en": "Having an oxygen at both ends makes the two sides identical, not opposite poles. A polar molecule needs one negative side and one positive side." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: carbon blocks both charges" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon does not block partial charges like a wall. The whole molecule is non-polar only because its straight shape aims the two equal bond pulls in opposite directions." },
+      "whatIf": { "text": { "en": "Suppose the middle carbon blocked every partial charge from acting outside. Then bending carbon dioxide at the carbon would still leave the molecule non-polar. That does not happen: bending the same bonds at the carbon makes the molecule polar." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The two equal bond arrows point straight opposite each other, so their sum is zero." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Any molecule with two identical polar bonds always aims them opposite, so they cancel." },
+      "feedback": { "en": "Two identical polar bonds do not always point opposite each other. Water has two identical O-H bonds, yet its bent shape stops them from cancelling." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Opposite pulls cancel out only because the two oxygen atoms sit on the outside of carbon." },
+      "feedback": { "en": "Having oxygens on the outside is not enough by itself. If you bend the molecule at the carbon, the oxygens are still outside, yet the pulls stop cancelling." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Carbon dioxide has two strongly polar bonds, but its straight shape points those equal pulls in exact opposite directions. Added together, the two arrows cancel to zero, leaving the whole molecule non-polar."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

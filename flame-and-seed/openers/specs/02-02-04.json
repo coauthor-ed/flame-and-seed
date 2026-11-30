@@ -1,0 +1,271 @@
+{
+ "lesson": "02-02-04",
+ "name": "MatchstickOpener",
+ "kind": "SKL",
+ "motif": "build-jack",
+ "lighting": "day",
+ "question": "Can carbon keep joining, on and on?",
+ "hook": "One ball with four sticks joins to another, and one stick is still free.",
+ "alt": "A dining table in the morning, a plain wooden tabletop by a window.",
+ "aria": "Opening film. A ball of dough with four matchsticks pointing to its corners. A second ball joins on one stick, and free sticks still point out. Kabir points at them. The question appears: Can carbon keep joining, on and on?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room in soft morning light, a window with plain white curtains on the left, a wall shelf with a clay lamp on the far right. A plain wooden dining table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm wood, white, soft blue, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "one ball with four sticks"
+  ],
+  [
+   2.0,
+   "a second ball joins on one stick"
+  ],
+  [
+   3.5,
+   "free sticks still point out"
+  ],
+  [
+   4.5,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "sticks",
+   [
+    620,
+    560
+   ],
+   {
+    "r": 30,
+    "tone": "lite",
+    "arms": [
+     {
+      "a": -90,
+      "len": 125,
+      "w": 9,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "show": [
+       [
+        0.5,
+        0
+       ],
+       [
+        0.9,
+        1
+       ]
+      ]
+     },
+     {
+      "a": 158,
+      "len": 125,
+      "w": 9,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "show": [
+       [
+        0.6,
+        0
+       ],
+       [
+        1.0,
+        1
+       ]
+      ]
+     },
+     {
+      "a": 22,
+      "len": 125,
+      "w": 9,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "show": [
+       [
+        0.7,
+        0
+       ],
+       [
+        1.1,
+        1
+       ]
+      ]
+     },
+     {
+      "a": 112,
+      "len": 72,
+      "w": 10,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "front": true,
+      "show": [
+       [
+        0.8,
+        0
+       ],
+       [
+        1.2,
+        1
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "sticks",
+   [
+    736,
+    607
+   ],
+   {
+    "r": 30,
+    "tone": "lite",
+    "x": [
+     [
+      2.0,
+      270
+     ],
+     [
+      2.6,
+      0
+     ]
+    ],
+    "alpha": [
+     [
+      1.9,
+      0
+     ],
+     [
+      2.1,
+      1
+     ]
+    ],
+    "arms": [
+     {
+      "a": -40,
+      "len": 118,
+      "w": 9,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "show": [
+       [
+        3.0,
+        0
+       ],
+       [
+        3.4,
+        1
+       ]
+      ]
+     },
+     {
+      "a": 5,
+      "len": 118,
+      "w": 9,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "show": [
+       [
+        3.2,
+        0
+       ],
+       [
+        3.6,
+        1
+       ]
+      ]
+     },
+     {
+      "a": 104,
+      "len": 70,
+      "w": 10,
+      "stick": "gold",
+      "r": 8,
+      "tone": "flame",
+      "front": true,
+      "show": [
+       [
+        3.4,
+        0
+       ],
+       [
+        3.8,
+        1
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "ring",
+   [
+    810,
+    560
+   ],
+   {
+    "t0": 3.6,
+    "r": 110,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   0.8,
+   700,
+   436,
+   1.4
+  ],
+  [
+   6.5,
+   700,
+   440,
+   1.4
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "no draw layer: two sticks presets (the first atta ball with four matchsticks; the second slides in and grows three more)",
+ "shifted": -3
+}

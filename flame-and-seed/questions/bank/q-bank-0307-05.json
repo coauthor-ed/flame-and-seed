@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0307-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "lower-ph-means-more-h-ions",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Lemon juice reads pH 2 and black coffee reads pH 5. Which liquid holds more loose hydrogen ions per drop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lemon juice, by a huge margin" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Black coffee, since 5 is higher" },
+      "isCorrect": false,
+      "misconception": "higher-ph-means-more-acid",
+      "feedback": { "en": "The pH scale runs the opposite way for acids: a higher pH number means fewer loose hydrogen ions, not more." },
+      "probe": { "en": "Think back to diluting the chemist's acid with pure water in the Lens: how did the pH reading change as the H+ count shrank?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Lemon juice, three times more" },
+      "isCorrect": false,
+      "misconception": "ph-scale-is-linear",
+      "feedback": { "en": "Each whole step on the pH scale multiplies the hydrogen ion count by ten, not by one. Three steps mean a thousand times more, not three times." },
+      "whatIf": { "text": { "en": "Suppose each pH step changed the H+ count by one equal addition instead of multiplying by ten. Then diluting an acid ten-fold would move pH by far more than one step, and a plain 0 to 14 meter could separate nimbu from blood. That does not happen: well below 7, each ten-fold dilution of a strong acid raises pH by one, and nimbu and blood pile near zero on a plain meter." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither, both hold equal H+" },
+      "isCorrect": false,
+      "feedback": { "en": "Different pH readings mean different hydrogen ion counts. Only liquids with the same pH hold the same concentration of loose H+ ions." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Lower pH means more H+, and each step down multiplies the count by ten." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Lemon juice tastes far more sour than coffee, so tongue taste alone proves the ratio." },
+      "feedback": { "en": "Taste is only a rough clue and can be masked by sugar or bitterness. The pH reading directly tells you the H+ count." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Any liquid below pH 7 holds a huge fixed pile of H+ ions, while pH 5 sits past the acid border." },
+      "feedback": { "en": "Both pH 2 and pH 5 are below 7 and acidic. Lemon juice holds far more H+ because each lower pH step multiplies the count by ten." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "On the pH scale, a lower number means more loose hydrogen ions, and each whole step down means ten times as many. Three steps from pH 5 to pH 2 is a thousand-fold jump, not three times."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

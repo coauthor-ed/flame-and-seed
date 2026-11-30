@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0302-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "equal-grams-different-atom-counts",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "You place the same mass of hydrogen atoms and iron atoms on two pans. Which pan holds more atoms?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Iron: heavier atoms pack closer" },
+      "isCorrect": false,
+      "feedback": { "en": "Packing closer changes volume, not how many atoms make up a given mass. Because each iron atom is 56 times heavier than hydrogen, far fewer iron atoms fill the same mass." },
+      "whatIf": { "text": { "en": "Suppose heavier objects gave you more items in the same mass. Then a one-kilogram bag of chickpeas would hold more grains than a one-kilogram bag of rice. That does not happen: lighter items always give a much larger count in the same mass." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both: equal mass, equal count" },
+      "isCorrect": false,
+      "feedback": { "en": "Equal mass only means equal count when the items weigh the same. One iron atom is 56 times heavier than one hydrogen atom, so equal masses cannot hold equal counts." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Iron: its relative mass is 56" },
+      "isCorrect": false,
+      "feedback": { "en": "Iron's relative atomic mass of 56 means each iron atom is 56 times heavier than hydrogen. Heavier pieces mean you need 56 times fewer of them to reach the same mass." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen: each atom is lighter" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Hydrogen atoms are lighter, so a whole pan of hydrogen has less pull from gravity and needs extra atoms to push down." },
+      "feedback": { "en": "Gravity pulls in proportion to mass, so equal masses feel the exact same pull. Hydrogen needs more atoms simply because each atom contributes only 1/56 as much mass as iron." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "One mole of hydrogen holds 56 times more atoms than one mole of iron, which is why the hydrogen pan has more atoms." },
+      "feedback": { "en": "One mole of hydrogen and one mole of iron hold the exact same count, Avogadro's number. Here the pans have equal mass, not equal moles, so the hydrogen pan holds 56 times more moles." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each iron atom weighs 56 times as much as hydrogen, so matching the same mass takes 56 times as many H atoms." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "An iron atom is 56 times heavier than a hydrogen atom. To match the same mass on a balance, you need 56 times as many of the lighter hydrogen atoms."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

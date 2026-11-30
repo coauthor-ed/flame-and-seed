@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-0601-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "gene-is-bead-recipe-not-trait-drawing",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A farmer breeds two moong lines, one tall and one dwarf, and learns a gene differs between them. A student says that gene holds a tiny drawing of a tall moong stem. Which description best explains what that gene actually holds and how it affects height?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The gene stores a finished tall trait inside the seed, so the stem grows tall as soon as the seed drinks water."
+      },
+      "isCorrect": false,
+      "misconception": "gene-holds-trait-directly",
+      "feedback": {
+        "en": "No finished trait or miniature stem sits inside a gene. A gene lists the bead order for one protein or RNA tool."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose a gene directly stored a finished tall trait inside the seed. Then the gene alone would produce tallness without protein machines, yet DNA does nothing by itself without protein tools."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Every stretch of DNA in the moong genome holds a body-part plan, so twenty-two chromosomes hold twenty-two body parts."
+      },
+      "isCorrect": false,
+      "misconception": "all-dna-is-protein-recipes",
+      "feedback": {
+        "en": "Chromosomes do not hold pictures of body parts, and large stretches between genes carry no protein recipes at all."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Soil minerals are the food a moong plant eats from the pot, so the gene lists the soil food needed for stem height."
+      },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Plants build their own sugar food from air and water using sunlight, and genes spell protein recipes rather than soil food lists."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The gene spells the bead order for one protein or RNA tool, and tallness comes from how proteins work in cells."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Four DNA letters spell an amino-acid sequence, and the resulting protein's fold and job help shape the trait."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "DNA spells one protein sequence because four letters cannot fit any diagram inside a tiny five-micrometre nucleus."
+      },
+      "feedback": {
+        "en": "Genes are recipes rather than diagrams because DNA's linear code specifies amino-acid order, not because drawings fail to fit."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Each gene writes a protein sequence because DNA's twenty different amino-acid beads can only fold after copying."
+      },
+      "feedback": {
+        "en": "DNA has four nucleotide letters, not twenty amino-acid beads. Proteins are the twenty-bead chains spelled from DNA."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A gene is a recipe, not a drawing: it spells the bead order for one protein or RNA tool, and traits arise from how many proteins fold and act in cells."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-08-06-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-08-06/blk-l04-08-06-s00-open.md",
+  "image": {
+    "src": "media/L04-08-06/open-bg.jpg",
+    "alt": "An Indian home study at night, a plain round table under a hanging lamp."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-08-06/LedgerOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

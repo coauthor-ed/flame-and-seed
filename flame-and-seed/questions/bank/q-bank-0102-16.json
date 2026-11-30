@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0102-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "close-pair-needs-lifting",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A positive charge and a negative charge sit side by side, low on the Hill. Kabir wants to separate them so they sit far apart. Can that happen on its own, without help?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: they will drift apart by themselves in time" },
+      "isCorrect": false,
+      "feedback": { "en": "Moving opposite charges apart is uphill on the Hill. Nothing runs uphill by itself, no matter how long you wait." },
+      "probe": { "en": "On the stairs, did a marble sitting in the lowest dip ever climb back up on its own? What had to happen before any ball went uphill?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No: apart is uphill, so help must lift them" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: opposite charges always push each other apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Like charges push apart, not opposite ones. Opposite charges pull toward each other, so close together is the low spot." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: once close, two charges can never be separated" },
+      "isCorrect": false,
+      "feedback": { "en": "They can be separated, just as Kabir dragged the negative charge away on the board. It only takes work from outside, paid for by something else coming down." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two opposite charges stay joined only because outside air pushes them tightly together." },
+      "feedback": { "en": "Outside air is not pushing the charges together. Opposite charges pull on each other directly, so separating them moves them uphill." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only a strong magnet from outside can ever lift two opposite electric charges far apart." },
+      "feedback": { "en": "Electric pull is not magnetism, and a magnet does not separate electric charges. Any outside work that lifts them uphill can part them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Moving opposite charges apart is uphill, and nothing goes uphill without paid work." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Opposite charges close together sit low on the Hill, so pulling them apart is uphill. Nothing runs uphill by itself: separating them needs outside work, paid for by something else coming down."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

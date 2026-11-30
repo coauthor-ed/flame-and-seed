@@ -1,0 +1,112 @@
+{
+ "lesson": "05-03-03",
+ "kind": "biology (L05)",
+ "name": "SpitOpener",
+ "motif": "in-and-out",
+ "lighting": "day",
+ "question": "If a cell keeps swallowing, why doesn't it shrink?",
+ "hook": "Bubbles pinch in at one side and the cell shrinks; bubbles open at the other side and it grows back.",
+ "alt": "A pond-side stone ghat at dawn, a wide stone step.",
+ "aria": "Opening film. A round green cell floats in the pool. Three bubbles pinch in at its left side and the cell shrinks a little with each one. Then three bubbles travel across and open at its right side, and the cell grows back to its size. Kabir shrugs. The question appears: If a cell keeps swallowing, why does it not shrink?",
+ "backdropFrom": "media/L03-08-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian pond-side ghat at dawn, a still pond with a pale pink sky behind, a banyan tree at the far left. A plain wide stone step runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: pond blue, dawn pink, stone grey, banyan green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a round cell by the water"
+  ],
+  [
+   1.0,
+   "bubbles pinch in at the left"
+  ],
+  [
+   3.6,
+   "bubbles pinch out at the right"
+  ],
+  [
+   4.6,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    388
+   ],
+   {
+    "r": 110,
+    "splits": [],
+    "threads": 0,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    388
+   ],
+   {
+    "t0": 5.6,
+    "r": 140,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: from 1.0 to 3.0 s three small bubbles pinch in from the left edge and the cell ring shrinks to r 95; from 3.6 to 5.0 s three bubbles pinch out from its right edge and the ring grows back to r 110",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   418,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   423,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0309-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "daniell-electrode-mass-changes",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "You weigh both metal strips of a Daniell cell before and after a long run. How have their masses changed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Zinc gains mass, copper loses" },
+      "isCorrect": false,
+      "misconception": "displacement-runs-both-ways",
+      "feedback": { "en": "Zinc sits higher than copper on the reactivity series, so zinc atoms dissolve into the zinc sulphate beaker while copper ions plate onto the copper strip, never the other way round." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Zinc loses mass, copper loses" },
+      "isCorrect": false,
+      "feedback": { "en": "Only the zinc strip dissolves. At the copper strip, arriving electrons turn copper ions from solution into solid copper metal." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Zinc stays fixed, copper fixed" },
+      "isCorrect": false,
+      "misconception": "battery-is-store-of-current",
+      "feedback": { "en": "A battery is a running chemical reaction, not an unchanged store of current. As charge flows, solid zinc turns into dissolved ions and dissolved copper ions plate out as solid metal." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Zinc loses mass, copper gains" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In a Daniell cell, zinc atoms release electrons and dissolve into the zinc sulphate beaker, so the zinc strip loses mass. Those electrons reach the copper strip, where copper ions from solution plate out as solid copper, making it heavier."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

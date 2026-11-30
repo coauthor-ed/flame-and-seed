@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-0505-04",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "uncoupled-water-vs-hexokinase-grid",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Compare ATP and glucose sitting free in water against the same pair inside hexokinase. Predict what happens in each test."
+  },
+  "columns": [
+    {
+      "id": "uncoupled",
+      "label": { "en": "No enzyme in water" },
+      "note": { "en": "ATP and glucose sit free in water with no enzyme." }
+    },
+    {
+      "id": "hexokinase",
+      "label": { "en": "Inside hexokinase" },
+      "note": { "en": "Hexokinase folds closed around glucose and ATP together." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "ATP molecules lose their end phosphate to become ADP." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Glucose receives a phosphate tag at the expense of ATP." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Almost all of ATP's free-energy fall escapes straight as heat into water." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "The combined reaction (ATP fall and glucose lift) happens downhill together." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "uncoupled": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "no" },
+    "hexokinase": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "uncoupled": {
+      "en": "In plain water, ATP still splits slowly into ADP and phosphate, but nothing links that fall to glucose. Nearly all of the energy escapes as heat and no glucose is tagged."
+    },
+    "hexokinase": {
+      "en": "Hexokinase closes its pocket around both molecules so the phosphate moves directly from ATP to glucose. ATP's larger fall pays for glucose's climb, and the coupled pair runs downhill together."
+    }
+  },
+  "explanation": {
+    "en": "ATP breaks in both setups, but only hexokinase couples the fall to the lift. Without the enzyme pocket, the energy leaks out as heat and glucose stays untouched."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

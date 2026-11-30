@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0901-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "flame-is-same-reaction-without-wall-or-steps",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir removes the bilayer wall and energy steps from a living bubble, leaving its fuel and oxygen. What does the chemistry match?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The flame: same fall, no steps" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dry seed: intact, just paused" },
+      "isCorrect": false,
+      "feedback": { "en": "A dry seed keeps its wall, enzymes, and tape intact, just paused without water. Removing the wall and steps leaves fuel and oxygen to drop straight to heat." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "New reaction: unlike a flame" },
+      "isCorrect": false,
+      "misconception": "respiration-unlike-burning",
+      "feedback": { "en": "Living cells and flames run the same overall fuel-and-oxygen equation. Without a wall and staircase, the reaction drops all at once as a flame does." },
+      "whatIf": { "text": { "en": "Suppose cell respiration ran a different chemical equation from burning. Then burning a peanut and eating a peanut would release different total energy. When measured, both gave the exact same 24 kilojoules." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No wall: coins still form fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Without a wall and staircase, energy escapes straight as heat instead of turning an ATP turbine. No ATP coins are caught." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With no wall or steps, the same fuel-and-oxygen equation runs as one fast drop into heat." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Removing the wall turns all the cell's atoms into pure heat with no gas left behind." },
+      "feedback": { "en": "Atoms are never destroyed into pure heat; carbon dioxide and water still form just as they do in a candle flame." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Taking away the steps speeds up the reaction by lowering the total energy dropped between fuel and exhaust." },
+      "feedback": { "en": "Removing the steps makes the energy fall happen all at once, not smaller. The total energy difference stays the same." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A flame and a living cell share the same downhill reaction between fuel and oxygen. Taking away the wall and energy steps leaves the flame: one fast drop with nothing caught."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

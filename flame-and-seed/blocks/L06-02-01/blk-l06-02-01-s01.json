@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-02-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-02-01/blk-l06-02-01-s01.md",
+  "image": {
+    "src": "media/L06-02-01/blk-l06-02-01-s01.jpg",
+    "alt": "A single library page being hand-copied from a chained book that cannot leave the room, the copy carried out through the door."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-the-dna": {
+        "x": 0.0,
+        "y": 0.2,
+        "w": 0.65,
+        "h": 0.65
+      },
+      "and-the-page": {
+        "x": 0.3,
+        "y": 0.15,
+        "w": 0.65,
+        "h": 0.65
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

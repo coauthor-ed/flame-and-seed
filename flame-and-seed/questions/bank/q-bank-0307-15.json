@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0307-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "staircase-border-oxide-exceptions",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Kabir draws a sharp vertical line down the periodic table and claims every element's oxide must turn water either clearly sour or clearly slippery. Ajji hands him clean sand (silicon's oxide) and aluminium's oxide, which both sit right by the staircase. How do these two oxides break Kabir's rigid rule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both are covalent gases that turn water strongly acidic, showing that every oxide eventually behaves like an acid." },
+      "isCorrect": false,
+      "misconception": "all-oxides-act-the-same",
+      "feedback": { "en": "Neither sand nor aluminium's oxide is a gas, and neither turns water strongly acidic. Oxides differ across the periodic table rather than all acting as acids." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Aluminium's oxide acts as acid or base depending on its partner, while sand does almost nothing in water." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oxygen steals electrons the exact same way from all atoms, so both oxides build ionic lattices that turn water slippery." },
+      "isCorrect": false,
+      "misconception": "bond-type-fixed-by-element",
+      "feedback": { "en": "Oxygen does not bond the same way with every element. Near the staircase, electron pull sits in between metals and non-metals, giving exceptions near the border." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither holds oxygen anymore once dropped into water, because water splits every solid oxide back into pure elements." },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not split solid oxides back into pure silicon or aluminium and oxygen gas. Both stay bonded to oxygen in water." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The metal/non-metal staircase is a border with exceptions right beside it. Aluminium's oxide can act as either an acid or a base depending on what it meets, and silicon's oxide (sand) does almost nothing in water at all."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

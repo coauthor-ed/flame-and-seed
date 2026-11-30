@@ -1,0 +1,44 @@
+{
+  "id": "blk-l07-05-06-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-05-06/blk-l07-05-06-s05.md",
+  "image": {
+    "src": "media/L07-05-06/blk-l07-05-06-s05.jpg",
+    "alt": "A grandmother lifting the brass lens to look at nothing and then at a flowering plant, hinting the lens can now look backward in time."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "show-me-the": {
+        "x": 0.0,
+        "y": 0.1,
+        "w": 0.6,
+        "h": 0.6
+      },
+      "book-viii-says": {
+        "x": 0.35,
+        "y": 0.1,
+        "w": 0.65,
+        "h": 0.65
+      },
+      "she-takes-the": {
+        "x": 0.5,
+        "y": 0.3,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "and-the-lens": {
+        "x": 0.25,
+        "y": 0.1,
+        "w": 0.7,
+        "h": 0.7
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

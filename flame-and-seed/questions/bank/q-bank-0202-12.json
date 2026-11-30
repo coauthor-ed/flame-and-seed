@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-0202-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "all-groups-vs-bonds-only",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Two rules for predicting molecular shape: one counts all electron cloud groups, and the other counts only bonded atoms. Fill in what each rule predicts for the four molecules, then see which molecules split the two rules."
+  },
+  "columns": [
+    {
+      "id": "all-groups",
+      "label": { "en": "Count all groups" },
+      "note": { "en": "Count both shared pairs and hidden lone pairs around the central atom." }
+    },
+    {
+      "id": "bonds-only",
+      "label": { "en": "Count bonds only" },
+      "note": { "en": "Ignore hidden lone pairs and count only the bonded atoms around the centre." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Methane: carbon with 4 hydrogens and 0 lone pairs." },
+      "outcomes": ["linear", "trigonal", "tetrahedral", "pyramidal", "bent"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Ammonia: nitrogen with 3 hydrogens and 1 lone pair." },
+      "outcomes": ["linear", "trigonal", "tetrahedral", "pyramidal", "bent"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water: oxygen with 2 hydrogens and 2 lone pairs." },
+      "outcomes": ["linear", "trigonal", "tetrahedral", "pyramidal", "bent"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Carbon dioxide: carbon with 2 double bonds to oxygens and 0 lone pairs." },
+      "outcomes": ["linear", "trigonal", "tetrahedral", "pyramidal", "bent"]
+    }
+  ],
+  "outcomes": [
+    { "id": "linear", "text": { "en": "Linear" } },
+    { "id": "trigonal", "text": { "en": "Trigonal" } },
+    { "id": "tetrahedral", "text": { "en": "Tetrahedral" } },
+    { "id": "pyramidal", "text": { "en": "Pyramidal" } },
+    { "id": "bent", "text": { "en": "Bent" } }
+  ],
+  "answers": {
+    "all-groups": {
+      "r1": "tetrahedral",
+      "r2": "pyramidal",
+      "r3": "bent",
+      "r4": "linear"
+    },
+    "bonds-only": {
+      "r1": "tetrahedral",
+      "r2": "trigonal",
+      "r3": "linear",
+      "r4": "linear"
+    }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "all-groups": { "en": "Counting both shared and lone pairs matches real measured molecules: methane is tetrahedral, ammonia is pyramidal, water is bent, and carbon dioxide is linear." },
+    "bonds-only": { "en": "Ignoring lone pairs still gets methane and carbon dioxide right because neither has a lone pair. It fails on ammonia and water, predicting a flat triangle and a straight line instead of their real shapes." }
+  },
+  "explanation": {
+    "en": "Methane and carbon dioxide have no lone pairs, so both rules give the same answer for them. Only ammonia and water split the two rules, showing that hidden lone pairs push and shape the molecule."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

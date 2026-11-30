@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0602-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "normal-fading-vs-padlocked-mrna-shutdown",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a simulation, gene A is transcribed rapidly for an hour, then demand drops to zero and RNA polymerase stops copying gene A. In Cell 1, mRNA fades normally; in Cell 2, mRNA is padlocked so it cannot break down. What happens to protein A making over the next few hours?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both Cell 1 and Cell 2 stop making protein A the instant transcription stops, because workshops cannot read old copies." },
+      "isCorrect": false,
+      "misconception": "stopping-copying-stops-protein-instantly",
+      "feedback": { "en": "Workshops keep reading whatever mRNA copies are present. In Cell 1 protein A production stops only after old copies fade over about an hour, and in Cell 2 it never stops." },
+      "probe": { "en": "In the simulation of a cell with normal fading mRNA, when RNA polymerase was cut to zero, how long did the last mRNA copies stay active?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cell 2 runs more efficiently because padlocked mRNA saves energy and still lets the cell turn protein A down cleanly." },
+      "isCorrect": false,
+      "misconception": "long-lived-mrna-is-better",
+      "feedback": { "en": "Padlocked mRNA actually wastes protein and removes the off switch: Cell 2 keeps making protein A nonstop even after demand drops to zero." },
+      "whatIf": { "text": { "en": "Suppose padlocked mRNA let Cell 2 turn protein A down cleanly once demand fell to zero. Then stopping transcription would drop protein A in Cell 2, yet Cell 2 kept making protein A because existing copies never faded." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cell 1 stops making protein A as its copies fade over an hour, whereas Cell 2 keeps making protein A nonstop." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Master DNA leaves Cell 1's nucleus to keep making protein A, while Cell 2 stops once its DNA goes back inside." },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "Master DNA stays in the nucleus in both cells. It is the mRNA copy lifetime that decides whether protein A making winds down." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Workshops keep making protein A in Cell 2 because padlocked mRNAs copy themselves on the workshop floor." },
+      "feedback": { "en": "Padlocked mRNA does not copy itself; the same original mRNAs simply survive and keep getting read by the workshop." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Stopping transcription in Cell 1 shuts off production because it immediately erases every protein A already built." },
+      "feedback": { "en": "Stopping transcription stops new mRNA from being made; it does not erase finished proteins." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Workshops read whatever mRNA is present, so protein making stops only once old copies fade away." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Workshops keep reading any mRNA present. Cell 1's normal mRNA fades within about an hour, turning protein A making down, whereas Cell 2's padlocked mRNA stays active nonstop."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

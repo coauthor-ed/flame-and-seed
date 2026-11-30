@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-08-05-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-08-05/blk-l03-08-05-s01.md",
+  "image": {
+    "src": "media/L03-08-05/blk-l03-08-05-s01.jpg",
+    "alt": "A phone showing a grid of short videos, a glass falling, a candle, ink spreading, a ball bouncing, a kettle, a boy running, some of them reversed."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "some-of-these": {
+        "x": 0.068,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "easy-says-kabir": {
+        "x": 0.375,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "then-tell-me": {
+        "x": 0.05,
+        "y": 0.1,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

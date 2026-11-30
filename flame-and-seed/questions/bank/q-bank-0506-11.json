@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0506-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "energy-left-after-glycolysis",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Glycolysis has turned one glucose into two pyruvate. Where is most of that glucose's energy now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "In the two new ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "Two ATP are only a small share. The pyruvate goes on to the power plant, where most of the coins are made." },
+      "probe": { "en": "One glucose can give about thirty coins in all. How many of those thirty has the cell earned so far?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lost as heat already" },
+      "isCorrect": false,
+      "feedback": { "en": "A little heat is given off, but only a little. The carbons of pyruvate have taken only a small first step down." },
+      "whatIf": { "text": { "en": "Suppose most of the energy were lost as heat in glycolysis. Then pyruvate would be nearly spent, with little left to give. That does not happen: the power plant makes most of a glucose's coins from pyruvate and NADH." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Still in its unspent electrons" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "In the oxygen it used" },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": { "en": "Glycolysis uses no oxygen, so no energy can have gone into it." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pyruvate's carbons still have most of their electrons, and each NADH carries a pair too." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The pipeline is over, so its energy must now be in ATP." },
+      "feedback": { "en": "Pyruvate and NADH are products too, and together they hold far more energy than two ATP." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Splitting the sugar is the big step that frees its energy." },
+      "feedback": { "en": "Splitting is only the first, small step. Most of the energy is freed later, in the power plant." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Glycolysis takes only the first small steps down. Most of the energy is still in pyruvate's electrons and in the full NADH, waiting for the power plant."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,103 @@
+{
+ "lesson": "07-05-03",
+ "kind": "biology (L05)",
+ "name": "StaffGutOpener",
+ "motif": "tube-layers",
+ "lighting": "day",
+ "question": "What four layers make a gut?",
+ "hook": "Four rings build up one outside another, and a bead is squeezed along.",
+ "alt": "A school canteen bench at midday, a plain long bench top.",
+ "aria": "Opening film. On the canteen table a tube is seen cut end-on. Four rings build up one outside the next: a folded green lining, a pale holding layer, a red muscle ring and a ring of gold nerve dots. Then a gold bead of food sits in the middle, and the muscle squeezes it along, away into the tube. Kabir cups his hands. The question appears: What four layers make a gut?",
+ "backdropFrom": "media/L03-09-06/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school canteen at midday, a plain serving hatch on the left, a row of empty steel plates on a shelf at the far right. A plain long wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: canteen green, wood brown, steel, midday gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-cupped"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a tube seen end-on"
+  ],
+  [
+   1,
+   "rings build up one inside another"
+  ],
+  [
+   3.4,
+   "four layers"
+  ],
+  [
+   3.8,
+   "a bead is squeezed through"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands cupped"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-cupped",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: four concentric rings at [672,400] growing from the middle outward between 1.0 and 3.4 s: a lining (leaf, r 50), a holding layer (lite, r 80), muscle (flame, r 110), nerves (small gold dots round r 130); at 3.8 s a bead squeezes along the middle",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   458,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

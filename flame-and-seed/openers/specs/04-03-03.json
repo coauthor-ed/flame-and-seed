@@ -1,0 +1,160 @@
+{
+ "lesson": "04-03-03",
+ "kind": "chemistry (L04)",
+ "name": "KinksOpener",
+ "motif": "stay-or-pour",
+ "lighting": "dusk",
+ "question": "Why is ghee solid but oil pours?",
+ "hook": "A jar of ghee and a jar of oil tip over at the same moment. The oil runs out; the ghee stays put.",
+ "alt": "A village kitchen veranda in the evening, a plain stone shelf against a mud wall.",
+ "aria": "Opening film. Two jars stand side by side. The ghee in the left jar stays still. The oil in the right jar runs out of a small spout. Kabir looks glum. The question appears: Why is ghee solid but oil pours?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A village kitchen veranda at dusk, a mud wall with a small niche on the left, a red-oxide floor line below. A plain stone shelf top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: mud brown, red-oxide, cream, dusk gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "two jars on the shelf"
+  ],
+  [
+   2.2,
+   "the oil starts to run out of its spout"
+  ],
+  [
+   4.4,
+   "the oil jar is nearly empty; the ghee has not moved"
+  ],
+  [
+   5.0,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "ghee",
+   [
+    520,
+    604
+   ],
+   {
+    "w": 150,
+    "h": 150,
+    "level": 0.7,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "oil",
+   [
+    800,
+    604
+   ],
+   {
+    "w": 150,
+    "h": 150,
+    "level": [
+     [
+      1,
+      0.7
+     ],
+     [
+      2.2,
+      0.7
+     ],
+     [
+      4.4,
+      0.2
+     ]
+    ],
+    "tone": "gold"
+   }
+  ],
+  [
+   "pour",
+   "oil-thread",
+   [
+    890,
+    522
+   ],
+   [
+    1010,
+    597
+   ],
+   {
+    "on": [
+     [
+      2.2,
+      4.4
+     ]
+    ],
+    "tone": "gold",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    520,
+    472
+   ],
+   {
+    "t0": 5.4,
+    "r": 120,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small steel spout on the right shoulder of the oil jar at [890,470]; a small steel bowl (w 160) on the shelf at [1010,552] under the thread that fills a little",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   700,
+   461,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 52
+}

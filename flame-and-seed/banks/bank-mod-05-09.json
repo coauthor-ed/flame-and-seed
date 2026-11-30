@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-05-09",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.9 Photosynthesis: catching light - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0509-01.json", "type": "mcq-single@2", "topicId": "van-helmont-missed-air-carbon", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-09-01.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-02.json", "type": "mcq-single@2", "topicId": "sealed-air-co2-limits-growth", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-09-01.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-03.json", "type": "mcq-single@2", "topicId": "dark-plant-respires-and-loses-mass", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-09-01.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-04.json", "type": "mcq-single@2", "topicId": "sunlight-pushes-matter-adds-no-grams", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-05-09-01.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-05.json", "type": "mcq-single@2", "topicId": "green-colour-is-least-absorbed", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-09-02.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-06.json", "type": "mcq-single@2", "topicId": "thylakoid-stacks-pack-surface-area", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-09-02.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-07.json", "type": "mcq-single@2", "topicId": "photon-lifts-electron-not-heat", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-09-02.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-08.json", "type": "mcq-single@2", "topicId": "fixed-rungs-hold-electron-for-capture", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-09-02.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-09.json", "type": "mcq-single@2", "topicId": "why-two-lifts-are-needed", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-09-03.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-10.json", "type": "mcq-single@2", "topicId": "first-tower-hole-splits-water", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-09-03.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-11.json", "type": "mcq-single@2", "topicId": "short-staircase-pumps-ions-for-dam", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-09-03.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-12.json", "type": "sequence-order@1", "topicId": "two-lifts-electron-path-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-09-03.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-13.json", "type": "mcq-single@2", "topicId": "heavy-co2-oxygen-stays-in-sugar", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-09-04.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-14.json", "type": "mcq-single@2", "topicId": "light-reactions-output-nadph-atp-not-sugar", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-09-04.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-15.json", "type": "mcq-single@2", "topicId": "leaky-thylakoid-uncouples-atp-from-lifts", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-09-04.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-16.json", "type": "predict-grid@1", "topicId": "light-reactions-three-setups-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-05-09-04.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-17.json", "type": "mcq-single@2", "topicId": "green-lit-seedling-grows-less-not-zero", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-09-05.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-18.json", "type": "mcq-single@2", "topicId": "helper-pigments-catch-green-for-chlorophyll", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-09-05.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-19.json", "type": "mcq-single@2", "topicId": "too-many-photons-jam-and-damage", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-09-05.json", "chapterId": "flame-and-seed/mod-05-09"},
+    {"ref": "questions/bank/q-bank-0509-20.json", "type": "mcq-single@2", "topicId": "indoor-led-farm-colour-comparison", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-09-05.json", "chapterId": "flame-and-seed/mod-05-09"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

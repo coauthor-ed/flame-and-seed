@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0805-21",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "rna-world-weighed",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "Before there were cells, life began as RNA strands that copied themselves."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "The working core of every ribosome, the cell's protein-making machine, is made of RNA." },
+      "source": { "en": "Study of ribosomes" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "ATP, the energy carrier in every cell, is built from an RNA nucleotide." },
+      "source": { "en": "Cell chemistry" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "In the lab, some RNA strands can copy other RNA strands." },
+      "source": { "en": "Lab experiments" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Nobody has yet made an RNA strand that copies itself in full." },
+      "source": { "en": "Lab experiments" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Making the first nucleotides in warm water, with nothing to help, is hard." },
+      "source": { "en": "Early-Earth chemistry tests" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "A human gene matches a chimpanzee's gene in about 99 letters in 100." },
+      "source": { "en": "Gene comparison" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "support",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "supported-not-proven",
+      "text": { "en": "Several clues fit it and some count against it, so it is supported but not yet proven." }
+    },
+    {
+      "id": "proven",
+      "text": { "en": "It is proven, because the ribosome's core is made of RNA." }
+    },
+    {
+      "id": "disproved",
+      "text": { "en": "It is disproved, because no full self-copier has been made yet." }
+    }
+  ],
+  "correctReasonId": "supported-not-proven",
+  "pivot": {
+    "cards": ["c1"],
+    "feedback": { "en": "The ribosome card carries the most weight. If the oldest machine in every cell were not built of RNA, the case that RNA came first would lose its strongest clue." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Three clues fit an RNA start: RNA at the heart of the ribosome, ATP, and lab RNA that copies other RNA. Two count against it: no full self-copier yet, and the first nucleotides are hard to make. The chimpanzee match is about how close two living species are, not how life began."
+  },
+  "explanation": {
+    "en": "The RNA world is a hypothesis with real support and real gaps. A clue that fits does not prove it, and a missing result does not disprove it."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

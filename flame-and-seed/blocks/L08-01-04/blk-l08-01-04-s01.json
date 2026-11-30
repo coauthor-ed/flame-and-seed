@@ -1,0 +1,32 @@
+{
+  "id": "blk-l08-01-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-01-04/blk-l08-01-04-s01.md",
+  "image": {
+    "src": "media/L08-01-04/blk-l08-01-04-s01.jpg",
+    "alt": "A potted money plant beside a glass of water holding a cutting from it, with white root tips growing under the water."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "that-is-a": {
+        "x": 0.42,
+        "y": 0.46,
+        "w": 0.42,
+        "h": 0.42
+      },
+      "a-twin": {
+        "x": 0.0,
+        "y": 0.12,
+        "w": 0.78,
+        "h": 0.78
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

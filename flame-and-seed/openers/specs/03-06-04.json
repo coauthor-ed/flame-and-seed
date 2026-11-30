@@ -1,0 +1,97 @@
+{
+  "lesson": "03-06-04",
+  "name": "DoorWalkOpener",
+  "kind": "POE",
+  "motif": "door-walk",
+  "lighting": "day",
+  "question": "Have they stopped walking, or just evened out?",
+  "hook": "Dots still cross the door, even when the count stays equal.",
+  "alt": "A school corridor in the afternoon, a plain bench across the width.",
+  "aria": "Opening film. Dots sit in two boxes with a gap between them. Dots keep crossing the gap in both directions, and the numbers in the boxes stay level. Kabir counts on his fingers. The question appears: Have they stopped walking, or just evened out?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school corridor in afternoon light, tall plain windows on the left, a row of plain classroom doors on the back wall at the far right. A plain long bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: corridor cream, door brown, window blue, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-count-fingers"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "twenty dots in the left box"
+    ],
+    [
+      2.0,
+      "dots cross to the right"
+    ],
+    [
+      4.0,
+      "ten and ten, still crossing"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        458
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-count-fingers",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: two open boxes at [520,500] and [830,500] with dots; dots hop across the gap both ways from 2.0 s and the counts settle level",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      448,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 8
+}

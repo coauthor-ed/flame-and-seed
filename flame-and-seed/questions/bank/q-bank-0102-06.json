@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0102-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "lighter-load-climbs-higher",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A heavy marble rests on a gentle slope, and a lighter marble rests on a steeper slope. A thread joins them over a pulley, with no rubbing. When the heavy marble rolls down, the lighter marble climbs higher than the heavy one fell. Kabir says the rig must have made extra energy. Is he right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: the same fall lifts a lighter load higher" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: its speed along the way added extra height" },
+      "isCorrect": false,
+      "feedback": { "en": "Speed is not extra energy on top of the fall. It is only part of the energy from the heavy marble's drop as it lifts the lighter marble." },
+      "whatIf": { "text": { "en": "Suppose speed picked up along a slope added extra energy. Then a single marble on the smooth stairs would have climbed higher than its starting step. It never did: it only reached its starting height." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: the thread itself gave the light marble a push" },
+      "isCorrect": false,
+      "feedback": { "en": "A thread only passes work from the falling marble to the rising one. It has no stored energy of its own to add." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: climbing higher proves new energy was made" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Height alone is not the whole energy budget; weight matters too. Lifting a lighter load takes less energy per step, so the heavy marble's fall can lift it higher without making new energy." },
+      "probe": { "en": "When you added up the climb, the speed, and the warmth in the pulley rig, did the total ever come out bigger than the heavy marble's fall?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The lighter marble only looks higher because the thread stretched out as it was pulled." },
+      "feedback": { "en": "The thread did not stretch. The light marble truly climbed higher because lifting a lighter load takes less energy per step." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Lifting a lighter load costs less energy per step, so the same fall lifts it much higher." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "No new energy was made because height never counts as energy; only speed holds energy." },
+      "feedback": { "en": "Height does hold potential energy. No extra energy was made because lifting a lighter marble to a greater height uses the same energy." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Energy is conserved, so the rig makes none. Lifting a lighter marble takes less energy per step, so the heavy marble's drop can lift it higher without extra energy."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

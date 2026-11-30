@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-02-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-02-04/blk-l03-02-04-s00-open.md",
+  "image": {
+    "src": "media/L03-02-04/open-bg.jpg",
+    "alt": "A bright kitchen counter in the morning, an open shelf above."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L03-02-04/LaddooOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-103 sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

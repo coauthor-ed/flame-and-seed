@@ -1,0 +1,122 @@
+{
+ "lesson": "06-06-02",
+ "kind": "biology (L05)",
+ "name": "LacSwitchOpener",
+ "motif": "switch-on",
+ "lighting": "day",
+ "question": "How can a gene switch on only when needed?",
+ "hook": "A bar blocks a gene until milk sugar pushes it off, then the cutter appears.",
+ "alt": "A dairy shop in the morning, a plain white marble counter with steel milk cans at the far right.",
+ "aria": "Opening film. A letter strip lies on the dairy table with a gene in its middle and a grey bar standing across the strip just before it. A white drop of milk sugar falls onto the bar. The bar tips over and slides away, and the gene starts to glow. Gold cutter beads come out of the gene one by one and drift up. Kabir watches. The question appears: How can a gene switch on only when needed?",
+ "backdropFrom": "media/L04-03-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian dairy shop in the morning, a white tiled wall, a shelf of plain steel milk cans at the far right, soft morning light. A plain white marble counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: marble white, steel grey, cream, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a gene with a bar across it"
+  ],
+  [
+   2,
+   "a drop of milk sugar lands"
+  ],
+  [
+   2.4,
+   "the bar tips off"
+  ],
+  [
+   2.8,
+   "cutters begin to appear"
+  ],
+  [
+   4.8,
+   "Kabir slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "drops",
+   [
+    672,
+    372
+   ],
+   {
+    "times": [
+     2
+    ],
+    "xs": [
+     -10
+    ],
+    "from": 220,
+    "r": 12,
+    "tone": "lite",
+    "stay": false
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    220
+   ],
+   {
+    "t0": 5.8,
+    "r": 180,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a short strip (warm) at y 500 with a gene box (leaf) in the middle and a bar (glass tone) standing across it; at 2.4 s the bar tips off to the right; from 2.8 s small gold cutter beads leave the gene one by one and drift upward",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   307,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   307,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -180,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

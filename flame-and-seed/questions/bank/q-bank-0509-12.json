@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0509-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "two-lifts-electron-path-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Follow one single electron starting inside a water molecule on its path to NADPH across two photon lifts. Put the four steps in order, first to last, and set aside any card that does not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "At the second tower, a second photon lifts this electron high above the carrier" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The electron leaves water when an open spot in the first tower pulls it in" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "This lifted electron joins NADP+, helping turn it into NADPH" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "At the first tower, a photon lifts this electron, and it falls down the short chain while pumping ions" }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Carbon dioxide hands electrons directly to the first tower" }
+    },
+    {
+      "id": "f",
+      "text": { "en": "ATP carries the lifted electron out of the thylakoid" }
+    }
+  ],
+  "explanation": {
+    "en": "Tracking one electron from water: first, it leaves water when an open spot in the first tower pulls it in. Next, a photon lifts this electron at the first tower and it falls down the short chain while pumping ions. Then a second photon lifts it at the second tower so it can join NADP+ and help turn it into NADPH. Carbon dioxide does not donate electrons to the tower, and ATP does not carry electrons."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

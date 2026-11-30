@@ -1,0 +1,122 @@
+{
+ "lesson": "06-06-05",
+ "kind": "biology (L05)",
+ "name": "AllOnOpener",
+ "motif": "all-lights-on",
+ "lighting": "night",
+ "question": "What goes wrong when every gene is on?",
+ "hook": "Every lamp in a row switches on at once and the fuse glows red.",
+ "alt": "A cupboard under the stairs at dusk, a plain concrete shelf.",
+ "aria": "Opening film. At night a string of eight small lamps hangs over the stair ledge, wired to a meter. The lamps come on one after another, faster and faster, until every lamp is lit. The red column in the meter climbs to the top and it glows red, and the lamps flicker. Kabir looks glum. The question appears: What goes wrong when every gene is on?",
+ "backdropFrom": "media/L03-09-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A dim Indian stairwell cupboard at dusk, a concrete stair above on the left, a plain wall behind, a dusty window at the far right. A plain concrete shelf runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, dusk blue, dust brown, small lamp yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "lamps light one after another"
+  ],
+  [
+   3.4,
+   "every lamp is on"
+  ],
+  [
+   4,
+   "the meter glows red"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "thermo",
+   [
+    900,
+    560
+   ],
+   {
+    "h": 200,
+    "level": [
+     [
+      0.8,
+      8.1
+     ],
+     [
+      4,
+      8.95
+     ]
+    ],
+    "tone": "flame",
+    "mark": null,
+    "id": "meter"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    388
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a row of eight small lamps (gold, r 22) at y 400 from x 380 to x 760 that light one after another between 0.8 and 3.4 s, each with a soft glow",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   438,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   443,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

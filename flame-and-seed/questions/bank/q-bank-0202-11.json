@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0202-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-lone-pair-world-ammonia",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In a world where lone pairs stop pushing, water opens to a 180-degree line. What happens to ammonia in that world?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Straightens to 180 degrees" },
+      "isCorrect": false,
+      "feedback": { "en": "Only two pushing groups line up at 180 degrees, as in water without lone pairs. Ammonia still has three shared pairs pushing each other." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stays a pyramid at 107 degrees" },
+      "isCorrect": false,
+      "misconception": "lone-pairs-do-not-push",
+      "feedback": { "en": "Ammonia is a pyramid only because its lone pair pushes the three bonds down. Without that fourth push, nothing bends the three bonds out of a plane." },
+      "whatIf": { "text": { "en": "Suppose ammonia stayed a pyramid even with its lone pair switched off. Then three shared pairs alone would bend out of a flat plane. That does not happen: boron trifluoride has three shared pairs and no lone pair, and it settles flat at 120 degrees." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Spreads flat at 120 degrees" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Opens to a 109-degree pyramid" },
+      "isCorrect": false,
+      "feedback": { "en": "A 109-degree tetrahedron needs four pushing groups. With its lone pair switched off, ammonia has only three pushing groups left." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Nitrogen always forces three identical hydrogen partners into one flat plane when no oxygen is nearby." },
+      "feedback": { "en": "Real ammonia has three identical hydrogens and no oxygen, yet it is a pyramid. It flattens here only because the lone pair stopped pushing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Three shared pairs settle at 120 degrees because hydrogen atoms attract each other across the molecule." },
+      "feedback": { "en": "The 120-degree angle comes from negative electron pairs repelling each other as far apart as possible, not from hydrogens attracting." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without the lone pair, only three shared pairs push apart, and three groups lie flat at 120 degrees." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Without its lone pair pushing, ammonia is left with only three shared pairs around nitrogen. Three groups get furthest apart in a flat triangle at 120 degrees, just like boron trifluoride."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

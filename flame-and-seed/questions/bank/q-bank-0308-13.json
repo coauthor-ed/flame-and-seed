@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0308-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "proximity-is-not-coupling",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Kabir disconnects the thread linking Ajji's waterwheel to the paperclip while the tap still runs. Where does the fall's energy go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It still lifts the clip nearby" },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "Proximity is not coupling. Without a link between the falling water and the paperclip, the clip does not move." },
+      "probe": { "en": "In Kabir's no-wheel test, the falling water carried the exact same energy as before. Without a link between the fall and the bucket, what happened to the bucket?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It turns into heat and spray" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It vanishes once disconnected" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy is never destroyed when a machine is disconnected. The falling water still releases the exact same energy as warmth and spray." },
+      "whatIf": { "text": { "en": "Suppose the falling water's energy vanished once the thread was disconnected. Then falling water with no wheel would make no warmth or splash at all, breaking energy conservation. That does not happen: just like rubbing on the marble track, the uncoupled fall turns completely into warmth and spray in the sink." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It stays stored inside the sink" },
+      "isCorrect": false,
+      "feedback": { "en": "The water does not save up its fall as reusable free energy at the bottom of the sink. Once it hits, that energy spreads into heat and noise." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without a link to a lift, the fall's energy cannot vanish and goes to waste." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "All of the tap water's fall turns into heat and spray even when the wheel and thread are connected." },
+      "feedback": { "en": "When the wheel and thread are connected, part of the fall lifts the paperclip and only the leftover share goes to heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Disconnecting the thread stops gravity from pulling on the water, so only heat and spray remain." },
+      "feedback": { "en": "Gravity still pulls the water down just as hard as before. The fall carries the exact same energy; it simply has no link to pass it to a lift." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Coupling requires a shared connection between the fall and the lift. Once the thread is disconnected, the falling water does no lifting and all of its fall spreads into heat and spray."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0801-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "copying-keeps-daughter-chromosome-count-unchanged",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A moong cell has 22 chromosomes. After copying its DNA before mitosis, how many chromosomes are in each daughter cell after division?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Eleven, half the parent set" },
+      "isCorrect": false,
+      "misconception": "mitosis-halves-chromosomes",
+      "feedback": { "en": "Because the cell copies every chromosome before mitosis, each daughter receives a full set of twenty-two chromosomes rather than eleven." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Forty-four, double the parent" },
+      "isCorrect": false,
+      "feedback": { "en": "Copying makes two joined copies of each of the twenty-two chromosomes, and mitosis cuts the joins so each daughter gets twenty-two, not forty-four." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Twenty-two, one copy of each" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Twenty-two, randomly assorted" },
+      "isCorrect": false,
+      "feedback": { "en": "Lining up in the middle ensures one copy of every chromosome goes to each daughter, rather than a random assortment that could leave duplicates or gaps." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Before mitosis, all 22 chromosomes are copied into joined pairs. Mitosis cuts the joins and pulls one copy of each chromosome into each daughter cell, keeping the count at 22."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

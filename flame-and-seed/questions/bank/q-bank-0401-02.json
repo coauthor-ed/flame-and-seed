@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0401-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "meaning-of-organic-today",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A factory makes plastic torch cases and coal-tar dyes with nothing alive. Why do chemists call them organic compounds?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They need living cells first" },
+      "isCorrect": false,
+      "misconception": "organic-needs-living-source",
+      "feedback": { "en": "Before 1828, organic meant made by living things, but Wohler's flask retired that rule. Chemists make organic molecules in flasks without any living cells." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They are built around carbon" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "They hold a special life atom" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Organic compounds use ordinary elements like carbon, hydrogen, oxygen, and nitrogen. There is no special life atom in living or factory-made compounds." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They are made of carbon only" },
+      "isCorrect": false,
+      "feedback": { "en": "Organic compounds are built around carbon, but they also contain other elements such as hydrogen, oxygen, or nitrogen. Pure carbon alone is an element, not a compound." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The word organic stuck after 1828, but its meaning changed. Today it means carbon-based compounds like plastics, dyes, and fuels, whether a living cell or a factory made them."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

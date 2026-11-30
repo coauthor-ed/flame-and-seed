@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0501-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "folding-or-flattening-boosts-supply",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A cell grows too big to feed its middle as a round sphere. What change helps feed its whole inside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Swell into a much bigger sphere" },
+      "isCorrect": false,
+      "misconception": "bigger-cell-feeds-better",
+      "feedback": {
+        "en": "Swelling into a bigger sphere makes volume grow faster than skin area, starving the middle even more."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Flatten into a disc or fold" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Seal up the outer lipid bilayer" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Sealing the outer skin blocks food and oxygen from entering at all. To stay fed, every inside spot needs to sit close to the skin."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Remove all folded inner walls" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Removing inner folds reduces surface area rather than increasing it. Folding a membrane gives more skin per unit of volume."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Flattening a cell into a disc or folding its surface into ridges increases surface area for the same volume, keeping every inside spot close to the skin."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

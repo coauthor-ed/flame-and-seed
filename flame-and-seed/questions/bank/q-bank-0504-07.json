@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0504-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "active-site-specificity-alpha-vs-beta",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Cellulose and starch share the same glucose beads, with beta vs alpha links. What happens in the starch cutter's pocket?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only alpha fits and gets bent" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both fit and cut the same way" },
+      "isCorrect": false,
+      "misconception": "same-atoms-same-properties",
+      "feedback": { "en": "Same glucose beads do not mean the same shape. Cellulose's beta link points the other way, so the starch enzyme's pocket cannot close on it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only beta fits and gets cut" },
+      "isCorrect": false,
+      "feedback": { "en": "The starch enzyme's active site is shaped for alpha links. Cellulose's flipped beta link cannot fit or get strained there." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both jam and stay stuck inside" },
+      "isCorrect": false,
+      "feedback": { "en": "Starch fits, gets bent and cut, and leaves as smaller sugars. Cellulose never fits tightly into the pocket in the first place." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "An enzyme's active site tells alpha from beta by a few degrees of shape. Starch's alpha link fits and gets strained to break, while cellulose's flipped beta link does not fit."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

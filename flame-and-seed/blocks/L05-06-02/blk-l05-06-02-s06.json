@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-06-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-06-02/blk-l05-06-02-s06.md",
+  "image": {
+    "src": "media/L05-06-02/blk-l05-06-02-s06.jpg",
+    "alt": "A bucket-shaped molecule shown empty and then full of two glowing electrons, only releasing them for the right price."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "now-the-first": {
+        "x": 0.338,
+        "y": 0.088,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "you-have-to": {
+        "x": 0.018,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

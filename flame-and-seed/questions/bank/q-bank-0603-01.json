@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-0603-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "two-letter-code-leaves-beads-unnamed",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A cell builds proteins from twenty kinds of amino acid using four mRNA letters. Why can two-letter words not name all twenty?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Two letters cannot form words" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two letters can form words on paper, but four letters taken two at a time give only sixteen pairs, which is four short of twenty."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Four beads are left unnamed" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two-letter words always overlap" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two-letter words do not have to overlap, yet even without overlap four times four gives only sixteen pairs for twenty amino acids."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Four letters give twenty pairs" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Listing every two-letter pair from A, U, G, and C gives four times four, which is sixteen pairs, leaving four amino acids with no word."
+      },
+      "probe": {
+        "en": "With four choices for the first letter and four for the second, how many distinct two-letter pairs can you write out?"
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every pair needs two different letters, so only sixteen pairs exist for twenty beads." },
+      "feedback": {
+        "en": "Same-letter pairs like AA and UU also count. Four choices in the first spot times four in the second still gives sixteen pairs in total."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Four choices for the first letter and four for the second make sixteen pairs for twenty." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each mRNA letter can appear in only four distinct pairs before running out, leaving four short." },
+      "feedback": {
+        "en": "Each letter can appear in eight spots across pairs (four first, four second). Sixteen comes from four choices times four choices."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Four mRNA letters in two-letter words make four times four, or sixteen pairs. Since proteins use twenty amino acids, four beads would have no codon."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

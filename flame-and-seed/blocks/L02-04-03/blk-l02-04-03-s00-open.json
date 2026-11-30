@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-04-03-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-04-03/blk-l02-04-03-s00-open.md",
+  "image": {
+    "src": "media/L02-04-03/open-bg.jpg",
+    "alt": "A cool hallway in the afternoon, a low stand beside a doorway."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L02-04-03/MatkaOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T09:11:10.996Z"
+  }
+}

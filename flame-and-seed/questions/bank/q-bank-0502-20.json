@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0502-20",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "ors-coupled-rehydration-order",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Balanced ORS moves water from the gut into the blood. Order the four causal steps from first to last, and set aside the two false cards."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Falling sodium drags glucose with it into the cell and out toward the blood." } },
+    { "id": "b", "text": { "en": "Blood-side sodium-potassium pumps spend ATP to keep gut-cell sodium low." } },
+    { "id": "c", "text": { "en": "Salt and glucose entering the blood pull water after them through water channels by osmosis." } },
+    { "id": "d", "text": { "en": "Low cell sodium lets gut sodium fall downhill into the gut-side sodium-glucose carrier." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Sodium ions slip directly across the bare phospholipid bilayer into the blood." } },
+    { "id": "f", "text": { "en": "Sugar molecules pump water across the gut wall on their own without sodium." } }
+  ],
+  "explanation": {
+    "en": "First the blood-side pump spends ATP to keep cell sodium low, creating a downhill sodium fall into the gut-side sodium-glucose carrier. Falling sodium drags glucose along, and salt plus glucose in the blood pull water after them by osmosis. Sodium cannot cross the bare bilayer, and sugar alone cannot pump water."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

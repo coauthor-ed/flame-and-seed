@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-01-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-02/blk-l01-01-02-s06.md",
+  "image": {
+    "src": "media/L01-01-02/blk-l01-01-02-s06.jpg",
+    "alt": "An old notebook closing beside an antique brass balance, and a fist-sized lump of black powder that a child pokes with a finger."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "lavoisier-lost-his": {
+        "x": 0.368,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "kabir-has-a": {
+        "x": 0.5,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "good-question-is": {
+        "x": 0.2,
+        "y": 0.15,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "blk-l00-01-03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L00-01-03/blk-l00-01-03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Both sprout. A seed is tougher than boiling water.",
+      "feedback": "Kabir's card: \"You cannot kill a seed with hot water.\""
+    },
+    {
+      "id": "b",
+      "text": "The boiled one sprouts late and small.",
+      "feedback": "Kabir's card: \"Heat slows things down, it does not stop them.\""
+    },
+    {
+      "id": "c",
+      "text": "The boiled seed never sprouts."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "image": {
+    "src": "media/L00-01-03/blk-l00-01-03-s02.jpg",
+    "alt": "Two moong seeds side by side in shallow water, one plump and sprouting a root, the other swollen but inert."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

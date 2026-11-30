@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "selection-needs-inheritance",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Beetles darken by sitting in the sun, but every baby is born pale. Birds eat pale ones. Will the population get darker?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No, the dark is not inherited" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, the dark ones survive" },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "The dark ones do survive, but their dark came from the sun, not from their parents. Their babies are born pale like all the others." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes, they need to be dark" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Needing a colour does not make babies born with it. Every new baby is still born pale." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes, birds make each one darker" },
+      "isCorrect": false,
+      "misconception": "individuals-evolve",
+      "feedback": { "en": "Birds only remove beetles; they do not change any. And the dark a parent gets from the sun is not passed to its young." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Selection can only work on differences that are inherited. Here the dark comes from the sun and dies with each beetle, so every new generation starts pale again."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "blk-l05-06-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-06-02/blk-l05-06-02-s01.md",
+  "image": {
+    "src": "media/L05-06-02/blk-l05-06-02-s01.jpg",
+    "alt": "Carbon atoms handing electrons not straight to oxygen but into a bucket-shaped carrier first, unlike the direct handoff in a flame."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "a-bucket-says": {
+        "x": 0.392,
+        "y": 0.272,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

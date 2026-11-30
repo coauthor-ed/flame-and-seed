@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0407-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "five-prime-vs-three-prime-ends",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Every RNA strand has two chemically different ends. What sits free at the five-prime end versus the three-prime end?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Phosphate at 5'; base at 3'" },
+      "isCorrect": false,
+      "feedback": { "en": "Bases stick out along the side of every sugar, not at the 3' end of the spine. The 3' end holds a free sugar hydroxyl." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hydroxyl at 5'; phosphate at 3'" },
+      "isCorrect": false,
+      "feedback": { "en": "That swaps the two ends. The phosphate sits on the fifth carbon of the end sugar, while the free hydroxyl sits on the third carbon." },
+      "probe": { "en": "On a nucleotide on the bench, which carbon carries the phosphate and which carries the free hydroxyl that joins the next piece?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Phosphate at 5'; hydroxyl at 3'" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Base ring at 5'; sugar at 3'" },
+      "isCorrect": false,
+      "feedback": { "en": "Bases hang off the side of the backbone like teeth on a comb. The two chain ends are a 5' phosphate and a 3' hydroxyl." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Five-prime comes first in counting, so cells always attach the heavier phosphate group there." },
+      "feedback": { "en": "The numbers 5' and 3' label specific carbons on the ribose ring, not which group weighs more." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Base rings sit on the fifth carbon and hold the phosphate group out at that end." },
+      "feedback": { "en": "Bases do not hold phosphates. The phosphate sits directly on the sugar's fifth carbon, and the free hydroxyl sits on the third carbon." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Joining 5'-phosphate to 3'-hydroxyl leaves one 5' phosphate and one 3' hydroxyl free." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Every internal link joins one nucleotide's 5'-phosphate to the next sugar's 3'-hydroxyl. That leaves a free phosphate at the 5' end and a free hydroxyl at the 3' end, giving the strand one direction."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

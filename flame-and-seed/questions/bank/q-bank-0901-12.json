@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0901-12",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "virus-weighed-on-evidence-board-boundary-case",
+  "estimatedTimeSec": 140,
+  "skin": "case",
+  "claim": {
+    "en": "A virus passes the closed-loop test for being alive."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "A virus carries a DNA or RNA tape holding recipes for its coat and copying tools." },
+      "source": { "en": "Virus card" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Inside hosts, viral tapes copy with small errors, and populations evolve to escape drugs." },
+      "source": { "en": "Virus card and Book VIII" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "A virus has no ATP-making staircase or slow fire of its own outside a cell." },
+      "source": { "en": "Virus card" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "A virus has no ribosomes or lipid wall of its own, borrowing host tools to build copies." },
+      "source": { "en": "Virus card" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Left alone in a dish with sugar and oxygen, a virus does nothing at all." },
+      "source": { "en": "Edge-card reflection" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "Most viruses are far smaller than a moong cell and cannot be seen with a school microscope." },
+      "source": { "en": "Microbe size comparison" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Carrying a tape that copies and evolves proves a virus passes the closed-loop test in full." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Some loop arrows fit and core ones are missing, so a virus sits on the boundary rather than passing." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sitting inert in sugar water proves a virus lacks a genetic tape and belongs with non-living crystals like salt." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "The missing ATP staircase and missing ribosomes and wall are what keep a virus on the boundary. If a virus carried its own slow fire, ribosomes, and wall, its loop would close on its own." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "The DNA or RNA tape and evolving copies support part of the loop, while having no ATP staircase, ribosomes, or lipid wall and sitting inert in sugar water count against passing on its own. Size under a microscope does not decide whether a loop closes."
+  },
+  "explanation": {
+    "en": "A virus has a copying tape that evolves, yet borrows its wall, slow fire, and protein-making tools from a host cell. The closed-loop model leaves it open as a boundary case."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

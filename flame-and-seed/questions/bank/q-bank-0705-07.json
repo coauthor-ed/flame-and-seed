@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0705-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "moss-height-limited-by-diffusion-without-xylem",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Mosses lack true xylem pipes and stay a centimetre or two tall. Why can a moss not grow as tall as a mango tree?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Diffusion reaches millimetres" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Diffusion moves water down" },
+      "isCorrect": false,
+      "feedback": { "en": "Diffusion spreads water from wetter soil into drier cells upward too, but it is far too slow to reach higher than a few millimetres." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Soil food stays near ground" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Plants do not pull food from soil; green cells make sugar using light and carbon dioxide. Without xylem pipes, tall shoots run out of water." },
+      "whatIf": { "text": { "en": "Suppose plants grew tall by pulling food from the soil. Then a moss anchored in rich soil would still grow tall without xylem, yet without water pipes it dries out above a centimetre." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Leaves cannot take CO2 up high" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide is all around in the air up high. Tall leaves dry out without xylem because water cannot climb there fast enough by diffusion." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without hollow xylem tubes pulled by evaporation, water creeps up only by diffusion." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water only creeps a few millimetres because living moss cells block all pores." },
+      "feedback": { "en": "Pores let gases enter, not soil water climb. Moss height is limited because diffusion alone cannot move water metres upward." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without hollow xylem tubes, water can only creep slowly through dense spongy air pockets." },
+      "feedback": { "en": "Air pockets carry gases, not rising water. Water creeps slowly from cell to cell by diffusion, which stalls within millimetres." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Without hollow xylem pipes pulled by leaf evaporation, water creeps upward only by slow diffusion. Any tissue more than a couple of centimetres up dries and dies."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

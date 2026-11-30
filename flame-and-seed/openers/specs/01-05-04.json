@@ -1,0 +1,167 @@
+{
+  "lesson": "01-05-04",
+  "name": "DentOpener",
+  "kind": "skill (SKL)",
+  "motif": "drop-dent",
+  "lighting": "day",
+  "question": "Both are elements. Why does one dent, one crumble?",
+  "hook": "The copper pot dents and rings; the sulphur lump crumbles to powder.",
+  "alt": "A store room with a stone floor in daylight, steel shelves on the wall.",
+  "aria": "Opening film. A copper pot falls to the stone floor, dents and rings. A lump of yellow sulphur falls next to it and crumbles into powder. Ajji folds her arms. The question appears: Both are elements. Why does one dent, one crumble?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian store room in plain daylight, grey steel shelves with plain sacks and tins on the back wall, a small high window at the top right. A plain smooth grey stone floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cool grey, steel blue, sack beige, daylight. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-arms-folded"
+  ],
+  "beats": [
+    [
+      0.6,
+      "a copper pot falls and lands"
+    ],
+    [
+      1.2,
+      "it dents and rings: ripples"
+    ],
+    [
+      2.6,
+      "a yellow lump falls beside it"
+    ],
+    [
+      3.2,
+      "it crumbles to powder"
+    ],
+    [
+      4.4,
+      "Ajji slides in, arms folded"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "drops",
+      [
+        560,
+        520
+      ],
+      {
+        "times": [
+          0.6
+        ],
+        "xs": [
+          0
+        ],
+        "from": 260,
+        "r": 40,
+        "tone": "warm",
+        "stay": true
+      }
+    ],
+    [
+      "ring",
+      [
+        560,
+        488
+      ],
+      {
+        "t0": 1.2,
+        "r": 110,
+        "tone": "warm"
+      }
+    ],
+    [
+      "drops",
+      [
+        800,
+        520
+      ],
+      {
+        "times": [
+          2.6
+        ],
+        "xs": [
+          0
+        ],
+        "from": 260,
+        "r": 28,
+        "tone": "gold",
+        "stay": false
+      }
+    ],
+    [
+      "pour",
+      "crumbs",
+      [
+        800,
+        508
+      ],
+      [
+        800,
+        520
+      ],
+      {
+        "on": [
+          [
+            3.2,
+            3.8
+          ]
+        ],
+        "tone": "gold",
+        "n": 12
+      }
+    ],
+    [
+      "cast",
+      "ajji-arms-folded",
+      "right",
+      {
+        "t": 4.4,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "optional: the pot as a small dented copper shape replacing the drop after it lands; a little gold heap where the lump crumbles",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      0.4,
+      600,
+      438,
+      1.3
+    ],
+    [
+      2.4,
+      780,
+      438,
+      1.3
+    ],
+    [
+      5.0,
+      680,
+      438,
+      1.2
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": -32
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0407-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-mismatched-rna-bases-fail",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "On the pairing bench, A pairs cleanly with U and G with C. Why do A and C fail to pair?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Givers face givers, not takers" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They cannot share electrons" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "Base pairing does not share electron pairs across the gap. It uses hydrogen bonds between an H giver on one edge and an O or N taker on the other." },
+      "probe": { "en": "In Book 2 and on this bench, what kind of pull links two paired bases across their edges, compared with a shared-electron bond inside a molecule?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both are large two-ring bases" },
+      "isCorrect": false,
+      "feedback": { "en": "A has two rings, while C is a smaller one-ring base. Size is not why A and C clash; their hydrogen-bond givers and takers do not line up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Their ribose sugars push apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribose sits on the outside spine and is identical on A, G, C, and U. Whether two bases pair depends on matching edge groups and base size." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Givers and takers on A and C repel because paired bases must lock together with ionic charges." },
+      "feedback": { "en": "Base pairs are held by weak hydrogen bonds, not ionic charges; A and C fail because givers face givers or sit at the wrong spacing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Hydrogen bonds need a giver facing a taker, whereas A and C line up givers against givers." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every base edge has a fixed magnetic pole, so A and C push away at the wrong edge." },
+      "feedback": { "en": "Base pairing is not magnetism; hydrogen bonds fail between A and C because their hydrogen givers and O or N takers do not match up." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Base pairing comes from matching hydrogen-bond edges: a hydrogen giver on one base must face an oxygen or nitrogen taker on the other at the right spacing. A and C put givers facing givers or takers facing takers, so no stable pair holds."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

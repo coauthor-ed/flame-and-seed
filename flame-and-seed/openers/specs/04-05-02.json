@@ -1,0 +1,97 @@
+{
+ "lesson": "04-05-02",
+ "kind": "biochemistry (L04)",
+ "name": "BeadsOpener",
+ "motif": "thread-beads",
+ "lighting": "day",
+ "question": "How many proteins can twenty beads make?",
+ "hook": "Beads of many colours drop onto a string until it reaches across the counter; then their order keeps changing.",
+ "alt": "A bead shop in the late morning, a plain wooden counter with jars of plain coloured beads on shelves at the left.",
+ "aria": "Opening film. Coloured beads fall onto a string one after another, in a scrambled order, and the string grows across the counter. Kabir shrugs. The question appears: How many proteins can twenty beads make?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A colourful Indian bead shop at noon, shelves with jars of plain coloured beads on the left wall, a doorway of bright light on the right. A plain wooden shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, marigold, sky blue, leaf green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "a bare string on the counter"
+  ],
+  [
+   1.0,
+   "beads drop on one by one"
+  ],
+  [
+   5.5,
+   "the string reaches across the width"
+  ],
+  [
+   5.0,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    1010,
+    380
+   ],
+   {
+    "t0": 6.0,
+    "r": 130,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a string of 36 round beads (r 16) in six tones (leaf, water, gold, flame, warm, lite) in a scrambled order along y 520 from x 330 to x 1010; beads are added one after another from 1.0 to 5.5 s, each dropping in from 40 px above with a tiny bounce",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   6.5,
+   672,
+   384,
+   1.0
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -140
+}

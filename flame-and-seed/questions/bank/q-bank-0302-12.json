@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0302-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "real-atom-masses-vs-equal-mass-world",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Compare the real world (H = 1, C = 12, O = 16) with Kabir's equal-mass world where every atom has relative mass 1. Fill in what each world predicts for these four checks."
+  },
+  "columns": [
+    {
+      "id": "real",
+      "label": { "en": "Real atom masses" },
+      "note": { "en": "Each element has its real relative atomic mass: H = 1, C = 12, O = 16." }
+    },
+    {
+      "id": "equal",
+      "label": { "en": "Equal-mass world" },
+      "note": { "en": "Every atom of every element has the same relative atomic mass of 1." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Weighing a pure bag of one substance and dividing by one molecule's mass still counts its molecules." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "One mole of water (H2O) weighs 18 g on the balance." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "One mole of carbon atoms and one mole of oxygen atoms have the exact same mass." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "A 5-atom methane molecule (CH4) outweighs a 3-atom carbon dioxide molecule (CO2)." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "real": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" },
+    "equal": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "real": { "en": "With real unequal atomic masses, counting by weighing works for any pure substance, one mole of water weighs 18 g, oxygen atoms outweigh carbon atoms, and 3-atom CO2 (44) outweighs 5-atom CH4 (16)." },
+    "equal": { "en": "If every atom weighed 1, counting by weighing would still work, yet one mole of water would weigh 3 g, carbon and oxygen moles would weigh the same, and 5-atom CH4 (5) would outweigh 3-atom CO2 (3)." }
+  },
+  "explanation": {
+    "en": "Counting by weighing only needs every molecule of a pure substance to weigh the same, so it works in both worlds. The actual molar masses and which molecule outweighs another depend on the real unequal masses of atoms."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

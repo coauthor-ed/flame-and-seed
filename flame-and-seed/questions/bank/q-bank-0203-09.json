@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0203-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "h-bond-between-not-inside",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In a drop of water, where does a hydrogen bond act, and how does it compare with a covalent O-H bond?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Between molecules, much weaker" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Inside one molecule, same grip" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "The O-H bond inside one water molecule is a covalent shared pair, not a hydrogen bond. A hydrogen bond pulls a hydrogen on one molecule toward an oxygen on a neighbour, and it is much weaker." },
+      "probe": { "en": "When water pours from a cup or spills off a coin, do water molecules break into separate H and O atoms, or do whole molecules slide past each other?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Between molecules, far stronger" },
+      "isCorrect": false,
+      "feedback": { "en": "A hydrogen bond is the strongest pull between molecules, yet it is still far weaker than a covalent shared pair inside a molecule. Whole water molecules easily slide past each other when water flows." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Inside one molecule, rigid rod" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "Neither covalent bonds nor hydrogen bonds are rigid rods. A hydrogen bond is a much weaker electrical pull between neighbouring water molecules, not a stick inside one molecule." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water molecules have no shared electrons inside them, so the only pull left acts weakly between neighbours." },
+      "feedback": { "en": "Each water molecule is held together inside by two strong covalent O-H shared pairs. Hydrogen bonds act on top of those, between neighbouring molecules." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because hydrogen is the lightest atom, any bond involving hydrogen is always weaker than oxygen bonds." },
+      "feedback": { "en": "An O-H covalent bond inside water involves hydrogen and is very strong. A hydrogen bond is weaker because it links partial charges between neighbours, not a shared pair." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "It links a positive H corner to a neighbour's negative O corner, without sharing an electron pair." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A hydrogen bond pulls the slightly positive hydrogen of one water molecule toward the slightly negative oxygen of a neighbour. Because it acts between partial charges rather than sharing an electron pair, it is far weaker than an O-H covalent bond."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

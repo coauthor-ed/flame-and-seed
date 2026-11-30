@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0103-12",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "neutral-atom-balance",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An ordinary atom holds positive protons in its centre, yet its overall charge is zero. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Neutrons cancel out the protons" },
+      "isCorrect": false,
+      "feedback": { "en": "Neutrons carry no electric charge at all, so they cannot cancel positive protons. Only negative electrons cancel the protons' positive charge." },
+      "probe": { "en": "When you added a neutron to hydrogen in the atom builder, what happened to the charge reading? Which particle brought the charge back to zero?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Equal electrons and protons" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Charge hides in the empty space" },
+      "isCorrect": false,
+      "feedback": { "en": "Empty space cannot hide or erase electric charge. The protons' positive charge is cancelled only because the atom has the same number of negative electrons." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Electrons sit on the protons" },
+      "isCorrect": false,
+      "misconception": "electrons-in-nucleus",
+      "feedback": { "en": "Electrons do not sit on the protons inside the nucleus; they stay far outside it. Even from outside, an equal number of negative electrons cancels the protons' positive charge." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each negative electron cancels one positive proton, so equal numbers leave zero total charge." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Electrons and protons have the exact same mass, so equal numbers cancel out charge." },
+      "feedback": { "en": "Electrons weigh about one two-thousandth of a proton, not the same mass. Their charges still cancel one-to-one because each carries the same size of opposite charge." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every neutral atom must hold equal numbers of protons, neutrons and electrons to balance." },
+      "feedback": { "en": "Neutrons carry no charge at all; they add mass to the nucleus, not electric charge. Only equal numbers of protons and electrons are needed for zero charge." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every proton is positive and every electron is negative, while neutrons carry no charge. A whole atom reads zero charge because it has equal numbers of electrons and protons."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0101-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sugar-water-is-a-mixture",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Meena dries sugar water slowly in the sun. The same sugar she stirred in is left behind. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Sugar was gone until it dried"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sugar never went. The water tasted sweet the whole time, and drying only took the water away."
+      },
+      "misconception": "mass-lost-when-dissolving"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Heat broke a sugar compound"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Breaking a compound gives new stuff. Here the same sugar came back, so nothing had been joined."
+      },
+      "misconception": "mixture-is-compound"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The sun's heat made new sugar"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The crystals look different from the clear liquid, but they are the same sugar, with the same look and taste. Nothing new was made."
+      },
+      "misconception": "physical-chemical-by-looks"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The two were only mixed"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Drying only took the water away, and the same sugar was left. A mixture can be un-mixed like this, so sugar and water were only mixed, not joined."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

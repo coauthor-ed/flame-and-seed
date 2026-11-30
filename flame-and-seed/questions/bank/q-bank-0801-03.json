@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0801-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-base-pairing-forces-semi-conservative-copying",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "During DNA copying, enzymes unzip the helix and pair new bases on each strand. What do the strands do next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "New strands stay with templates" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Old strands rejoin as one helix" },
+      "isCorrect": false,
+      "misconception": "replication-keeps-old-helix-intact",
+      "feedback": { "en": "No enzyme peels the two new strands away so the old strands can rejoin. Each new strand stays paired with its old template." },
+      "whatIf": { "text": { "en": "Suppose the two old strands rejoined as one helix after copying. Then after one division in light nitrogen you would see one heavy band and one light band, yet real tubes show only one halfway band." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Old strands snap into patches" },
+      "isCorrect": false,
+      "feedback": { "en": "Each old strand stays intact from end to end while guiding base pairing, rather than snapping into patches." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "New strands break into pieces" },
+      "isCorrect": false,
+      "feedback": { "en": "Each new strand forms one continuous partner along its template strand, producing two full daughter helices." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Template strands trap new bases because light nitrogen pulls twice as hard." },
+      "feedback": { "en": "Light and heavy nitrogen do not pull strands apart or together. Base pairing simply leaves each new strand attached to its template." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Unzipped old strands act as templates because newly made DNA strands carry no base letters of their own." },
+      "feedback": { "en": "New strands are built from base letters paired to the template. Each stays with its template because no enzyme peels them off to pair together." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Unzipped old strands act as templates, and no enzyme peels new strands off to pair together." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Base pairing builds each new strand directly onto an unzipped old strand, and no enzyme peels the new strands away. That leaves every daughter helix half old and half new."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

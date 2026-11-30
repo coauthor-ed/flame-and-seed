@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0508-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "liver-rebuilds-glucose-from-lactate-not-ethanol",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "The liver can turn muscle lactate back into glucose, whereas it cannot rebuild glucose from ethanol. What key difference allows that?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lactate gained an extra carbon" },
+      "isCorrect": false,
+      "feedback": { "en": "Lactate keeps the same three carbons that pyruvate had. It does not gain a fourth carbon to become glucose." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ethanol lost all three carbons" },
+      "isCorrect": false,
+      "feedback": { "en": "Ethanol still has two carbons left, not zero. Only one carbon of pyruvate left as carbon dioxide gas when ethanol formed." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Lactate kept all three carbons" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ethanol never came from pyruvate" },
+      "isCorrect": false,
+      "feedback": { "en": "Ethanol also starts from pyruvate in yeast, just like lactate in muscle. The difference is that yeast drops one carbon as gas before forming ethanol." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "explanation": {
+    "en": "Pyruvate has three carbons, and lactate keeps all three so the liver can join two lactates back into six-carbon glucose. Ethanol has only two carbons because one was lost as carbon dioxide."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

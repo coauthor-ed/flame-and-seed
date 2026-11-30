@@ -1,0 +1,32 @@
+{
+  "id": "blk-l04-02-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-02-04/blk-l04-02-04-s06.md",
+  "image": {
+    "src": "media/L04-02-04/blk-l04-02-04-s06.jpg",
+    "alt": "A tin of solid white ghee and a bottle of golden mustard oil side by side, with a red oxygen sphere hanging on the end of a carbon chain above them."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-puts-a": {
+        "x": 0.143,
+        "y": 0.286,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "the-next-rung": {
+        "x": 0.117,
+        "y": 0.067,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

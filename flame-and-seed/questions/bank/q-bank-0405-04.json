@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0405-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "all-oily-world-milk-and-folding",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In Kabir's all-oily world, every one of the twenty amino acids carries an oily hydrocarbon side chain instead of four different personalities. What happens to the chains of amino-acid beads in milk inside that world, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Milk turns clear and dissolves evenly, because oily chains mix smoothly with water whenever all twenty side chains match." },
+      "isCorrect": false,
+      "feedback": { "en": "Matching oily side chains do not help chains dissolve in water. Without polar or charged side chains, water squeezes the oily chains right out as grease." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water actively repels the oily chains away, pushing them into tidy folded paneer cubes that sink to the bottom." },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively push oil away, and all-oily chains cannot fold into paneer. Water pulls strongly on itself, squeezing the oily chains out into a flat layer of grease." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The chains still fold into working shapes, because the shared core alone decides how each chain curls up in water." },
+      "isCorrect": false,
+      "feedback": { "en": "The shared core is the same on every bead, so it cannot tell one part of a chain from another. Folding needs differing side chains, not twenty identical oily ones." },
+      "whatIf": { "text": { "en": "Suppose the shared core alone decided how a protein chain folded in water. Then every chain of the same length would fold into the exact same shape regardless of its side chains. That does not happen: turning every side chain oily makes milk's chains collapse into grease with no fold at all." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water pulls on itself and squeezes the chains into grease on top, and nothing folds without differing side chains." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oily chains float into grease because every hydrocarbon is lighter than water, and without sulphur bridges no chain can fold." },
+      "feedback": { "en": "Density alone does not squeeze chains into grease, and proteins can fold without sulphur bridges. Water pulls on itself to squeeze out oily chains, and folding needs beads with differing personalities." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "With no polar or charged side chains, all twenty shared cores turn nonpolar, so water squeezes them to the top." },
+      "feedback": { "en": "The shared amine and carboxyl core stays the same on every bead. What changes in Kabir's world is that every side chain is oily, so water squeezes the chains out and nothing can fold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With no polar or charged side chains, water squeezes the chains out, and identical beads cannot fold." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "With only oily side chains and no polar or charged ones, water pulls on itself and squeezes the milk chains out into a layer of grease. Folding also fails because a working shape needs beads with different personalities."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

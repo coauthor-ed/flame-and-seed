@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-06-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-06-02/blk-l05-06-02-s00-open.md",
+  "image": {
+    "src": "media/L03-07-01/open-bg.jpg",
+    "alt": "A courtyard laundry stone in the morning, a flat washing stone."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-06-02/CarrierOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0407-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "hairpin-folding-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Put these four steps of an RNA strand folding into a working tool in order, first to last. Set aside any card that does not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "The flexible strand bends back so the two matching stretches face each other in opposite directions." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The folded hairpins form a specific three-dimensional pocket or arm that can carry or cut molecules." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A single RNA strand carries two matching stretches separated by a middle run of bases." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen bonds zip the facing A-U and G-C bases into a stem while the middle run stays an unpaired loop." }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Base rings break off the sugar-phosphate backbone so they can float across to find partners." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Every base in the strand pairs with its neighbour along the spine to form a straight flat ribbon." }
+    }
+  ],
+  "explanation": {
+    "en": "Two reverse-matching stretches on one strand bend back to face in opposite directions. Hydrogen bonds zip the stem around a loop, forming a working 3D shape. Bases stay attached to the spine, and neighbours along a straight spine cannot pair."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

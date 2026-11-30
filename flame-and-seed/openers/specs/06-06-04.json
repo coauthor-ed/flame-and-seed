@@ -1,0 +1,99 @@
+{
+ "lesson": "06-06-04",
+ "kind": "biology (L05)",
+ "name": "PickSwitchesOpener",
+ "motif": "set-switches",
+ "lighting": "day",
+ "question": "How can one tape make muscle and nerve?",
+ "hook": "A row of switches is set one way for muscle and another way for nerve.",
+ "alt": "A wooden toy workshop in the morning, a plain wooden workbench under a big window.",
+ "aria": "Opening film. One letter tape lies on the ledge with eight small switches standing on it, and two lamps hang above, a warm one and a blue one. The switches flip into one pattern and the warm lamp lights. Then they flip into a different pattern: the warm lamp dims and the blue lamp lights. The tape itself never changes. Kabir cups his hands. The question appears: How can one tape make muscle and nerve?",
+ "backdropFrom": "media/L04-01-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian wooden-toy workshop in the morning, a big window with soft light on the left, shelves of plain unpainted wooden blocks on the back wall at the far right. A plain wooden workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: honey wood, cream, sky blue, leaf green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-cupped"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a row of switches"
+  ],
+  [
+   1,
+   "one pattern, the warm lamp lights"
+  ],
+  [
+   3,
+   "a different pattern, the cool lamp lights"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands cupped"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    426
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-cupped",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a row of eight small switches (lite) at y 500 from x 420 to x 920; at 1.0 s the pattern up-down-up-up-down-down-up-down is set and a warm lamp (r 30) lights at [540,340]; at 3.0 s they flip to the opposite pattern and a water lamp lights at [800,340] while the warm one dims",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 46,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

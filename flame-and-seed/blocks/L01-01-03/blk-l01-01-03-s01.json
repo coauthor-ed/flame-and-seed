@@ -1,0 +1,44 @@
+{
+  "id": "blk-l01-01-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-03/blk-l01-01-03-s01.md",
+  "image": {
+    "src": "media/L01-01-03/blk-l01-01-03-s01.jpg",
+    "alt": "A row of kitchen items on a table: salt, sugar, an iron nail, a glass of water, a jar of mixed dal and rice, a balloon, and burned steel wool."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "which-of-these": {
+        "x": 0.342,
+        "y": 0.022,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "kabir-points-at": {
+        "x": 0.095,
+        "y": 0.115,
+        "w": 0.769,
+        "h": 0.769
+      },
+      "and-the-water": {
+        "x": 0.21,
+        "y": 0.5,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "kabir-hesitates-water": {
+        "x": 0.022,
+        "y": 0.022,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

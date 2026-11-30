@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-01-01/blk-l03-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-03/title-card.jpg",
+    "alt": "Title card for Book III, The Blaze: cut lemons and a corked bottle on a sunny kitchen counter."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L03-01-01/BlazeOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

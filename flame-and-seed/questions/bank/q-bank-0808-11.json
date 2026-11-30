@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0808-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "predator-beetle-is-consumer-not-decomposer",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A bottle beetle walks on soil and hunts snails, leaving fallen leaves untouched. Why is it a consumer, not a decomposer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Decomposers must be microscopic" },
+      "isCorrect": false,
+      "feedback": { "en": "Size is not the test. Decomposers are defined by what they eat: dead matter, which they break down and return to the soil." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Beetles release no carbon gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Beetles breathe out carbon dioxide like every living eater. Role in the web depends on the food, not on the gas." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It eats live prey, not the dead" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soil animals cannot touch leaves" },
+      "isCorrect": false,
+      "feedback": { "en": "Some soil animals do chew dead leaves. This beetle is a consumer because it hunts living snails, not because of where it walks." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A decomposer feeds on dead leaves and wastes and returns their atoms to the soil. A beetle that hunts live snails is a consumer."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0702-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "action-potential-uses-stored-gradient-downhill",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "When voltage-gated sodium channels snap open at threshold, sodium floods inward in one millisecond. What drives that sudden inward rush?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "ATP-driven pumps pull it inside" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium-potassium pumps actually push sodium outward using ATP. During the spike, open channels simply let piled-up sodium rush downhill inside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Outward potassium drags it in" },
+      "isCorrect": false,
+      "feedback": { "en": "Potassium gates open slightly later to reset the voltage. Sodium rushes in on its own steep gradient and the negative inside." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stored gradients drive it in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Channels pump sodium uphill" },
+      "isCorrect": false,
+      "misconception": "channels-push-uphill",
+      "feedback": { "en": "Channels never pump ions uphill. Pumps spent ATP earlier to pile sodium outside, so opening channels lets sodium rush downhill into the cell." },
+      "whatIf": { "text": { "en": "Suppose voltage-gated channels pumped sodium uphill on their own. Then a resting neuron would need no ATP pumps to build gradients first, yet turning pumps off flattens the battery and stops every wave." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Opening channels lets ions rush downhill because pumps already piled sodium outside." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sodium rushes inward because voltage-gated channels burn one ATP per ion passing inside." },
+      "feedback": { "en": "Channels are passive tubes that spend zero ATP when open. The ATP was spent earlier by pumps building the stored sodium gradient." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Stored sodium rushes inward because potassium channels pump sodium inside at rest." },
+      "feedback": { "en": "Potassium channels only let potassium leak downhill. Pumps built the outward sodium pile so sodium rushes in when sodium gates open." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At rest, pumps spend ATP to keep sodium crowded outside and the inside negative. When voltage-gated sodium channels snap open at threshold, sodium floods downhill into the cell using that stored gradient."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

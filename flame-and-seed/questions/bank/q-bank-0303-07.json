@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0303-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "oxidation-and-reduction-always-paired",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "When an iron nail sits in blue copper sulphate, iron atoms lose electrons as they dissolve, and pink copper coats the nail. Kabir says iron was oxidised, and nothing was reduced because no oxygen was involved. What is wrong with Kabir's statement?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every lost electron must land somewhere: copper ions gained them and were reduced." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "No oxidation happened at all, because no oxygen gas joined the nail in the liquid." },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Oxidation is losing electrons, not joining with oxygen. Iron atoms lost electrons, so iron was oxidised even with no oxygen gas involved." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nothing is wrong: iron atoms can lose electrons alone without anything gaining them." },
+      "isCorrect": false,
+      "misconception": "oxidation-without-reduction",
+      "feedback": { "en": "An electron that leaves one atom must arrive at another. Here, copper ions took the electrons iron gave up and turned into pink copper metal." },
+      "whatIf": { "text": { "en": "Suppose iron atoms could drop electrons into nothing without another particle taking them. Then sodium heated in an empty jar with no gas would keep losing electrons and burning too. It does not: in an empty jar, the burning stops." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Copper ions were oxidised too, because both metals changed their look in the beaker." },
+      "isCorrect": false,
+      "feedback": { "en": "Changing look does not mean oxidation. Copper ions gained electrons to become copper metal, and gaining electrons is reduction." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Copper ions were reduced because the blue liquid holds dissolved oxygen that stripped electrons off the copper ions." },
+      "feedback": { "en": "Reduction means gaining electrons, not losing them to oxygen. Copper ions gained the electrons that came from iron." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every electron that leaves one atom must arrive at another, so oxidation and reduction always happen as a pair." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Copper ions were reduced just because two metals met in water, and one metal always turns pink." },
+      "feedback": { "en": "The coating happens because copper ions take electrons from iron; a copper nail in iron sulphate gives no coating at all." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Oxidation and reduction always happen together because an electron leaving one atom must land on another. Iron lost electrons (oxidised), and copper ions gained them to coat the nail as pink copper (reduced)."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

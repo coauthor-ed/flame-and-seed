@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0502-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "turgor-balances-osmosis-with-fence",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A plant root cell and a red blood cell sit in pure water. Why does only the blood cell burst?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Root fence stops water entry" },
+      "isCorrect": false,
+      "misconception": "cell-wall-controls-entry",
+      "feedback": { "en": "The outer cellulose fence lets water walk straight through. Water enters the root cell freely until outward pressure against the fence balances the pull." },
+      "whatIf": { "text": { "en": "Suppose the cellulose fence blocked water from entering the root cell. Then a wilted plant watered at its roots could never firm up again. That does not happen: water enters freely until fence pressure balances the inward pull." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Blood cell lacks water gates" },
+      "isCorrect": false,
+      "feedback": { "en": "Even without water channels, water crosses a bare lipid bilayer. The blood cell bursts because it has no rigid fence to push back." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Blood cell pumps salt inward" },
+      "isCorrect": false,
+      "feedback": { "en": "A blood cell in pure water is already saltier inside than outside. It bursts because it has no rigid fence to resist swelling, not from pumping salt in." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Root fence resists swelling" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Cellulose fibres stretch wide like a rubber bag to hold extra water safely without tearing." },
+      "feedback": { "en": "Cellulose does not stretch wide like rubber. It stays rigid and pushes back against the inner skin to stop more water entering." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Rigid outer walls block water molecules at the surface once the cell starts touching pure water." },
+      "feedback": { "en": "The cellulose fence never blocks water at the surface. Water keeps entering until outward pressure balances the inward osmotic pull." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pushing against the rigid fence builds pressure that balances the inward osmotic pull." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Water enters both cells by osmosis in pure water. The root cell's rigid cellulose fence resists stretching so turgor pressure stops swelling, while the blood cell has no fence and bursts."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

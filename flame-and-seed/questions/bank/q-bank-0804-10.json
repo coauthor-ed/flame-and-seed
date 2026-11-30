@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0804-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "abo-codominance-and-surface-sugars",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In ABO blood groups, an AB person shows both A and B traits fully. What puts those traits on red cells?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One allele blends both sugars" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither allele makes a mixed sugar. Allele A places the A sugar on red cells, and allele B places a separate B sugar alongside it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each allele stores a blood cell" },
+      "isCorrect": false,
+      "misconception": "gene-holds-trait-directly",
+      "feedback": { "en": "Genes never store finished cells. Each allele carries the recipe for an enzyme that attaches its own sugar marker onto red blood cells." },
+      "probe": { "en": "In the blood-cell simulation, what did flipping the AB box actually show on the surface of each red blood cell?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both alleles add surface sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sugar from food coats the cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Diet does not set ABO blood groups. Your A and B alleles direct enzymes inside your own cells to attach A and B sugars to red cell surfaces." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Both alleles work together to build one mixed halfway sugar that sits on every red cell." },
+      "feedback": { "en": "AB blood is codominant, not intermediate. Every red cell carries distinct A sugars and distinct B sugars rather than one halfway sugar." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Half the red blood cells carry only the A surface sugar while the other half carry only B." },
+      "feedback": { "en": "Every red blood cell precursor reads both alleles, so each individual red cell displays both A and B surface sugars." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Allele A puts one sugar on every red cell and allele B puts another beside it." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In codominance, both alleles are expressed fully at once. An AB person's A allele adds A sugar and B allele adds B sugar onto the surface of every red blood cell."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

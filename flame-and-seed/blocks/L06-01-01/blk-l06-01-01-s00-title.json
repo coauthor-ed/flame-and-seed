@@ -1,0 +1,20 @@
+{
+  "id": "blk-l06-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-01-01/blk-l06-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-06/title-card.jpg",
+    "alt": "Title card for Book VI, The Tape: a window at night over a town with a long line of street lights."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L06-01-01/TapeOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

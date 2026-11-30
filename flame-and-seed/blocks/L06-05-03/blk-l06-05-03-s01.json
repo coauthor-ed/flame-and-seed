@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-05-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-05-03/blk-l06-05-03-s01.md",
+  "image": {
+    "src": "media/L06-05-03/blk-l06-05-03-s01.jpg",
+    "alt": "A single gene's raw copy spliced two different ways, producing two visibly different clean ribbons from the same starting material."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "splicing-says-kabir": {
+        "x": 0.188,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "splicing-done-more": {
+        "x": 0.287,
+        "y": 0.317,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

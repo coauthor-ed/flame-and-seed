@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-03-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-01/blk-l02-03-01-s06.md",
+  "image": {
+    "src": "media/L02-03-01/blk-l02-03-01-s06.jpg",
+    "alt": "A water molecule with its bonds shaded from red to blue next to an oil chain of even grey bonds, and a carbon dioxide molecule on a screen."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-has-spotted": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "ajji-looks-at": {
+        "x": 0,
+        "y": 0.172,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

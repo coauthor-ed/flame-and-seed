@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0806-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "narrower-drawer-shares-more-inherited-traits",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A cat and a tiger share a family; a tiger and a frog share a kingdom. Which pair shares more?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tiger and frog, wider drawer" },
+      "isCorrect": false,
+      "feedback": { "en": "A wider drawer such as kingdom holds many different classes, so its members share fewer inherited features." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cat and tiger, narrower drawer" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both share the same features" },
+      "isCorrect": false,
+      "feedback": { "en": "As drawers narrow from kingdom to family to genus, members share more inherited traits from a more recent ancestor." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither, drawers hold no traits" },
+      "isCorrect": false,
+      "feedback": { "en": "Each nested drawer is defined by shared inherited traits, and narrower drawers add more shared features." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Family is a narrower drawer than kingdom, so a cat and a tiger share a more recent ancestor and more inherited features than a tiger and a frog."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

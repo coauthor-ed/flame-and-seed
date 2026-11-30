@@ -1,0 +1,99 @@
+{
+ "lesson": "08-06-04",
+ "kind": "biology (L05)",
+ "name": "WhaleFishOpener",
+ "motif": "wrong-drawer",
+ "lighting": "day",
+ "question": "What if we file a whale with fish?",
+ "hook": "A whale will not fit the fish drawer and slides into the mammal drawer.",
+ "alt": "A seaside rock ledge at sunrise, a flat rock shelf across the width.",
+ "aria": "Opening film. On the rock ledge by the sea stand two drawers: one marked with fish, one marked with a cow. A whale glides to the fish drawer and jams in its narrow slot with a red flash. It backs out, glides on to the cow drawer, slides in, and blows a spout of air. Kabir shrugs. The question appears: What if we file a whale with fish?",
+ "backdropFrom": "media/L02-03-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet seashore at sunrise, a calm sea and a pale pink sky behind, a few smooth boulders at the far left. A plain flat rock shelf runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sea blue, pink, sand, sunrise gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-shrug"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a whale and a fish drawer"
+  ],
+  [
+   2.6,
+   "it does not fit"
+  ],
+  [
+   3.8,
+   "it fits the other drawer"
+  ],
+  [
+   4.8,
+   "Kabir slides in, shrugging"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    282
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-shrug",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a whale shape (water, 200 wide) at [450,470] sliding right; a drawer with a fish-shaped hole (leaf) at [760,430] where it jams at 2.6 s with a flame flash; it slides on to a drawer with a small heart (warm) at [900,520] and fits at 3.8 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   320.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   320.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -118,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

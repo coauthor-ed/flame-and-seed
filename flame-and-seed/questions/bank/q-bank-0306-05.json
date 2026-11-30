@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0306-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-hump-exists-bond-breaking",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Burning petrol is strongly downhill in energy. Why must colliding molecules still climb a hump before falling to products?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Old bonds cost energy to break" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Breaking old bonds gives energy" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Breaking any chemical bond always costs energy; energy is released only afterwards when the new bonds in carbon dioxide and water form." },
+      "probe": { "en": "Think back to the bond ledger from Module 4. How did pulling apart the starting fuel and oxygen bonds affect the energy account before any new bonds formed?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Products sit higher than petrol" },
+      "isCorrect": false,
+      "feedback": { "en": "Burning petrol is strongly downhill, so the products sit much lower on the Hill than petrol and oxygen. The climb comes before the fall." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Matches supply the fire's heat" },
+      "isCorrect": false,
+      "misconception": "spark-supplies-reaction-energy",
+      "feedback": { "en": "A match supplies only a tiny start to lift a few collisions over the hump. Almost all the fire's heat comes from forming the new product bonds." },
+      "whatIf": { "text": { "en": "Suppose a match supplied all the energy of a fire. Then the fire would go out the moment the match died. That does not happen: once started, a wood pile keeps burning on its own heat for an hour." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Breaking old bonds costs more energy than new bonds pay back, so the fire stays uphill." },
+      "feedback": { "en": "Burning petrol is downhill overall: forming the new bonds pays back far more energy than breaking the old bonds cost." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Old bonds only break while a lit match stays right under the petrol the whole time." },
+      "feedback": { "en": "Once the first few collisions cross the hump, the heat released by forming new bonds breaks the next bonds without the match." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Fuel and oxygen bonds must pull apart first, so the path climbs before new bonds release heat." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "To turn petrol and oxygen into carbon dioxide and water, the starting bonds must break first, and breaking any bond costs energy. That upfront cost creates the activation-energy hump before forming new bonds pays back far more energy."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0803-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "crossing-over-frees-useful-allele-from-harmful-neighbour",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A helpful spelling sits next to a harmful spelling on one chromosome. Can a gamete ever carry the helpful one without the harmful?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: one chromosome stays whole" },
+      "isCorrect": false,
+      "misconception": "chromosomes-stay-bundled-by-parent",
+      "feedback": { "en": "Chromosomes do not stay whole forever. Before the first division, paired chromosomes can swap matching stretches and separate linked spellings." },
+      "whatIf": {
+        "text": { "en": "Suppose each chromosome always stayed whole forever. Then a helpful spelling next to a harmful one could never separate, yet in Kabir's simulation turning crossing over on frees them." }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: line-up alone splits them" },
+      "isCorrect": false,
+      "feedback": { "en": "Independent line-up moves an entire chromosome as one piece, so it cannot separate two spellings sitting on the same chromosome." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: crossing over swaps parts" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: linked spellings never part" },
+      "isCorrect": false,
+      "feedback": { "en": "Paired chromosomes regularly break and rejoin at matching spots during meiosis, allowing spellings on the same chromosome to part ways." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "During crossing over, enzymes cut out the harmful spelling and discard it, leaving the helpful one alone." },
+      "feedback": { "en": "Crossing over never throws away genes. It exchanges matching segments between partner chromosomes so every gamete still receives a complete set." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Paired chromosomes swap matching stretches, placing the helpful spelling onto the partner thread." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Crossing over copies the helpful spelling onto an extra chromosome with no partner needed." },
+      "feedback": { "en": "Crossing over makes no extra chromosomes. It swaps matching pieces between the two chromosomes of an existing homologous pair." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "During meiosis, homologous pairs swap matching stretches by crossing over. That swap can separate a helpful spelling from a harmful neighbour onto the partner chromosome."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

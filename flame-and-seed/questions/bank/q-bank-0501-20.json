@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0501-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "two-ways-to-fail-size-vs-soap",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In the Lens sim, Kabir builds two cells: one the size of a mango using phospholipids, and another normal-sized cell using single-tailed soap. Neither survives as a living cell. Why do both fail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both fail to enclose water at all, while soap and phospholipids alike dissolve as separate molecules instead of gathering into stable lipid walls." },
+      "isCorrect": false,
+      "misconception": "polar-group-beats-any-tail",
+      "feedback": { "en": "Long oily tails outweigh a single polar head, so neither dissolves singly. Soap packs into solid balls, while phospholipids form a bilayer whose core starves at mango size." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The mango cell bursts from excess water entering its skin, while soap builds a hollow bilayer bubble that leaks every dissolved ion straight back out." },
+      "isCorrect": false,
+      "misconception": "one-tail-makes-bilayer",
+      "feedback": { "en": "Single-tailed soap cannot make a hollow bilayer bubble at all; it forms solid balls with no inside. Meanwhile, the mango cell dies because diffusion cannot feed its core." },
+      "whatIf": {
+        "text": { "en": "Suppose single-tailed soap built a hollow bilayer bubble around water. Then cutting open the soap cell in the sim would show a watery room inside, yet soap makes solid balls with no interior." }
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both cells trap excess oxygen at their centres, while single-tailed soap forms flat bilayer sheets that stay open and refuse to seal into bubbles." },
+      "isCorrect": false,
+      "feedback": { "en": "The mango cell's core runs out of oxygen rather than trapping too much, and soap makes solid balls instead of flat bilayer sheets." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The mango cell builds a bilayer whose core starves, while single-tailed soap packs into solid grease balls with no water room inside." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water molecules actively repel lipid tails into tight clumps so soap forms solid balls, while a mango-sized cell's thick skin blocks all incoming oxygen." },
+      "feedback": { "en": "Water pulls on itself rather than repelling oil, and oxygen crosses a thin bilayer quickly; distance to the core is what defeats the mango cell." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Diffusion fails only when surface area grows faster than volume, while soap molecules lack any polar head to face water." },
+      "feedback": { "en": "Volume grows as the cube while surface grows only as the square, and soap does have a charged head, though its single tail packs into a solid ball." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Soap's one tail packs into a solid ball with no room inside, while a mango cell's centre lies far past diffusion's reach." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A living cell needs both an aqueous room inside and a small size that diffusion can feed. Single-tailed soap packs into solid balls with no inside, while a mango-sized cell dies at its core."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

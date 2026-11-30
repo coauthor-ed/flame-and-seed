@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0501-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "topicId": "organelles-share-bilayer-wall",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "Inside a root cell, the kernel, acid bag, and power plant run different chemistries. What wraps each of these rooms?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A cellulose fence round each" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only the outside of a plant cell has a cellulose fence. Inside, each organelle is wrapped in a phospholipid bilayer."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A sheet of pure solid protein" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Organelles are not wrapped in solid protein shells. Their walls are made of the same flexible phospholipid bilayer as the outer skin."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A bubble of the same bilayer" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "A dry air gap keeping pH apart" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "There are no dry air gaps inside a cell. Every room floats in the open room's water, separated by a phospholipid bilayer."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each organelle inside a cell is a bubble made of the same phospholipid bilayer as the outer cell skin, sealing a different chemistry inside."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

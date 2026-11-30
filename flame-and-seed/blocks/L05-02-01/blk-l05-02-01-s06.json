@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-02-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-02-01/blk-l05-02-01-s06.md",
+  "image": {
+    "src": "media/L05-02-01/blk-l05-02-01-s06.jpg",
+    "alt": "A cell membrane letting small gas dots drift through freely, blocking large sugar rings, and stopping charged ions completely."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-how-does": {
+        "x": 0.412,
+        "y": 0.306,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "through-gates-says": {
+        "x": 0.222,
+        "y": 0.142,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

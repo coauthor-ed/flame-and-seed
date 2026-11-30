@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0504-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "feedback-adapts-when-demand-rises",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A cell's demand suddenly rises and uses up the final amino acid. What happens to the feedback-regulated first enzyme?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Enzyme 1 stays locked forever" },
+      "isCorrect": false,
+      "feedback": { "en": "Allosteric binding is reversible, not permanent. As soon as product drops, molecules leave the notch and the active site opens again." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It skips straight to step five" },
+      "isCorrect": false,
+      "feedback": { "en": "Each enzyme in the five-step pipeline can run only its own single step. Enzyme 1 simply speeds back up when its notch clears." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A cell manager restarts it" },
+      "isCorrect": false,
+      "feedback": { "en": "No manager tells enzyme 1 what to do. The drop in product concentration in the Crowd empties its notch automatically." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its notch empties so it speeds" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "When demand uses up the final amino acid, fewer product molecules fill enzyme 1's allosteric notch. The fold relaxes, the active site opens, and the pipeline runs at full speed without any manager."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

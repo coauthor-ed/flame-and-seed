@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0804-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-harmful-recessive-hides-longer-than-dominant",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A recessive allele and a dominant allele each cause severe disease when expressed. How does natural selection act on them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Recessive dies in one generation" },
+      "isCorrect": false,
+      "feedback": { "en": "Healthy carriers keep passing a harmful recessive allele on unseen. Selection catches it only in rare two-copy children, so it fades over hundreds of generations." },
+      "whatIf": { "text": { "en": "Suppose a harmful recessive allele vanished in one generation. Then it could not stay hidden in healthy carriers, yet in the simulation without malaria it takes over a thousand generations to fade." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Selection sees dominant early" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Common recessive acts dominant" },
+      "isCorrect": false,
+      "misconception": "dominant-means-common",
+      "feedback": { "en": "Being common never makes a recessive allele dominant. One-copy carriers still stay healthy, so selection cannot see the allele until two copies meet." },
+      "probe": { "en": "In Lesson 2, what did dominance actually measure when two different alleles sat together in one hybrid?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Selection ignores dominant ones" },
+      "isCorrect": false,
+      "feedback": { "en": "Because every person with even one copy of a harmful dominant allele shows the harm, selection acts on it immediately in every generation." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Dominant alleles mutate away far faster than recessive ones, so selection clears them early." },
+      "feedback": { "en": "Dominant alleles do not mutate faster. They disappear faster because every carrier shows the harm and faces selection right away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every one-copy carrier shows a harmful dominant, while recessives hide unless doubled." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Selection clears dominant alleles quickly because dominant copies never enter sex cells." },
+      "feedback": { "en": "Harmful dominant alleles enter gametes like any other allele. Selection drops their count because affected carriers leave fewer offspring." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Selection can only act on phenotypes that show. Because a harmful dominant allele affects every one-copy carrier, selection removes it within a few generations, whereas a recessive allele hides in healthy carriers."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

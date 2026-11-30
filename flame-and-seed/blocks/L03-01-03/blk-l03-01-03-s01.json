@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-01-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-01-03/blk-l03-01-03-s01.md",
+  "image": {
+    "src": "media/L03-01-03/blk-l03-01-03-s01.jpg",
+    "alt": "A boy with chalk sorting six sphere equations on a blackboard into groups, some joining small to big, some splitting big to small, one swapping partners."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "some-of-them": {
+        "x": 0.0,
+        "y": 0.1,
+        "w": 0.78,
+        "h": 0.78
+      },
+      "ajji-hands-him": {
+        "x": 0.45,
+        "y": 0.28,
+        "w": 0.55,
+        "h": 0.55
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0105-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "pull-order-by-table-rules",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Put these four atoms in order from weakest pull on shared electrons to strongest, using the row and column rules. Set aside any card that does not belong in the tug-of-war."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Chlorine (row 3, near the right edge)" } },
+    { "id": "b", "text": { "en": "Potassium (row 4, on the far left)" } },
+    { "id": "c", "text": { "en": "Fluorine (row 2, directly above chlorine)" } },
+    { "id": "d", "text": { "en": "Sodium (row 3, on the far left)" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Neon (row 2, on the far right edge)" } },
+    { "id": "f", "text": { "en": "A neutron (sits inside the nucleus)" } }
+  ],
+  "explanation": {
+    "en": "Pull rises across a row from left to right and falls down a column, so potassium pulls weakest, then sodium, then chlorine, and fluorine pulls hardest. Neon has a full outer shell and does not share electrons, while a neutron is an uncharged nuclear particle rather than an atom."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

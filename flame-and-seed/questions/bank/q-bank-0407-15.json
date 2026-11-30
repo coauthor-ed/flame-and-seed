@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0407-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "four-letters-can-specify-twenty-amino-acids",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A protein uses twenty kinds of amino acid, yet RNA has only four kinds of base. How can RNA specify a protein's order?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Four bases turn into twenty" },
+      "isCorrect": false,
+      "feedback": { "en": "RNA bases do not chemically convert into twenty different bases or amino acids; combinations of the four letters specify which amino acid comes next." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Phosphates add sixteen codes" },
+      "isCorrect": false,
+      "feedback": { "en": "Every phosphate group along the spine is identical, so phosphates carry no sequence code at all." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Short groups multiply choices" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "RNA names only four of twenty" },
+      "isCorrect": false,
+      "feedback": { "en": "RNA can specify all twenty amino acids because each position along a short group of letters multiplies the four choices." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Possibilities multiply with tape length: reading short groups of four-letter bases easily gives more than twenty distinct combinations, enough to specify every amino acid in a protein."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

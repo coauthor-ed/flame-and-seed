@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0203-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "bending-co2-creates-net-arrow",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Suppose you keep carbon dioxide's same two C-O bonds unchanged, but bend the straight molecule at the carbon. What changes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing: bonds stayed the same" },
+      "isCorrect": false,
+      "feedback": { "en": "Keeping the same bonds does not keep the same net pull. Once the molecule bends, the two arrows no longer point opposite each other, so a net arrow appears." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Carbon loses its shared pairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Changing the angle does not break the bonds. Carbon still shares electron pairs with both oxygens; only the direction of the two bond pulls changes." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bond arrows stop cancelling" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen turns into a full ion" },
+      "isCorrect": false,
+      "feedback": { "en": "Bending a molecule does not make oxygen steal electrons into a full ion. Each bond keeps the same partial charge, and now the two pulls add up instead of cancelling." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "When you bend carbon dioxide while holding its bonds steady, the two polar arrows no longer point directly opposite each other. They stop cancelling and combine into a net arrow, turning the molecule polar."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

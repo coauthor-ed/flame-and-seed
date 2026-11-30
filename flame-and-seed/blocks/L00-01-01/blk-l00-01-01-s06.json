@@ -1,0 +1,38 @@
+{
+  "id": "blk-l00-01-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L00-01-01/blk-l00-01-01-s06.md",
+  "image": {
+    "src": "media/L00-01-01/blk-l00-01-01-s06.jpg",
+    "alt": "A grandmother's open notebook ruled into three columns, a brass lens on a chain and a single green moong seed on an outstretched palm, by lamplight."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-was-a": {
+        "x": 0.43,
+        "y": 0.1,
+        "w": 0.45,
+        "h": 0.45
+      },
+      "she-opens-the": {
+        "x": 0.12,
+        "y": 0.2,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "say-ajji-offer": {
+        "x": 0.45,
+        "y": 0.44,
+        "w": 0.55,
+        "h": 0.55
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

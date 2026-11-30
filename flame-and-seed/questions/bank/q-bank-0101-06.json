@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0101-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "metal-gain-comes-from-air",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Copper is heated in a sealed flask. Weighed by itself afterwards, the copper is 2 g heavier. Where did the 2 g come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "From the flame's heat" },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat is not stuff, so it brings no grams. The heat reached the whole flask, but only the copper gained mass." },
+      "whatIf": { "text": { "en": "Suppose heat had mass. Then a sealed jar would read more after every heating, because heat went into it. It never does: Lavoisier's sealed jar weighed the same before and after." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The copper swelled up" },
+      "isCorrect": false,
+      "misconception": "particles-expand-when-heated",
+      "feedback": { "en": "Swelling changes size, not mass. Copper that only took up more space would still weigh the same." },
+      "probe": { "en": "If the copper only took up more space, would the balance have anything new to weigh? When Lavoisier opened his jar, which way did the air move?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "From the air in the flask" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It lost fire-stuff, got dense" },
+      "isCorrect": false,
+      "misconception": "burning-releases-fire-stuff",
+      "feedback": { "en": "Losing anything would make the copper lighter, not heavier. Getting denser does not add grams either." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The flask is sealed, so the only new stuff the copper can meet is the air inside it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heating always makes a metal heavier." },
+      "feedback": { "en": "Heating alone adds no mass. A gain needs some stuff that joins the metal." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The flame touches the flask, so it can pass weight to the copper." },
+      "feedback": { "en": "The flame stays outside the sealed glass, so no stuff from it can get in. Heat gets in, but heat adds no mass." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In a sealed flask the only stuff that can reach the copper is the air inside. Oxygen from that air joins the copper, so the air loses exactly what the copper gains."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

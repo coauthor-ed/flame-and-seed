@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0806-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "platypus-nested-inherited-features-over-eggs",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A platypus lays eggs like a reptile, yet has fur and feeds its young milk. Where does a descent tree file it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "With birds, as both lay eggs" },
+      "isCorrect": false,
+      "feedback": { "en": "Egg laying is an older trait kept across several branches. Fur and milk are shared mammal features that birds do not have." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "With reptiles, as eggs match" },
+      "isCorrect": false,
+      "feedback": { "en": "Reptiles do not have fur or milk glands. A descent tree sorts by shared inherited mammal traits, not by egg laying alone." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "With mammals, by fur and milk" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Outside mammals, in its own box" },
+      "isCorrect": false,
+      "feedback": { "en": "A platypus carries core mammal features, fur and milk, inherited from the mammal branch, so it sits inside mammals." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Even though a platypus lays eggs, its fur and milk glands place it with mammals on the tree of descent."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

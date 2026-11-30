@@ -1,0 +1,13 @@
+{
+  "tagline": { "en": "Why is a seed alive when a flame is not?" },
+  "description": { "en": "A story course that teaches Class 9-12 chemistry and biology as one subject. You, Kabir and Ajji chase one question through eight Books, with a simulation on almost every slide." },
+  "tags": ["chemistry", "biology", "story", "simulations"],
+  "cover": "showcase/cover.jpg",
+  "intro": "showcase/intro.md",
+  "screenshots": [
+    { "src": "media/L01-04-04/blk-l01-04-04-s01.jpg", "caption": { "en": "Kabir tries to make sugar water carry current" } },
+    { "src": "media/L02-03-01/blk-l02-03-01-s06.jpg", "caption": { "en": "Water is bent, oil is even" } },
+    { "src": "media/L07-03-01/blk-l07-03-01-s01.jpg", "caption": { "en": "A squid that glows to hide its shadow" } },
+    { "src": "media/L09-01-03/blk-l09-01-03-s01.jpg", "caption": { "en": "The list from the first night, tested" } }
+  ]
+}

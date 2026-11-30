@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0104-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "volume-vs-mass-ratio-water",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Electrolysis gives twice as much hydrogen gas as oxygen by volume, yet water always holds eight times more oxygen than hydrogen by mass. How can both be true at once?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Oxygen gas mostly dissolves, so far less collects" },
+      "isCorrect": false,
+      "feedback": { "en": "Both gases dissolve in water only a little. The 2-to-1 volume ratio comes from water having two hydrogen atoms for every one oxygen atom." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "One oxygen atom is far heavier than hydrogen" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "One test is wrong, since volume and mass ratios match" },
+      "isCorrect": false,
+      "misconception": "volume-ratio-equals-mass-ratio",
+      "feedback": { "en": "Both tests are right. Count or volume only matches mass when the atoms weigh the same; an oxygen atom is sixteen times heavier than a hydrogen atom." },
+      "probe": { "en": "Think of two light marbles weighed against one heavy stone. If there are twice as many marbles, must they weigh twice as much as the stone?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen gas weighs nothing at all when collected" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Hydrogen is the lightest element, not without mass. Every 9 grams of water holds 1 gram of hydrogen and 8 grams of oxygen." },
+      "whatIf": { "text": { "en": "Suppose hydrogen gas had zero mass. Then water's mass would be all oxygen, with no 1-to-8 mass recipe at all. That does not happen: every 8 grams of oxygen in water always joins 1 gram of hydrogen." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One oxygen atom weighs sixteen times a hydrogen atom, so it outweighs two of them." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen sits in the smaller tube only because heavy gases shrink while light gases expand." },
+      "feedback": { "en": "The oxygen tube is half as full because water comes apart into two parts hydrogen and one part oxygen by count, not because heavy gases shrink." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen is heavier because the battery packs extra mass into oxygen atoms at the plus lead." },
+      "feedback": { "en": "A battery only pushes charge and splits water; it never adds mass to atoms. Oxygen atoms are always sixteen times heavier than hydrogen atoms." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "By count and volume, water splits into two parts hydrogen to one part oxygen. Because each oxygen atom is sixteen times heavier than a hydrogen atom, one oxygen still weighs eight times more than two hydrogens."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

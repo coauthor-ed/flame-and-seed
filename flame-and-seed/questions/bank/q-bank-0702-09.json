@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0702-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "poking-middle-sends-two-waves-outward",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "You poke the exact middle of a resting axon above threshold. Which way do action potentials travel from that spot?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Forward toward the tip only" },
+      "isCorrect": false,
+      "feedback": { "en": "At rest, sodium gates behind the middle spot are not locked out yet. Both neighbouring spots cross threshold and fire." },
+      "probe": { "en": "Before the middle spot fired, what state were the sodium gates on both sides of it in?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both ways from the middle" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nowhere because waves cancel" },
+      "isCorrect": false,
+      "feedback": { "en": "Two waves launched from the middle move apart along different stretches, so they never collide or cancel." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Backward toward the start only" },
+      "isCorrect": false,
+      "feedback": { "en": "Resting sodium gates sit ready on both sides of the middle spot, so the voltage flip triggers gates toward the tip too." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two waves travel outward because an axon has no refractory lockout anywhere." },
+      "feedback": { "en": "An axon does have a one-millisecond lockout after firing; it just has not started yet when the axon is at rest." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Gates on both sides fire because neither side is locked out and both sit at rest." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Voltage flips spread outward equally because ATP pumps push sodium toward both ends." },
+      "feedback": { "en": "Pumps only maintain the resting gradient slowly. Neighbouring voltage-gated sodium channels carry the wave." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When you poke the middle of a resting axon, neither side is in its refractory lockout. The voltage flip triggers resting sodium gates on both sides, sending one wave each way."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

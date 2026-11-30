@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0306-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "sealed-fizzy-bottle-dynamic-equilibrium",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A sealed fizzy bottle sits untouched for a week with steady gas levels. What is happening between the liquid and the gas?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing crosses the surface now" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "Steady amounts do not mean stopped molecules. Like the tagged person in the two rooms, gas molecules keep crossing both ways at matching rates." },
+      "probe": { "en": "Think back to the two-room Lens after the room counts stopped changing. When you tagged one person, what did you watch that person do?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Gas enters and leaves equally" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Half the gas stays on each side" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-equal-amounts",
+      "feedback": { "en": "Equilibrium matches the two crossing rates, not the two amounts. The split depends on how easy each direction is, not an automatic fifty-fifty rule." },
+      "whatIf": { "text": { "en": "Suppose equilibrium always forced an exact fifty-fifty split between both sides. Then the uneven door in Kabir's two-room challenge could never settle at five and fifteen. Yet it holds steady whenever both crossing rates match." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bubbles only escape upward" },
+      "isCorrect": false,
+      "feedback": { "en": "If gas only escaped and never returned, the drink would go completely flat inside the sealed bottle. Gas must also dissolve back in at the same rate." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Levels stay constant whenever the escaping rate matches the dissolving rate." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A sealed cap forces equal numbers of gas molecules into the water and top space." },
+      "feedback": { "en": "The cap stops gas leaving the bottle, not crossing the surface, and equilibrium balances crossing rates rather than requiring equal amounts." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each gas molecule pairs up with one on the other side before crossing the surface." },
+      "feedback": { "en": "Molecules move randomly on their own without pairing up. The rates match simply because the crossing chances balance across billions of molecules." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In a sealed fizzy bottle at equilibrium, gas keeps dissolving into the liquid and escaping into the space above at equal rates. The amounts stay steady while individual molecules keep crossing both ways."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

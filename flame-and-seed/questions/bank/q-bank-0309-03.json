@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0309-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "identical-metals-give-no-push",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two identical zinc strips dip into one jar of lemon juice, joined by a wire and a lamp. What happens to the lamp?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Glows dim: both strips push" },
+      "isCorrect": false,
+      "misconception": "same-metals-make-voltage",
+      "feedback": { "en": "Because both strips are zinc in the same liquid, their pulls match exactly and cancel out. With no difference between the two halves, no current flows." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stays dark: equal pull on both" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Glows bright: zinc gives easily" },
+      "isCorrect": false,
+      "misconception": "same-metals-make-voltage",
+      "feedback": { "en": "Zinc gives electrons easily to a stronger puller like copper, not to another identical zinc strip. A cell needs two different halves to create a push." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stays dark: lemon has no ions" },
+      "isCorrect": false,
+      "feedback": { "en": "Lemon juice is an acidic liquid rich in ions; a single lemon with zinc and copper lights the meter lamp. The lamp stays dark because both strips are the same metal." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A battery works only when one metal strip holds electrons more tightly than the other. Two identical zinc strips in the same lemon juice pull equally, so there is no net push and the lamp stays dark."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

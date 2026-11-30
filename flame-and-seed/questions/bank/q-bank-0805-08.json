@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0805-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "one-code-one-origin",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Bacteria, moong plants and people all read the same codon table. What does that best point to?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It is the only code that works" },
+      "isCorrect": false,
+      "feedback": { "en": "Chemistry did not force this table, so other tables could have worked. A few living things even read some codons a little differently and do fine." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Moong and people came from germs" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Today's bacteria are cousins, not ancestors. Bacteria, moong and people all come down from one much older origin that first read this table." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Similar jobs need the same code" },
+      "isCorrect": false,
+      "feedback": { "en": "Bacteria and people live very different lives and still read the same table. A shared job cannot explain a shared code." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One origin, shared by all" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A table that chemistry did not force could have come out many ways. Finding one table in every species means it was made once and passed down from one origin."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

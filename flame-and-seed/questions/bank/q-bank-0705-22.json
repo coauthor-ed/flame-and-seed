@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0705-22",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pancreas-opposing-partner-holds-band",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "How does the pancreas keep blood sugar steady within a band instead of pushing it in only one direction?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A partner cell pushes back" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "A brain nerve flips insulin" },
+      "isCorrect": false,
+      "feedback": { "en": "Pancreas cells sense blood sugar directly without waiting for a brain nerve to flip insulin. An opposing partner cell pushes sugar up when it falls too low." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One hormone pushes both ways" },
+      "isCorrect": false,
+      "feedback": { "en": "Insulin only pushes blood sugar down. Holding a steady band takes a partner cell releasing a second hormone that pushes sugar back up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One carrier shuts off sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Shutting off a carrier cannot raise falling blood sugar. Keeping sugar in a steady band needs two opposing signals pushing from opposite sides." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The pancreas holds blood sugar in a steady band because an opposing partner cell pushes sugar back up when it falls too low, balancing the cells that release insulin to lower it."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

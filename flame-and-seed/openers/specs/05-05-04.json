@@ -1,0 +1,157 @@
+{
+ "lesson": "05-05-04",
+ "kind": "biology (L05)",
+ "name": "MyosinWalkOpener",
+ "motif": "walk-steps",
+ "lighting": "day",
+ "question": "How can one protein walk along another?",
+ "hook": "A two-footed lump steps along a row of bumps, one step for every gold coin.",
+ "alt": "A long bench in a government school yard at noon, a plain bench top.",
+ "aria": "Opening film. A track of round bumps lies on the courtyard bench. A warm lump with two feet stands on it, carrying a green load. A gold coin drops onto it and it takes a step: its back foot swings over the front one to the next bump. Two more coins, two more steps along the track. Ajji points. The question appears: How can one protein walk along another?",
+ "backdropFrom": "media/L03-01-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school yard at noon, a neem tree and a plain wall behind, a bicycle stand at the far right. A plain long wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: neem green, wall cream, dust brown, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a row of bumps"
+  ],
+  [
+   1.0,
+   "the lump takes a step, a spark"
+  ],
+  [
+   2.4,
+   "a second step"
+  ],
+  [
+   3.8,
+   "a third step"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "c1",
+   [
+    600,
+    316
+   ],
+   [
+    610,
+    456
+   ],
+   {
+    "t0": 1.0,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "c2",
+   [
+    700,
+    316
+   ],
+   [
+    720,
+    456
+   ],
+   {
+    "t0": 2.4,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "c3",
+   [
+    800,
+    316
+   ],
+   [
+    830,
+    456
+   ],
+   {
+    "t0": 3.8,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    436
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a track of eight round bumps (lite, r 14) at y 470 from x 440 to x 900; a warm two-footed lump steps along it three steps (one foot, then the other) at 1.0, 2.4 and 3.8 s, dragging a small leaf load one bump each time",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   466,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   471,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 36,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

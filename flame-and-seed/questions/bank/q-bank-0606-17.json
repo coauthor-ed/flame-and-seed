@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-17",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "all-genes-on-causes-bankruptcy-and-damage",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In a simulation, all chromatin loosens and every transcription factor turns on. Why does that plant cell fail within minutes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Copyists stall and stop working" },
+      "isCorrect": false,
+      "feedback": { "en": "Copyists do not stall; they copy every gene at once. That runaway copying and translation empties the cell's ATP within minutes." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pores shut and trap all copies" },
+      "isCorrect": false,
+      "feedback": { "en": "Nuclear pores stay open and export the flood of mRNA copies. The cell fails because it runs out of ATP and builds digestive enzymes in the wrong places." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "ATP drains and cutters harm it" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Excess proteins jam ribosomes" },
+      "isCorrect": false,
+      "feedback": { "en": "Finished proteins leave the ribosome; they do not jam it. The fatal harm comes from running out of ATP and making cutting enzymes everywhere." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Copying and building every gene at once drains the cell's ATP within minutes. At the same time, digestive enzymes made in the wrong cell cut up the cell's own proteins."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

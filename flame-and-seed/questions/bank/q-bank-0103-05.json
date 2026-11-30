@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0103-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "mostly-empty-atom",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Almost all fast particles fired at the gold sheet went straight through untouched. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Gaps sit between solid atoms" },
+      "isCorrect": false,
+      "misconception": "atoms-are-tiny-solids",
+      "feedback": { "en": "The gold foil was a few hundred atoms thick. If atoms were solid balls, a particle passing through hundreds of layers would hit one almost every time." },
+      "probe": { "en": "The gold sheet was a few hundred atoms thick. If atoms were solid balls packed together, how could almost every bullet pass straight through hundreds of layers untouched?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Particles moved far too fast" },
+      "isCorrect": false,
+      "feedback": { "en": "Even fast particles turned right around when they came close to a tiny positive centre. Most went straight because they passed through empty space, not because speed let them pierce solid stuff." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each atom is mostly empty" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The gold sheet was too thin" },
+      "isCorrect": false,
+      "feedback": { "en": "Although the gold sheet was thin enough for light to shine through, it was still a few hundred atoms thick. Solid atoms hundreds of layers deep would block the beam." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Passing untouched through hundreds of atom layers shows almost nothing sits in the way." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The gold foil was only one atom thick, so bullets easily slipped through one empty layer." },
+      "feedback": { "en": "The gold foil was actually a few hundred atoms thick, not one atom thick. Passing through hundreds of layers untouched is what proved atoms are mostly empty." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Not a single particle hit anything in the gold sheet, so every atom must be totally empty." },
+      "feedback": { "en": "A few particles did bounce right back, showing there is a tiny dense centre inside each mostly empty atom." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Even though the gold foil was a few hundred atoms thick, almost all particles passed straight through untouched. That could only happen if almost all of each atom is empty space."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

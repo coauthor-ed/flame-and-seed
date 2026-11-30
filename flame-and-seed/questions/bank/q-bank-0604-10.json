@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0604-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "three-letter-deletion-preserves-frame",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A gene loses one whole codon (three letters) near its start. Why do all later amino acids stay correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Later codons keep their frame" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The ribosome fills the gap in" },
+      "isCorrect": false,
+      "feedback": { "en": "The ribosome reads whatever letters are on the mRNA and cannot insert missing bases. Later amino acids stay right only because removing three letters leaves the grouping in threes unchanged." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells rebuild the lost letters" },
+      "isCorrect": false,
+      "feedback": { "en": "The ribosome does not repair deleted letters in the mRNA. One amino acid is simply left out, and all remaining codons stay grouped as before." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Spare codons cover the loss" },
+      "isCorrect": false,
+      "feedback": { "en": "Spare codons let different three-letter words name the same amino acid; they do not restore a deleted codon. Removing three letters preserves the reading frame, so later codons stay intact." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Because the ribosome reads mRNA in groups of three without markers, deleting one whole three-letter codon leaves out one amino acid while keeping every downstream codon in the same reading frame."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "blk-l07-05-01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L07-05-01/blk-l07-05-01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "A body. Sticking together is what a body is.",
+      "feedback": "Kabir's card: \"Stuck cells are a body.\""
+    },
+    {
+      "id": "b",
+      "text": "A size that is harder to eat, and one shared surface. Nothing more: every cell is still doing everything alone, and none has taken a job."
+    },
+    {
+      "id": "c",
+      "text": "Nothing; sticking together only makes them starve, from the surface rule.",
+      "feedback": "Kabir's card: \"Big clumps die.\""
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

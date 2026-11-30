@@ -1,0 +1,21 @@
+{
+  "id": "blk-l01-04-02-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-04-02/blk-l01-04-02-s03.md",
+  "image": {
+    "src": "media/L01-04-02/mexicanwave.gif",
+    "alt": "An animated stadium in which a ripple of raised arms sweeps around the tiers from one section to the next, while everybody stays in their seat and nobody walks the distance."
+  },
+  "mediaStep": 0,
+  "simulationStep": 1,
+  "simulation": {
+    "src": "simulations/L01-04-02/ChargeTrafficScene-labelled.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

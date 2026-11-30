@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0405-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "sticky-protein-works-alone-fails-in-crowd",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "One bead swap gives a blood protein a surface oily patch, yet it still works alone. What happens in a crowd?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water repels them out of blood" },
+      "isCorrect": false,
+      "misconception": "water-repels-oil",
+      "feedback": { "en": "Water does not actively repel oil. Water molecules pull strongly on each other, which squeezes the oily patches on neighbouring proteins together into stiff rods." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Their working pockets fall apart" },
+      "isCorrect": false,
+      "feedback": { "en": "The fold and working pocket stay intact because the buried core was not changed. The trouble comes from the sticky oily patch on the outside." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nothing changes from one swap" },
+      "isCorrect": false,
+      "misconception": "one-swap-too-small-to-matter",
+      "feedback": { "en": "One swap from a surface minus bead to an oily bead creates a sticky patch. Alone it still works, but in a crowd copies stack into stiff rods that bend red blood discs." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water squeezes them into rods" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Water molecules pull strongly on each other and squeeze the surface oily patches on neighbouring copies together, stacking the proteins end to end into stiff rods. Those rods bend red blood discs into sickles that jam narrow vessels."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

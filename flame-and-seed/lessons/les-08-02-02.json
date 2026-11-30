@@ -1,0 +1,41 @@
+{
+  "id": "les-08-02-02",
+  "lessonId": "les-08-02-02",
+  "type": "lesson",
+  "title": {
+    "en": "Pairs of factors"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-s00-open.json"
+    },
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-s01.json"
+    },
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-s02.json"
+    },
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-s03.json"
+    },
+    {
+      "blockRef": "questions/L08-02-02/q-l08-02-02-s04.json"
+    },
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-a01.json"
+    },
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-s05.json"
+    },
+    {
+      "blockRef": "blocks/L08-02-02/blk-l08-02-02-s06.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0506-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "electron-path-weak-to-strong-puller",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Two electrons leave glucose and end on oxygen. Each holder hands them on only to a stronger puller. Put the holders in order, first to last, and set aside any card that is not on the path."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "A step of the staircase" } },
+    { "id": "b", "text": { "en": "A carbon on the glucose chain" } },
+    { "id": "c", "text": { "en": "Oxygen" } },
+    { "id": "d", "text": { "en": "NADH, the full carrier" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Carbon dioxide" } },
+    { "id": "f", "text": { "en": "ATP" } }
+  ],
+  "explanation": {
+    "en": "Each holder pulls harder than the one before: carbon loses the electrons to NAD+, NADH hands them to the staircase, and the staircase gives them to oxygen. Carbon dioxide is what the carbon becomes once it has lost them, so it is not a holder on the path, and ATP carries no electrons."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

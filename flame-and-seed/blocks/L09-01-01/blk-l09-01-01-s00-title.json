@@ -1,0 +1,20 @@
+{
+  "id": "blk-l09-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L09-01-01/blk-l09-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-09/title-card.jpg",
+    "alt": "Title card for the Epilogue, The Answer: a sunny verandah with pots of plants gone to seed and an unlit lamp."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L09-01-01/AnswerOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

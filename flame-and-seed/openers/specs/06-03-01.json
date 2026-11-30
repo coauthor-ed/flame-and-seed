@@ -1,0 +1,99 @@
+{
+ "lesson": "06-03-01",
+ "kind": "biology (L05)",
+ "name": "WordLengthOpener",
+ "motif": "pairs-and-triples",
+ "lighting": "day",
+ "question": "How many letters make a word for a bead?",
+ "hook": "Four letters make 16 pairs; the pairs are not enough for twenty beads.",
+ "alt": "A village fair craft stall in the afternoon, a plain wooden stall counter under a cloth awning.",
+ "aria": "Opening film. Four letter tiles stand on the counter beside a rack of twenty grey beads. The letters pair up into a grid of sixteen two-letter words, and sixteen beads light up; four stay grey, ringed in red. Then the grid becomes a block of sixty-four three-letter words, and the last four beads light too. Kabir counts on his fingers. The question appears: How many letters make a word for a bead?",
+ "backdropFrom": "media/L04-02-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A children's craft stall at an Indian village fair in the afternoon, a marigold-coloured cloth awning above, strings of plain paper flags, a clear blue sky. A plain wooden stall counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: marigold, cloth red, wood brown, sky blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "four letter tiles"
+  ],
+  [
+   1.2,
+   "they pair into sixteen words"
+  ],
+  [
+   3.4,
+   "they group into threes: sixty-four"
+  ],
+  [
+   4.6,
+   "Kabir slides in, counting"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    384
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: four letter tiles (warm, water, leaf, lite) in a row at [500..840,540]; at 1.2 s a grid of 4 x 4 pair tiles grows above them with a gold counter reading 16 as 16 dots; at 3.4 s the grid is replaced by a taller 4 x 4 x 4 block of 64 small dots",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   414,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   419,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -16,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

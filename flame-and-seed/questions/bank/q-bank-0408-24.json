@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0408-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "broken-rna-in-boiled-seed-vs-live-seed",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Under the Lens, the boiled seed shows RNA messages broken into pieces, while DNA, fats, and starch are intact. Why is broken RNA not by itself what separates the boiled seed from the live seed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A live seed never uses RNA messages, because intact DNA builds and folds every protein on its own." },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "A live seed actively uses short RNA messages and constantly tears them up and rebuilds them using folded machines and ATP coins." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A live seed also breaks short RNA, yet rebuilds it using folded machines and coins boiled seeds lack." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Broken RNA is minor; the boiled seed fails because boiling broke and emptied out all its protein molecules." },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "The boiled seed still holds the exact same thousands of protein chains with intact sequences; they unfolded and tangled rather than vanishing." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Broken RNA pieces keep the same letters, so the seed reads the loose fragments directly without rebuilding." },
+      "isCorrect": false,
+      "feedback": { "en": "Cut RNA messages cannot be read as whole instructions; a live seed avoids trouble only because it keeps rebuilding fresh RNA from DNA." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A live seed also breaks down short RNA messages as part of switching them off, yet keeps making new ones. What the boiled seed lost is the folded protein machinery and ATP coins needed to rebuild them."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

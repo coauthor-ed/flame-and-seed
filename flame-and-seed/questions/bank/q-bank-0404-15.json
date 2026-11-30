@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0404-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "boiled-seed-broken-shapes-in-cutters",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ajji checks a boiled moong seed: its starch is still alpha and its walls are still beta. Where must the broken shapes be?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "In the seed's missing spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "A spark story cannot explain why ten seconds of boiling only delays sprouting while five minutes stops it. Heat damages real molecular shapes, not a spark." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "In the starch's lost energy" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling does not erase the energy stored in intact alpha starch. The fuel is still there; what fails is the machinery that cuts and uses it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "In the seed's own cutters" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "In a missing life element" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Burning a live seed and a boiled seed finds the exact same elements. Nothing elemental vanished during boiling; the damage is in the shapes of the cutters." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In a boiled moong seed, the alpha starch and beta cellulose walls still keep their shapes and elements. Because the seed can no longer sprout, the damaged shapes must be in the cutters that run its chemistry."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

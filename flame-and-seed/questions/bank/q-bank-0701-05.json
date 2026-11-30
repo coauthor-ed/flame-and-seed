@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0701-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cyclic-amp-made-from-atp-by-wall-enzyme",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Adrenaline lands outside a liver cell, and cyclic AMP rises inside within seconds. How does cyclic AMP appear inside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Adrenaline turns into it inside" },
+      "isCorrect": false,
+      "misconception": "signal-must-enter-cell",
+      "feedback": { "en": "Adrenaline stays outside the cell membrane. It cannot enter and transform into cyclic AMP." },
+      "whatIf": { "text": { "en": "Suppose adrenaline entered and turned into cyclic AMP itself. Then one adrenaline molecule could make at most one cyclic AMP ring, yet one membrane enzyme makes hundreds of cyclic AMP rings per second from ATP." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The receptor leaves the membrane" },
+      "isCorrect": false,
+      "feedback": { "en": "The receptor stays anchored in the cell membrane. Its bent inner face switches on a membrane enzyme that builds cyclic AMP." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Membrane enzyme converts ATP" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Liver glycogen breaks into rings" },
+      "isCorrect": false,
+      "feedback": { "en": "Glycogen is a chain of glucose beads, not nucleotides. Cyclic AMP is built from ATP molecules inside the cell." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "An activated membrane enzyme snips two phosphates off ATP and closes the rest into a ring." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A membrane enzyme makes cyclic AMP inside by breaking stored glycogen chains apart." },
+      "feedback": { "en": "Glycogen holds glucose, not phosphates or nucleotides. The membrane enzyme uses ATP inside the cell as its raw material." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The activated membrane enzyme builds hundreds of cyclic AMP rings from the adrenaline molecule." },
+      "feedback": { "en": "Adrenaline never enters the cell or supplies parts for cyclic AMP; it only bends the receptor outside to switch the membrane enzyme on." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Adrenaline fits the outer receptor and switches on an enzyme in the cell membrane. That enzyme snips two phosphates off ATP and closes the rest into cyclic AMP."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

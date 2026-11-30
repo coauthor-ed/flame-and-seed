@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0804-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "dominant-does-not-mean-common-blue-eyes-vs-dwarfism",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A rare bone condition comes from a dominant allele, while blue eyes come from a common recessive allele. What decides dominance?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Which allele is more common" },
+      "isCorrect": false,
+      "misconception": "dominant-means-common",
+      "feedback": { "en": "How common an allele is has nothing to do with dominance. A dominant bone condition can be very rare while a recessive eye colour is widespread." },
+      "probe": { "en": "In the lesson's six-gene grid, what decided which allele was dominant even when it was rare and harmful?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Which trait helps survival best" },
+      "isCorrect": false,
+      "feedback": { "en": "Dominant does not mean helpful or strong. A harmful condition can still be dominant if one copy alters the phenotype in a hybrid." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Which shows up in a hybrid" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Which allele has more letters" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA length does not make an allele dominant. Dominance depends on how the two alleles' proteins interact in a hybrid cell." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Showing in a hybrid means the dominant protein always beats and destroys the recessive gene." },
+      "feedback": { "en": "The dominant protein never destroys the recessive allele. The hidden allele stays intact and is passed on to half the gametes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Dominance only describes how two alleles' products act together inside one hybrid cell." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Whichever allele came from the father's sperm switches on inside a hybrid." },
+      "feedback": { "en": "Dominance does not depend on which parent passed the allele. Whether from sperm or egg, it depends on how the two alleles' products act together." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Dominant simply means the allele whose phenotype shows in a hybrid, based on how the two alleles' proteins act inside one cell. It never means common, strong, or helpful."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l07-02-05-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-02-05/blk-l07-02-05-s00-open.md",
+  "image": {
+    "src": "media/L07-02-05/open-bg.jpg",
+    "alt": "A quiet wooden restaurant counter in soft lantern light, a plain counter across the width."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L07-02-05/PufferOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

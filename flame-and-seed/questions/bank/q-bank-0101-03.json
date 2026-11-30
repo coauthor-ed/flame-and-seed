@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0101-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "open-air-mass-direction",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Meera burns a candle on one balance and a ball of steel wool on another, both in open air. The candle's reading falls, but the steel wool's reading rises. Why do the two readings move in opposite directions?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fire destroys soft wax but cannot destroy hard metal." },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "If fire destroyed wax, the candle in Ajji's sealed jar would have got lighter too. It did not, so the wax only went somewhere else." },
+      "probe": { "en": "When the candle burned inside the sealed jar, did the reading fall? What does that tell you about where the wax went?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Candle gases fly off; the wool keeps what joins it." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Metal gets heavier when it is hot, and wax does not." },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat adds no mass. The sealed jar got hot in every burn, and its reading never moved." },
+      "whatIf": { "text": { "en": "Suppose being hot made things heavier. Then the sealed jar, which got hot during every burn, would read more afterwards. It did not: the sealed jar read the same before and after." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The candle's mass turned into the flame's light and heat." },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "The sealed jar gave off light and heat too, yet its reading did not change. The candle's mass left as gas, and the sealed jar kept that gas in." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Mass is never made or destroyed; it only moves into or out of what the balance weighs." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Metals are heavy, so whatever they turn into is heavy too." },
+      "feedback": { "en": "Being heavy is not the point. The wool's reading went up, so something new must have joined it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A flame pulls mass out of everything it touches." },
+      "feedback": { "en": "Then the steel wool would have got lighter as well, but its reading rose." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "An open balance weighs only what stays on the pan. The candle's products leave as gas, while the steel wool holds on to what joins it from the air."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

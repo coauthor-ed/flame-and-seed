@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0308-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "exergonic-vs-exothermic-distinction",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "An ice cube melts on a warm table, taking in heat while running by itself. Which pair of labels fits?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Exergonic, not exothermic" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Endergonic, as heat enters" },
+      "isCorrect": false,
+      "misconception": "only-exothermic-runs-alone",
+      "feedback": { "en": "Taking in heat means it is not exothermic, not that it is endergonic. Melting runs by itself at room temperature because free energy falls, so it is exergonic." },
+      "probe": { "en": "Exothermic and exergonic track two different things. What does exothermic measure, and what decides whether a change is exergonic?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Exothermic, not exergonic" },
+      "isCorrect": false,
+      "feedback": { "en": "That swaps the two labels. Melting takes heat in rather than giving it out, while its free energy falls so it runs by itself." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither, as 0 C stays flat" },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": { "en": "Temperature stays at zero degrees during melting, yet heat still enters to loosen the ice lattice and free energy still falls." },
+      "whatIf": { "text": { "en": "Suppose a steady temperature of zero degrees meant no heat entered the melting ice. Then the ice would draw no energy from the warm room and its grips would never loosen into water. That does not happen: heat flows in continuously while the thermometer stays flat." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Any change on a warm table is exergonic, and only fires are exothermic." },
+      "feedback": { "en": "Exergonic depends on whether free energy falls, not on sitting on a warm table, and many non-burning reactions such as neutralisation are exothermic." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Free energy falls because gaining ways outweighs the heat cost, while heat enters the ice." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Exergonic describes changes that take in heat from the room, whereas exothermic describes changes that stop on their own." },
+      "feedback": { "en": "Exergonic means free energy falls so the change runs by itself, not that heat enters. Exothermic means heat is given out, not that a change stops." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Exothermic tracks heat given out, while exergonic tracks free energy falling so a change runs by itself. Ice melting on a warm table takes in heat yet runs downhill in free energy, so it is exergonic without being exothermic."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

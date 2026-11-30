@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-06-04-a01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-06-04/blk-l06-06-04-a01.md",
+  "simulation": {
+    "src": "simulations/L06-06-04/SwitchPartsBeltScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

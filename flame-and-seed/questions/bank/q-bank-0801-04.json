@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0801-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-patchwork-cannot-make-pure-light-band",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "After two divisions in light nitrogen, a separate pure light band appears. Why could the patchwork copying model never produce that band?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Patchwork breaks light nitrogen" },
+      "isCorrect": false,
+      "feedback": { "en": "Patchwork still uses light nitrogen to build new patches. The problem is that every helix keeps a share of old heavy DNA." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Spinning blurs the DNA bands" },
+      "isCorrect": false,
+      "feedback": { "en": "Spinning separates helices by density under any model. Patchwork fails to make a pure light band because no helix is completely light." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every helix stays mostly heavy" },
+      "isCorrect": false,
+      "feedback": { "en": "In patchwork copying, helices drift toward light over divisions rather than staying mostly heavy, yet none becomes purely light." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every helix keeps some old DNA" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Under the patchwork model, old heavy segments are spread across every daughter helix, so the single band only drifts toward light and never forms a separate pure light band."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

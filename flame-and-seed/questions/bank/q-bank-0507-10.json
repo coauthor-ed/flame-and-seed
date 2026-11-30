@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0507-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "oxygen-takes-electrons-and-h-plus-to-water",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "At the end of the staircase, an oxygen atom accepts two electrons from the last puller. What does it become?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon dioxide, breathed out" },
+      "isCorrect": false,
+      "misconception": "breathed-oxygen-becomes-co2",
+      "feedback": { "en": "Carbon dioxide was already released earlier when pyruvate became acetyl-CoA and in the Krebs cycle. No carbon meets oxygen at the bottom of the chain." },
+      "probe": { "en": "In the staircase simulation, what was present at the last complex when oxygen took those two electrons, and where had the carbons already gone?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose, rebuilt in the wall" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is broken down in glycolysis; the electron transport chain does not rebuild sugar from oxygen." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water, by joining two H+ ions" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "ATP, pressed by the last block" },
+      "isCorrect": false,
+      "feedback": { "en": "The pullers in the staircase do not press ATP, and oxygen never becomes ATP. Oxygen takes electrons and hydrogen ions to form water." },
+      "whatIf": { "text": { "en": "Suppose the last puller pressed oxygen into ATP directly. Then ATP coins would appear at that block and no water would form from oxygen. That does not happen: in the staircase simulation, zero ATP is pressed at any puller, and oxygen joins hydrogen ions to form water." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Carbon already left as CO2 in the matrix, so oxygen takes electrons and free H+ ions at the chain's end to make water." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "An oxygen atom takes two electrons from the last puller and pulls hydrogen ions off nearby glucose to form water." },
+      "feedback": { "en": "Glucose is split in glycolysis, not at the last complex; oxygen joins free hydrogen ions in the matrix." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Two electrons and two hydrogen ions meet oxygen at the chain's end because oxygen is breaking down carbon dioxide there." },
+      "feedback": { "en": "Carbon dioxide is already formed earlier in the matrix and is not broken down at the end of the chain." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At the bottom of the electron transport chain, oxygen is the strongest puller. Each oxygen atom accepts two electrons from the last complex and joins two hydrogen ions to form water."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

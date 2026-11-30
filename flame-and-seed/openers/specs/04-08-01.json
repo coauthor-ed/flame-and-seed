@@ -1,0 +1,113 @@
+{
+ "lesson": "04-08-01",
+ "kind": "biochemistry (L04)",
+ "name": "PhotoOpener",
+ "motif": "shadow-x",
+ "lighting": "night",
+ "question": "What can a shadow tell us about a molecule?",
+ "hook": "A light shines through a tiny spiral. On a pale screen, a shadow in the shape of an X appears.",
+ "alt": "An old darkroom at night, a plain wooden bench, a pale blank screen on the wall.",
+ "aria": "Opening film. A small lamp shines through a coiled spiral standing on a bench. On a pale screen beside it an X-shaped shadow with two bars slowly appears. Ajji folds her arms. The question appears: What can a shadow tell us about a molecule?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian science darkroom at night, a plain pale blank screen on the back wall at the right, a dark wooden shelf at the far left. A plain dark wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, night blue, screen cream, lamp yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "the diya lights"
+  ],
+  [
+   1.5,
+   "its light passes through a coil of dots"
+  ],
+  [
+   2.5,
+   "an X-shaped shadow with two bars forms on the screen"
+  ],
+  [
+   4.5,
+   "the shadow is sharp"
+  ],
+  [
+   5.0,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "flame",
+   [
+    520,
+    440
+   ],
+   {
+    "t0": 0.5,
+    "h": 90,
+    "light": 400
+   }
+  ],
+  [
+   "ring",
+   [
+    1000,
+    288
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a coil of tiny dots (a helix, 150 px tall, lite tone) standing on the bench at [700,552]; on a pale screen at the right (rounded rectangle x 940 to 1160, y 300 to 500, lite tone, alpha 0.7) an X-shaped shadow with a bar above and below the cross forms between 2.5 and 4.5 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   760,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   760,
+   320,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -112
+}

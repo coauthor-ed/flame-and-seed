@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "variation-without-selection-drifts",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Beetles of many shades live on sand with no birds at all for twenty generations. What happens to their spread of colours?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It goes pale to match the sand" },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Matching the sand needs a selector, such as birds eating the beetles that stand out. With no birds, a sand colour gives no advantage." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nature still picks the best one" },
+      "isCorrect": false,
+      "misconception": "selection-has-a-chooser",
+      "feedback": { "en": "There is no picker here. With no hunting, no colour survives better than any other." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It stays the same, frozen" },
+      "isCorrect": false,
+      "misconception": "every-change-is-adaptation",
+      "feedback": { "en": "New copying slips keep coming, and chance decides who breeds, so the colours keep shifting. Change without selection is still change; it just matches nothing." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It shifts about by chance" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "With no selector, no colour does better than another. Chance decides who breeds, and new slips keep coming, so the spread wanders and matches nothing in particular."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

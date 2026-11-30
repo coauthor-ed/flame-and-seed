@@ -1,0 +1,76 @@
+{
+  "id": "q-bank-0802-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-tt-x-tt-gives-3-to-1-in-punnett-square",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two tall hybrid pea plants (Tt) are crossed. Why do three quarters of the boxes turn out tall, not half?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Parents pass two factors each" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each parent carries two factors, but passes only one at random to each child. Passing two each would double the factor count every generation."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only TT boxes can grow tall" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In a cross of two Tt hybrids, only one box in four is TT. The Tt and tT boxes also grow tall because one tall factor is enough."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "TT, Tt, and tT all show tall" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Tall and short blended in Tt" },
+      "isCorrect": false,
+      "misconception": "traits-blend-like-paint",
+      "feedback": {
+        "en": "The two factors did not blend in Tt; the short factor stayed whole and hid behind the tall one, so it could reappear in the tt box."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose tall and short blended like paint inside Tt hybrids. Then Tt boxes would be medium height and crossing two Tt hybrids could not restore a pure short plant, yet tt appears in one box in four."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each parent gives one random factor (TT, Tt, tT, tt); three boxes hold a T." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Inside Tt and tT boxes, the T factor destroys the t factor so those boxes grow tall." },
+      "feedback": {
+        "en": "The T factor hides t, rather than destroying it. The intact t factor passes on and makes pure short tt in one box in four."
+      }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Whenever T meets t in a box, t turns into T, so TT, Tt, and tT all carry two T copies." },
+      "feedback": {
+        "en": "Factors stay unchanged inside a hybrid. In Tt and tT, the t copy stays intact and separates again in the next generation."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Each Tt parent passes T or t at random like a coin, giving TT, Tt, tT, and tt. Three of the four boxes hold at least one T, so three quarters grow tall."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

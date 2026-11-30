@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0104-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "dissolving-not-enough",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A white powder dissolves cleanly in distilled water, leaving it clear. Can you tell if it will light the LED?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: any clear mix conducts" },
+      "isCorrect": false,
+      "misconception": "conducts-because-dissolves",
+      "feedback": { "en": "Sugar dissolves cleanly to make clear water, yet the LED stays dark. Clearing up does not show that a liquid holds moving charge." },
+      "probe": { "en": "Both sugar and salt dissolved until the water looked completely clear. Did both glasses make the LED glow?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: all white powders are salt" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar and salt are both white powders, yet they behave quite differently in the circuit. Colour and dissolving cannot tell them apart." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: dissolving is not enough" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: clear liquids stay dark" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt water is completely clear, yet it makes the LED glow brightly. Looking clear does not stop current from flowing." },
+      "whatIf": { "text": { "en": "Suppose every clear liquid kept the LED dark. Then clear salt water would never light it. That does not happen: salt water lit the LED brightly." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Distilled water sometimes conducts on its own and sometimes does not, so you must test it." },
+      "feedback": { "en": "Pure distilled water never lights the LED on its own. What changes the result is what is dissolved in it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Both sugar and salt dissolve clear, yet only one puts moving charge in water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "You need to know how warm the water is first, because cold solutions stay dark." },
+      "feedback": { "en": "Room-temperature salt water lit the LED brightly in the six-glass test, so warmth is not what decides it." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Salt water and sugar water both look clear once dissolved, yet only salt water lights the LED. You cannot tell without testing whether the dissolved solid supplies moving charge."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

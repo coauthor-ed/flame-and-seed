@@ -1,0 +1,139 @@
+{
+ "lesson": "05-04-05",
+ "kind": "biology (L05)",
+ "name": "FeedbackOpener",
+ "motif": "loop-back",
+ "lighting": "day",
+ "question": "Who tells the first enzyme to slow down?",
+ "hook": "Beads pass five stations and pile up; the pile sends a signal back and the first station dims.",
+ "alt": "A cycle workshop yard at noon, a plain wooden workbench, a bicycle wheel hanging on the wall at the far left.",
+ "aria": "Opening film. Five round green stations stand in a row on the bench. Beads pass along them, changing colour at each, and pile up as gold beads at the end. A warm signal runs back from the pile to the first station. The first station dims, and no more beads set off. Kabir points. The question appears: Who tells the first enzyme to slow down?",
+ "backdropFrom": "media/L04-05-05/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian cycle workshop yard at noon, a bicycle wheel hanging on a whitewashed wall at the far left, harsh sunlight and short shadows. A plain wooden workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, whitewash, steel blue, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "five stations in a row"
+  ],
+  [
+   1.0,
+   "a gold bead passes along"
+  ],
+  [
+   3.0,
+   "the product piles up at the end"
+  ],
+  [
+   3.6,
+   "a warm signal runs back to the first"
+  ],
+  [
+   4.8,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "fwd",
+   [
+    400,
+    328
+   ],
+   [
+    940,
+    328
+   ],
+   {
+    "t0": 1.0,
+    "dur": 2.0,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "back",
+   [
+    940,
+    288
+   ],
+   [
+    400,
+    288
+   ],
+   {
+    "t0": 3.6,
+    "dur": 1.0,
+    "tone": "warm",
+    "bend": -110
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    328
+   ],
+   {
+    "t0": 5.6,
+    "r": 280,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: five round stations (leaf, r 36) in a row at y 440 from x 400 to x 940, joined by a thin line; a pile of small gold beads grows at the last station from 3.0 s; the first station dims (alpha 0.45) from 4.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   323,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -112,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

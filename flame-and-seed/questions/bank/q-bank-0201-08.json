@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0201-08",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "salt-is-molecules-case",
+  "estimatedTimeSec": 140,
+  "skin": "case",
+  "claim": {
+    "en": "Common salt is built of separate neutral NaCl molecules, with each sodium joined only to one chlorine."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Pure kitchen salt always has one sodium atom for every one chlorine atom." },
+      "source": { "en": "Fixed-recipe mass test" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Salt dissolved in water lights an LED, while pure water and sugar water leave the LED dark." },
+      "source": { "en": "Water and LED test" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Salt water left to dry grows sharp cubes, and a hammer splits rock salt along flat cube faces." },
+      "source": { "en": "Saucer and hammer tests" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Kitchen salt stays solid over a kitchen stove flame that melts sugar, and melts only in a very hot flame." },
+      "source": { "en": "Flame melting test" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "The Lens draws sodium and chlorine in two different colours and two different sizes." },
+      "source": { "en": "Simulation display note" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "against",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim is proved right because pure salt always shows an exact one-to-one ratio of sodium to chlorine atoms." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim cannot be judged yet because the Lens colours could belong either to separate pairs or to a giant lattice." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim fails: the one-to-one ratio only balances charge, while three tests point to a giant ion lattice." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "pivot": {
+    "cards": ["c2", "c4"],
+    "feedback": { "en": "The LED and melting tests weigh most strongly against separate neutral molecules. If salt water held no free charged ions and salt melted easily, separate neutral pairs would still fit." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "The one-to-one ratio fits separate pairs on the surface, but three observations go against the claim: salt water lights the LED because free ions move, cubes grow and split along flat planes, and melting takes intense heat to undo six grips per ion. The colours in the Lens are only drawing labels, not evidence about real salt."
+  },
+  "explanation": {
+    "en": "Common salt is not made of NaCl molecules. Its one-to-one formula only records the charge balance inside a giant repeating cube lattice of ions."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

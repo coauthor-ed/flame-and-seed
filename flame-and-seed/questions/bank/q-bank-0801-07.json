@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0801-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-dna-uses-t-instead-of-u",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In a cell, a damaged C in DNA turns into U. Why does DNA use T instead of U as a normal letter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "U cannot pair with A in helices" },
+      "isCorrect": false,
+      "feedback": { "en": "U can still pair with A, which is why a damaged C turning into U would go unnoticed if U were a normal letter in DNA." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Any U in DNA marks an error" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "T stops DNA from ever unzipping" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA must unzip every time it is copied. Using T instead of U flags damaged C bases without stopping the helix from unzipping." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Damaged T turns straight into C" },
+      "isCorrect": false,
+      "feedback": { "en": "Damaged C turns into U, not damaged T into C. Because T is used normally instead of U, the repair patrol spots any U in DNA at once." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Since a damaged C turns into U, keeping U out of normal DNA means any U found in a DNA strand stands out as damage that must be fixed back to C."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

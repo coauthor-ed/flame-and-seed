@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0303-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "fuel-needs-a-thief-nitrogen-diya",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Kabir seals a lit diya inside a jar filled with pure nitrogen gas, leaving plenty of oil in the bowl and an oil-soaked wick. The wick chars slightly from the match's heat, and then the flame goes out at once. Why can the oil not keep burning inside pure nitrogen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nitrogen gas steals the oil's electrons so fast that the flame cannot stay lit." },
+      "isCorrect": false,
+      "feedback": { "en": "If nitrogen took the oil's electrons quickly, the oil would burn vigorously instead of going out. Pure nitrogen does not take electrons from the oil here." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Because oil is an oxidant, it can only burn when another fuel hands it electrons." },
+      "isCorrect": false,
+      "misconception": "oxidant-gets-oxidised",
+      "feedback": { "en": "A fuel like oil is a reductant: its carbon gives electrons away during burning. It needs an oxidant like oxygen to take those electrons, not another fuel." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fuel oil can burn on its own, yet the trapped nitrogen gas smothers all the heat." },
+      "isCorrect": false,
+      "misconception": "oxidation-without-reduction",
+      "feedback": { "en": "A fuel is only half of a fire and cannot be oxidised on its own. Without an oxidant to take the oil's electrons, the redox reaction stops." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oil is a reductant, so burning stops without an electron-taker such as oxygen." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Burning is a redox reaction that needs both a giver and a taker. Oil is the reductant (giver), so without an oxidant like oxygen to take its electrons, the flame dies in pure nitrogen."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

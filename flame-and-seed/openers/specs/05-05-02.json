@@ -1,0 +1,133 @@
+{
+ "lesson": "05-05-02",
+ "kind": "biology (L05)",
+ "name": "SugarDepositOpener",
+ "motif": "beads-store",
+ "lighting": "day",
+ "question": "Where does extra sugar go after lunch?",
+ "hook": "Sugar pours into a bowl; a lens shows the grains link into a chain that sprouts branches.",
+ "alt": "A kitchen counter at lunchtime, an empty steel surface under a window.",
+ "aria": "Opening film. Sugar pours into a bowl on the kitchen counter. A lens opens over the bowl: the loose grains link up, one by one, into a chain of gold beads. Then the chain sprouts short branches up and down into a bushy heap. Kabir counts on his fingers. The question appears: Where does extra sugar go after lunch?",
+ "backdropFrom": "media/L02-03-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home kitchen at lunchtime, a window with soft green leaves outside on the left, a small steel rack of plates and a pressure cooker at the far right of the back wall. A plain grey stone kitchen counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm cream walls, grey stone, steel, leaf green, noon light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "sugar pours into a bowl"
+  ],
+  [
+   1.2,
+   "the grains link into a chain"
+  ],
+  [
+   3.4,
+   "the chain sprouts branches"
+  ],
+  [
+   4.8,
+   "Kabir slides in, counting"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "bowl",
+   [
+    672,
+    388
+   ],
+   {
+    "w": 320,
+    "deep": 80,
+    "tone": "lite"
+   }
+  ],
+  [
+   "pour",
+   "sugar",
+   [
+    672,
+    148
+   ],
+   [
+    672,
+    338
+   ],
+   {
+    "on": [
+     [
+      0.8,
+      3.0
+     ]
+    ],
+    "tone": "lite",
+    "n": 14
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    288
+   ],
+   {
+    "t0": 5.6,
+    "r": 140,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer inside the bowl: from 1.2 s a chain of gold beads (r 9) grows left to right to eight beads by 3.0 s, then at 3.4 s three short branches (four beads each) sprout upward and downward from it",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   338,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   343,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -102,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

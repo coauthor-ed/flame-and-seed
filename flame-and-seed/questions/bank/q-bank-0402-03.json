@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0402-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-fuels-boil-over-a-range",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Petrol and kerosene each boil over a range of temperatures rather than one sharp number. What explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat snaps different C-C bonds" },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": { "en": "Boiling separates whole alkane molecules from their neighbours without breaking the covalent bonds inside them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pure alkanes drift as they boil" },
+      "isCorrect": false,
+      "feedback": { "en": "A single pure alkane has one steady boiling point. A boiling range appears because the fuel is not one single chain length." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each holds mixed chain lengths" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Dispersion weakens as it boils" },
+      "isCorrect": false,
+      "feedback": { "en": "Each molecule keeps the same dispersion stickiness set by its chain size. Shorter chains in the mixture simply escape at lower temperatures than longer ones." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Everyday fuels like petrol and kerosene are mixtures of alkane chains of slightly different lengths. Because longer chains have stronger dispersion pulls, the shorter chains boil off first and the longer ones boil higher."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

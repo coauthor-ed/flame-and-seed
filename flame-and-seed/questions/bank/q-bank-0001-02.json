@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0001-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "one-counterexample-retires-rule",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A farm bullock can never have calves. Your rule says 'living things reproduce'. What is the best move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Call the bullock not alive" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "Everyone knows a farm bullock is a living animal. When a rule disagrees with a clear living thing, the rule is what has to give way." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fix the rule, not the bullock" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Keep the rule; ignore one case" },
+      "isCorrect": false,
+      "misconception": "one-exception-does-not-count",
+      "feedback": { "en": "A rule for what is alive has to sort every clear case rightly. Just like one mule, one living bullock is enough to break this rule." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It grows, so the rule is fine" },
+      "isCorrect": false,
+      "feedback": { "en": "Growing does not save a rule about reproducing. Switching to another sign only hides the fact that the reproduce rule failed." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Nobody doubts a bullock is alive, so a rule that fails on it must change." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A science rule should be changed whenever any animal grows old or cannot work." },
+      "feedback": { "en": "The rule fails because a healthy living bullock cannot reproduce, not because an animal is old or tired. Any clear living case that breaks the rule means the rule must be dropped." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Farm animals follow different rules of life from wild animals." },
+      "feedback": { "en": "A rule for what is alive must work for every living thing, wild or farmed. The rule gives way because a bullock is clearly alive, not because it lives on a farm." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A clear living animal like a bullock cannot be called non-living to save a rule. Just one clear case that breaks the rule means the rule itself must be changed."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

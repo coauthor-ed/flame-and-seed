@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0309-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "aluminium-oxide-coat-hides-reactivity",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "Aluminium sits near the top of the reactivity series, well above iron and copper. Yet an aluminium cooking pot stays bright and clean in damp air where an iron pan quickly rusts. Why does aluminium stay clean despite sitting so high on the series?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "High-series metals like aluminium react quickly only in strong acid or salt water, never with plain damp kitchen air." },
+      "isCorrect": false,
+      "feedback": { "en": "Fresh aluminium reacts rapidly with oxygen in ordinary air as soon as it is exposed. That quick reaction is what builds the tight protective oxide coat on its surface." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The reactivity series only predicts voltmeter readings in liquid cells and does not affect how metals react with air." },
+      "isCorrect": false,
+      "feedback": { "en": "The same reactivity series governs both cell voltages and how readily metals react with air and push other metals out of their compounds." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Aluminium releases electrons only when wired to a lower metal in a cell, never when sitting exposed to damp air alone." },
+      "isCorrect": false,
+      "feedback": { "en": "Fresh aluminium reacts quickly with oxygen in air as soon as it is exposed; that reaction is what builds the protective layer on its surface." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A thin layer of aluminium oxide seals the surface, stopping air and water from reaching the reactive metal underneath." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Aluminium is indeed highly reactive, so its outer surface rapidly forms a thin, tough oxide coat in air. That tight layer seals the reactive metal underneath from damp air, unlike rust on iron."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

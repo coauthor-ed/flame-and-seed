@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0705-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "phloem-living-vs-xylem-dead-walls",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A poison kills the living contents inside leaf vein cells while leaving cell walls intact. Which transport stops at once?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both xylem and phloem fail" },
+      "isCorrect": false,
+      "misconception": "vascular-pipes-carry-both",
+      "feedback": { "en": "The two vein pipes are built differently. Phloem uses living cells to move sugar, whereas xylem tubes are already dead hollow walls." },
+      "probe": { "en": "When xylem cells finish building their stacked water tubes in the leaf vein, what is left inside each cell?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both pipes keep working normally" },
+      "isCorrect": false,
+      "feedback": { "en": "Xylem walls still carry water, yet phloem needs living cells to move sugar. Killing living cell contents halts phloem transport." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only xylem stops moving water" },
+      "isCorrect": false,
+      "feedback": { "en": "Xylem is already made of dead cell walls stacked into hollow tubes, so killing living contents leaves water transport intact." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only phloem stops moving sugar" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Living phloem cells stop moving sugar because xylem tubes sit inside wax." },
+      "feedback": { "en": "Xylem sits inside the leaf vein, not inside wax, and it keeps working because its tubes are already dead hollow walls." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Phloem needs living cells to move sugar, whereas xylem is already dead hollow walls." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Phloem stops moving sugar because leaf evaporation pulls sugar upward from the damp soil." },
+      "feedback": { "en": "Evaporation pulls water up xylem, not sugar from soil. Leaves make their own sugar, and living phloem carries it to roots and tips." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Xylem tubes are dead hollow cell walls pulled by evaporation, so poisoning living cell contents leaves them intact. Phloem relies on living cells, so sugar transport stops."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

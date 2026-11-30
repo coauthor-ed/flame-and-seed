@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0508-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "lactate-path-keeps-all-three-carbons",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Dahi turns sour overnight without puffing up with gas bubbles like bread dough. What happens to three-carbon pyruvate in dahi microbes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It breaks into two smaller acids" },
+      "isCorrect": false,
+      "feedback": { "en": "Pyruvate does not split into smaller acids here. Each three-carbon pyruvate takes two electrons from NADH and becomes lactate, still three carbons long." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It keeps all three as lactate" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It turns straight into ethanol" },
+      "isCorrect": false,
+      "feedback": { "en": "Ethanol is made by yeast, not dahi microbes, and making ethanol first drops one carbon as carbon dioxide gas. Dahi stays flat because pyruvate keeps all three carbons as lactate." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It enters the Krebs cycle" },
+      "isCorrect": false,
+      "feedback": { "en": "The Krebs cycle strips carbons off as carbon dioxide gas and needs oxygen at the end of the chain. Dahi microbes ferment without oxygen and keep all three carbons in lactate." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In dahi, microbes empty NADH straight onto pyruvate without dropping a carbon. All three carbons stay together in lactate, making the curd sour without releasing gas."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

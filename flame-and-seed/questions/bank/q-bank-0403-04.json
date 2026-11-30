@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0403-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "functional-groups-are-portable",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A chemist draws a brand-new four-carbon molecule she has never seen in a bottle. It carries one carboxyl group on its end. Can she predict before testing whether a drop in water will turn an acid indicator?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, because every carbon chain that carries any oxygen atom releases a hydrogen ion in water." },
+      "isCorrect": false,
+      "feedback": { "en": "Not every oxygen-carrying group is acidic. Lamp spirit and glycerol both carry hydroxyl oxygens, yet neither gives up a hydrogen ion or turns an acid indicator." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No, because a four-carbon tail is too long for a single carboxyl group to release any hydrogen ions." },
+      "isCorrect": false,
+      "feedback": { "en": "A four-carbon chain does not stop a carboxyl group from acting acidic. Even a much longer fatty acid with a carboxyl end still releases hydrogen ions and tests faintly sour." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No, because each newly drawn molecule follows its own new rules until someone tests a bottle of it." },
+      "isCorrect": false,
+      "feedback": { "en": "In Kabir's random-group world nothing could be predicted, but real chemistry follows rules. Functional groups are portable and keep their behaviour on every molecule." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes, because a carboxyl group keeps the same behaviour wherever it sits and releases a hydrogen ion." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A functional group is a small cluster of atoms that does the same job wherever it sits. Because carboxyl groups always release a hydrogen ion, knowing the group lets a chemist predict acidic behaviour on a brand-new chain."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

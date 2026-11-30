@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0404-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "beta-links-stack-flat-and-h-bond",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Starch and cellulose are both built solely from glucose. Why does cellulose form tough flat fibres while starch forms a loose spiral?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ionic bonds lock its chains" },
+      "isCorrect": false,
+      "feedback": { "en": "Both starch and cellulose use covalent oxygen bridges between glucose rings, not ionic bonds. The difference is the angle of the link." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Beta chains stack and H-bond" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Starch rings hold fewer atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Starch and cellulose use the exact same glucose ring with the exact same atoms. Only the way the bridge points changes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Side branches make chains stiff" },
+      "isCorrect": false,
+      "feedback": { "en": "Cellulose is unbranched and straight; glycogen is the heavily branched chain. Cellulose gets its strength from flat beta chains stacking and hydrogen-bonding." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In cellulose, beta links flip each glucose ring over so the chain lies flat and straight. Neighbouring flat chains stack side by side and hydrogen-bond into tough fibres, whereas alpha links tilt each ring into a loose starch spiral."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0105-22",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "check-gallium-gap-card",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A chewed card for the empty square under aluminium predicts a soft metal with atomic mass near 68 that melts easily. A student tests a shiny grey sample that bends and lights the LED, and wants to stamp the card. Should Ajji stamp it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: any metal for that square must have atomic mass 68.0 exactly" },
+      "isCorrect": false,
+      "feedback": { "en": "Mendeleev predicted approximate values from nearby neighbours, not exact measurements. Gallium matched closely at mass 69.72 and melted in a warm hand, which passed the test." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: bending and lighting the LED already fit the prediction" },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "Many metals such as copper, iron and tin bend and light the LED too. Fitting one broad metal test does not prove the sample matches that gap's mass and easy melting." },
+      "whatIf": { "text": { "en": "Suppose bending and lighting the LED were enough to stamp the card under aluminium. Then copper, iron and tin would all earn that same gallium card too. They do not: those metals sit in their own squares, and only gallium matched the predicted mass near 68 and easy melting." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: many metals do that; mass and melting need testing" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: proving it is a metal already fixes its exact square" },
+      "isCorrect": false,
+      "feedback": { "en": "Most of the periodic table's left and middle consists of metals. Showing a sample is a metal places it in a whole region, not in the single square under aluminium." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every metal bends and conducts, yet only gallium can melt at all, so melting must be tested first." },
+      "feedback": { "en": "Every metal melts if heated hot enough, not only gallium. What sets gallium apart for the square under aluminium is matching both the predicted mass near 68 and melting very easily." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Many metals bend and light the LED, so only checking mass and melting tests that exact square." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bending and lighting the LED only show a solid is not a gas, so mass and melting must prove it is a metal." },
+      "feedback": { "en": "Bending and lighting the LED already show the sample is a metal. Checking its atomic mass and how easily it melts is needed to test whether it belongs in the square under aluminium." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Bending and lighting the LED show only that the sample is a metal, which fits copper, iron, tin and many others. To earn the stamp for the empty square under aluminium, the sample must also match Mendeleev's specific predictions: atomic mass near 68 and melting easily, as gallium did at 69.72."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

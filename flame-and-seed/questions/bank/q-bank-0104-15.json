@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0104-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "split-sugar-keeps-atoms",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In Kabir's imaginary world, sugar breaks into charged pieces in water and lights the LED. Kabir says that means the sugar must have turned into sodium and chlorine. Why is he wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Distilled water can never interact with or pull apart sugar molecules in any world" },
+      "isCorrect": false,
+      "feedback": { "en": "In that imaginary world, water does break sugar into charged pieces and the LED lights. The mistake is thinking those pieces must become sodium and chlorine." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sugar breaks into only hydrogen and oxygen ions, so no sodium or chlorine forms" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar holds carbon, hydrogen and oxygen, and atoms are never destroyed either. Its charged pieces would still include carbon along with hydrogen and oxygen, not turn into sodium or chlorine." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Free electrons leave the copper wire and swim through the water to make the LED glow" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Free electrons carry current in copper wires, not through water. In a liquid, current is carried by positive and negative ions drifting opposite ways." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Atoms are never created, so sugar's pieces are still carbon, hydrogen and oxygen" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Splitting a molecule rearranges the atoms already inside it and never creates new kinds of atoms. Even if sugar broke into ions, those ions would still be made of carbon, hydrogen and oxygen, not sodium and chlorine."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

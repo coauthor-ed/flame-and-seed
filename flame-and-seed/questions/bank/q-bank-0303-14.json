@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0303-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "periodic-table-corners-oxidant",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Leaving out the noble gases, where on the periodic table do the strongest oxidants sit?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Lower left: loosest electrons" },
+      "isCorrect": false,
+      "misconception": "oxidant-gets-oxidised",
+      "feedback": { "en": "Bottom-left atoms hold their outer electrons loosely and give them away, which makes them strong reductants that get oxidised. Oxidants do the opposite: they take electrons." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Middle rows: dense metal atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Heavy metals in the middle of the table do not pull extra electrons as hard as small non-metal atoms. The strongest pull sits at the top right." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Top right: pull is strongest" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bottom right: most protons" },
+      "isCorrect": false,
+      "misconception": "more-protons-always-pulls-harder",
+      "feedback": { "en": "Atoms at the bottom right have more protons, yet they also have extra electron shells that keep outer electrons further away and weaken the pull." },
+      "probe": { "en": "Going down a column adds extra electron shells further from the nucleus. Does that extra distance make an atom pull outer electrons harder, or weaker?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Atoms at the top right are the lightest gases, and light atoms always pull the hardest." },
+      "feedback": { "en": "Being light alone is not enough: hydrogen is the lightest atom of all, yet it sits at the left and usually acts as a reductant." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Atoms at the top right carry the most protons in the whole table, so their nucleus pulls hardest." },
+      "feedback": { "en": "Top-right atoms have fewer protons than atoms below them. Their pull is strongest because their outer shell is close to a high-charge nucleus." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Their outer shell sits close to a strong nucleus, so these atoms pull hardest on electrons." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Just left of the noble gases at the top right, atoms pull hardest on electrons because their outer shell sits close to a strongly attracting nucleus. Strong pull makes them the strongest oxidants."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

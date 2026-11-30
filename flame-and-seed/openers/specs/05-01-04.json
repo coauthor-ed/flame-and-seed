@@ -1,0 +1,127 @@
+{
+ "lesson": "05-01-04",
+ "kind": "biology (L05)",
+ "name": "PotatoOpener",
+ "motif": "cut-open",
+ "lighting": "day",
+ "question": "Why is the big potato raw in the middle?",
+ "hook": "Two potatoes boiled for the same time: one cooked through, one raw inside.",
+ "alt": "A bright kitchen counter in the morning, an open shelf above.",
+ "aria": "Opening film. A small and a big boiled potato steam on the kitchen counter. Both are cut open. The small one is golden all the way through. The big one is golden only at the edge, with a pale raw core in the middle. Ajji holds up a finger. The question appears: Why is the big potato raw in the middle?",
+ "backdropFrom": "media/L03-02-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian home kitchen in the morning, sunlight from a window on the left, an open wooden shelf high on the back wall with a few plain steel tins, a hanging ladle rack on the right. A plain light wooden kitchen counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sunny yellow, cream, light wood, steel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.4,
+   "two potatoes steam"
+  ],
+  [
+   3.0,
+   "both are cut open"
+  ],
+  [
+   3.4,
+   "small: cooked through; big: pale raw core"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "steam",
+   [
+    500,
+    310
+   ],
+   {
+    "t0": 0.4,
+    "t1": 3.0,
+    "n": 4,
+    "rise": 110,
+    "w": 90
+   }
+  ],
+  [
+   "steam",
+   [
+    850,
+    280
+   ],
+   {
+    "t0": 0.4,
+    "t1": 3.0,
+    "n": 5,
+    "rise": 110,
+    "w": 130
+   }
+  ],
+  [
+   "ring",
+   [
+    850,
+    280
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two potato shapes (warm tone) on the counter, a small one (r 70) at [500,500] and a big one (r 130) at [850,460]; at 3.0 s both split open; the small one shows gold all through, the big one shows a pale lite core (r 60) inside a gold ring",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   295,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   295,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -160,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

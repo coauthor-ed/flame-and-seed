@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-05-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.1 The wall that builds itself - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0501-01.json", "type": "mcq-single@2", "topicId": "cellulose-fence-vs-bilayer-skin", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-01-01.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-02.json", "type": "mcq-single@2", "topicId": "two-tails-form-sheet-not-micelle", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-01-01.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-03.json", "type": "mcq-single@2", "topicId": "edge-water-release-closes-bubble", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-01-01.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-04.json", "type": "sequence-order@1", "topicId": "bilayer-self-assembly-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-01-01.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-05.json", "type": "mcq-single@2", "topicId": "every-cell-from-a-cell", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-01-02.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-06.json", "type": "mcq-single@2", "topicId": "prokaryote-vs-eukaryote-rooms", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-01-02.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-07.json", "type": "mcq-single@2", "topicId": "bilayer-and-fence-in-plant-vs-animal", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-01-02.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-08.json", "type": "mcq-single@2", "topicId": "compartments-contain-damage-locally", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-05-01-02.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-09.json", "type": "mcq-single@2", "topicId": "organelles-share-bilayer-wall", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-05-01-03.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-10.json", "type": "mcq-single@2", "topicId": "incompatible-chemistries-need-walls", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-01-03.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-11.json", "type": "mcq-single@2", "topicId": "no-boss-shape-and-bumping-organise", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-01-03.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-12.json", "type": "mcq-single@2", "topicId": "root-vs-leaf-organelle-jobs", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-05-01-03.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-13.json", "type": "mcq-single@2", "topicId": "surface-square-vs-volume-cube", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-01-04.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-14.json", "type": "mcq-single@2", "topicId": "random-walk-time-scales-with-square", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-01-04.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-15.json", "type": "mcq-single@2", "topicId": "folding-or-flattening-boosts-supply", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-01-04.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-16.json", "type": "predict-grid@1", "topicId": "size-and-shape-supply-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-05-01-04.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-17.json", "type": "mcq-single@2", "topicId": "mango-cell-thin-living-shell", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-01-05.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-18.json", "type": "mcq-single@2", "topicId": "growth-by-many-small-cells", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-01-05.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-19.json", "type": "mcq-single@2", "topicId": "wall-plus-different-inside-defines-cell", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-01-05.json", "chapterId": "flame-and-seed/mod-05-01"},
+    {"ref": "questions/bank/q-bank-0501-20.json", "type": "mcq-single@2", "topicId": "two-ways-to-fail-size-vs-soap", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-01-05.json", "chapterId": "flame-and-seed/mod-05-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

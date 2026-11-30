@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0603-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "no-spares-code-breaks-more-proteins",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A strict code gives sixty-one kinds of bead one codon each. At one typo per thousand letters, why do more proteins break?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No typo can stay silent now" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "More bead kinds weaken folds" },
+      "isCorrect": false,
+      "feedback": { "en": "Sixty-one bead kinds fold fine when there are no typos. Proteins break more often only because every letter slip swaps a bead." },
+      "probe": { "en": "In the simulation, what happened to a strict-code protein when there were zero typos, and what changed once typos were sprinkled in?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Zero spares slow the folding" },
+      "isCorrect": false,
+      "feedback": { "en": "Spare codons only group several spellings onto one bead; they do not speed up folding. Without spares, every typo changes a bead." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Extra beads always ruin cores" },
+      "isCorrect": false,
+      "feedback": { "en": "Correct proteins with sixty-one beads still work if copied without slips. The trouble is that every typo forces an unfamiliar swap." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every letter slip swaps an unfamiliar bead into the chain, with zero silent backups left." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Silent typos stop working because cells run out of ATP when codons lack spares." },
+      "feedback": { "en": "ATP supplies energy to attach amino acids; it does not make a typo silent. Silent typos vanish because each codon names a different bead." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without spare codons, every letter slip deletes a base from the message and shortens the chain." },
+      "feedback": { "en": "A single-letter substitution still leaves three letters per codon, so the chain stays full length. It breaks because the swapped bead is unfamiliar." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In a strict sixty-one-bead code, every codon names a different amino acid, so no typo can stay silent. Every letter slip swaps in an unfamiliar bead, breaking over three times as many proteins."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

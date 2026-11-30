@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-04-04",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "IV.4 Add more oxygen: sugars - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0404-01.json", "type": "mcq-single@2", "topicId": "saliva-cutter-snips-starch-into-maltose", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-04-01.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-02.json", "type": "mcq-single@2", "topicId": "five-hydroxyls-make-glucose-soluble", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-04-01.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-03.json", "type": "mcq-single@2", "topicId": "glucose-ring-opens-and-closes-same-sugar", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-04-01.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-04.json", "type": "mcq-single@2", "topicId": "glucose-carbon-score-half-burned-fuel", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-04-04-01.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-05.json", "type": "mcq-single@2", "topicId": "hydrolysis-puts-water-back-to-split", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-04-02.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-06.json", "type": "mcq-single@2", "topicId": "specific-join-spot-lets-cutter-fit", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-04-02.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-07.json", "type": "mcq-single@2", "topicId": "condensation-leaves-one-bridging-oxygen", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-04-02.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-08.json", "type": "predict-grid@1", "topicId": "condensation-vs-hydrolysis-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-04-04-02.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-09.json", "type": "mcq-single@2", "topicId": "beta-links-stack-flat-and-h-bond", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-04-04-03.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-10.json", "type": "mcq-single@2", "topicId": "glycogen-branching-gives-fast-access", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-04-04-03.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-11.json", "type": "mcq-single@2", "topicId": "unsweet-food-and-cotton-share-glucose-bead", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-04-03.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-12.json", "type": "match-categorize@1", "topicId": "starch-cellulose-glycogen-sort", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-04-04-03.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-13.json", "type": "mcq-single@2", "topicId": "flipped-rice-same-burn-flat-blood-glucose", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-04-04.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-14.json", "type": "mcq-single@2", "topicId": "moong-seed-alpha-store-vs-beta-wall", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-04-04.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-15.json", "type": "mcq-single@2", "topicId": "boiled-seed-broken-shapes-in-cutters", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-04-04.json", "chapterId": "flame-and-seed/mod-04-04"},
+    {"ref": "questions/bank/q-bank-0404-16.json", "type": "evidence-board@1", "topicId": "burning-energy-equals-food-evidence-board", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-04-04-04.json", "chapterId": "flame-and-seed/mod-04-04"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

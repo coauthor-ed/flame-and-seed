@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0105-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "open-burn-balance-falls",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Ajji lifts the bell jars off before burning the seed and oil, and each balance reading falls. Why did it fall?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fire destroyed most of the mass" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning never destroys atoms or mass. The reading fell only because the jar was off and the product gases drifted into the room." },
+      "probe": { "en": "In Lavoisier's sealed jar, burning happened with the lid closed. Did the total mass fall then? What changed when Ajji lifted the bell jar?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Gases carried most mass away" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "A life element vanished in air" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "The non-living diya oil and the boiled seed lost mass in the exact same way as the live seed, and no life-only element appeared in any test." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only the left-over ash has mass" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Gases have real mass. Carbon dioxide and water vapour carried almost all the mass of the seeds and all the mass of the oil off the pan." },
+      "whatIf": { "text": { "en": "Suppose gases had no mass and only ash weighed anything. Then the diya oil, which left zero ash, would have turned real mass into nothing at all. That does not happen: carbon dioxide and water vapour carried its mass into the air." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Burning created brand-new gas atoms from the flame that pushed the seed's mass off the pan." },
+      "feedback": { "en": "Burning does not create new atoms; it joins the seed's own carbon and hydrogen with oxygen from the air to make carbon dioxide and water vapour, which drift away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The heat from the flame pushed upward on the balance pan, making the escaping gases lift the pan." },
+      "feedback": { "en": "The reading stayed low even after the burning stopped. It fell because carbon dioxide and water vapour left the pan and took their mass with them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With the jar off, carbon dioxide and water vapour left the pan and took their mass away." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Because Ajji lifted the bell jars off, burning happened in the open air. Carbon dioxide, water vapour and tiny amounts of nitrogen oxides escaped into the room, carrying most of the mass off the balance."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

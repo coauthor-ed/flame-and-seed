@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-07-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VII.1 Messages that change shapes - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0701-01.json", "type": "mcq-single@2", "topicId": "signal-crosses-wall-via-receptor-bend", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-01-01.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-02.json", "type": "mcq-single@2", "topicId": "relay-step-count-multiplies-output", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-01-01.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-03.json", "type": "mcq-single@2", "topicId": "final-output-comes-from-cell-machinery", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-01-01.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-04.json", "type": "mcq-single@2", "topicId": "one-to-one-relay-requires-huge-gland", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-07-01-01.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-05.json", "type": "mcq-single@2", "topicId": "cyclic-amp-made-from-atp-by-wall-enzyme", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-01-02.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-06.json", "type": "mcq-single@2", "topicId": "phosphate-relay-switches-synthase-off", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-01-02.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-07.json", "type": "mcq-single@2", "topicId": "relay-off-switch-requires-camp-cutter", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-01-02.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-08.json", "type": "sequence-order@1", "topicId": "adrenaline-to-glucose-relay-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-07-01-02.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-09.json", "type": "mcq-single@2", "topicId": "pancreas-clusters-sense-glucose-directly", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-01-03.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-10.json", "type": "mcq-single@2", "topicId": "proportional-hormone-release-prevents-overshoot", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-01-03.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-11.json", "type": "mcq-single@2", "topicId": "insulin-moves-glucose-carriers-to-cell-walls", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-01-03.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-12.json", "type": "mcq-single@2", "topicId": "glucagon-shares-camp-relay-with-adrenaline", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-07-01-03.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-13.json", "type": "mcq-single@2", "topicId": "same-high-sugar-hides-opposite-insulin-causes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-01-04.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-14.json", "type": "mcq-single@2", "topicId": "missing-insulin-makes-body-burn-fat-and-waste", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-01-04.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-15.json", "type": "mcq-single@2", "topicId": "insulin-shot-helps-missing-hormone-not-deaf-receptors", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-01-04.json", "chapterId": "flame-and-seed/mod-07-01"},
+    {"ref": "questions/bank/q-bank-0701-16.json", "type": "predict-grid@1", "topicId": "healthy-vs-type1-vs-type2-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-07-01-04.json", "chapterId": "flame-and-seed/mod-07-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

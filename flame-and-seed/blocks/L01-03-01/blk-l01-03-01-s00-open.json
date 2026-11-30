@@ -1,0 +1,20 @@
+{
+  "id": "blk-l01-03-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-03-01/blk-l01-03-01-s00-open.md",
+  "image": {
+    "src": "media/L01-03-01/open-bg.jpg",
+    "alt": "An Indian kitchen at evening, a plain steel stove counter, a dark window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L01-03-01/SaltFlameOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T01:54:31.257Z"
+  }
+}

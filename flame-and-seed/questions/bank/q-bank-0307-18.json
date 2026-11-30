@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0307-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "holding-breath-shifts-blood-acid",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A swimmer holds his breath under water for forty seconds, so carbon dioxide builds up in his blood. How does his blood pH shift?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Stays locked with zero shift" },
+      "isCorrect": false,
+      "misconception": "buffer-forbids-all-ph-change",
+      "feedback": { "en": "A buffer resists pH swings, but it does not lock pH completely. Holding your breath still shifts blood pH slightly." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rises slightly toward base" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide joins water to make carbonic acid, which adds hydrogen ions. More hydrogen ions push pH down toward acid, not up toward base." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Drops slightly toward acid" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Falls straight down to pH 4" },
+      "isCorrect": false,
+      "feedback": { "en": "A drop to pH 4 happens only when blood has no buffer. With bicarbonate present, most extra hydrogen ions are taken up, so the shift stays small." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Extra carbon dioxide joins water to make more carbonic acid, releasing extra hydrogen ions. Blood's bicarbonate buffer takes up most of them, so blood pH drops only slightly toward acid."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

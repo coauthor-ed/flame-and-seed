@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0103-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "new-colour-new-element",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "In 1860, Bunsen saw flame light that no known element gave, and claimed a new element. Why did that observation count as evidence?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The flame must have burned at a new, hotter temperature" },
+      "isCorrect": false,
+      "misconception": "flame-colour-from-heat",
+      "feedback": { "en": "Flame colour does not come from how hot the flame is. A hotter flame would still give the same colour for any known element." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each element gives its own fixed, unchanging colour" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "A new flame colour always names a brand-new compound" },
+      "isCorrect": false,
+      "misconception": "flame-colour-names-compound",
+      "feedback": { "en": "A flame colour belongs to an element, not a compound. Kitchen salt, eno and washing soda are different compounds, yet all give sodium's yellow." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Looking closely let him see the new atoms directly" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "Nobody can see single atoms in a flame. Science can still find a new element from a reliable clue like its fixed flame colour." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each element has its own fixed flame colour, like a fingerprint, regardless of heat or compound. Because no known element gave that colour, Bunsen knew an unknown element was present even without seeing its atoms."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

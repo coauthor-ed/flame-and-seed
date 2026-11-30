@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0204-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "h2s-heavier-boils-below-water",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Hydrogen sulphide molecules are heavier than water molecules, yet hydrogen sulphide boils at minus 60 degrees. What explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heavier gases boil out sooner" },
+      "isCorrect": false,
+      "feedback": { "en": "Being heavier does not make a substance boil sooner; if anything, mass adds slightly to dispersion pulls. Hydrogen sulphide boils lower because it lacks water's strong hydrogen bonds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water makes strong H-bonds" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water's O-H bonds break later" },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": { "en": "Boiling water does not break the covalent O-H bonds inside each molecule. Water boils higher because of the strong hydrogen bonds between neighbouring water molecules." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sulphur forms no covalent grip" },
+      "isCorrect": false,
+      "feedback": { "en": "Hydrogen sulphide is a covalent molecule with shared pairs between sulphur and hydrogen. Its low boiling point comes from weaker pulls between whole molecules, not missing covalent bonds." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Mass adds only a little through dispersion forces, whereas the type of pull between molecules matters far more. Water boils 160 degrees higher than heavier hydrogen sulphide because each water molecule forms strong hydrogen bonds with its neighbours."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

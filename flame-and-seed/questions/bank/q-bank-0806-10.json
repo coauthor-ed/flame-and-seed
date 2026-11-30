@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0806-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "convergent-camera-eyes-octopus-vs-fish",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "An octopus and a fish both have camera eyes, yet DNA puts them far apart on the tree. What explains this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Selection shaped similar eyes" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same eye means close ancestors" },
+      "isCorrect": false,
+      "misconception": "same-use-means-related",
+      "feedback": { "en": "Doing the same job can shape similar organs in unrelated lineages. DNA shows octopuses and fish sit on very distant branches." },
+      "probe": { "en": "Think of a bat's wing and a moth's wing from the lesson: when two distant lines solve the same problem, what does a matching organ show?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fish descended from octopuses" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Living fishes did not descend from living octopuses. The two lines split far back on the animal tree and evolved camera eyes separately." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Octopus eyes contain backbones" },
+      "isCorrect": false,
+      "feedback": { "en": "Octopuses are invertebrates with no backbone. Their camera eyes evolved independently from vertebrate eyes." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Natural selection shapes matching camera eyes only in species with backbones." },
+      "feedback": { "en": "Octopuses lack backbones, yet selection still shaped camera eyes in their lineage." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Solving the same problem of sight shaped similar camera eyes in two separate lines." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Selection shaped similar eyes because an octopus purposefully chose to copy fish vision." },
+      "feedback": { "en": "Evolution has no purpose or copying plan; chance variations that improved sight left more descendants." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Natural selection solved the same problem of clear vision in two separate animal lines, producing similar camera eyes without close kinship."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

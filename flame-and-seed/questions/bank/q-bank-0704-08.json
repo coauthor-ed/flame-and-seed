@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0704-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "airborne-vs-root-blocking-experiments",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Three maize experiments test how chewed Plant A warns untouched Plant B. For each setup, predict whether each outcome happens."
+  },
+  "columns": [
+    {
+      "id": "glass-wall",
+      "label": { "en": "Glass wall seals air" },
+      "note": { "en": "Air between A and B is blocked by glass; soil and roots are shared." }
+    },
+    {
+      "id": "sep-pots",
+      "label": { "en": "Separated pots" },
+      "note": { "en": "Air around A and B is shared; roots sit in separate pots." }
+    },
+    {
+      "id": "deaf-b",
+      "label": { "en": "Deafened Plant B" },
+      "note": { "en": "Air and soil are shared, but Plant B lacks scent receptors." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Chewed Plant A's airborne plume reaches the leaves of Plant B." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Untouched Plant B switches on genes for bitter defence chemicals." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Plant B loses less leaf than an unwarned plant when caterpillars reach it." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Chewed Plant A releases its alarm plume and draws wasps from downwind." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "glass-wall": { "r1": "no", "r2": "no", "r3": "no", "r4": "yes" },
+    "sep-pots": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "yes" },
+    "deaf-b": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "glass-wall": { "en": "Sealing the air keeps A's plume from reaching B, so B stays unarmed even though soil and roots are shared. Chewed A still sends its plume and calls wasps." },
+    "sep-pots": { "en": "Sharing air lets the volatile plume reach B even in separate pots, so B switches on bitter defences and loses less leaf when caterpillars arrive." },
+    "deaf-b": { "en": "The plume still reaches B and wasps still visit A, yet without matching receptors B cannot hear the alarm, never arms up, and suffers heavy damage." }
+  },
+  "explanation": {
+    "en": "Blocking air stops the warning while separating pots does not, showing the signal travels through air. Removing B's receptors leaves A and the wasps unchanged while B fails to arm."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

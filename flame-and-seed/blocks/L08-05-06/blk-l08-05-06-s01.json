@@ -1,0 +1,32 @@
+{
+  "id": "blk-l08-05-06-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-05-06/blk-l08-05-06-s01.md",
+  "image": {
+    "src": "media/L08-05-06/blk-l08-05-06-s01.jpg",
+    "alt": "Tracing life from a cell back four billion years to a cell with no parent, then asking which of a wall, a tape or machines could have come first, before any could be a cell."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "a-tape-says": {
+        "x": 0.412,
+        "y": 0.356,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "not-all-at": {
+        "x": 0.5,
+        "y": 0.15,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

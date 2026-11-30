@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0401-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "no-intrinsic-bond-limit-on-length",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Starch in rice holds thousands of carbons in one molecule. What actually sets the limit on a carbon chain's length?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A fixed ten-carbon size limit" },
+      "isCorrect": false,
+      "feedback": { "en": "The carbon-carbon bond sets no fixed cap at ten carbons. Molecules like starch contain thousands of carbons linked together." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Weak middle links in chains" },
+      "isCorrect": false,
+      "feedback": { "en": "Every carbon-carbon bond in a chain has the same strong grip, so lengthening a chain does not create a weak link in the middle." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The way chains stop growing" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The loss of outer electrons" },
+      "isCorrect": false,
+      "feedback": { "en": "Each added carbon brings its own four outer electrons, so adding more carbons never uses up carbon's electron shells." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Because the carbon-carbon bond is strong all the way along, the bond itself puts no cap on chain length. A chain stops only because of how it is made and ended."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

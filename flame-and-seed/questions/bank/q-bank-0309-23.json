@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0309-23",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "warm-jar-drains-sooner-same-total",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Two identical lemon jars run matching lamps until flat, one cool and one warm. How do their run time and total energy compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Warm drains fast, higher total" },
+      "isCorrect": false,
+      "misconception": "faster-burn-means-more-energy",
+      "feedback": { "en": "Warming speeds up the reaction so the jar runs faster, but it does not add extra zinc. Both identical jars hold the same total energy." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cool lasts longer, higher total" },
+      "isCorrect": false,
+      "feedback": { "en": "Running slowly makes the cool jar last longer, not deliver more total energy. Both jars start with the same fixed store of zinc." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cool drains fast, equal total" },
+      "isCorrect": false,
+      "feedback": { "en": "Cooling slows the reaction down rather than speeding it up, so the cool jar lasts longer while the warm jar drains sooner." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Warm drains fast, equal total" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Warmth destroys the zinc strip early, while heat from the stove adds back the missing energy to keep the total equal." },
+      "feedback": { "en": "Warming does not destroy zinc or replace energy from outside; it simply speeds up the same chemical reaction so the zinc is spent sooner." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Both jars start with the same amount of zinc, and warming only speeds up how fast that fixed store is spent." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warmth raises the jar's voltage while shrinking its zinc store, keeping the total equal." },
+      "feedback": { "en": "Warming does not shrink the starting amount of zinc or greatly boost the voltage; it speeds up how fast the same store of zinc reacts." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Identical jars start with the same fixed store of zinc, so they deliver the same total energy. Warming only speeds up the reaction, making the warm jar spend its store sooner."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

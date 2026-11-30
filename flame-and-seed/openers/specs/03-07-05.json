@@ -1,0 +1,138 @@
+{
+  "lesson": "03-07-05",
+  "name": "BlossomOpener",
+  "kind": "POE",
+  "motif": "hold-steady",
+  "lighting": "day",
+  "question": "Why is blood still safe after nimbu pani?",
+  "hook": "Lemon drops move one pointer and leave the other still.",
+  "alt": "A village health clinic room, a plain desk top.",
+  "aria": "Opening film. Sour drops fall one by one into a glass. The mark on the glass does not move at all. Ajji watches the mark. The question appears: Why is blood still safe after nimbu pani?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian village health clinic, a white wall with a plain window on the left, an empty shelf at the far right. A plain wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: clinic white, wood brown, window blue, noon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-stand-watch"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a glass with a mark on it"
+    ],
+    [
+      1.5,
+      "a drop falls in"
+    ],
+    [
+      2.5,
+      "another"
+    ],
+    [
+      3.5,
+      "a third, the mark stays"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "glass",
+      [
+        672,
+        530
+      ],
+      {
+        "w": 190,
+        "h": 240,
+        "level": 0.5,
+        "tone": "flame"
+      }
+    ],
+    [
+      "drops",
+      [
+        672,
+        328
+      ],
+      {
+        "times": [
+          1.5,
+          2.5,
+          3.5
+        ],
+        "xs": [
+          -30,
+          0,
+          30
+        ],
+        "from": 120,
+        "tone": "warm",
+        "r": 12,
+        "stay": false
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        398
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "ajji-stand-watch",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      418,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      418,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -22
+}

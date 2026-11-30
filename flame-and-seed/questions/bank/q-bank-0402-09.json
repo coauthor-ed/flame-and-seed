@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0402-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-wax-beats-charcoal-per-gram",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "One gram of candle wax gives more heat when burned than one gram of pure charcoal. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Breaking wax bonds frees heat" },
+      "isCorrect": false,
+      "misconception": "breaking-bonds-releases-energy",
+      "feedback": { "en": "Breaking chemical bonds always costs energy rather than releasing it. Burning gives heat only because forming new carbon dioxide and water bonds pays back more than breaking old bonds cost." },
+      "probe": { "en": "When a fuel burns, breaking old bonds and forming new bonds sit on opposite sides of the energy balance. Which step costs energy, and which step actually releases heat?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Wax carbons fall much farther" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Built-in oxygen boosts wax fire" },
+      "isCorrect": false,
+      "misconception": "oxygen-in-fuel-adds-heat",
+      "feedback": { "en": "Candle wax is a pure hydrocarbon with no oxygen atoms at all. Even in fuels that do hold oxygen, like sugar, built-in oxygen lowers heat per gram because those carbons are partly oxidised." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Wax holds charged carbon ions" },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "The minus-2 carbon score in wax is bookkeeping for the Tug-of-War, not a real ionic charge. Wax is made of neutral covalent hydrocarbon chains." },
+      "whatIf": { "text": { "en": "Suppose wax's minus-2 carbon score meant its carbons were real charged ions. Then melted candle wax would carry charge like salt water and light the LED. That does not happen: hydrocarbons are neutral covalent molecules." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Wax chains are twenty to thirty carbons long, so strong dispersion pulls add extra burning energy to it." },
+      "feedback": { "en": "Dispersion pulls hold wax molecules together as a solid, which actually takes energy to overcome. The bigger heat comes from wax's lower carbon score." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Wax carbons sit near minus 2 while charcoal starts at zero, so wax falls farther to plus 4." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Wax has oxygen atoms already attached beside its hydrogens, giving each carbon extra steps down toward carbon dioxide." },
+      "feedback": { "en": "Wax is a pure hydrocarbon with no oxygen atoms. Oxygen already bonded to carbon would raise its starting score and shorten its fall." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In candle wax each carbon sits around minus 2 and falls six points to plus 4 in carbon dioxide, whereas charcoal's carbons start at zero and fall only four points. That longer fall gives wax about 46 kJ/g compared with charcoal's 33 kJ/g."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

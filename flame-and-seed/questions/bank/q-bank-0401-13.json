@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0401-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-branch-corner-has-fewest-h",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In a single-bond skeleton drawing, how does a branch corner with three lines compare in hydrogens with an end?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More: three lines add hydrogens" },
+      "isCorrect": false,
+      "feedback": { "en": "Each line in a skeleton drawing is a bond to another carbon, not a hydrogen. More carbon lines at a corner leave fewer of that carbon's four bonds open for hydrogen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fewer: three bonds join carbons" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Same: every corner holds four H" },
+      "isCorrect": false,
+      "misconception": "carbon-always-holds-four-hydrogens",
+      "feedback": { "en": "Every carbon has four bonds in total, not four hydrogens. A branch corner already spends three of its four bonds on neighbouring carbons, leaving room for only one hydrogen." },
+      "probe": { "en": "When three carbon lines already meet at one corner, how many of that carbon's four total bonds are left open for hydrogens?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fewer: a corner holds no carbon" },
+      "isCorrect": false,
+      "feedback": { "en": "Every corner and every end in a skeleton drawing represents a carbon atom. The branch carbon carries fewer hydrogens because three of its four bonds go to other carbons." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Branch corners sit inside the drawing, so they have less space for hydrogen." },
+      "feedback": { "en": "It is bond count, not drawing space, that sets the hydrogen count. Every carbon fills exactly four bonds." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "An end carbon has extra outer electrons to hold three hydrogens, while a branch carbon has only one outer electron." },
+      "feedback": { "en": "Every carbon atom has four outer electrons and forms four bonds. The difference is how many of those four bonds go to other carbons." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each carbon has four bonds total, so three carbon neighbours leave one hydrogen instead of three." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Every carbon forms four bonds in total. An end carbon uses one bond on a carbon neighbour and keeps three hydrogens, while a three-line branch corner uses three bonds on carbons and keeps only one hydrogen."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

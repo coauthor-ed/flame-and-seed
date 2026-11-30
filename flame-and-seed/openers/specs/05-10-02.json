@@ -1,0 +1,126 @@
+{
+ "lesson": "05-10-02",
+ "kind": "biology (L05)",
+ "name": "CarbonCountOpener",
+ "motif": "count-beads",
+ "lighting": "day",
+ "question": "Count every carbon: where does each one go?",
+ "hook": "Three beads drop into a turning ring, and a three-bead piece breaks off.",
+ "alt": "A bright pantry corner in the morning, open shelves of steel tins above a long wooden table.",
+ "aria": "Opening film. A ring of five orange beads turns slowly over the kitchen table. Three green beads drop in one at a time, and the ring grows to eight. Then a piece of three beads, one green and two orange, breaks off and slides away to the right. The ring is five again, now with two green beads in it. Kabir counts on his fingers. The question appears: Count every carbon: where does each one go?",
+ "backdropFrom": "media/L01-01-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian pantry corner in the morning, open wooden shelves on the back wall with plain round steel tins and unlabelled glass jars, sunlight from a small window on the right. A plain long light wooden table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: morning yellow, cream wall, light wood, steel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a ring of five beads"
+  ],
+  [
+   1.2,
+   "a bead drops in, the ring turns"
+  ],
+  [
+   3.0,
+   "a second bead"
+  ],
+  [
+   4.6,
+   "Kabir slides in, counting"
+  ],
+  [
+   4.8,
+   "a third bead, and a group of three leaves"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "drops",
+   [
+    672,
+    595
+   ],
+   {
+    "times": [
+     1.2,
+     3.0,
+     4.8
+    ],
+    "xs": [
+     -70,
+     0,
+     70
+    ],
+    "from": 250,
+    "r": 12,
+    "tone": "leaf",
+    "stay": true
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    423
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a ring of five warm beads at [672,400] that turns a quarter turn after each of the three drops (at 1.6, 3.4 and 5.2 s); after the third turn a group of three leaf beads leaves to the right",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   453,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   458,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 43,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

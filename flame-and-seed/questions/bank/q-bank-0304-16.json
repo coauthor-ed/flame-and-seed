@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-0304-16",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "hydrogen-bonds-steady-body-and-ocean",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Deserts far from the sea swing twenty degrees or more between noon and midnight. Coastal towns stay mild, and human bodies stay near 37 degrees during exercise. What gives water this steadying power at both scales?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Water stops taking in any heat once its temperature reaches a steady level."
+      },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": {
+        "en": "Oceans and bodies keep taking in large amounts of heat even when their temperature changes very little. The energy goes into loosening hydrogen bonds as well as speeding up jiggle."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Its hydrogen bonds soak up energy, giving water a high specific heat capacity."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only huge amounts like oceans or whole bodies get a high specific heat capacity."
+      },
+      "isCorrect": false,
+      "misconception": "specific-heat-changes-with-amount",
+      "feedback": {
+        "en": "Specific heat capacity belongs to every gram of water, whether in a teacup, a body, or an ocean. Size adds total water, but the high per-gram value comes from hydrogen bonds."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Liquid water makes coldness whenever sunlight or working muscles warm it up."
+      },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": {
+        "en": "Water never creates coldness. It keeps temperatures gentle because its hydrogen bonds absorb a lot of heat for each degree of warming, and release that heat slowly as it cools."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Water molecules pull on each other through hydrogen bonds, so incoming heat goes into loosening those grips instead of only raising jiggle. That gives water a high specific heat capacity, steadying both living bodies and coastal climates."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

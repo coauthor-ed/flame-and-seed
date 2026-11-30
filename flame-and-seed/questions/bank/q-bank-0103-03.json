@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0103-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "yellow-can-hide-others",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Kabir sprinkles an unlabelled powder into a real flame and sees only bright yellow. Ajji asks if the jar could also contain potassium. What is the best answer?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: potassium would always show its faint lilac" },
+      "isCorrect": false,
+      "feedback": { "en": "Potassium's flame is a faint lilac. In a real flame, sodium's strong yellow easily drowns out fainter colours like lilac." },
+      "probe": { "en": "Potassium's lilac is very faint, while sodium's yellow is very bright. In a real flame, what happens when a strong colour and a faint one shine together?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No: seeing one colour means one pure substance" },
+      "isCorrect": false,
+      "misconception": "looks-one-so-pure",
+      "feedback": { "en": "Looking like one colour does not prove a sample is pure. Sodium's yellow is so strong that it can hide another element mixed into the same jar." },
+      "whatIf": { "text": { "en": "Suppose looking like one thing always proved a sample held only one pure substance. Then clear salt water would hold only water and leave nothing behind when boiled away. That does not happen: boiling off the water leaves solid salt behind, showing a mixture can still look like one thing." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: a hotter flame can turn potassium yellow too" },
+      "isCorrect": false,
+      "misconception": "flame-colour-from-heat",
+      "feedback": { "en": "Making the flame hotter does not change potassium's lilac into yellow. Each element keeps its own fixed colour whatever the flame heat." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: sodium's yellow can drown out faint lilac" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Potassium gives off no flame colour of its own, so it can hide in any bright yellow test." },
+      "feedback": { "en": "Potassium does have its own flame colour: Ajji's salt-free salt gave a faint lilac flame." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Seeing bright yellow proves sodium is present, without ruling out fainter colours." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Mixing any two white powders together always turns the whole flame bright yellow." },
+      "feedback": { "en": "A mixture looks bright yellow only when sodium is in it; other mixed powders without sodium show their own colours." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "In a real flame, sodium's yellow is so bright that it can drown out fainter colours like potassium's lilac. Seeing only yellow confirms sodium is present, not that sodium is the only element there."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

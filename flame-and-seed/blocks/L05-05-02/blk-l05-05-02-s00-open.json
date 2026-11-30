@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-05-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-05-02/blk-l05-05-02-s00-open.md",
+  "image": {
+    "src": "media/L02-03-01/open-bg.jpg",
+    "alt": "A kitchen counter at lunchtime, an empty steel surface under a window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-05-02/SugarDepositOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

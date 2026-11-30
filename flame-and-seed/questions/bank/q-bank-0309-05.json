@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0309-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "wider-ladder-gap-gives-higher-volts",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Magnesium sits above iron, and iron sits above copper. Why does a magnesium-copper cell read higher volts than an iron-copper cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its reactivity gap is wider" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Magnesium stores extra current" },
+      "isCorrect": false,
+      "misconception": "battery-is-store-of-current",
+      "feedback": { "en": "Metals do not hold a pre-packed store of current. Voltage is set by the difference in how strongly two metals pull on electrons." },
+      "probe": { "en": "When both strips in the beaker are the same metal, what does the voltmeter read, and what decides how large a reading two different strips give?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Magnesium pulls electrons most" },
+      "isCorrect": false,
+      "feedback": { "en": "Sitting high on the reactivity series means giving electrons up easily, not pulling them tightly. Magnesium gives electrons to copper across a wider gap than iron does." },
+      "whatIf": { "text": { "en": "Suppose magnesium pulled electrons harder than iron and copper. Then magnesium would keep its electrons instead of giving them up, so it could not displace copper from copper sulphate. That does not happen: magnesium sits near the top because it releases electrons most easily." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Iron cannot react in salt water" },
+      "isCorrect": false,
+      "feedback": { "en": "Iron does react in the cell: an iron-copper pair reads about 0.8 volts. Magnesium-copper simply reads higher, about 2.7 volts, because magnesium sits much higher than iron." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Voltage measures the step between two rungs, so a wider gap gives a steeper electron fall." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A wider gap lets magnesium store more electric current inside its strip." },
+      "feedback": { "en": "Metals do not pack a store of current inside their strips. Voltage comes from the steepness of the electron fall between the two metals on the reactivity series." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A wider gap only raises volts because a longer wire connects magnesium and copper inside the circuit." },
+      "feedback": { "en": "Wire length does not create voltage. The higher reading comes from the wider reactivity gap between magnesium and copper." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A cell's voltage is the steepness of the electron fall between two rungs on the reactivity series. Because magnesium sits much higher above copper than iron does, the magnesium-copper gap is wider and reads higher volts."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-05-06",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.6 Respiration I: splitting sugar - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0506-01.json", "type": "mcq-single@2", "topicId": "burned-or-eaten-same-energy", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-06-01.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-02.json", "type": "mcq-single@2", "topicId": "uncaught-fall-keeps-you-warm", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-06-01.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-03.json", "type": "mcq-single@2", "topicId": "more-steps-catch-more-atp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-06-01.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-04.json", "type": "mcq-single@2", "topicId": "living-seed-respires-in-steps", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-06-01.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-05.json", "type": "mcq-single@2", "topicId": "electrons-go-to-a-carrier-first", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-06-02.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-06.json", "type": "mcq-single@2", "topicId": "oxidation-is-losing-electrons", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-06-02.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-07.json", "type": "mcq-single@2", "topicId": "nadh-to-oxygen-in-one-drop", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-06-02.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-08.json", "type": "sequence-order@1", "topicId": "electron-path-weak-to-strong-puller", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-06-02.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-09.json", "type": "mcq-single@2", "topicId": "glycolysis-invests-to-split", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-06-03.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-10.json", "type": "mcq-single@2", "topicId": "glycolysis-runs-without-air", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-06-03.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-11.json", "type": "mcq-single@2", "topicId": "energy-left-after-glycolysis", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-06-03.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-12.json", "type": "mcq-single@2", "topicId": "broken-step-stalls-pathway", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-06-03.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-13.json", "type": "predict-grid@1", "topicId": "emptier-keeps-glycolysis-going", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-05-06-04.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-14.json", "type": "mcq-single@2", "topicId": "full-nad-jams-with-fuel-left", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-06-04.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-15.json", "type": "mcq-single@2", "topicId": "nad-is-reused-not-used-up", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-06-04.json", "chapterId": "flame-and-seed/mod-05-06"},
+    {"ref": "questions/bank/q-bank-0506-16.json", "type": "mcq-single@2", "topicId": "emptying-speed-sets-pace", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-06-04.json", "chapterId": "flame-and-seed/mod-05-06"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

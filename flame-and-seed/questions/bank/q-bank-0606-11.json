@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "helper-plus-repressor-outgrows-repressor-alone",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Strain X has both repressor and helper; Strain Y lacks the helper. On a changing glucose-and-lactose diet, why does Strain X win?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It breaks glucose with cutters" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose needs no lactose cutters, and the helper controls the lactose gene rather than breaking glucose." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It reads genes without copyists" },
+      "isCorrect": false,
+      "feedback": { "en": "Strain X still uses copyists to transcribe mRNA; the helper simply makes landing depend on glucose scarcity." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It deletes unused lactose genes" },
+      "isCorrect": false,
+      "feedback": { "en": "Deleting the lactose genes would stop Strain X from eating lactose once glucose runs out. It keeps them and switches them off." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It runs cutters fast on lactose" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Without the helper, the copyist barely lands, so Strain Y makes lactose cutters only at a trickle even after glucose runs out. In Strain X the helper grips just before the promoter when glucose is scarce, so with lactose present its cutters run at full speed and it keeps growing."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

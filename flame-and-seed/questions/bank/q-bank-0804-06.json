@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0804-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "broken-protein-can-be-dominant-by-jamming-relay",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A mutant receptor grips and jams the cell's relay even when a working copy is present. Which allele is dominant here?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Working; common forms prevail" },
+      "isCorrect": false,
+      "misconception": "dominant-means-common",
+      "feedback": { "en": "Being common does not make an allele dominant. Because the faulty receptor jams the relay in the hybrid, the mutant phenotype is the one that shows." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Working; healthy copies win" },
+      "isCorrect": false,
+      "feedback": { "en": "Healthy alleles are not automatically dominant. Here the normal copy cannot clear the jammed relay, so the broken allele's effect shows in the hybrid." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Broken; it erases the gene" },
+      "isCorrect": false,
+      "feedback": { "en": "The mutant protein jams the cell's relay, not the DNA of the working allele. The normal allele remains intact and passes on normally." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Broken; its jamming shows" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Dominant only means the allele whose phenotype appears in the hybrid. Because the mutant receptor jams the relay even with one working copy present, the broken allele is dominant."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

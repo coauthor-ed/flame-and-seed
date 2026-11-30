@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-07-04",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VII.4 Smells, alarms and the forest underground - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0704-01.json", "type": "mcq-single@2", "topicId": "smudged-trail-proves-floor-signal", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-04-01.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-02.json", "type": "mcq-single@2", "topicId": "evaporation-too-fast-blocks-trail", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-04-01.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-03.json", "type": "mcq-single@2", "topicId": "evaporation-too-slow-wastes-ants", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-04-01.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-04.json", "type": "mcq-single@2", "topicId": "airborne-moth-pheromone-receptor-sensitivity", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-04-01.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-05.json", "type": "mcq-single@2", "topicId": "receiver-receptors-required-for-alarm", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-04-02.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-06.json", "type": "mcq-single@2", "topicId": "wasp-tracks-plume-upwind", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-04-02.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-07.json", "type": "mcq-single@2", "topicId": "airborne-signal-functional-group-specificity", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-04-02.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-08.json", "type": "predict-grid@1", "topicId": "airborne-vs-root-blocking-experiments", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-07-04-02.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-09.json", "type": "mcq-single@2", "topicId": "bidirectional-sugar-for-minerals-trade", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-04-03.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-10.json", "type": "mcq-single@2", "topicId": "no-sugar-starves-fungus-and-tree-phosphorus-drops", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-04-03.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-11.json", "type": "mcq-single@2", "topicId": "fine-hyphae-reach-poor-soil-better-than-roots", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-04-03.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-12.json", "type": "evidence-board@1", "topicId": "wood-wide-web-evidence-weighed", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-07-04-03.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-13.json", "type": "mcq-single@2", "topicId": "permanent-leaf-plume-halves-growth", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-04-04.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-14.json", "type": "mcq-single@2", "topicId": "new-food-ignored-under-permanent-trail", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-04-04.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-15.json", "type": "mcq-single@2", "topicId": "cell-signals-also-need-erasers", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-04-04.json", "chapterId": "flame-and-seed/mod-07-04"},
+    {"ref": "questions/bank/q-bank-0704-16.json", "type": "mcq-single@2", "topicId": "eraser-speed-tuned-to-world-change", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-07-04-04.json", "chapterId": "flame-and-seed/mod-07-04"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

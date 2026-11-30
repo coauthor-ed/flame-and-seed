@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0305-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "water-crosses-both-ways-at-sieve",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A semi-permeable wall separates pure water from salt water. Which way do water molecules actually cross the holes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only from pure to salty side" },
+      "isCorrect": false,
+      "feedback": { "en": "Water does not follow a one-way rule. Molecules on the salty side still bump into holes and cross back, only less often than molecules on the pure side." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "From salty to pure side only" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Water crosses both ways, and the net flow goes toward the salty side, not away from it. Salt crowding the holes reduces crossings out of the salty side." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither way, blocked by salt" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt ions with their water shells are too large to pass through, yet they do not seal the wall shut. Small water molecules still random-walk through the holes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both ways, more to salty side" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Water molecules random-walk in both directions through a semi-permeable wall. Because every bump on the pure side is water while salt takes up space on the salty side, more water crosses to the salty side than back."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

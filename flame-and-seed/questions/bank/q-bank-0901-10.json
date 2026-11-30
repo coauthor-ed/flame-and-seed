@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0901-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "virus-borrows-wall-fire-and-machines",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A virus carries DNA or RNA in a protein coat, with no ribosomes or ATP turbine. Can it copy itself outside a cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: its DNA builds new coats" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "A DNA or RNA tape holds recipes, not building tools. Without a host cell's ribosomes and ATP, a virus cannot read its tape or build new coats." },
+      "probe": { "en": "In the cell-building bench, which machines were needed alongside a DNA or RNA tape before any protein or copy could be made?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: its coat traps air energy" },
+      "isCorrect": false,
+      "feedback": { "en": "A viral protein coat is a protective shell, not an ATP turbine. It cannot catch fuel energy or copy nucleic acid outside a cell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: it has no sugar fuel nearby" },
+      "isCorrect": false,
+      "feedback": { "en": "Even if you place a virus in sugar water, it still cannot copy itself. It lacks the turbine to catch energy and the ribosomes to build parts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: needs host fire and tools" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A viral tape cannot read or copy itself, so it needs a host cell's ATP and ribosomes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A virus needs a host only so host tools can turn its protein coat into fuel." },
+      "feedback": { "en": "Viruses do not turn their coats into fuel. They enter a host cell so its ATP and ribosomes copy the viral tape and coat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Viruses borrow host energy and ribosomes only because their own protein coat dissolves in plain air." },
+      "feedback": { "en": "A viral coat stays intact outside a cell; the virus needs a host because it has no ribosomes or ATP turbine of its own." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Outside a host cell, a virus is inert because it lacks its own wall, slow fire, and protein-making tools. Inside a host, it borrows ATP and ribosomes to copy its tape and coat."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

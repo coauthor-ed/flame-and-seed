@@ -1,0 +1,62 @@
+{
+  "id": "q-l03-07-02-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Blood is pH 7.4. A fizzy drink is pH 3. Kabir says \"so the drink is about four and a half times more acid than blood\". What is the real ratio?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "About 25,000 times. The gap is 7.4 minus 3: four whole steps and four tenths of one. Four whole steps is ten thousand, and the extra four tenths of a step is about two and a half times more. Ten thousand times two and a half is about 25,000."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Four and a half times."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "pH is not a plain count. Subtracting gives the number of ten-times steps, not the ratio."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Ten times."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each step is ten. There are four whole steps and four tenths of one. Ten multiplied by itself that many times."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It cannot be compared."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Anything with water in it has some hydrogen ions and a pH. Blood is slightly on the base side of 7, and the ratio is still a real number."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Count the steps, then multiply ten by itself that many times. Two steps is a hundred, three is a thousand, and four tenths of a step is about two and a half."
+  },
+  "hints": [],
+  "tags": [
+    "mod-03-07"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

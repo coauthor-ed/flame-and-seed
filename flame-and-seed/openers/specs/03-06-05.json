@@ -1,0 +1,125 @@
+{
+  "lesson": "03-06-05",
+  "name": "FizzOpener",
+  "kind": "POE",
+  "motif": "push-fizz",
+  "lighting": "day",
+  "question": "Warm bottle, cold bottle: why do they differ?",
+  "hook": "One bottle foams up and one only hisses.",
+  "alt": "A park table in the afternoon, a plain wooden table top.",
+  "aria": "Opening film. Two bottles stand on a park table. The warm one foams over as the cap pops, while the cold one hardly hisses. Kabir looks startled. The question appears: Warm bottle, cold bottle: why do they differ?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian public park in the afternoon, a big tree on the left and a path behind, a bench at the far right. A plain wooden park table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: leaf green, wood brown, path sand, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-startled"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "two bottles"
+    ],
+    [
+      2.0,
+      "the warm one foams over"
+    ],
+    [
+      3.0,
+      "the cold one hisses a little"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "warm",
+      [
+        520,
+        450
+      ],
+      {
+        "w": 110,
+        "h": 230,
+        "level": 0.7,
+        "tone": "warm"
+      }
+    ],
+    [
+      "vessel",
+      "cold",
+      [
+        830,
+        450
+      ],
+      {
+        "w": 110,
+        "h": 230,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "ring",
+      [
+        520,
+        278
+      ],
+      {
+        "t0": 2.5,
+        "r": 110,
+        "tone": "warm"
+      }
+    ],
+    [
+      "cast",
+      "kabir-startled",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: foam that swells over the left bottle from 2.0 s and a few small bubbles at the right bottle",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      338,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      338,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -102
+}

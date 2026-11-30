@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0603-08",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "test-tube-ingredients-role",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Nirenberg added mRNA, bacterial cell contents, and all twenty amino acids to his tube. Why were ATP coins also needed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "ATP adds A letters to the mRNA" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The mRNA strip was already built before going into the tube. ATP supplies energy for the cell machinery to join amino acids together."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "ATP splits the mRNA in threes" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The mRNA is read three letters at a time without being cut up. ATP provides the energy needed to link amino acids into a protein chain."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Protein chains use ATP as beads" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Proteins are built from the twenty amino acids, not from ATP. ATP pays the energy cost of joining those beads together."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Chain building requires energy" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Joining amino acids into a growing protein chain does not happen for free. ATP coins supply the energy that powers the cell machinery inside the test tube."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

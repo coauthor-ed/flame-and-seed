@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0104-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "heat-stirring-sugar-fails",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir heats distilled sugar water and stirs it hard so the sugar moves faster. Why does the LED still stay dark?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sugar molecules have no charge" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Heating breaks the sugar down" },
+      "isCorrect": false,
+      "feedback": { "en": "Warming sugar water does not split sugar into ions, and uncharged pieces still cannot carry a current." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hard stirring blocks the flow" },
+      "isCorrect": false,
+      "feedback": { "en": "Stirring only moves the liquid and sugar faster. Moving uncharged sugar molecules never makes an electric current." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Warm water stops free electrons" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Water does not carry current with free electrons at any temperature. Liquids conduct only when charged ions can move through them, and sugar water has none." },
+      "probe": { "en": "In a working salt-water circuit, do free electrons swim across the glass or do charged ions drift through it? What is missing from the sugar glass?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sugar molecules stay neutral because hard stirring shakes any electric charge off them into the air." },
+      "feedback": { "en": "Stirring never shakes charge off atoms or molecules. Sugar molecules stay neutral from the start because they dissolve whole instead of splitting into ions." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A current needs moving charge, so moving neutral sugar molecules faster still carries no current." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sugar molecules stay uncharged because distilled water turns every dissolved solid into neutral blobs." },
+      "feedback": { "en": "Distilled water does not keep solids neutral. Kitchen salt dissolved in the exact same distilled water splits into ions and lights the LED brightly." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A current is charge on the move. Heating and stirring speed up the sugar molecules, but because each molecule stays whole and neutral, no charge flows across the glass."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

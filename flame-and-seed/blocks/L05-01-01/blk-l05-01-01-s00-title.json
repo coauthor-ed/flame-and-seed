@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-01-01/blk-l05-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-05/title-card.jpg",
+    "alt": "Title card for Book V, The Slow Fire: a bowl with oil drops on water and a simmering pot."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-01-01/SlowFireOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0704-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "eraser-speed-tuned-to-world-change",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A nerve synapse clears its neurotransmitter in a millisecond, while an ant trail evaporates over tens of minutes. What would break if those two erasers swapped speeds?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nerves would send messages ten times faster, and ants would find new food sources twice as quickly." },
+      "isCorrect": false,
+      "feedback": { "en": "Slowing the synapse eraser jams consecutive nerve spikes, while millisecond evaporation wipes ant drops away before other ants can follow them." },
+      "probe": { "en": "In a nerve synapse, what must happen to the old neurotransmitter before a second nerve spike can fire cleanly?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both systems would keep working fine, because a signal carries the same news regardless of how long it lingers." },
+      "isCorrect": false,
+      "misconception": "signal-needs-no-eraser",
+      "feedback": { "en": "Each signal's usefulness depends on matching how fast its world changes: a lingering nerve signal prevents clean spikes and a fleeting trail never builds." },
+      "whatIf": { "text": { "en": "Suppose how fast a signal fades never mattered. Then a zero-evaporation ant trail would still let ants abandon empty corners, yet in the simulation ants starve walking the permanent trail." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nerves would fail to reset between spikes, while ant trails would fade before others could reinforce them." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Synapses would stop needing receptors, while ants would start navigating by wind plumes instead of floor drops." },
+      "isCorrect": false,
+      "feedback": { "en": "Swapping eraser speeds does not change receptors or switch ants to air trails; it breaks the timing each system needs to update." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Slow clearing floods the synapse forever while millisecond air currents blow every ant scent off the floor." },
+      "feedback": { "en": "Slow clearing still finishes eventually, yet too slowly for rapid nerve spikes, and millisecond evaporation removes floor drops without wind." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each eraser fits how fast its world changes: milliseconds for nerve spikes and minutes for foraging ants." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Swapping breaks both because neurotransmitters must evaporate into air while ant trails must be cut by enzymes." },
+      "feedback": { "en": "It is the other way round: synapses clear neurotransmitters quickly in fluid, while ant pheromones evaporate into air over minutes." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Every living signal decays at a rate tuned to its world: nerves need millisecond clearing between spikes, whereas foraging ants need trails lasting minutes to reinforce."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

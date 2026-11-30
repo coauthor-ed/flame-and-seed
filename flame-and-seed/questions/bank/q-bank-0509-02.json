@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0509-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "sealed-air-co2-limits-growth",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A watered sapling sits in sunlight inside a sealed glass box with ordinary air. Why does its growth soon stop completely?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Soil food in the pot ran out" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Soil supplies almost none of a plant's mass. Growth stops when the sealed box runs out of carbon dioxide from the air." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "CO2 gas in the box ran out" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Oxygen in the box ran out" },
+      "isCorrect": false,
+      "feedback": { "en": "A sunlit plant releases oxygen rather than using it all up. What runs out in a sealed box is carbon dioxide, which supplies carbon for sugar." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water stopped moving up stems" },
+      "isCorrect": false,
+      "feedback": { "en": "The sapling still has water and light. Growth stops because it uses up all the carbon dioxide trapped in the box and cannot build more sugar." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Dry plant mass is built largely from carbon taken out of carbon dioxide in the air. Once the sapling uses up the small amount of CO2 in the sealed box, growth stops."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

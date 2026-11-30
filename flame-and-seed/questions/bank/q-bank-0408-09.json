@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0408-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "chargaff-varies-by-species-not-25-each",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Chargaff measured DNA from yeast, cows, humans, and a virus. What held true in every double-stranded sample he tested?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All four bases were 25 percent" },
+      "isCorrect": false,
+      "misconception": "chargaff-means-all-four-equal",
+      "feedback": { "en": "Only the bacterium was 25 percent of each base. Human DNA was 30 percent A and T with 20 percent G and C, while the virus was 18 and 32." },
+      "probe": { "en": "In Chargaff's table, human DNA had 30 percent A and 20 percent G, while the virus had 32 percent G and 18 percent A. Which counts stayed equal within each species, and which ones changed between species?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Every species matched humans" },
+      "isCorrect": false,
+      "feedback": { "en": "Different species had different pair splits: humans are A-T rich at 30 percent A, whereas the virus is G-C rich at 32 percent G." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A equalled T and G equalled C" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "A plus T equalled G plus C" },
+      "isCorrect": false,
+      "feedback": { "en": "The A-T pair total does not equal the G-C pair total across species. Human DNA is 60 percent A-T, while the virus is 64 percent G-C." },
+      "whatIf": { "text": { "en": "Suppose A plus T always equalled G plus C in every species. Then both pair totals would stay fixed at 50 percent, yet human DNA is 60 percent A-T while the virus is 64 percent G-C." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "In double-stranded DNA every A pairs across with T and every G pairs across with C." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every living cell makes the exact same 25 percent share of each base, forcing A=T and G=C." },
+      "feedback": { "en": "Chargaff's table shows 30, 30, 20, 20 in humans and 18, 18, 32, 32 in the virus; the four shares are not 25 percent each." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Cell machines sort the DNA bases and throw out any extra A or G before pairing." },
+      "feedback": { "en": "Counts match because bases pair one-to-one across the two strands, not because cell machines throw out extra bases." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In every double-stranded DNA sample Chargaff measured, A equalled T and G equalled C, even though the A-T to G-C split varied widely across yeast, cows, humans, bacteria, and viruses."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

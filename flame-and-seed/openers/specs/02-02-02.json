@@ -1,0 +1,198 @@
+{
+ "lesson": "02-02-02",
+ "name": "CountOpener",
+ "kind": "POE",
+ "motif": "count-arms",
+ "lighting": "day",
+ "question": "Can you guess a shape by counting?",
+ "hook": "One ball, then two, three, four sticks, and each count has its own shape.",
+ "alt": "An art room in daylight, a plain table under a bright window.",
+ "aria": "Opening film. A clay ball sits on a table. Two sticks push into it, then three, then four, and each count makes a new shape. Kabir counts on his fingers. The question appears: Can you guess a shape by counting?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school art room in bright daylight, a big window with green trees outside, shelves of coloured paper rolls on the back wall at the far right. A plain wide art table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: white, sky blue, leaf green, paper yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a clay ball"
+  ],
+  [
+   1.5,
+   "two sticks"
+  ],
+  [
+   3.0,
+   "three sticks"
+  ],
+  [
+   4.5,
+   "four sticks"
+  ],
+  [
+   5.0,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "sticks",
+   [
+    672,
+    590
+   ],
+   {
+    "r": 34,
+    "tone": "warm",
+    "arms": [
+     {
+      "a": [
+       [
+        1.5,
+        0
+       ],
+       [
+        2.9,
+        0
+       ],
+       [
+        3.3,
+        22
+       ]
+      ],
+      "len": 120,
+      "show": [
+       [
+        1.5,
+        0
+       ],
+       [
+        1.8,
+        1
+       ]
+      ]
+     },
+     {
+      "a": [
+       [
+        1.5,
+        180
+       ],
+       [
+        2.9,
+        180
+       ],
+       [
+        3.3,
+        158
+       ]
+      ],
+      "len": 120,
+      "show": [
+       [
+        1.5,
+        0
+       ],
+       [
+        1.8,
+        1
+       ]
+      ]
+     },
+     {
+      "a": -90,
+      "len": 120,
+      "show": [
+       [
+        3.0,
+        0
+       ],
+       [
+        3.3,
+        1
+       ]
+      ]
+     },
+     {
+      "a": 112,
+      "len": 72,
+      "w": 15,
+      "front": true,
+      "show": [
+       [
+        4.5,
+        0
+       ],
+       [
+        4.8,
+        1
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    560
+   ],
+   {
+    "t0": 4.6,
+    "r": 130,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   0.9,
+   672,
+   440,
+   1.35
+  ],
+  [
+   6.5,
+   672,
+   446,
+   1.35
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "no draw layer: the sticks preset draws the clay ball and its sticks (two, three, four)",
+ "shifted": -1
+}

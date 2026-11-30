@@ -1,0 +1,80 @@
+{
+  "id": "q-bank-0501-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cellulose-fence-vs-bilayer-skin",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A plant cell has an outer cellulose fence and an inner phospholipid skin. Which boundary keeps dissolved cell coins from floating away?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The outer cellulose fence" },
+      "isCorrect": false,
+      "misconception": "cell-wall-controls-entry",
+      "feedback": {
+        "en": "Water and dissolved coins walk straight through the cellulose fence. It works as a rigid outer frame, not a leak-proof skin."
+      },
+      "probe": {
+        "en": "In Lesson 1, what happened when water and dissolved coins met the outer cellulose fence in the sim?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The inner phospholipid skin" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both layers stop coins alike" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only the inner phospholipid skin stops dissolved coins. The outer cellulose fence has wide gaps that let water and coins pass freely."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither layer slows any coins" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If neither layer held coins back, the cell's insides would mix with the bowl water. The phospholipid bilayer keeps dissolved coins inside."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The inner skin sits closer to the coins inside, so it catches them first before they ever reach the outer fence."
+      },
+      "feedback": {
+        "en": "Position is not what stops the coins. Even if coins touch the cellulose fence, they pass straight through; only the oily bilayer stops charged coins."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "The inner skin has an oily tail middle that stops charged, dissolved coins from crossing."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The inner skin is a solid sheet with no water around it, so nothing dissolved in water can touch its surface."
+      },
+      "feedback": {
+        "en": "The bilayer sits in water on both faces, with charged heads facing the water. Its oily middle, not dryness, blocks dissolved coins."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The outer cellulose fence lets water and dissolved coins pass straight through. The inner phospholipid bilayer has an oily middle that stops charged coins from escaping."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-01-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-01-02/blk-l03-01-02-s00-open.md",
+  "image": {
+    "src": "media/L03-01-02/open-bg.jpg",
+    "alt": "A school classroom in the afternoon, a plain teacher's table under a window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L03-01-02/AccountantOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T09:11:10.996Z"
+  }
+}

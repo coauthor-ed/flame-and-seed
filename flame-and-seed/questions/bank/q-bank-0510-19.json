@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0510-19",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "vent-bacteria-fix-carbon-without-light",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "If every green leaf stopped working today, nearly all life would starve. Which organisms still fix carbon without any sunlight?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Soil fungi on dead wood" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Fungi do not fix carbon from air; they break down dead wood that leaves already built earlier."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Bacteria at deep-sea vents" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Plant roots fed by soil" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Plant roots cannot fix carbon or get food from soil. They depend on sugars made by green leaves above ground."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Animals in dark forest caves" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Animals cannot fix carbon from air; they only burn food that green plants and algae made."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Nearly all carbon in living things enters through photosynthesis, except for a few deep-sea vent bacteria that fix carbon without light."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

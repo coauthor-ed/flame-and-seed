@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0307-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "uneven-buffer-split-still-works",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Blood's buffer holds about twenty bicarbonate ions for every one carbonic acid molecule. Why can this uneven pair still keep pH steady?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Equilibrium shifts both ways" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It first resets to fifty-fifty" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-equal-amounts",
+      "feedback": { "en": "Equilibrium needs equal forward and reverse rates, not equal amounts. Blood's buffer stays at roughly twenty to one and still resists shifts both ways." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bicarbonate eats all acid up" },
+      "isCorrect": false,
+      "misconception": "buffer-destroys-acid",
+      "feedback": { "en": "Bicarbonate does not destroy acid. It holds extra hydrogen ions as carbonic acid, and carbonic acid releases them back if base enters." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Reactions freeze at that split" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "Nothing is frozen at equilibrium. Forward and reverse reactions keep running at matching rates, ready to lean back whenever acid or base arrives." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water always forces uneven pairs to equal halves, letting both ways shift." },
+      "feedback": { "en": "Water does not force equal halves. The pair stays near twenty to one because forward and reverse rates match at that split." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Lungs pump fresh bicarbonate into blood continuously, which lets both ways shift." },
+      "feedback": { "en": "The lungs breathe out extra carbon dioxide, not pump bicarbonate in. Equilibrium shifts both ways simply because both partners sit together in solution." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Both partners sit together at equilibrium, ready to lean against acid or base." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Equilibrium requires equal forward and reverse rates, not a fifty-fifty split. With both bicarbonate and carbonic acid present, the equilibrium can shift either way to oppose added acid or base."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

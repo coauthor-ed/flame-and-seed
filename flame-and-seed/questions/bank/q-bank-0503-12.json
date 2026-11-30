@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0503-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "membrane-recycling-not-one-loop",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "In a healthy cell, vesicles constantly pinch inward and fuse outward. What actually happens to the swallowed membrane rather than going round one single loop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every swallowed vesicle fuses with the acid bag, and then that intact acid bag floats out to rebuild the outer wall." },
+      "isCorrect": false,
+      "feedback": { "en": "The acid bag stays inside the cell with its cutters sealed at pH 5, and swallowed wall that enters it gets broken down." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All swallowed membrane breaks down inside the acid bag, so no swallowed patch ever returns directly to the outer wall." },
+      "isCorrect": false,
+      "feedback": { "en": "Only the membrane that reaches the lysosome breaks down. Most swallowed wall is sorted early and sent straight back to the surface." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Swallowed vesicles carry lysosome acid straight back outside, while the workshop floor only makes sugars for the cell." },
+      "isCorrect": false,
+      "feedback": { "en": "Lysosomes keep their acid cutters inside the cell, while the workshop floor makes proteins and fresh membrane to pack into outgoing vesicles." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Most swallowed membrane goes straight back out, acid-bag membrane breaks down, and spat-out membrane is made fresh." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Cell membrane is recycled along branched paths rather than one simple circle: most swallowed membrane is sorted straight back to the surface, membrane reaching the lysosome is broken down, and exocytosis delivers fresh membrane made on the workshop floor."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

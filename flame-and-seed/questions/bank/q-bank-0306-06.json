@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0306-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-warming-raises-rate-steeply",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Warming a reaction by ten degrees can roughly double its rate. Why does a small warming boost rate so sharply?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The hump itself shrinks lower" },
+      "isCorrect": false,
+      "feedback": { "en": "Raising the temperature does not change the height of the activation-energy hump. It gives more colliding particles enough energy to get over the same hump." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Heat supplies extra fall energy" },
+      "isCorrect": false,
+      "feedback": { "en": "Warming does not deepen the downhill drop or supply the reaction's released energy. It simply increases the share of collisions hard enough to climb the hump." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Many more hits clear the hump" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every single collision reacts" },
+      "isCorrect": false,
+      "misconception": "every-collision-reacts",
+      "feedback": { "en": "Even in a warmer mix, most collisions still bounce back from the hump. The rate jumps because the fraction of very hard collisions grows steeply with temperature." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "At room temperature, only a tiny share of collisions carry enough energy to clear the activation-energy hump. Warming the mix by even ten degrees increases that share sharply, so the reaction rate climbs fast."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

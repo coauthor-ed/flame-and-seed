@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0605-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "envelope-buys-protection-and-editing",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A plant cell wraps its DNA inside a nuclear envelope with pores. What does separating writing from reading buy it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Faster protein making overall" },
+      "isCorrect": false,
+      "feedback": { "en": "Separating the rooms means every message must go out through a pore before ribosomes read it, so it is not faster. The wall buys safety and editing, not speed." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Safe DNA and edited messages" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nucleus directs every cell job" },
+      "isCorrect": false,
+      "misconception": "nucleus-is-cell-boss",
+      "feedback": { "en": "The nucleus is not a boss giving orders. It is a walled room that protects the DNA tape and lets copies be edited before ribosomes read them." },
+      "probe": { "en": "How do bacteria run full cell chemistry and build proteins without any nucleus at all?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pores copy the DNA directly" },
+      "isCorrect": false,
+      "feedback": { "en": "Nuclear pores are gates for traffic, not copyists. Copyist enzymes enter through pores to write mRNA inside the nucleus." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Keeping ribosomes out shields DNA from cell cutters and gives time to edit mRNA before reading." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Keeping ribosomes out gives pores time to edit DNA and mRNA before reading." },
+      "feedback": { "en": "Pores only filter traffic across the wall. Editing of RNA copies happens inside the nucleus, not in the pores." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Separating rooms stops cutters from harming DNA and lets pores edit every message." },
+      "feedback": { "en": "The wall does shield DNA from cutters, but editing is done by enzymes inside the nucleus rather than by the pores." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The nuclear envelope separates writing mRNA from reading it on ribosomes. That separation shields DNA from cell cutters and gives time to edit messages before export."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

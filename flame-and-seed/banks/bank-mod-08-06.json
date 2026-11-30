@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-08-06",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VIII.6 The family tree of life - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0806-01.json", "type": "mcq-single@2", "topicId": "binomial-first-word-shows-shared-genus", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-06-01.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-02.json", "type": "mcq-single@2", "topicId": "platypus-nested-inherited-features-over-eggs", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-06-01.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-03.json", "type": "mcq-single@2", "topicId": "darwin-reinterpreted-nested-boxes-as-branches", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-06-01.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-04.json", "type": "match-categorize@1", "topicId": "inherited-ancestry-clues-vs-way-of-life-clues", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-08-06-01.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-05.json", "type": "mcq-single@2", "topicId": "narrower-drawer-shares-more-inherited-traits", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-06-02.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-06.json", "type": "mcq-single@2", "topicId": "protist-drawer-was-catch-all-not-one-family", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-06-02.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-07.json", "type": "mcq-single@2", "topicId": "woese-rrna-distances-split-bacteria-and-archaea", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-08-06-02.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-08.json", "type": "mcq-single@2", "topicId": "archaeal-wall-lacks-peptidoglycan-antibiotic-target", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-06-02.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-09.json", "type": "mcq-single@2", "topicId": "dna-and-legged-fossils-link-whales-to-hippos", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-06-03.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-10.json", "type": "mcq-single@2", "topicId": "convergent-camera-eyes-octopus-vs-fish", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-06-03.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-11.json", "type": "mcq-single@2", "topicId": "conifers-separated-from-ferns-by-seeds", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-06-03.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-12.json", "type": "predict-grid@1", "topicId": "way-of-life-tree-vs-dna-descent-tree", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-08-06-03.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-13.json", "type": "mcq-single@2", "topicId": "penguin-in-fish-drawer-mispredicts-gills-cold-blood", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-08-06-04.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-14.json", "type": "mcq-single@2", "topicId": "bat-filed-with-mammals-predicts-fur-and-milk", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-06-04.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-15.json", "type": "mcq-single@2", "topicId": "viruses-filed-off-tree-many-origins-no-cells", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-06-04.json", "chapterId": "flame-and-seed/mod-08-06"},
+    {"ref": "questions/bank/q-bank-0806-16.json", "type": "mcq-single@2", "topicId": "rna-viruses-evolve-faster-without-proofreading", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-08-06-04.json", "chapterId": "flame-and-seed/mod-08-06"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

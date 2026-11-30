@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-03-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-01/blk-l02-03-01-s00-open.md",
+  "image": {
+    "src": "media/L02-03-01/open-bg.jpg",
+    "alt": "A kitchen counter at lunchtime, an empty steel surface under a window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L02-03-01/GheeOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-103 sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

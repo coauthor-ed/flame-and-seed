@@ -1,0 +1,149 @@
+{
+ "lesson": "04-02-01",
+ "kind": "chemistry (L04)",
+ "name": "CylinderOpener",
+ "motif": "valve",
+ "lighting": "day",
+ "question": "What is inside the red gas cylinder?",
+ "hook": "A valve turns, a hiss starts, and a blue flame lights at the stove.",
+ "alt": "A kitchen utility corner in the morning, a plain cement platform by a whitewashed wall.",
+ "aria": "Opening film. A red gas cylinder stands by a small stove. Its valve turns, wisps of gas leave the nozzle, and a blue flame lights on the burner. Kabir peers at it. The question appears: What is inside the red gas cylinder?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A narrow Indian kitchen utility corner in the morning, a whitewashed wall with a small high window on the left, a tiled floor line below. A plain cement platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, brick red, tile blue, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a red cylinder stands on the platform"
+  ],
+  [
+   1.2,
+   "the valve wheel turns"
+  ],
+  [
+   2.0,
+   "gas wisps from the nozzle"
+  ],
+  [
+   3.5,
+   "a blue flame lights on the burner"
+  ],
+  [
+   4.5,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "heat",
+   [
+    880,
+    490
+   ],
+   {
+    "w": 170,
+    "n": 6,
+    "h": 60,
+    "t0": 3.5,
+    "tone": "water",
+    "light": 160
+   }
+  ],
+  [
+   "steam",
+   [
+    560,
+    196
+   ],
+   {
+    "t0": 2.0,
+    "t1": 4.5,
+    "n": 4,
+    "rise": 90,
+    "w": 30,
+    "a": 0.3
+   }
+  ],
+  [
+   "zip",
+   "gas",
+   [
+    580,
+    208
+   ],
+   [
+    880,
+    438
+   ],
+   {
+    "t0": 2.4,
+    "dur": 1.0,
+    "bend": -60,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    560,
+    278
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "left",
+   {
+    "t": 4.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a red cylinder (rounded rectangle 120 wide, 280 tall, bottom at [560,552]) with a small valve wheel on top at [560,262] that turns 90 degrees between 1.2 and 2.0 s, a short hose from the nozzle to a small steel burner at [880,552]",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   358,
+   1.25
+  ],
+  [
+   6.5,
+   700,
+   364,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -62
+}

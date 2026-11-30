@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0701-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "insulin-shot-helps-missing-hormone-not-deaf-receptors",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A young patient's immune system destroyed her insulin cells. Why does an insulin shot bring her blood sugar back into band?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Shots rebuild her pancreas cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Injected insulin does not regrow destroyed pancreas cells. It only supplies the missing hormone from outside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shots fix every diabetes type" },
+      "isCorrect": false,
+      "misconception": "diabetes-always-missing-insulin",
+      "feedback": { "en": "Insulin shots replace a missing message, so they help much less when blood insulin is already high and cell receptors are deaf." },
+      "whatIf": { "text": { "en": "Suppose insulin shots worked equally well for every diabetes type. Then a patient with high blood insulin and deaf receptors would return right to normal on a standard dose, yet in the deaf-receptor simulation, injected insulin changed the sugar line very little." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Injected insulin digests sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Insulin is a messenger hormone, not an enzyme that breaks sugar down. It signals target cells to take glucose inside." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Her cell receptors still listen" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Supplied insulin binds working receptors and opens carriers, because the hormone was missing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Her cell receptors still respond, because insulin shots repair damaged receivers in all cases." },
+      "feedback": { "en": "Injected insulin cannot repair deaf receptors. Her receptors work simply because her immune system destroyed only the insulin cells." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Supplied insulin opens glucose carriers, because every diabetes kind leaves receptors working." },
+      "feedback": { "en": "In the far more common kind of diabetes, blood insulin is already high while receptors respond weakly, so extra insulin helps far less." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When the immune system destroys insulin cells, the cell receptors on muscle and fat remain intact. Replacing the missing hormone lets those working receptors open glucose carriers again."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

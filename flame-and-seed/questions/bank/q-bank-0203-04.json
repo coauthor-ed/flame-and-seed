@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0203-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "fair-share-vs-lopsided-share",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Kabir sees that both ghee and water use covalent shared pairs. He expects every bond inside them to behave the same way. Why does his expectation fail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Oxygen always forms ionic bonds with any partner, while carbon always forms covalent ones." },
+      "isCorrect": false,
+      "misconception": "bond-type-fixed-by-element",
+      "feedback": { "en": "An element does not stick to one bond type regardless of partner. Oxygen steals electrons from magnesium, but it shares electrons with hydrogen in water, and ghee also uses shared pairs." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water's O-H sharing is lopsided and polar, while ghee's C-H sharing stays nearly fair." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Covalent bonds are rigid sticks in ghee, while in water those sticks can bend and slide." },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "A covalent bond is a shared electron cloud, not a physical stick. The difference between ghee and water is how evenly that cloud is shared between the two atoms." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All covalent bonds share electrons equally, so only room temperature separates ghee and water." },
+      "isCorrect": false,
+      "feedback": { "en": "Ghee and water behave differently even at the same room temperature. Covalent bonds do not all share equally: oxygen pulls far harder than hydrogen, while carbon and hydrogen share nearly fairly." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Not all covalent bonds share electrons evenly. Oxygen pulls much harder than hydrogen, making water's O-H bonds polar, whereas carbon and hydrogen pull almost equally, keeping ghee's C-H bonds nearly non-polar."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

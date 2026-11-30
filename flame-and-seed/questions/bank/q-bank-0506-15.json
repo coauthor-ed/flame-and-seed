@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-0506-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nad-is-reused-not-used-up",
+  "estimatedTimeSec": 50,
+  "confidence": true,
+  "stem": {
+    "en": "At the end of glycolysis, what has happened to the NAD+ the pipeline worked with?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Used up, just like glucose" },
+      "isCorrect": false,
+      "misconception": "nad-used-up",
+      "feedback": { "en": "NAD+ is not burned like glucose. It only carries electrons, and once they are taken off, it is ready again." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It was made into ATP" },
+      "isCorrect": false,
+      "misconception": "nadh-is-like-atp",
+      "feedback": { "en": "ATP is made from ADP and the sugar's tags. NAD+ only holds electrons; it never becomes a coin." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It empties itself over time" },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": { "en": "A full NADH stays full. Something else must take its electrons: the power plant with air, or pyruvate without." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carrying electrons; reusable" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Glycolysis loads NAD+ with electrons, making NADH; it does not destroy it. Once something takes the electrons off, the same NAD+ can be loaded again."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

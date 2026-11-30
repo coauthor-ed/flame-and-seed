@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0508-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "pasteur-yeast-three-setups-grid",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Three flasks hold grape juice and yeast. Two hold normal yeast: one open to air and one sealed from air. The third holds Kabir's mutant yeast, whose mitochondria cannot use oxygen, open to air. Predict each flask's behaviour during the week, and if fresh air is bubbled in halfway."
+  },
+  "columns": [
+    {
+      "id": "open-normal",
+      "label": { "en": "Normal yeast, open" },
+      "note": { "en": "Flask open to air; yeast has working mitochondria." }
+    },
+    {
+      "id": "sealed-normal",
+      "label": { "en": "Normal yeast, sealed" },
+      "note": { "en": "Flask sealed from air; yeast has working mitochondria." }
+    },
+    {
+      "id": "open-no-switch",
+      "label": { "en": "Mutant yeast, open" },
+      "note": { "en": "Flask open to air; yeast mitochondria cannot use oxygen." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Gets about thirty ATP per glucose during the week" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Fills the flask with ethanol and carbon dioxide" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Gulps far more sugar per gram of new yeast" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Drops its sugar use per gram sharply if fresh air is bubbled in halfway" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "open-normal": { "r1": "yes", "r2": "no", "r3": "no", "r4": "no" },
+    "sealed-normal": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "yes" },
+    "open-no-switch": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "open-normal": { "en": "With air and working mitochondria, normal yeast runs aerobic respiration for about thirty ATP per glucose, makes almost no ethanol, and sips sugar slowly. Because it already has air, bubbling fresh air in halfway causes no sharp drop in sugar use." },
+    "sealed-normal": { "en": "Sealed from air, normal yeast ferments for two ATP per glucose, fills the flask with ethanol and carbon dioxide, and gulps sugar. Because its mitochondria still work, bubbling fresh air in halfway triggers the Pasteur effect and sharply drops sugar use per gram." },
+    "open-no-switch": { "en": "Even open to air, a mutant whose mitochondria cannot use oxygen ferments for two ATP per glucose, makes ethanol and gas, and gulps sugar. Bubbling fresh air in halfway cannot change its sugar use because it still cannot run the aerobic chain." }
+  },
+  "explanation": {
+    "en": "Running the thirty-ATP powerhouse requires both oxygen and working mitochondria. Normal yeast sealed from air ferments until fresh air is bubbled in halfway, when it shifts to sipping sugar; a mutant that cannot use oxygen keeps fermenting and gulping sugar even in open air."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

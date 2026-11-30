@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0306-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-catalyst-cannot-lower-valley",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Why is it impossible for any catalyst to make a reaction's products sit lower and release extra energy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Loops make energy from nowhere" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Valleys do drop with catalysts" },
+      "isCorrect": false,
+      "misconception": "catalyst-changes-energy-or-yield",
+      "feedback": { "en": "A catalyst lowers only the activation-energy hump. The reactants and products sit at the exact same energy levels as before." },
+      "whatIf": { "text": { "en": "Suppose a catalyst lowered the product valley so forward crossings gave out extra energy. Then running forward with the catalyst and backward without it would net energy from nowhere every loop. That never happens: energy cannot be made from nothing." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Catalysts only work in flames" },
+      "isCorrect": false,
+      "feedback": { "en": "Catalysts work at room temperature too, like grated potato in peroxide or the thousands of catalysts inside a sprouting seed." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Products always sit above fuel" },
+      "isCorrect": false,
+      "feedback": { "en": "In an exothermic reaction like burning fuel, the products sit lower than the fuel. A catalyst simply cannot push that valley any lower." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Going forward with it earns extra energy while reversing back costs zero." },
+      "feedback": { "en": "Reversing without the catalyst still costs the original climb, not zero; the impossible gain comes from the gap between the two valleys." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Lowering the valley turns the catalyst's own mass into extra energy every loop." },
+      "feedback": { "en": "A catalyst is never converted into energy or used up. The impossible gain comes from looping forward along the lower valley and reversing without it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Running forward with the catalyst and reversing without it would net energy every loop." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "If a catalyst moved the product valley lower, running forward with the catalyst and reversing without it would create energy every cycle. Because energy cannot be made from nothing, catalysts lower only the hump."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

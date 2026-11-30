@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0309-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "pair-voltage-is-height-difference",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Zinc sits above iron, and iron sits above copper. How does the zinc-iron voltage compare with zinc-copper and iron-copper?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It equals their combined sum" },
+      "isCorrect": false,
+      "feedback": { "en": "Zinc to copper is the full drop from top to bottom. Going only from zinc to iron is part of that drop, so it cannot be larger than zinc-copper." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It matches the zinc-copper pair" },
+      "isCorrect": false,
+      "feedback": { "en": "Iron sits higher than copper on the reactivity series, so electrons fall a shorter gap from zinc to iron than all the way down to copper." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It equals their difference" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It cannot be found from them" },
+      "isCorrect": false,
+      "feedback": { "en": "Each metal has one height on the reactivity series, so knowing both gaps down to copper fixes the gap between zinc and iron." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each metal has a fixed height on the reactivity series, and any pair's voltage is the gap between their two heights. Because iron sits between zinc and copper, the zinc-iron voltage equals the zinc-copper voltage minus the iron-copper voltage."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-05-05-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-05-05/blk-l04-05-05-s00-open.md",
+  "image": {
+    "src": "media/L04-05-05/open-bg.jpg",
+    "alt": "A cycle workshop yard at noon, a plain wooden workbench, a bicycle wheel hanging on the wall at the far left."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-05-05/OneBeadOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

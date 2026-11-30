@@ -1,0 +1,62 @@
+{
+  "id": "q-l06-02-01-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The strand the copyist reads is 3'-TACGGA-5'. Kabir writes the mRNA as 5'-ATGCCT-3'. What did he forget?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "RNA has no T. Across from A the copyist puts U. The mRNA is 5'-AUGCCU-3'."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nothing; that is correct."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "He paired each letter across from the template correctly. The alphabet is what he got wrong: across from A the copyist puts U, not T."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "He should have copied the other strand."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The strand given is the one the copyist reads. The copy is its complement, in RNA letters."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "He should not have reversed."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing was reversed. The template is already written the way the copyist reads it, three-prime to five-prime, so the copy is the pairing read straight across."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The template is written the way the copyist reads it, three-prime to five-prime, so pair each letter straight across and the copy comes out in that order: 5'-AUGCCU-3'. Kabir's letters are right. His alphabet is not. Across from A the copyist puts U, not T, and that is the whole of the difference."
+  },
+  "hints": [],
+  "tags": [
+    "mod-06-02"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

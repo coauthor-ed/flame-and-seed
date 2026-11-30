@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0505-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "atp-binding-detaches-myosin-head",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A myosin head is gripping an actin track after a pull. What happens the moment a fresh ATP binds its pocket?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It stays bound and pulls harder" },
+      "isCorrect": false,
+      "misconception": "atp-only-for-pull-not-release",
+      "feedback": { "en": "ATP binding does not trigger a pull. Instead, it opens the myosin head's grip so the head detaches from the actin track." },
+      "probe": { "en": "In the myosin step-through, look back at the moment fresh ATP entered the pocket. What happened to the head's hold on the actin track right then, before any splitting?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It lets go of the actin track" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It breaks down the actin bead" },
+      "isCorrect": false,
+      "feedback": { "en": "Myosin does not break down actin. Actin is the track, and ATP is the molecule that gets split later." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It cocks while still gripping" },
+      "isCorrect": false,
+      "feedback": { "en": "The head cannot cock while locked onto actin. It must let go first, and only then splits ATP to cock." },
+      "whatIf": { "text": { "en": "Suppose binding ATP cocked the myosin head while it stayed gripping the same actin bead. Then the head could never release to step onward along the track. That does not happen: in the myosin step-through, ATP binding makes the head release first, before it splits ATP and cocks." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Splitting ATP inside the pocket immediately snaps the head forward, so it tears free of the track." },
+      "feedback": { "en": "ATP has not been split yet when it first binds, and splitting it cocks the head rather than snapping it forward." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Fresh ATP changes the head's shape so its grip on actin opens before any split happens." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The ATP molecule wedges physically between myosin and actin, prying the grip open." },
+      "feedback": { "en": "ATP does not act like a physical wedge between the two proteins. Binding ATP in myosin's pocket shifts the protein's fold so its grip on actin opens." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When fresh ATP enters the myosin pocket, the head changes shape and lets go of the actin track. Only after detaching does it split ATP to cock for the next step."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

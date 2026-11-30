@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0104-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "stadium-cheer-in-wire",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "When Kabir switches on the torch battery, the LED lights at once. How do electrons move in the copper wire?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All nudge forward a tiny step" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fresh ones pour from the cell" },
+      "isCorrect": false,
+      "misconception": "battery-is-store-of-current",
+      "feedback": { "en": "Copper already holds one free electron per atom along the whole wire. The battery supplies the push, not a fresh stream of electrons." },
+      "whatIf": { "text": { "en": "Suppose the battery supplied all the charge carriers itself instead of pushing carriers already in the path. Then pure distilled water between the leads would conduct just like copper wire. That does not happen: distilled water stays dark, because the path itself must hold mobile charge, and copper already has free electrons waiting all along the wire." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Liquid charge flows down it" },
+      "isCorrect": false,
+      "misconception": "current-is-a-liquid",
+      "feedback": { "en": "Current is not a fluid pouring through a pipe. It is the drift of charged electrons already sitting inside the metal wire." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They get used up inside the LED" },
+      "isCorrect": false,
+      "misconception": "current-used-up",
+      "feedback": { "en": "Electrons are not used up in the LED. They keep shifting round the whole loop as long as the battery pushes." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Copper atoms themselves slide along the wire carrying their electrons a tiny step forward." },
+      "feedback": { "en": "Copper atoms stand still in rows in the metal. Only one free electron from each atom is free to move." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Free electrons already line the wire, so the battery's push moves all at once." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The torch battery is too weak to push electrons any farther than a tiny step at the switch." },
+      "feedback": { "en": "Even a strong battery does not fire single electrons end to end at once; the push travels fast while every electron in the loop nudges along." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Copper already has one free electron per atom all along the wire. When the battery pushes, the push travels through the loop at once while each electron only nudges forward a tiny distance."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

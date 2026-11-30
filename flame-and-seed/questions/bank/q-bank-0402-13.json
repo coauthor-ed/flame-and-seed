@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0402-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-co2-cannot-burn",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Carbon dioxide holds both carbon and oxygen. What happens when Kabir tries to burn it in air, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No burn: carbon is at plus 4" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It burns: all carbon can burn" },
+      "isCorrect": false,
+      "misconception": "any-carbon-compound-can-burn",
+      "feedback": { "en": "Containing carbon does not make a substance a fuel. Only carbon that still has electrons left to lose to oxygen can burn." },
+      "probe": { "en": "In carbon dioxide, two strong-pulling oxygens already share all four of carbon's outer electrons. What is left for oxygen in air to pull away from that carbon?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It flares: its oxygen adds heat" },
+      "isCorrect": false,
+      "misconception": "oxygen-in-fuel-adds-heat",
+      "feedback": { "en": "Oxygen already bonded to carbon never fuels a hotter flame. In carbon dioxide, oxygen has already pulled carbon's four outer electrons as far as air can." },
+      "whatIf": { "text": { "en": "Suppose the oxygen built into carbon dioxide helped it burn hotter. Then pouring carbon dioxide over a lit candle would make the flame flare up. That does not happen: when Kabir tipped a glass of carbon dioxide over a candle, the flame went out." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No burn: carbon is a 4+ ion" },
+      "isCorrect": false,
+      "misconception": "oxidation-number-is-real-charge",
+      "feedback": { "en": "Carbon dioxide is a covalent molecule, not an ionic salt containing a real 4+ carbon ion. Plus 4 is its oxidation score, showing its shared electrons already sit toward the two oxygens." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Carbon's four outer electrons are already pulled strongly by two oxygens, so it has no fall left in air." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Carbon sits at plus 4 because it holds four extra oxygen atoms that block air from reaching it." },
+      "feedback": { "en": "Carbon dioxide has only two oxygens, not four, and air is not blocked. Carbon cannot burn because its four outer electrons are already pulled by those two oxygens." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Its carbon sits at plus 4 because the flame destroyed all of its outer electrons." },
+      "feedback": { "en": "Burning never destroys electrons. Carbon's four outer electrons are still shared in bonds, just pulled strongly toward the two oxygens." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Carbon in carbon dioxide already sits at plus 4, the top of the Tug-of-War scoreboard. Because both oxygens already pull all four of its outer electrons, carbon has nothing left to lose and cannot burn."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

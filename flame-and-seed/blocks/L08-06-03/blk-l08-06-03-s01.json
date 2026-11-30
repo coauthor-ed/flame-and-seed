@@ -1,0 +1,26 @@
+{
+  "id": "blk-l08-06-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-06-03/blk-l08-06-03-s01.md",
+  "image": {
+    "src": "media/L08-06-03/blk-l08-06-03-s01.jpg",
+    "alt": "Two trees of animals drawn side by side, the left one in orange and yellow, the right one in blue. The left tree carries two birds, a whale, a fish and a hippo. The right tree carries a bee, a whale and a hippo. The two trees do not hold the same set of animals."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-orange-tree": {
+        "x": 0,
+        "y": 0.075,
+        "w": 0.69,
+        "h": 0.69
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

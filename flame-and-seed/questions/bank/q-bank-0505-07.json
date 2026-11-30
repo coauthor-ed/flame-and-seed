@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0505-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "branching-enzyme-moves-short-end-to-side",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "How does the branching enzyme create a new fork on a growing glycogen chain?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Joins free glucose onto the side" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Free glucose is not added one bead at a time to the side. The branching enzyme moves a short stretch from an existing chain end."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Moves a short piece to the side" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Inserts beta links at the middle" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Glycogen uses alpha links throughout, including at branch points. Beta links belong to cellulose, not glycogen."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Starts a second chain in water" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The branching enzyme works on a growing glycogen chain, reattaching a cut stretch onto the side of the chain rather than starting free in water."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The branching enzyme cuts a stretch of six or seven glucose beads off a chain end and reattaches it by a side alpha link, creating a fork and a new free end."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0401-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "flask-urea-matches-body-urea",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A chemist makes urea from minerals in a flask. How does it compare with urea made inside a body?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same molecule in every test" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Missing a special life atom" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Body urea and flask urea contain the exact same ordinary elements: carbon, oxygen, nitrogen, and hydrogen. Living things carry no special life element." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Different stuff without life" },
+      "isCorrect": false,
+      "misconception": "organic-needs-living-source",
+      "feedback": { "en": "Wohler's flask crystals matched urine urea in crystal shape, melting point, and molecular makeup. Where a molecule was made leaves no mark on it." },
+      "probe": { "en": "When Wohler placed his flask crystals beside urea from urine, what did their crystal shape and melting point show about the two samples?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Untestable without seeing it" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "Chemists compared crystal shape and melting point long before anyone could view molecules. Indirect tests still identify a substance clearly." },
+      "whatIf": { "text": { "en": "Suppose only what we see directly could count as evidence. Then chemists in 1828 could never have compared urea samples because nobody could see a molecule. That did not stop them: matching crystal shape and melting point identified both samples as the same substance." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Both samples are white crystals, and any two white crystals share one formula." },
+      "feedback": { "en": "Many different white crystals exist, such as sugar and kitchen salt. Colour and appearance alone never prove two samples are the same molecule." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Both have the same crystal shape, melting point, and atoms joined in the same way." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heating any mineral salt in a glass flask always copies the exact molecules found inside a living body." },
+      "feedback": { "en": "Heating most mineral salts makes other mineral salts, not body molecules. Wohler's reaction specifically rearranged those atoms into urea." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Flask urea and body urea are the exact same molecule: one carbon, one oxygen, two nitrogens, and four hydrogens. They match in crystal shape, melting point, and every chemical test."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

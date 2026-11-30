@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0503-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "delivered-outside-drops-products-pile",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A hormone-making cell has plenty of ATP and normal workshop machinery, yet a blocker cuts the fusion proteins on its outer membrane. Why does hormone delivery outside the cell stop?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hormones need vesicle fusion to exit, so full vesicles pile up inside instead of spilling out." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hormones normally exit through open ion channels, which snap shut whenever vesicle fusion is blocked." },
+      "isCorrect": false,
+      "feedback": { "en": "Hormones are large molecules packed inside vesicles, not small ions passing through channels. Delivery stops because the blocker cuts the fusion proteins vesicles need to exit." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hormones get broken down into amino acids at the outer membrane whenever exocytosis is blocked." },
+      "isCorrect": false,
+      "feedback": { "en": "Blocked hormone vesicles do not get digested at the outer membrane. Instead, intact hormone vesicles pile up inside the cell with no exit." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hormones cannot be packed on the workshop floor once the fusion proteins at the wall are cut." },
+      "isCorrect": false,
+      "feedback": { "en": "The workshop floor keeps packing hormones into vesicles as normal because ATP and workshop machinery still work. Only the final fusion exit at the outer membrane is blocked." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Exported hormones leave the cell only when their transport vesicles fuse with the outer membrane. With fusion proteins cut, the workshop still packs hormones, so full vesicles pile up inside and delivery drops to zero."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

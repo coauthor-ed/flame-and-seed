@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0407-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "one-letter-tape-only-counts",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Suppose a cell built an RNA tape using only adenine nucleotides, A. What is the only information that tape can carry?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only the total chain length" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only which protein to fold" },
+      "isCorrect": false,
+      "feedback": { "en": "An all-A tape has no varied letters to specify a sequence of different amino acids. The only property that can vary from one all-A tape to another is its length." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Any order by spacing letters" },
+      "isCorrect": false,
+      "feedback": { "en": "The sugar-phosphate backbone spaces every nucleotide identically along the spine. You cannot leave blank gaps to spell different messages." },
+      "probe": { "en": "On the uniform sugar-phosphate backbone, what fixes the spacing between adjacent A's, and how many different same-length A tapes can you write?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both length and protein code" },
+      "isCorrect": false,
+      "feedback": { "en": "Without at least two distinct letters, a tape has only one possible arrangement at any fixed length, so it can only count length." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "All A nucleotides carry a tiny code inside each sugar that counts up the total strand length." },
+      "feedback": { "en": "Every ribose sugar is identical; an all-A tape shows length only because adding or removing an A is the only change possible." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every same-length all-A tape is identical, so only length can differ." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Adenine rings repel one another evenly, so cells can only measure how long the chain stretches." },
+      "feedback": { "en": "Adenine rings do not measure length by repelling each other; an all-A tape carries only length simply because repeating one letter leaves zero order choices." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Information requires difference. With only one kind of letter (A), there is only one possible tape of any given length, so the chain can carry nothing beyond how many A's long it is."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

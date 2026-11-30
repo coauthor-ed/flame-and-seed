@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0408-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "each-strand-is-template-for-copying",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "When a DNA helix unzips, each old strand guides a brand-new partner strand. Why do both resulting helices match the original?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same bases pair with each other" },
+      "isCorrect": false,
+      "feedback": { "en": "Bases do not pair with identical bases. Instead, A pairs only with T and G only with C, so each old strand determines its partner." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cell builders memorise the code" },
+      "isCorrect": false,
+      "feedback": { "en": "The builder does not memorise letters from elsewhere; each base on an unzipped old strand picks only one partner base to place opposite it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Backbone sugars set the letters" },
+      "isCorrect": false,
+      "feedback": { "en": "Every deoxyribose sugar along the DNA backbone is identical, so sugars cannot set the base order. Each new strand gets its sequence strictly from base pairing." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One base fits one partner only" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Because A pairs only with T and G only with C, each unzipped old strand acts as a template that forces one exact partner sequence, so both new helices match the original."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

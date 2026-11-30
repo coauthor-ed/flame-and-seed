@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0406-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "atp-spend-and-recharge-cycle-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Start with a charged ATP coin and a small uphill job waiting in a cell. Put the four steps of spending and recharging that coin in order from first to last, and set aside any card that does not happen."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Separated ADP and free phosphate settle into a lower state gripped by water" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The charger pushes a phosphate back uphill onto the same ADP to remake ATP" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Coupled to a small uphill job, ATP loses its end phosphate into water" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A bigger downhill fall from sugar burning in steps powers the cell's charger" }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Spent ADP breaks down into separate elements and is thrown out of the cell" }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Sugar burns all at once in a single flame inside the cell's till" }
+    }
+  ],
+  "explanation": {
+    "en": "Spending ATP releases its end phosphate into water to pay for an uphill job, leaving ADP and free phosphate at a lower energy state gripped by water. A bigger fall from sugar burning in steps then drives the charger to push a phosphate back onto the same ADP; ADP is never thrown out, and a cell never burns sugar in a single flame."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

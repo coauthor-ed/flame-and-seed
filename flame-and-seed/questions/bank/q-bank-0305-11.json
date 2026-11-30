@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0305-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "larger-particles-diffuse-slower",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "At the same temperature, why do larger sugar molecules diffuse slower in still water than small sodium ions?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sugar moves less far per bump" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium aims straight for gaps" },
+      "isCorrect": false,
+      "misconception": "particles-aim-during-diffusion",
+      "feedback": { "en": "Neither sodium ions nor sugar molecules aim anywhere. Both spread by blind random walks." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Larger sugar stays much cooler" },
+      "isCorrect": false,
+      "feedback": { "en": "Both sit in the same water at the exact same temperature, so neither is cooler. Sugar diffuses slower because its larger mass gets knocked less far per bump." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water pulls sodium ions ahead" },
+      "isCorrect": false,
+      "feedback": { "en": "Water molecules bump randomly from all sides and do not pull sodium forward. Small sodium ions simply travel further per collision than large sugar molecules." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "At the same temperature, a larger particle gets knocked less far on each collision than a smaller one. That makes bigger sugar molecules diffuse two to three times slower than small sodium ions."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0804-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "what-extra-800-letters-do-to-r-allele-protein",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "The wrinkled r allele has 800 extra DNA letters near its end. How does that insertion break the branching enzyme?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Extra DNA makes the chain huge" },
+      "isCorrect": false,
+      "feedback": { "en": "The enzyme does not grow longer. The inserted stretch forces protein building to stop early, leaving a short chain without its tail." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Insertion writes a wrinkle trait" },
+      "isCorrect": false,
+      "misconception": "gene-holds-trait-directly",
+      "feedback": { "en": "DNA letters spell amino acid order for a protein, never a trait directly. Here the extra letters cut the enzyme recipe short so it does nothing." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra DNA blocks cell division" },
+      "isCorrect": false,
+      "feedback": { "en": "Pea cells with rr divide normally and grow full pods. Only the branching-enzyme chain stops early and loses its working tail." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Chain stops early, loses tail" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The 800 extra DNA letters near the end of the r allele cause the protein chain to stop early and lose its tail, leaving a broken enzyme that cannot branch starch."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

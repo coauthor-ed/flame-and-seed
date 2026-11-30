@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0404-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "glucose-carbon-score-half-burned-fuel",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "Each carbon in a six-carbon hydrocarbon sits near a score of minus two, while carbon in carbon dioxide sits at plus four. Glucose already carries six oxygens, bringing its carbons to an average score of zero. What does that tell you about glucose as a fuel?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It is already fully burned like carbon dioxide, so its carbons have no drop left to release heat." },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide sits at plus four, whereas glucose carbons average zero. Zero is still well short of plus four, so glucose has plenty of fall left." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It holds even more fall per gram than a hydrocarbon, because its built-in oxygens add extra fuel value." },
+      "isCorrect": false,
+      "misconception": "oxygen-in-fuel-adds-heat",
+      "feedback": { "en": "Built-in oxygens mean glucose's carbons are already partly oxidised at zero, not minus two. A pure hydrocarbon starts higher and has a longer fall per gram." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It cannot react with oxygen at all, because only pure hydrocarbons with zero oxygens can burn as fuel." },
+      "isCorrect": false,
+      "feedback": { "en": "A molecule does not need zero oxygens to burn; it only needs carbons that are not yet at plus four. Glucose burns and fuels living cells." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It is half-burned fuel, so its carbons still have electrons left to drop down to carbon dioxide." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Glucose carbons sit at an average score of zero, partway between a hydrocarbon near minus two and carbon dioxide at plus four. That makes glucose partly burned fuel with plenty of fall still left to release energy."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

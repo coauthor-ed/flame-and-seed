@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0704-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "airborne-signal-functional-group-specificity",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A chewed maize leaf releases short carbon chains carrying a small side group. Why do those molecules trigger plant B?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Airborne poison coats B's leaf" },
+      "isCorrect": false,
+      "feedback": { "en": "The plume carries a warning cue, not ready-made poison. Plant B makes its own bitter chemicals after reading the cue." },
+      "whatIf": { "text": { "en": "Suppose A's airborne plume carried ready-made bitter poison that simply coated B. Then removing B's receptors would leave B protected, yet deafened B fails to arm and loses far more leaf." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Leaf pores absorb them as food" },
+      "isCorrect": false,
+      "feedback": { "en": "Plants build their own food from air and water using sunlight. These few drifting molecules act as a switch cue, not nutrition." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They bring A's mRNA into B" },
+      "isCorrect": false,
+      "feedback": { "en": "The airborne molecules are small carbon chains, not mRNA. B uses its own genes once its surface receptors flip the switch relay." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They fit B's defence switches" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The chain and side group fit B's receptors, starting a relay that switches on defence genes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The signal molecules fit B's switches because plant A aims its plume specifically toward B." },
+      "feedback": { "en": "Plant A cannot aim molecules at a neighbour; wind drifts them outward, and they trigger B only because their shape fits B's receptors." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Once the signal fits B's switches, those receptors directly turn into bitter poison molecules." },
+      "feedback": { "en": "Receptors do not turn into poison themselves; they trigger a relay of switches that turns on B's genes for bitter chemicals." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The small side group on the short carbon chain gives the molecule a shape that fits plant B's receptors, starting a relay that turns on bitter defence genes."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

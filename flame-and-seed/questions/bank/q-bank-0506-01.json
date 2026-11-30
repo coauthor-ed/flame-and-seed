@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0506-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "burned-or-eaten-same-energy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two equal pieces of coconut: one burns in a flame, one is eaten. What differs between the two?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Eating gets more energy out" },
+      "isCorrect": false,
+      "misconception": "steps-make-more-energy",
+      "feedback": { "en": "Ajji's peanut gave 24 kJ when burned and the same 24 kJ when eaten. Steps change how the energy comes out, not how much." },
+      "probe": { "en": "Burned or eaten, the food ends as the same carbon dioxide and water. Can the same start and the same end give a different amount of energy?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The body uses another reaction" },
+      "isCorrect": false,
+      "misconception": "respiration-unlike-burning",
+      "feedback": { "en": "It is the same equation as the flame: food and oxygen in, carbon dioxide and water out. Only the number of steps is different." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Same energy; steps catch some" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The body turns it all into ATP" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": { "en": "The cell catches about a third of the fall as ATP. The rest leaves as heat." },
+      "whatIf": { "text": { "en": "Suppose the body turned all of it into ATP. Then thirty steps would catch all ninety coins. They catch about thirty." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The start and the end are the same, so the total is the same. The cell only splits the fall into small, caught steps." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The body is much cooler than a flame, so it must run a different reaction." },
+      "feedback": { "en": "Hot or cool, the start and the end are the same. The body stays cool because each small step lets out only a little heat at a time." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Eating keeps all the energy that a flame wastes as light." },
+      "feedback": { "en": "The cell loses most of it too, as heat. It catches only about a third as ATP." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Burned or eaten, the food ends as the same carbon dioxide and water, so the energy is the same. The cell lets it out in small steps and catches about a third as ATP."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

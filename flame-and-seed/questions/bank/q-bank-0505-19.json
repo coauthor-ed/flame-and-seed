@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0505-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "charger-off-halts-muscle-in-seconds",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A muscle cell has plenty of glycogen, but its ATP charger switches off. How long can contractions continue normally?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Seconds: ATP till runs out fast" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Minutes: glycogen powers myosin" },
+      "isCorrect": false,
+      "feedback": { "en": "Myosin cannot use glycogen directly. Its pocket fits only ATP, so stored sugar cannot drive contractions unless the charger links sugar burning to recharging ATP." },
+      "probe": { "en": "In the myosin step-through, what happened to the head as soon as ATP stopped arriving, regardless of what else was in the cell?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hours: cells store huge ATP" },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": { "en": "Cells keep only a few seconds' worth of ATP on hand, not hours' worth. Glycogen is the long-term store, not ATP." },
+      "whatIf": { "text": { "en": "Suppose muscle cells stored hours of ATP on hand instead of keeping just seconds in the till. Then switching off the ATP charger would let contractions keep running normally for hours. That does not happen: as seen in Book 4 and the muscle run, cell jobs stall within seconds once recharging stops." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hours: spent ATP remakes itself" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Spent ADP and phosphate cannot snap back into high-energy ATP on their own. Recharging ATP is an uphill step that needs energy from the charger." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Myosin runs only on ATP, and the cell holds just enough ATP for a few seconds of work." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "With the charger off, glycogen breaks down too slowly to reach myosin in seconds." },
+      "feedback": { "en": "The bottleneck is not how fast glycogen breaks down. Even when glucose is freed inside the cell, myosin cannot use sugar directly without the charger to recharge ADP into ATP." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Switching off the charger immediately destroys all stored glycogen in the muscle within seconds." },
+      "feedback": { "en": "Glycogen stays intact when the charger stops. Contractions halt in seconds because the small ATP till empties and cannot be refilled." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Cells keep only a few seconds' worth of ATP on hand and depend on continuous recharging. Even with plenty of glycogen stored, myosin cannot use sugar directly, so contractions halt in seconds when the charger stops."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

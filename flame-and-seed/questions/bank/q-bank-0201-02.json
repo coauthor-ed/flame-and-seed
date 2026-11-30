@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0201-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "valency-from-outer-shell",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Fluorine has nine electrons in all: two in its inner shell and seven in its outer shell. What is its valency?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nine, all of its electrons" },
+      "isCorrect": false,
+      "misconception": "valency-equals-electrons",
+      "feedback": { "en": "Valency is not the total electron count. Inner-shell electrons stay put; only the outer shell takes part in bonding." },
+      "probe": { "en": "Oxygen has eight electrons in total, yet its valency is two. Which shell sets how many electrons an atom gives or takes?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Seven, all outer electrons" },
+      "isCorrect": false,
+      "feedback": { "en": "Seven is how many outer electrons fluorine already has, not how many it takes to reach eight. Taking one fills the outer shell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two, its full inner shell" },
+      "isCorrect": false,
+      "feedback": { "en": "The full inner shell of two does not change when fluorine bonds. Valency comes from the outer shell." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One, needed to reach eight" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every element that takes electrons always has a valency of one." },
+      "feedback": { "en": "Oxygen takes two electrons to reach eight, so its valency is two, not one. You must count how many electrons the outer shell needs." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "You count only the electrons past eight in total: nine minus eight leaves one." },
+      "feedback": { "en": "Valency is not total electrons minus eight. The inner shell of two stays full and takes no part; only the seven outer electrons set how many are needed." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Valency counts electrons given, taken or shared for a full outer shell." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Valency is the number of electrons an atom gives, takes or shares to reach a full outer shell. Fluorine has seven outer electrons, so taking one fills its outer shell to eight."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

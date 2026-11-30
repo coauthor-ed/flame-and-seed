@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0807-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "orchid-vs-mistletoe-measured-with-without-tree",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "An orchid and mistletoe both grow on tree branches. How do measurements with and without the tree tell them apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tree grows more with mistletoe" },
+      "isCorrect": false,
+      "feedback": { "en": "Mistletoe roots into the tree's pipes and takes water and nutrients, so the tree suffers rather than growing faster." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Orchid drains the tree quickly" },
+      "isCorrect": false,
+      "feedback": { "en": "An orchid on a branch takes only sunlight and rain, leaving the tree unaffected." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mistletoe alone harms the tree" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both drain sugar from the bark" },
+      "isCorrect": false,
+      "feedback": { "en": "Only mistletoe taps into the tree's pipes; the orchid merely rests on the bark and makes its own food." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Measuring each partner with and without the other separates commensalism from parasitism. The orchid leaves the tree unaffected, whereas mistletoe taps the tree's pipes and lowers tree growth."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

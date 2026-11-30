@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0606-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "molecular-shapes-compute-and-not-logic",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Ajji writes that the lac switch computes 'lactose AND NOT glucose', yet insists nobody inside the bacterium is computing anything. How can two plain protein molecules produce AND-NOT logic?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The bacterium checks both sugars outside its cell wall and consciously decides whether to copy the lactose gene." },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Nothing inside the bacterium checks jars or makes decisions. Copying rate follows purely from two proteins changing shape when small signals bump them." },
+      "whatIf": { "text": { "en": "Suppose a mind inside the cell chose whether to copy the gene. Then the repressor and helper would be unnecessary, yet the lesson shows the gene stays quiet until allolactose bends one protein and a scarcity messenger bends the other." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose and lactose collide on the promoter and react directly with each other until only one sugar survives." },
+      "isCorrect": false,
+      "feedback": { "en": "The two sugars do not react with each other on the promoter. Each one alters a separate signal molecule that fits a different switch protein." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Allolactose bends the repressor off DNA while scarcity bends the helper on, so full copying needs both shapes." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "One shared pocket binds both glucose and lactose at once, blocking the promoter whenever either sugar is present." },
+      "isCorrect": false,
+      "feedback": { "en": "Two separate proteins respond to separate signals: the repressor binds allolactose, and the helper binds the glucose-scarcity messenger." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each switch controls copying because glucose physically destroys the promoter." },
+      "feedback": { "en": "Glucose leaves the promoter intact. When glucose is plentiful, the scarcity messenger falls so the helper lets go of DNA." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each protein gates copying because the bacterium measures both sugars and chooses the better one." },
+      "feedback": { "en": "No chooser measures sugars. Random collisions and protein shapes decide whether the repressor unbinds and the helper grips." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each switch bends by shape to one signal, and full copying needs both shapes right." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The logic sits in the shapes of two separate proteins: the repressor clears the road only when allolactose bends it, and the helper aids landing only when the scarcity messenger bends it. Only lactose AND NOT glucose gives both shapes at once."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

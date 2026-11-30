@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0807-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "arms-race-reproduction-and-mutation-modes",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Compare three setups in the host-parasite dish: sexual hosts with frozen locks, clonal hosts with parasites, and sexual hosts with parasites. Mark Yes or No for each outcome."
+  },
+  "columns": [
+    {
+      "id": "frozen",
+      "label": { "en": "Sexual host, locks frozen" },
+      "note": { "en": "Host reproduces sexually, but its cell-lock genes cannot mutate." }
+    },
+    {
+      "id": "clones",
+      "label": { "en": "Clonal host, parasites present" },
+      "note": { "en": "Host copies itself as clones while parasites keep mutating." }
+    },
+    {
+      "id": "sexual",
+      "label": { "en": "Sexual host, parasites present" },
+      "note": { "en": "Host shuffles lock genes every generation while parasites mutate." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Host offspring show about ten new lock combinations each generation." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A single matching parasite key fits almost the entire host population." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Host pays the birth-rate cost of sexual reproduction." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Host population stays a step ahead of parasites long-term." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "frozen": { "r1": "no", "r2": "yes", "r3": "yes", "r4": "no" },
+    "clones": { "r1": "no", "r2": "yes", "r3": "no", "r4": "no" },
+    "sexual": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "frozen": { "en": "A sexual host with frozen locks still pays the birth-rate cost of sex, yet creates no new lock variants, so parasites soon fit its fixed lock." },
+    "clones": { "en": "Clones avoid the birth-rate cost of sex, yet make identical copies, so one matching parasite key quickly fits the whole population." },
+    "sexual": { "en": "Shuffling genes pays the birth-rate cost, yet generates about ten new lock combinations each generation and keeps the host a step ahead of parasites." }
+  },
+  "explanation": {
+    "en": "Sexual reproduction pays a real birth-rate cost, so it pays off only when gene shuffling produces fresh lock combinations faster than parasites can match them."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

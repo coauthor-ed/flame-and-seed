@@ -1,0 +1,32 @@
+{
+  "id": "blk-l04-03-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-03-02/blk-l04-03-02-s06.md",
+  "image": {
+    "src": "media/L04-03-02/blk-l04-03-02-s06.jpg",
+    "alt": "A ghee tin and a mustard oil bottle held up again, with a straight fat tail and a kinked fat tail drawn above each."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-holds-up": {
+        "x": 0,
+        "y": 0.25,
+        "w": 0.75,
+        "h": 0.75
+      },
+      "the-tails-are": {
+        "x": 0.3,
+        "y": 0.3,
+        "w": 0.7,
+        "h": 0.7
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

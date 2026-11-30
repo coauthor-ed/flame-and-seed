@@ -1,0 +1,26 @@
+{
+  "id": "blk-l03-08-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-08-04/blk-l03-08-04-s06.md",
+  "image": {
+    "src": "media/L03-08-04/blk-l03-08-04-s06.jpg",
+    "alt": "A waterwheel diagram: falling water on one side, a rising weight on the other, with a little spray of waste, and a boiled seed already at the valley floor."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "there-is-one": {
+        "x": 0.222,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

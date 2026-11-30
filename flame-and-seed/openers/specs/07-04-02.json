@@ -1,0 +1,151 @@
+{
+ "lesson": "07-04-02",
+ "kind": "biology (L05)",
+ "name": "WoundedLeafOpener",
+ "motif": "alarm-puff",
+ "lighting": "day",
+ "question": "How did the neighbour plant know?",
+ "hook": "A chewed plant puffs a smell across the gap and its neighbour changes.",
+ "alt": "A maize field edge in the morning, a low earthen bund across the width.",
+ "aria": "Opening film. Two maize plants stand on the field bund. A caterpillar chews a leaf of the left one and the leaf sags. Pale puffs of smell drift across the gap to the right plant, which turns darker with a gold rim. A small wasp flies in from far away toward the caterpillar. Kabir points. The question appears: How did the neighbour plant know?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright blue morning sky with a few small clouds. A wide maize field behind, tall green stalks in neat rows with golden tassels, stretching to a line of distant trees. In the foreground a low mud field bund, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of packed brown earth with a few small stones. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: maize green, earth brown, bright sky blue, golden tassel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two plants side by side"
+  ],
+  [
+   1,
+   "a caterpillar chews the left one"
+  ],
+  [
+   2,
+   "a puff of smell drifts across"
+  ],
+  [
+   3.4,
+   "the right plant darkens"
+  ],
+  [
+   4,
+   "a wasp flies in"
+  ],
+  [
+   4.8,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    440,
+    554
+   ],
+   {
+    "h": 210,
+    "droop": [
+     [
+      1.5,
+      0
+     ],
+     [
+      2.5,
+      0.7
+     ]
+    ]
+   }
+  ],
+  [
+   "seedling",
+   [
+    900,
+    554
+   ],
+   {
+    "h": 210,
+    "droop": 0
+   }
+  ],
+  [
+   "gust",
+   [
+    520,
+    342
+   ],
+   {
+    "t0": 2,
+    "dur": 1.6,
+    "span": 320,
+    "spread": 80,
+    "n": 4
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    382
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small caterpillar (leaf blob) on the left plant at 1.0 s; from 3.4 s the right plant gets a darker warm tint; a small wasp (gold dot with two wings) flies in from the far right at 4.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   432,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   437,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 2,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

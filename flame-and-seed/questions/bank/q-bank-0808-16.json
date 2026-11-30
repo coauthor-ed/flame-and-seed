@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0808-16",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "four-indian-biomes-traits-and-loops",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Sort each plant, animal, or decay clue into the Indian biome whose climate dials shaped it."
+  },
+  "categories": [
+    { "id": "thar", "label": { "en": "The Thar" } },
+    { "id": "ghats", "label": { "en": "The Western Ghats" } },
+    { "id": "himalaya", "label": { "en": "The Himalaya" } },
+    { "id": "sundarbans", "label": { "en": "The Sundarbans" } }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "Spiny small plants send down deep roots and hide-by-day animals keep webs short." },
+      "correctCategoryId": "thar"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "Fallen stems dry out nearly intact because microbes lack moisture to rot them." },
+      "correctCategoryId": "thar"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "Thirty-metre layered trees hold most nutrients in living tissue while leaves rot in weeks." },
+      "correctCategoryId": "ghats"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "Heavy monsoon runoff leaves thin red ground poor within seasons once trees are cleared." },
+      "correctCategoryId": "ghats"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "Short cool summers slow decay so dead plant matter stacks up into thick peat." },
+      "correctCategoryId": "himalaya"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "Small slow producers feed animals insulated with thick fat and fur through freezing winters." },
+      "correctCategoryId": "himalaya"
+    },
+    {
+      "id": "chip-7",
+      "text": { "en": "Salt-pushing leaves and upward-breathing roots thrive in twice-daily flooded mud." },
+      "correctCategoryId": "sundarbans"
+    },
+    {
+      "id": "chip-8",
+      "text": { "en": "Tidal leaf litter feeds crabs, fish, and swimming tigers along muddy channels." },
+      "correctCategoryId": "sundarbans"
+    }
+  ],
+  "explanation": {
+    "en": "The same carbon, nitrogen, and water loops run in every biome, while rain, temperature, and tides set the pace. Selection fits each community to its local dials."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

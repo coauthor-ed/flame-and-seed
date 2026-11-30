@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0305-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-grape-shrivels-in-syrup-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "A fresh grape with watery insides is dropped into strong sugar syrup and shrivels overnight. Put the four steps in causal order to explain why, and set aside the two cards that do not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Because sugar cannot enter, dissolved sugar crowds the syrup side of the tiny holes while the grape's watery inside stays crowded with water." } },
+    { "id": "b", "text": { "en": "With more water leaving than returning, the grape loses water to the syrup and shrivels overnight." } },
+    { "id": "c", "text": { "en": "The grape's semi-permeable skin lets small water molecules cross both ways while blocking the larger dissolved sugar molecules outside." } },
+    { "id": "d", "text": { "en": "More water molecules bump into holes and random-walk out of the grape than bump in from the syrup side." } }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Sugar molecules walk through the grape's sieves and push the grape's water out." } },
+    { "id": "f", "text": { "en": "Tiny pumps inside the grape's skin actively force water out into the syrup." } }
+  ],
+  "explanation": {
+    "en": "Osmosis is random-walk diffusion of water through a semi-permeable wall. Because the grape's sieves block the larger sugar molecules, dissolved sugar crowds the syrup side of the holes, so more water walks out of the grape than returns and the grape shrivels. Sugar cannot cross to push water out, and no pumps are involved."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

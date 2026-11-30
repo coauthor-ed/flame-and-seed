@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0808-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "volcano-return-valve-prevents-co2-drain",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In Kabir's simulation, leaves and eaters keep running the fast carbon loop smoothly, yet volcanoes are switched off. Why do land plants still slowly starve of carbon and why does the planet cool over a hundred million years?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Respiration in the fast loop slowly destroys carbon atoms until none remain in air." },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Respiration never destroys carbon atoms; it returns carbon dioxide to the air. Air loses carbon because shells and buried plants lock it into rock." },
+      "whatIf": { "text": { "en": "Suppose fast-loop respiration destroyed carbon atoms. Then living webs would run out of carbon within days even with volcanoes on, yet atoms only change molecules and stay conserved." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Soil roots stop pulling carbon atoms out of limestone once volcanic heat fades away." },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Plant roots do not pull carbon food from limestone. Leaves take carbon dioxide from the air, which volcanoes normally replenish from rock." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Volcanoes normally supply the heat energy that leaves need to lift carbon dioxide." },
+      "isCorrect": false,
+      "feedback": { "en": "Sunlight supplies the energy leaves need to lift carbon dioxide into sugar. Volcanoes return buried carbon from rock back to the air." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Shells and buried ferns keep draining carbon out of the air, with no rock return." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Without volcanic return, buried shells and coal drain air carbon dioxide because living respiration destroys carbon too." },
+      "feedback": { "en": "Living respiration conserves every carbon atom and breathes it back out. Only burial into limestone and coal removes carbon from the fast loop." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Locking carbon in seabed shells and coal drains air carbon dioxide without volcanic recycling." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Turning off volcanoes starves leaves of air carbon dioxide since volcanoes make new carbon atoms." },
+      "feedback": { "en": "Volcanoes do not make new carbon atoms. They release old carbon locked in seabed rock back into the air as gas." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Even when the fast loop runs well, shells and buried swamp plants slowly pull carbon out of the air into rock. Volcanoes are the return valve that keeps the slow loop closed."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

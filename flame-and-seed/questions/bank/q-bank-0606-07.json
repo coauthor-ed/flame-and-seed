@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "operon-coordinates-three-genes",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In the lac operon, three genes share one promoter and one switch site. What does arranging them as an operon accomplish?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One gene splices the other two" },
+      "isCorrect": false,
+      "feedback": { "en": "Bacteria do not splice introns here, and genes do not splice one another. All three are copied together onto one mRNA." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each gene runs on its own clock" },
+      "isCorrect": false,
+      "feedback": { "en": "Sharing one promoter and switch site means all three genes turn on and off together, not independently." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One switch controls all three" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cutters work without ribosomes" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes still translate the shared mRNA into enzyme proteins. The operon arrangement controls when that mRNA gets copied." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "With one shared promoter and switch site, removing the repressor lets the copyist transcribe all three lactose genes onto one message together. One switch coordinates the whole pathway."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

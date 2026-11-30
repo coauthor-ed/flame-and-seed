@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0701-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "proportional-hormone-release-prevents-overshoot",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Pancreas cells release insulin in proportion to how far sugar rises above normal. Why is proportional release better than full-blast bursts?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "All-out bursts only hit muscles" },
+      "isCorrect": false,
+      "feedback": { "en": "Insulin always acts on the liver, muscle, and fat cells regardless of dose. The danger of an all-out burst is pushing blood sugar too low." },
+      "probe": { "en": "In the day simulation, when insulin enters the blood, which three organs respond to move the glucose line?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Maximum bursts push sugar higher" },
+      "isCorrect": false,
+      "feedback": { "en": "Insulin lowers blood sugar by moving glucose into cells and the liver. A full-blast burst drives it down too far, not up." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Matched doses avoid low crashes" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Large bursts stay in the blood" },
+      "isCorrect": false,
+      "feedback": { "en": "The problem is not where the insulin stays, but that a full-blast push drives blood sugar far below the safe band." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Matching output prevents low crashes because large bursts shut down every cell." },
+      "feedback": { "en": "Large bursts do not shut down cells; they force cells and the liver to pull too much glucose out of the blood." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Scaling hormone output avoids crashes because insulin directly converts glucose into glucagon." },
+      "feedback": { "en": "Insulin does not turn glucose into glucagon; it makes cells absorb glucose and the liver store it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Output that matches the error avoids crashes because blood sugar stays inside the safe band." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Insulin lowers blood sugar, and releasing it in proportion to how high sugar has climbed keeps blood glucose inside the safe band without crashing below it."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

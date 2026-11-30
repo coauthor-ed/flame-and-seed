@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0408-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "big-with-big-bulges-helix",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "The two DNA backbones sit two nanometres apart. What happens to the rails if two big bases, A and G, face each other?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They pinch inward with strain" },
+      "isCorrect": false,
+      "feedback": { "en": "Pinching happens when two small bases cannot reach across the gap; two big two-ring bases are too wide and push the rails outward." },
+      "whatIf": { "text": { "en": "Suppose forcing A across from G pinched the rails inward. Then two large two-ring bases would take up less room than one large plus one small. That does not happen: two big bases are too wide for the gap and push the rails outward." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They bulge apart with strain" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "They stay two nanometres wide" },
+      "isCorrect": false,
+      "misconception": "like-sized-bases-pair",
+      "feedback": { "en": "Every 2.0 nm rung holds one big two-ring base and one small one-ring base; two big bases will not fit inside two nanometres." },
+      "probe": { "en": "A and G each have two rings, while C and T have one. If one two-ring base plus one one-ring base spans two nanometres, what happens when two two-ring bases meet across the rails?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They break off their phosphates" },
+      "isCorrect": false,
+      "feedback": { "en": "The covalent backbone links stay intact, yet crowding two big bases forces the rails to bulge apart and pushes nearby pairs out of line." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Together, two two-ring bases exceed two nanometres, pushing the backbones outward." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Extra hydrogen bonds between A and G repel the neighbouring base pairs and force the rails outward." },
+      "feedback": { "en": "Mispaired big bases cannot line up their edge groups cleanly; they push the rails out by crowding the space, not by extra bonds." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Additional phosphate groups on A and G rings push both DNA rails farther apart at that rung." },
+      "feedback": { "en": "Bases have no phosphate groups on their rings; the bulge happens simply because two two-ring bases are too wide for a 2.0 nm rung." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "One two-ring base plus one one-ring base spans 2.0 nm. Putting two two-ring bases together is too wide for that gap, so the rails bulge outward and strain nearby rungs."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

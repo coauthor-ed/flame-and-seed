@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0105-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "across-row-smaller-stronger",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Carbon and oxygen both hold outer electrons in the second shell. Why is oxygen smaller and a stronger puller?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fewer inner shells block less" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon and oxygen both sit in the second row, so both have the same single inner shell of two electrons." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Oxygen wants a full shell more" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms do not want or try. Oxygen pulls harder because its eight protons exert a stronger pull on the same second shell." },
+      "probe": { "en": "Do atoms have feelings or wishes to act on? In the Tug-of-War, what changed inside the nucleus as you moved across a row?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "More protons pull them closer" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Extra outer electrons push in" },
+      "isCorrect": false,
+      "feedback": { "en": "Outer electrons do not push the shell inward. It is the extra protons in oxygen's nucleus that pull the second shell closer." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen has more protons because atoms on the right of a row always add an extra shell." },
+      "feedback": { "en": "Moving across a row adds protons, not a new shell. A new shell starts only when you move down to the next row." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Both have the same inner shell, so oxygen's eight protons pull harder than carbon's six." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "More protons always pull outer electrons closer, no matter which shell or row an element sits in." },
+      "feedback": { "en": "More protons win across the same row. Down a column, extra shells put outer electrons further out and weaken the pull." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Both carbon and oxygen keep their outer electrons in the second shell behind two inner electrons. Oxygen's eight protons pull that same shell closer and harder than carbon's six protons."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

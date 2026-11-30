@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0203-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "lone-pairs-cause-water-bend",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "If you could stop one part of oxygen from pushing, a water molecule would straighten to 180 degrees. Which part?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its full inner electron shell" },
+      "isCorrect": false,
+      "feedback": { "en": "The two inner electrons sit close to the nucleus and do not push the outer O-H bonds into a bend." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Its two covalent O-H bonds" },
+      "isCorrect": false,
+      "feedback": { "en": "Two shared O-H bonds pushing each other alone would sit 180 degrees apart in a straight line, not bent." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its strong pull on shared pairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen's strong pull makes each O-H bond polar, not bent; carbon dioxide has strong pulls yet stays straight." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its two unshared lone pairs" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Oxygen's two unshared lone pairs take up space around the atom and push the two O-H bonds together to about 104 degrees. Without that push from the lone pairs, the two bonds would point directly opposite each other at 180 degrees."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

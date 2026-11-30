@@ -1,0 +1,20 @@
+{
+  "id": "blk-l00-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L00-01-01/blk-l00-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-00/title-card.jpg",
+    "alt": "Title card for the Prologue, The Question: a small oil lamp burning on a verandah ledge in the evening rain."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L00-01-01/PrologueColdOpen.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

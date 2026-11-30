@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0504-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "enzyme-reusable-catalyst-not-consumed",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An enzyme binds one starch piece and strains its alpha link until the link breaks. What happens next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The enzyme is used up forever" },
+      "isCorrect": false,
+      "misconception": "catalyst-is-consumed",
+      "feedback": { "en": "An enzyme is a catalyst, so it is not consumed in the reaction. After releasing the sugar pieces, it returns to its open shape ready to bind again." },
+      "probe": { "en": "In Book 3, when you fished the grated potato out of foaming hydrogen peroxide and dropped it into fresh peroxide, what happened?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The enzyme lets go to cut again" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The enzyme lowers the valley" },
+      "isCorrect": false,
+      "misconception": "catalyst-changes-energy-or-yield",
+      "feedback": { "en": "Enzymes never move the free-energy valley or change how much product forms at the end. They only lower the hump so the same mix is reached faster." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The enzyme stays stuck to sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "The enzyme releases both sugar pieces once the link breaks. If it stayed stuck to the product, one protein machine would be lost on every cut." },
+      "whatIf": { "text": { "en": "Suppose the enzyme stayed permanently joined to the broken sugar piece. Then every single cut would take one enzyme out of action. That does not happen: in the docking bay, the unchanged protein lets the pieces go and opens for the next substrate." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The pocket absorbs energy from broken starch so the enzyme can force its next cut uphill." },
+      "feedback": { "en": "The enzyme does not store energy from broken starch to push reactions uphill. It is simply left unchanged after easing the link across the hump." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because the enzyme's fold is unchanged after the cut, its active site can welcome another substrate." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Because the sugar pieces push the pocket open wider, the enzyme grows a second active site for faster cuts." },
+      "feedback": { "en": "The enzyme keeps the exact same single active site it started with; releasing the pieces simply frees that pocket for the next starch molecule." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "An enzyme is a reusable protein catalyst. Once its active site strains and breaks the substrate's link, the unchanged enzyme releases the pieces and binds the next substrate."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

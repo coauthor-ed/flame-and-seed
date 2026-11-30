@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-04-03",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "IV.3 Add a little oxygen: fats - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0403-01.json", "type": "mcq-single@2", "topicId": "hydroxyl-h-bonds-let-spirit-mix", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-03-01.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-02.json", "type": "mcq-single@2", "topicId": "long-tail-outweighs-one-polar-group", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-03-01.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-03.json", "type": "mcq-single@2", "topicId": "carboxyl-arrangement-releases-h-ion", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-03-01.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-04.json", "type": "mcq-single@2", "topicId": "functional-groups-are-portable", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-04-03-01.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-05.json", "type": "mcq-single@2", "topicId": "ester-link-loses-one-water-per-tail", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-03-02.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-06.json", "type": "mcq-single@2", "topicId": "glycerol-three-hydroxyls-set-three-tails", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-03-02.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-07.json", "type": "mcq-single@2", "topicId": "fat-digestion-adds-water-to-esters", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-03-02.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-08.json", "type": "mcq-single@2", "topicId": "triglyceride-oily-and-not-sour", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-04-03-02.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-09.json", "type": "mcq-single@2", "topicId": "straight-tails-add-up-dispersion-pulls", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-03-03.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-10.json", "type": "mcq-single@2", "topicId": "count-of-kinked-tails-sets-state", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-04-03-03.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-11.json", "type": "mcq-single@2", "topicId": "double-bond-cannot-rotate-keeps-kink", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-04-03-03.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-12.json", "type": "predict-grid@1", "topicId": "saturated-vs-unsaturated-fat-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-04-03-03.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-13.json", "type": "mcq-single@2", "topicId": "micelle-squeezed-by-water-cohesion", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-04-03-04.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-14.json", "type": "mcq-single@2", "topicId": "two-watery-ends-cannot-lift-grease", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-03-04.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-15.json", "type": "mcq-single@2", "topicId": "charged-head-gives-grease-watery-coat", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-04-03-04.json", "chapterId": "flame-and-seed/mod-04-03"},
+    {"ref": "questions/bank/q-bank-0403-16.json", "type": "sequence-order@1", "topicId": "soap-micelle-cleaning-why-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-04-03-04.json", "chapterId": "flame-and-seed/mod-04-03"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

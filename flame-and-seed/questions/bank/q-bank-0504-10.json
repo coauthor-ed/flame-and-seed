@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0504-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-wrong-ph-stops-active-site",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A stomach enzyme works rapidly at pH 2, yet drops near zero at pH 8. What changed in its active site?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Higher pH added too much acid" },
+      "isCorrect": false,
+      "misconception": "higher-ph-means-more-acid",
+      "feedback": { "en": "A higher pH number means fewer hydrogen ions, not more acid. Moving from pH 2 to pH 8 makes the bath far less acidic." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Enzyme was used up at pH 2" },
+      "isCorrect": false,
+      "misconception": "catalyst-is-consumed",
+      "feedback": { "en": "An enzyme is a catalyst, so it comes out unchanged after each cut. It stopped at pH 8 because the bath's pH shifted away from its optimum." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pocket charges lost their grip" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Substrate turned into inhibitor" },
+      "isCorrect": false,
+      "feedback": { "en": "The substrate stays the same molecule at pH 8. The enzyme's own active-site charges changed and lost their grip." },
+      "whatIf": {
+        "text": { "en": "Suppose the substrate turned into an inhibitor at pH 8. Then a gut enzyme in that same pH 8 bath would be jammed too. In the dial lab, the gut enzyme peaks near pH 8 instead." }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Moving from pH 2 to pH 8 boils the active site, breaking its charged side chains off the backbone." },
+      "feedback": { "en": "Changing pH does not boil an enzyme or break covalent bonds. It alters the charges on the side chains inside the active site." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "At pH 8 all hydrogen ions disappear completely, leaving zero charge anywhere." },
+      "feedback": { "en": "At pH 8 some hydrogen ions are still present, just fewer than at pH 2. That shift changes the pocket's side-chain charges enough to spoil its grip." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Side chains in the pocket grip the substrate, and shifting pH alters those charges." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "An active site uses charged side chains to grip and strain its substrate. Changing pH shifts those charges, so a stomach enzyme that works at pH 2 loses its grip at pH 8."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "q-bank-0104-16",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "diagnose-circuit-parts",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Start from a working battery, copper wires and LED. One change is made at a time. Sort each bench setup by what is happening in the circuit."
+  },
+  "categories": [
+    { "id": "no-push", "label": { "en": "No push from the source" } },
+    { "id": "broken-loop", "label": { "en": "Loop is broken" } },
+    { "id": "no-mobile", "label": { "en": "No mobile charge in the glass" } },
+    { "id": "flows", "label": { "en": "Current flows and LED glows" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "A dead battery replaces the fresh one in a salt-water setup." }, "correctCategoryId": "no-push" },
+    { "id": "chip-2", "text": { "en": "The voltage dial on a salt-water setup is turned to zero." }, "correctCategoryId": "no-push" },
+    { "id": "chip-3", "text": { "en": "One copper wire in a salt-water setup is snipped in half." }, "correctCategoryId": "broken-loop" },
+    { "id": "chip-4", "text": { "en": "Both live wires dip into dry kitchen salt crystals." }, "correctCategoryId": "no-mobile" },
+    { "id": "chip-5", "text": { "en": "Five spoons of sugar dissolve in pure distilled water." }, "correctCategoryId": "no-mobile" },
+    { "id": "chip-6", "text": { "en": "A spoon of sugar is stirred into ordinary tap water." }, "correctCategoryId": "flows" },
+    { "id": "chip-7", "text": { "en": "Fresh lemon juice is squeezed into distilled water." }, "correctCategoryId": "flows" },
+    { "id": "chip-8", "text": { "en": "One wire end is lifted out of the salt water into the air." }, "correctCategoryId": "broken-loop" }
+  ],
+  "explanation": {
+    "en": "A working circuit needs three things at once: a voltage push from the battery, an unbroken wire loop, and ions free to move in the cup. Tap water already holds dissolved minerals and lemon juice brings ions, so both let current flow, whereas dry salt and distilled sugar water have no mobile charge."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

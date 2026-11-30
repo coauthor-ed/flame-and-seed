@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0504-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "anabolic-needs-coupled-atp-fall",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Joining amino acids into protein runs uphill. How can a cell make this anabolic reaction go forward?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Run a separate fall nearby" },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "An unlinked downhill reaction only releases heat and cannot lift an uphill climb. The climb must be coupled directly to a bigger fall." },
+      "probe": { "en": "In the waterwheel sim from Book 3, when Kabir unhooked the falling stream from the bucket, what happened to the bucket even though the stream kept falling?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Use a cutter that adds energy" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "No machine or cutter can create energy out of nothing. Every uphill build must be paid for by coupling it to a bigger downhill fall." },
+      "whatIf": { "text": { "en": "Suppose a cell cutter could supply extra energy from nowhere to push amino acids uphill. Then a seed could build proteins without burning food or spending ATP. That never happens: every uphill climb on the free-energy Hill must be paid for by a bigger fall." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Couple it to ATP breaking" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Wait longer for random bumps" },
+      "isCorrect": false,
+      "feedback": { "en": "Waiting cannot push an uphill reaction forward on its own. Without a coupled fall like ATP breaking, amino acids stay unjoined." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Breaking ATP heats the surrounding water enough to push every nearby amino acid uphill by random collisions." },
+      "feedback": { "en": "Random heat from ATP breaking does not push amino acids uphill. The machine couples the ATP fall directly to the climb so the pair runs downhill together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "ATP breaks apart so its atoms become the backbone of the new peptide bond inside the protein chain." },
+      "feedback": { "en": "ATP's atoms do not become part of the protein's peptide bond. Breaking ATP pays the energy bill for joining the amino acids." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Linking the climb to ATP breaking makes the combined pair run downhill on the free-energy Hill." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Anabolic reactions run uphill, so they cannot go forward alone. The cell couples joining amino acids to ATP breaking, making the combined pair run downhill."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0604-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "stop-codon-release-factor-ends-chain",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A ribosome reaches UAA in its right-hand slot. No tRNA pairs with UAA. What causes the finished chain to let go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A cut breaks the mRNA at UAA" },
+      "isCorrect": false,
+      "feedback": { "en": "The mRNA strand stays intact so ribosomes can read it again. A release protein enters the right-hand slot and frees the chain." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The middle tRNA drops off alone" },
+      "isCorrect": false,
+      "feedback": { "en": "When no tRNA arrives in the right-hand slot, the ribosome waits rather than dropping the middle tRNA on its own. Release requires a protein that fits UAA." },
+      "whatIf": { "text": { "en": "Suppose the middle tRNA simply dropped off whenever no tRNA filled the right-hand slot. Then running low on one ordinary tRNA would release half-built chains, yet the ribosome waits until a tRNA arrives or a protein fits the stop codon." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A protein slips in to free it" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The ribosome runs out of ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "Stopping happens cleanly at UAA even when plenty of ATP is present. A protein slips into the stop slot to release the chain and separate the subunits." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A special protein enters the right-hand slot to carry the finished polypeptide into the nucleus." },
+      "feedback": { "en": "The release protein does not haul the protein into the nucleus; it triggers the ribosome to let go of the finished chain and separate its two subunits." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because stop codons are made of protein letters, a protein matches UAA by base-pairing." },
+      "feedback": { "en": "Stop codons are made of mRNA bases just like every other codon. The release protein fits the empty stop-codon site by shape, not base-pairing." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "No tRNA fits UAA, so a release protein enters the right-hand slot and frees the chain." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "No tRNA matches a stop codon like UAA. Instead, a protein slips into the right-hand slot, releasing the finished chain and letting the two ribosome subunits separate."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

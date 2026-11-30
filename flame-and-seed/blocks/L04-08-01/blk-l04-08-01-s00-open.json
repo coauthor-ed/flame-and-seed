@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-08-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-08-01/blk-l04-08-01-s00-open.md",
+  "image": {
+    "src": "media/L04-08-01/open-bg.jpg",
+    "alt": "An old darkroom at night, a plain wooden bench, a pale blank screen on the wall."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-08-01/PhotoOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

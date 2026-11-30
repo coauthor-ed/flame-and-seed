@@ -1,0 +1,179 @@
+{
+ "lesson": "07-02-04",
+ "kind": "biology (L05)",
+ "name": "ReflexGapOpener",
+ "motif": "reflex-loop",
+ "lighting": "day",
+ "question": "Why does the hand move before it hurts?",
+ "hook": "The message turns round in the spine while the hurt goes on up to the brain.",
+ "alt": "A terrace at evening, a plain low parapet wall across the width.",
+ "aria": "Opening film. A fingertip touches a hot spot. A blue message runs up to the spinal cord, crosses a small gap and turns straight back to the arm muscle, which jerks and pulls the finger away. A slow pale message keeps climbing to the head. The head flashes only after the hand has moved. Kabir jumps back. The question appears: Why does the hand move before it hurts?",
+ "backdropFrom": "media/L02-02-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian rooftop terrace at golden evening, a soft pink and orange sky behind, a water tank and a clothesline pole at the far left. A plain whitewashed parapet wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm pink, orange, whitewash, evening gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-startled"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a fingertip, a spine, a muscle"
+  ],
+  [
+   0.6,
+   "a message runs up"
+  ],
+  [
+   1.2,
+   "it turns round in the spine"
+  ],
+  [
+   1.7,
+   "the arm jerks"
+  ],
+  [
+   3,
+   "the slow message reaches the head"
+  ],
+  [
+   4.8,
+   "Kabir slides in, startled"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "up",
+   [
+    420,
+    304
+   ],
+   [
+    600,
+    174
+   ],
+   {
+    "t0": 0.6,
+    "dur": 0.6,
+    "tone": "water",
+    "bend": -30
+   }
+  ],
+  [
+   "zip",
+   "turn",
+   [
+    600,
+    174
+   ],
+   [
+    770,
+    304
+   ],
+   {
+    "t0": 1.2,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 30
+   }
+  ],
+  [
+   "zip",
+   "hand",
+   [
+    770,
+    304
+   ],
+   [
+    930,
+    264
+   ],
+   {
+    "t0": 1.7,
+    "dur": 0.4,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "pain",
+   [
+    600,
+    174
+   ],
+   [
+    672,
+    -16
+   ],
+   {
+    "t0": 1.4,
+    "dur": 2.4,
+    "tone": "lite",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    214
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-startled",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a fingertip (warm bead) at [420,480], a spinal cord (a short vertical bar, lite) at [600,330], an arm muscle (warm blob) at [940,430]; two short breaks (gaps) in the line at [520,410] and [690,410]",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   320,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -166,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

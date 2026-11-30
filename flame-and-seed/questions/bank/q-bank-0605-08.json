@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0605-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "nuclear-mrna-processing-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order the four steps of turning a eukaryotic gene into a protein chain, from first to last. Set aside the two steps that do not happen."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "In the nucleus the copy is capped, its introns are spliced out exactly, and it is tailed" } },
+    { "id": "b", "text": { "en": "The copyist enzyme copies exons and introns together into a raw RNA strand" } },
+    { "id": "c", "text": { "en": "A carrier at a pore escorts the finished message out of the nucleus" } },
+    { "id": "d", "text": { "en": "Ribosomes outside the nucleus read the message in threes to build a chain" } }
+  ],
+  "correctOrder": ["b", "a", "c", "d"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Ribosomes enter the nucleus through pores to read the raw strand before editing" } },
+    { "id": "f", "text": { "en": "The copyist skips every intron while reading DNA so no cutting is needed later" } }
+  ],
+  "explanation": {
+    "en": "First the copyist copies both exons and introns into raw RNA. Inside the nucleus the copy is then capped, spliced and tailed, and only a finished message is escorted out through a pore. Ribosomes outside then read it in threes. Copyists do not skip introns, and ribosomes stay outside the nucleus."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

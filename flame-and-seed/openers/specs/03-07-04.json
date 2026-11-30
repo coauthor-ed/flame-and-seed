@@ -1,0 +1,147 @@
+{
+  "lesson": "03-07-04",
+  "name": "LimeOpener",
+  "kind": "DET",
+  "motif": "two-oxides",
+  "lighting": "day",
+  "question": "Why does lime feel slippery and breath turn sour?",
+  "hook": "Two glasses and two surprises.",
+  "alt": "A building site yard at noon, a plain concrete slab.",
+  "aria": "Opening film. Two glasses of water stand on a concrete slab. White lime powder mixes into one and a breath bubbles through a straw into the other. Kabir looks through his lens. The question appears: Why does lime feel slippery and breath turn sour?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian building site yard at noon, a pile of sand on the left and a stack of bricks at the far right, a blue sky behind. A plain flat concrete slab runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, brick red, sand yellow, sky blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-lens"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "two glasses of water"
+    ],
+    [
+      1.5,
+      "white lime goes into the left"
+    ],
+    [
+      3.0,
+      "bubbles in the right"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "lime",
+      [
+        520,
+        560
+      ],
+      {
+        "w": 150,
+        "h": 200,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "vessel",
+      "breath",
+      [
+        830,
+        560
+      ],
+      {
+        "w": 150,
+        "h": 200,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "pour",
+      "lime",
+      [
+        520,
+        288
+      ],
+      [
+        520,
+        428
+      ],
+      {
+        "on": [
+          [
+            1.5,
+            3.0
+          ]
+        ],
+        "tone": "lite",
+        "liquid": false
+      }
+    ],
+    [
+      "ring",
+      [
+        830,
+        428
+      ],
+      {
+        "t0": 3.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-lens",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a straw into the right glass with bubbles rising from 3.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      448,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 8
+}

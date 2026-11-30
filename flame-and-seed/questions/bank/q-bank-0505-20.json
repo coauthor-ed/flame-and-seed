@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0505-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "resting-live-muscle-soft-via-atp-trickle",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A resting muscle in your arm feels soft and relaxed, even though it is not pulling on a bone. After death, muscles have no charger running and turn stiff in rigor. What keeps the resting live muscle soft and ready to move?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A resting live muscle keeps a huge long-term vault of ATP stored up so heads never run short of coins." },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": { "en": "A living muscle never stores a huge vault of ATP; it holds only seconds' worth at any moment. It stays soft because its charger keeps refilling that small till." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Without a nerve signal to pull, myosin heads stay floppy on their own and need no ATP to let go of actin." },
+      "isCorrect": false,
+      "misconception": "atp-only-for-pull-not-release",
+      "feedback": { "en": "Myosin heads do not stay loose on their own without ATP. In fact, a myosin head needs fresh ATP binding to release its grip on actin, which is why dead muscles lock when ATP runs out." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "A living muscle keeps building brand-new ATP from scratch after each spent coin is destroyed, while a dead one stops." },
+      "isCorrect": false,
+      "misconception": "atp-is-used-up-not-recycled",
+      "feedback": { "en": "Spent ATP is not destroyed; it leaves behind intact ADP and phosphate. Living cells stay supplied by recharging that exact same ADP pool back to ATP over and over." },
+      "whatIf": { "text": { "en": "Suppose spent ATP molecules were destroyed forever after each myosin step instead of leaving intact ADP to be recharged. Then your body would have to build its own body weight of brand-new ATP molecules from scratch every single day. That does not happen: Book 4 showed cells spend and recharge the exact same small ADP pool over and over." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Live cells keep recharging ADP to ATP, so fresh ATP is always on hand to release myosin heads from actin." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat from recharging keeps muscle cells warm enough to stop cold stiffness from locking the heads." },
+      "feedback": { "en": "Stiffness is not caused by cold; a dead body in a warm room enters rigor even faster. Rigor happens because ATP runs out and myosin cannot detach." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Continuous recharging supplies fresh ATP so myosin heads can detach instead of locking." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without constant ATP recharging, muscle cells lose water from their actin tracks and turn into rigid fibres." },
+      "feedback": { "en": "Actin tracks stay intact when ATP stops. The muscle locks because myosin heads stay clamped onto those intact tracks without fresh ATP to release them." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A myosin head needs fresh ATP binding to release its grip on actin. Because live cells keep recharging ADP back into ATP, heads can detach and stay soft; once death stops the charger, the last ATP is spent and every bound head locks in rigor."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

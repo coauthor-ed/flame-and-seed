@@ -1,0 +1,143 @@
+{
+ "lesson": "00-01-02",
+ "kind": "prologue",
+ "name": "SwanFlasksOpener",
+ "motif": "three-flasks",
+ "lighting": "day",
+ "question": "Where does new life come from?",
+ "hook": "Three flasks of broth stand side by side and only the open one goes cloudy.",
+ "alt": "Ajji's kitchen in the morning, a long plain wooden table across the width.",
+ "aria": "Opening film. On the kitchen table three flasks of clear broth stand in a row: one open, one capped, one with a long curved neck. The sun crosses the window twice. Specks drift into the open flask and its broth turns cloudy. The other two stay clear. Ajji stands with her arms folded. The question appears: Where does new life come from?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A soft pale-gold morning sky seen through a wide kitchen window, a few green leaves at the edge of the glass. A cream kitchen wall with an open wooden shelf at the far right holding plain empty clay pots, and a plain hook at the far left. In the foreground a long wooden kitchen table, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with a plain drawer and chunky legs in warm brown. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: cream, warm wood, morning gold, clay red. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.4,
+   "three flasks of clear broth"
+  ],
+  [
+   1.0,
+   "one open, one sealed, one with a curved neck"
+  ],
+  [
+   2.0,
+   "the open flask clouds over"
+  ],
+  [
+   4.0,
+   "the other two stay clear"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "f1",
+   [
+    520,
+    516
+   ],
+   {
+    "w": 100,
+    "h": 130,
+    "level": 0.6,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "f2",
+   [
+    672,
+    516
+   ],
+   {
+    "w": 100,
+    "h": 130,
+    "level": 0.6,
+    "tone": "lite"
+   }
+  ],
+  [
+   "vessel",
+   "f3",
+   [
+    824,
+    516
+   ],
+   {
+    "w": 100,
+    "h": 130,
+    "level": 0.6,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    364
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a sealed cap on the middle flask and a long curved swan-neck tube (glass tone) rising and bending over the right flask; from 2.0 to 4.0 s small murky dots (flame, low alpha) spread through the left flask only",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   404,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   409,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "handTuned": "three flasks of clear broth (open, capped, swan neck); the sun crosses the window twice and only the open flask clouds over"
+}

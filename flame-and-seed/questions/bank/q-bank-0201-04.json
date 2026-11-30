@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0201-04",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "salt-crack-causal-order",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A hammer strikes a chunk of rock salt and cracks it open. Put the four steps inside the salt in order, first to last. Set aside the two cards that do not happen."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Like charges push each other apart along that line." } },
+    { "id": "b", "text": { "en": "The hammer shifts one row of ions sideways by one place." } },
+    { "id": "c", "text": { "en": "The two halves fly apart into smaller salt pieces." } },
+    { "id": "d", "text": { "en": "Positives line up beside positives, and negatives beside negatives." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "The hammer melts the salt along the strike line." } },
+    { "id": "f", "text": { "en": "Sodium ions turn back into neutral sodium metal." } }
+  ],
+  "explanation": {
+    "en": "In rock salt, opposite charges alternate in a checkerboard. Shifting one row by one place puts like charges face to face, so they repel and split the crystal. The salt neither melts nor turns back into sodium metal."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

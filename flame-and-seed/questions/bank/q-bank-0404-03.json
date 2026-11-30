@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0404-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "glucose-ring-opens-and-closes-same-sugar",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In water, a glucose molecule curls into a six-sided ring that keeps opening and closing. Does opening turn it into another substance?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, opening makes it fructose" },
+      "isCorrect": false,
+      "feedback": { "en": "Fructose is a different structural isomer with its atoms bonded in another arrangement, not the open-chain form of glucose. Opening and closing keeps the same glucose molecule." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes, opening splits its chain" },
+      "isCorrect": false,
+      "feedback": { "en": "Opening only lets the ring uncurl at one bond; the six-carbon chain stays intact as one single glucose molecule." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No, both shapes stay glucose" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No, it only dissolves the ring" },
+      "isCorrect": false,
+      "feedback": { "en": "The ring is already dissolved in water before it opens. Opening breaks one ring bond to form an open chain and closes back, and both shapes are glucose." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In water, glucose curls into a six-sided ring that opens and closes constantly. Both the open chain and the closed ring are still the exact same substance, glucose."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

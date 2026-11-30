@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0506-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "more-steps-catch-more-atp",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In the waterwheel model, cell P breaks down one glucose in two steps, cell Q in ten. How do they compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same total; Q catches more" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Q gets five times the energy" },
+      "isCorrect": false,
+      "misconception": "steps-make-more-energy",
+      "feedback": { "en": "Both cells start from one glucose and end at the same carbon dioxide and water. The total fall is the same; Q only catches more of it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "P catches more: bigger falls" },
+      "isCorrect": false,
+      "misconception": "bigger-fall-catches-more",
+      "feedback": { "en": "A wheel catches about one ATP from a fall, however big it is. In two big falls, most of the energy becomes heat at once." },
+      "probe": { "en": "When the whole fall landed on one wheel, how many ATP did the cell catch? Where did the rest go?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Q gives off no heat at all" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": { "en": "Q still loses most of the fall as heat. With ten steps, the heat just comes out in smaller pieces." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each step's wheel catches about one ATP, so more steps catch more of the same fall." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each extra reaction adds new energy of its own." },
+      "feedback": { "en": "Steps add no energy. One glucose has the same fall to carbon dioxide and water, however it is split." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A big fall pushes a wheel harder, so it catches more." },
+      "feedback": { "en": "A wheel lifts about one ATP's worth and no more. The rest of a big fall becomes heat." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The total fall from one glucose is fixed. Ten steps put ten wheels on it, so Q catches more ATP and lets the heat out in smaller pieces."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

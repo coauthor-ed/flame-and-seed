@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0201-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "six-neighbours-not-one-pair",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Inside a grain of kitchen salt, what holds a single sodium ion in place?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One paired chloride partner" },
+      "isCorrect": false,
+      "misconception": "salt-is-molecules",
+      "feedback": { "en": "There is no separate NaCl pair inside salt. A sodium ion pulls equally on every chloride next to it in all three directions." },
+      "probe": { "en": "When you built the salt crystal layer by layer, did any sodium ion belong to only one chloride partner?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two chlorides, left and right" },
+      "isCorrect": false,
+      "feedback": { "en": "A crystal grows in three directions, not just one line. Each sodium has chlorides in front, behind, above and below as well as left and right." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "All six opposite neighbours" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "A rigid stick to one chloride" },
+      "isCorrect": false,
+      "feedback": { "en": "No solid stick joins ions together. Opposite electric charges pull on each other across all six surrounding neighbours." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each sodium sits inside a 3D cube with a chloride on all six sides." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sodium gives away six electrons, so it must hold onto six separate chlorides at once." },
+      "feedback": { "en": "Sodium gives away only one electron, not six. Its single positive charge still pulls on every negative chloride sitting around it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every ionic crystal always gives every metal ion exactly six neighbours, whatever the charges." },
+      "feedback": { "en": "The six-neighbour pattern comes from how sodium and chloride pack in a cube lattice, not a fixed rule for every ionic crystal." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In a rock-salt lattice, each sodium ion is surrounded by six chloride ions: front, back, left, right, above and below. Electric pull holds it to all six, not to a single partner."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

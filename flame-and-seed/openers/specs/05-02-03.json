@@ -1,0 +1,183 @@
+{
+ "lesson": "05-02-03",
+ "kind": "biology (L05)",
+ "name": "PumpOpener",
+ "motif": "uphill-lift",
+ "lighting": "day",
+ "question": "What stops sodium and potassium from levelling?",
+ "hook": "Water leaks from a full jar into an empty one until gold sparks carry it back uphill.",
+ "alt": "A village well platform at noon, a flat stone platform.",
+ "aria": "Opening film. Two glass jars stand on the well platform: the left one full, the right one nearly empty. Water leaks across from the full jar into the empty one, and the two levels come close. Then gold sparks run back over the top, one after another, and the water climbs back into the left jar. Kabir peers at them. The question appears: What stops sodium and potassium from levelling?",
+ "backdropFrom": "media/L03-05-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village well at noon, a round stone well and a banyan tree behind, a rope coil at the far left. A plain flat stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, banyan green, sky blue, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two jars, one full, one nearly empty"
+  ],
+  [
+   1.0,
+   "water leaks from the full jar to the empty one"
+  ],
+  [
+   3.6,
+   "a gold spark carries it back"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "out",
+   [
+    480,
+    540
+   ],
+   {
+    "w": 170,
+    "h": 180,
+    "level": 0.9,
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "in",
+   [
+    864,
+    540
+   ],
+   {
+    "w": 170,
+    "h": 180,
+    "level": [
+     [
+      0.8,
+      0.2
+     ],
+     [
+      3.0,
+      0.55
+     ],
+     [
+      3.8,
+      0.55
+     ],
+     [
+      5.2,
+      0.2
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "leak",
+   [
+    560,
+    368
+   ],
+   [
+    830,
+    428
+   ],
+   {
+    "on": [
+     [
+      1.0,
+      3.0
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "zip",
+   "pump",
+   [
+    864,
+    378
+   ],
+   [
+    480,
+    378
+   ],
+   {
+    "t0": 3.6,
+    "dur": 1.2,
+    "tone": "gold",
+    "bend": -90
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    318
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   418,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   423,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -12,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

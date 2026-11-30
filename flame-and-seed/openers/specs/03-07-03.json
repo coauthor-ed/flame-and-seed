@@ -1,0 +1,137 @@
+{
+  "lesson": "03-07-03",
+  "name": "StopDropOpener",
+  "kind": "POE",
+  "motif": "stir-calm",
+  "lighting": "dusk",
+  "question": "Where did the acid go?",
+  "hook": "A fizz in the glass dies down as the soda mixes in.",
+  "alt": "A dining room low table in the evening, a plain wooden table top.",
+  "aria": "Opening film. A glass of sour water sits on a low table. Baking soda stirs in with a fizz, and the glass goes calm and clear. Kabir looks glum, then relieved. The question appears: Where did the acid go?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian dining room in the evening, a warm lamp glowing at the far left, a curtain on the back wall. A plain wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, curtain orange, lamp yellow, evening blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-glum"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a glass of sour water"
+    ],
+    [
+      1.5,
+      "soda pours in"
+    ],
+    [
+      2.5,
+      "it fizzes"
+    ],
+    [
+      4.0,
+      "the glass goes calm"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "glass",
+      [
+        672,
+        580
+      ],
+      {
+        "w": 180,
+        "h": 230,
+        "level": 0.7,
+        "tone": "warm"
+      }
+    ],
+    [
+      "pour",
+      "soda",
+      [
+        672,
+        288
+      ],
+      [
+        672,
+        448
+      ],
+      {
+        "on": [
+          [
+            1.5,
+            3.0
+          ]
+        ],
+        "tone": "lite",
+        "liquid": false
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        448
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-glum",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: small bubbles in the glass from 2.0 s that fade out by 4.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      468,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      468,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.2
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 28
+}

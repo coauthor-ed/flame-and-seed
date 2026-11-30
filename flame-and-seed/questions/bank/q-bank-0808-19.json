@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0808-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "rapid-climate-shift-outpaces-selection",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "When climate dials shift in decades instead of millennia, how do most living populations respond under natural selection?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Adults adapt in their own lives" },
+      "isCorrect": false,
+      "misconception": "individuals-evolve",
+      "feedback": { "en": "An individual adult cannot rewrite its DNA to match a hotter or drier climate. Only populations change across generations through selection." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Needed mutations appear at once" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Copying slips happen by chance, never on demand when climate shifts. If no suited variant is already present, the population shrinks." },
+      "probe": { "en": "In the studies on island finches and antibiotic-treated bacteria, when did the helpful copying slips first appear relative to the drought or drug?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Populations lag and decline" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every group moves with no loss" },
+      "isCorrect": false,
+      "feedback": { "en": "Many plants and slow-breeding animals cannot migrate fast enough or find intact habitat, so rapid shifts shrink or wipe out populations." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Fast climate shifts outrun species because helpful slips come only when needed." },
+      "feedback": { "en": "Copying slips are random, not triggered by need. That randomness is precisely why populations cannot invent traits on schedule when dials move fast." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Selection needs generations sorting chance variation, so fast shifts outpace most species." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Populations decline under fast shifts since individuals try adapting too slowly inside one life." },
+      "feedback": { "en": "Individuals do not evolve at all during one lifetime. Decline happens because natural selection works across generations, which takes far longer than decades." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Natural selection sorts existing chance variation across many generations. When temperature and rainfall shift in decades, most populations cannot adapt fast enough and decline."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

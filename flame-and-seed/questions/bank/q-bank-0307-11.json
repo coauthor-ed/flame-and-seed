@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0307-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "titration-exact-drop-and-concentration",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "During a titration, the flask's indicator begins to flicker briefly with each drop of base. Ajji tells Kabir to switch to one drop at a time and repeat the run three times. Why is switching to single drops near the flicker so important?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Adding base slowly lets the base hide the acid's sourness evenly without letting the two liquids react away." },
+      "isCorrect": false,
+      "misconception": "neutralisation-leaves-acid-base-intact",
+      "feedback": { "en": "Each drop of base reacts immediately with H+ ions to make water rather than hiding the acid. Slowing down helps you catch the exact drop where H+ runs out." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Adding base slowly keeps the flask from diluting too fast, because diluting a strong acid turns it into a weak acid." },
+      "isCorrect": false,
+      "misconception": "strong-acid-means-concentrated",
+      "feedback": { "en": "Diluting lowers concentration, not acid strength. Whether an acid is strong or weak depends on its molecules, not on how much liquid is in the flask." },
+      "whatIf": { "text": { "en": "Suppose diluting a strong acid really turned it into a weak acid. Then diluting hydrochloric acid would stop it from releasing all its H+ ions, turning it into something like vinegar. That does not happen: hydrochloric acid stays a strong acid that gives up every H+ ion at any dilution, while titration measures concentration." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The colour holds on the exact drop where the last H+ runs out, so overshooting spoils the concentration reading." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The base must enter slowly or every pair of acid and base turns into solid kitchen table salt and hides the indicator's colour." },
+      "isCorrect": false,
+      "misconception": "salt-means-table-salt-only",
+      "feedback": { "en": "Different acids and bases form different dissolved salts, not always kitchen table salt, and the dissolved salt does not hide the indicator colour." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The volume of base added up to that exact drop tells you how many H+ ions were present." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Overshooting makes extra base react with the salt in the flask, hiding how much acid started there." },
+      "feedback": { "en": "Extra base does not destroy the salt; overshooting simply adds extra volume past the end point, making the calculated acid concentration too high." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Going drop by drop keeps the acid's chemical strength fixed so that the burette reading stays accurate." },
+      "feedback": { "en": "An acid's strength belongs to its molecules and does not change as you drip base; single drops simply keep you from adding extra base past the end point." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In a titration, the indicator flips colour to stay on the exact drop where the last H+ ion is neutralised. Stopping right on that drop gives the true volume of base needed to work out the acid's concentration, and repeating three times checks that your readings agree."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

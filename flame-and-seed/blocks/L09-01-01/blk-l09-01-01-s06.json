@@ -1,0 +1,38 @@
+{
+  "id": "blk-l09-01-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L09-01-01/blk-l09-01-01-s06.md",
+  "image": {
+    "src": "media/L09-01-01/blk-l09-01-01-s06.jpg",
+    "alt": "The smallest possible passing set on a workbench: a simple wall, a small slow-burning wheel, a short tape, and a tape-reading machine, nothing more."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "that-she-says": {
+        "x": 0.342,
+        "y": 0.022,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "and-the-flame": {
+        "x": 0.5,
+        "y": 0.1,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "tomorrow-you-take": {
+        "x": 0,
+        "y": 0.143,
+        "w": 0.714,
+        "h": 0.714
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

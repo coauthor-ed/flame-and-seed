@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0407-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "stiff-rna-world-loses-machine-keeps-message",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "In Kabir's stiff-RNA world, RNA has the exact same four bases and sugar-phosphate backbone, but the strand is rigid and cannot bend back on itself. Which job of RNA still works, and which fails?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Neither message nor tool works, because an unbent RNA strand cannot hold its four base letters in a readable order." },
+      "isCorrect": false,
+      "feedback": { "en": "A straight rigid strand still holds its bases in exact 5'-to-3' order along the spine, so it can still be read as a message. Only the folded tool jobs fail." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only folded tool jobs still work, because rigid RNA strands can still lock onto other molecules without needing loops." },
+      "isCorrect": false,
+      "feedback": { "en": "Tool jobs depend on three-dimensional pockets and arms made by hairpins and loops. A rigid stick cannot bend back to pair and build those shapes." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only message jobs still work, because tool shapes fail when the strand cannot bend back to pair." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both message and tool jobs still work, because RNA never folds into working shapes in a living cell anyway." },
+      "isCorrect": false,
+      "misconception": "rna-cannot-fold",
+      "feedback": { "en": "In a living cell, folded RNA tools carry amino acids and cut or join messages. Take away folding, and every RNA tool turns into a useless stick." },
+      "whatIf": { "text": { "en": "Suppose RNA never needed to fold into working shapes in a cell. Then making RNA stiff in Kabir's world would leave the seed working normally. That does not happen: every RNA tool turns into a useless stick." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Stiff backbones lose all hydrogen bonding along the bases, so folded tools collapse into powder." },
+      "feedback": { "en": "The bases can still form hydrogen bonds in principle; tools fail because a rigid backbone cannot bend to bring matching stretches face to face." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A rigid strand can still be copied, yet its bases break off when forced to do tool work." },
+      "feedback": { "en": "Bases stay attached to the rigid spine; tools fail because the strand cannot bend to bring matching bases face to face." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Reading letters needs an ordered spine, whereas a tool pocket needs folding." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "RNA is both a message (from its linear order of bases) and a machine (from folding back on itself into hairpins and pockets). Making RNA rigid leaves the message readable but destroys every folded RNA tool."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

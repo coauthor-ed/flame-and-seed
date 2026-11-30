@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0001-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "fair-test-changes-one-thing",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir soaks boiled seeds in tap water and live seeds in well water. Only the live seeds sprout. What is wrong with his test?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing; it proves boiling kills" },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "The result fits the idea that boiling kills, but fitting is not proof. Because the water also changed, you cannot tell whether boiling or tap water stopped the seeds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two things differ, not one" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Well water was the wrong choice" },
+      "isCorrect": false,
+      "feedback": { "en": "Well water is not automatically wrong for a seed test. The problem is that Kabir used two different waters while also changing whether the seeds were boiled, so you cannot tell which change mattered." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "He should have boiled both" },
+      "isCorrect": false,
+      "feedback": { "en": "If Kabir boiled both bowls, neither would sprout and he would have nothing to compare. He needs one boiled bowl and one live bowl in the same water." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Both boiling and water changed, so neither cause can be separated." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Two bowls are always too few; a fair test needs at least ten bowls." },
+      "feedback": { "en": "Ajji's own test used only two bowls and still worked cleanly. The test failed because two things changed at once, not because there were only two bowls." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "You can never compare boiled seeds with live seeds in the same experiment." },
+      "feedback": { "en": "Comparing boiled seeds with live seeds is the whole point of the test. It only becomes unfair when the water also differs between the two bowls." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In Ajji's test, both bowls had the same seeds, the same water and the same bowl, so only boiling differed. Changing both boiling and water at once leaves you unable to tell which change stopped the seeds."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

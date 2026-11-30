@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0502-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "potassium-channel-oxygen-cage",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A sodium ion is smaller than a potassium ion, yet the potassium channel blocks sodium. What stops the sodium ion?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sodium ions carry minus charges" },
+      "isCorrect": false,
+      "feedback": { "en": "Both sodium and potassium carry a positive charge. Sodium fails to pass because it holds its water shell too tightly to enter the channel's oxygen cage." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The channel oxygens repel sodium" },
+      "isCorrect": false,
+      "feedback": { "en": "The channel's cage of oxygens attracts positive ions to replace their water shell. Smaller sodium clings too tightly to its water to make that swap." },
+      "probe": { "en": "In the potassium channel, how does the oxygen cage interact with an ion, and what must happen to an ion's water shell before it can fit inside?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sodium holds water too tightly" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Potassium ions have zero charge" },
+      "isCorrect": false,
+      "feedback": { "en": "Potassium carries a positive charge just like sodium. It passes because its looser water shell trades cleanly into the channel's oxygen cage." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Its heavier atomic mass freezes nearby water molecules into a solid shell around the sodium ion, blocking entry." },
+      "feedback": { "en": "Sodium is actually lighter than potassium, and water does not freeze around it. Sodium's smaller radius packs positive charge tightly, so it holds water harder." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Carrying a negative charge makes sodium lock permanently onto surrounding water molecules." },
+      "feedback": { "en": "Sodium carries a positive charge, not a negative one. Its small size concentrates that positive charge, making it cling too tightly to its water shell." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Potassium trades its water shell for the channel's oxygen cage, while smaller sodium clings to its water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The potassium channel uses a cage of oxygens that replaces potassium's water shell. Smaller sodium holds its water shell too tightly to swap into that oxygen cage."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

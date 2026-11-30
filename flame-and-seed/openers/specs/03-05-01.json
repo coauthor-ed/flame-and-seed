@@ -1,0 +1,133 @@
+{
+  "lesson": "03-05-01",
+  "name": "VanishOpener",
+  "kind": "POE",
+  "motif": "vanish",
+  "lighting": "day",
+  "question": "Where did the sugar go?",
+  "hook": "Sugar pours in, and the glass is clear again.",
+  "alt": "A village well platform at noon, a flat stone platform.",
+  "aria": "Opening film. Sugar pours into a glass of water and sinks. It melts away until the glass is clear. Kabir looks through his lens. The question appears: Where did the sugar go?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village well at noon, a round stone well and a banyan tree behind, a rope coil at the far left. A plain flat stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, banyan green, sky blue, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-lens"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a glass of water"
+    ],
+    [
+      1.5,
+      "sugar pours in"
+    ],
+    [
+      3.0,
+      "grains sink and vanish"
+    ],
+    [
+      4.5,
+      "Kabir slides in with the lens"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "glass",
+      [
+        672,
+        540
+      ],
+      {
+        "w": 180,
+        "h": 220,
+        "level": 0.7,
+        "tone": "water"
+      }
+    ],
+    [
+      "pour",
+      "sugar",
+      [
+        672,
+        238
+      ],
+      [
+        672,
+        408
+      ],
+      {
+        "on": [
+          [
+            1.5,
+            3.0
+          ]
+        ],
+        "tone": "lite",
+        "liquid": false
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        408
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-lens",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      428,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      428,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -12
+}

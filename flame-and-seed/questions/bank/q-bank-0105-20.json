@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-20",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "bricks-not-a-house",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Live and boiled seeds share the same elements, yet only one sprouts. What must differ between them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A hidden life element inside" },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Both seeds reported the exact same list of periodic-table elements, so no hidden life element separates them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra mass in the live seed" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling and drying a seed does not change its element list or turn mass into life. Two seeds of the same mass still differ once one is boiled." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Different kinds of carbon atom" },
+      "isCorrect": false,
+      "feedback": { "en": "Every carbon atom has six protons and is the same kind of atom, whether it sits in a live seed, a boiled seed or a flame." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "How the atoms are joined up" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A pile of bricks and a house are built from the same bricks, yet only one is a house. Because live and boiled seeds hold the same elements, what differs must be how their atoms are arranged and joined together."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

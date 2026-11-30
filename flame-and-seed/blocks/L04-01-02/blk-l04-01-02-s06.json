@@ -1,0 +1,26 @@
+{
+  "id": "blk-l04-01-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-01-02/blk-l04-01-02-s06.md",
+  "image": {
+    "src": "media/L04-01-02/blk-l04-01-02-s06.jpg",
+    "alt": "Carbon skeletons built as chains, branches and rings of black spheres, with a silicon column card beneath carbon on the wall chart."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "people-have-asked": {
+        "x": 0.412,
+        "y": 0.356,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

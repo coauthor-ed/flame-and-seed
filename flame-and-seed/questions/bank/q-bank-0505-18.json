@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0505-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "unbranched-store-limited-by-single-end",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "An unbranched glycogen chain holds enough sugar for a sprint, yet muscles run short mid-sprint. What limits the payout?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Too few ATP coins inside beads" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose beads do not store ATP coins inside them. Glucose is the fuel later burned to recharge ATP, and here the limit is how fast beads are clipped off." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Alpha links break far too slowly" },
+      "isCorrect": false,
+      "feedback": { "en": "Individual alpha links clip off fast; a branched store uses the exact same links and pays out rapidly because hundreds of free ends work at once." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Too few free ends for clippers" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Linear chains block the enzyme" },
+      "isCorrect": false,
+      "feedback": { "en": "Phosphorylase clips a linear chain just fine at its free end. The bottleneck is having only one free end instead of hundreds working at once." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Glycogen phosphorylase can only clip glucose beads from free chain ends. An unbranched chain has just one free end instead of hundreds, so fuel cannot be withdrawn fast enough for a sprint."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

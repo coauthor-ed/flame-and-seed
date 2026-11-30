@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0703-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "three-quorum-sabotages-compared",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Three ways to disrupt a bacterial colony from the Lens simulation. For each case, predict whether each outcome happens over twenty generations."
+  },
+  "columns": [
+    {
+      "id": "thresh1",
+      "label": { "en": "Threshold set to one" },
+      "note": { "en": "Every cell switches on its glow or slime genes right from a single cell." }
+    },
+    {
+      "id": "cheaters",
+      "label": { "en": "Ten percent cheaters" },
+      "note": { "en": "Some cells read the leaked signal but skip the cost of making slime." }
+    },
+    {
+      "id": "jammer",
+      "label": { "en": "Jammer in a wound" },
+      "note": { "en": "An inhibitor molecule fits the switch pocket without bending it." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Cells spend coins on slime or glow before group numbers pay off." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Non-paying cells divide faster at first until the shared mat breaks down." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Switch pockets stay blocked so cells remain loners cleared by body defences." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Cells still read the leaked signal molecule cleanly with unblocked switch pockets." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "thresh1": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "cheaters": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" },
+    "jammer": { "r1": "no", "r2": "no", "r3": "yes", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "thresh1": { "en": "With threshold at one, switch pockets still read signal normally, so every cell starts paying for light or slime before the group is large enough to pay back." },
+    "cheaters": { "en": "Cheaters still read the leaked signal cleanly, but skip paying for slime. They out-divide honest neighbours at first until too few payers remain and the mat breaks down." },
+    "jammer": { "en": "The jammer blocks switch pockets without bending them, so cells cannot read the signal, make no slime, and stay loners cleared by body defences until a mutant escapes." }
+  },
+  "explanation": {
+    "en": "Threshold-one cells pay too early, cheaters collapse the mat by skipping the cost, and jammers silence the conversation by blocking the switch pocket."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

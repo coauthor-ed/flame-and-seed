@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-hydrogen-is-nonmetal",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Hydrogen (1 proton) sits above sodium (11 protons), yet hydrogen is a non-metal while sodium is a metal. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hydrogen has a full outer shell" },
+      "isCorrect": false,
+      "feedback": { "en": "Hydrogen has only one electron in a first shell that holds two, so its shell is not full. It is a non-metal because that electron sits close to the nucleus." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium pulls harder: 11 beats 1" },
+      "isCorrect": false,
+      "misconception": "more-protons-always-pulls-harder",
+      "feedback": { "en": "More protons do not always mean stronger pull. Sodium's outer electron sits in the third shell behind ten inner electrons, so sodium pulls it weakly." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sodium has fewer inner shells" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium has two inner shells holding ten core electrons, while hydrogen has no inner shells at all." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen's electron sits close" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Hydrogen's single electron sits right next to its nucleus in the first shell with no inner shells in the way, so it is held hard. Sodium's outer electron sits far out in the third shell, making sodium a metal."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "blk-l01-01-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-02/blk-l01-01-02-s01.md",
+  "image": {
+    "src": "media/L01-01-02/blk-l01-01-02-s01.jpg",
+    "alt": "An eighteenth-century chemist in a powdered wig at a bench, imagining fire-stuff streaming out of burning wood into the air."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "here-is-what": {
+        "x": 0.093,
+        "y": 0.143,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "it-explains-a": {
+        "x": 0.406,
+        "y": 0.206,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

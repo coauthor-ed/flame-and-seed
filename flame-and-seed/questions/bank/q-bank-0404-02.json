@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0404-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "five-hydroxyls-make-glucose-soluble",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Glucose and hexane both have six carbons, yet glucose dissolves easily in water while hexane floats. What makes glucose mix with water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its five polar hydroxyl groups" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Its heavier six-carbon skeleton" },
+      "isCorrect": false,
+      "feedback": { "en": "Both molecules share a six-carbon chain, and extra mass does not make a substance dissolve in water. Polar groups that attract water do." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its strong sweet sugar flavour" },
+      "isCorrect": false,
+      "feedback": { "en": "Sweetness is how a molecule fits your tongue's detector, not a pull on water. Polar hydroxyl groups are what attract water." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its full ionic carbon charges" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is a covalent molecule, not an ionic salt. Its carbons share electrons rather than carrying full ionic charges." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Glucose carries five polar hydroxyl groups on a small six-carbon molecule, so water pulls on it from every side and dissolves it. Strip those oxygens off and you are left with nonpolar hexane, which floats like petrol."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

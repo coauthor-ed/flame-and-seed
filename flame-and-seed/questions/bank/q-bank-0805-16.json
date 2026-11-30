@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0805-16",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "drift-strongest-in-small-groups",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Twenty lizards live on a tiny rock; twenty thousand live on the mainland. Both face the same selection. Where do gene shares jump most?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "On the rock, mostly by chance" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "On the mainland; bigger group" },
+      "isCorrect": false,
+      "feedback": { "en": "More lizards does not mean bigger jumps. Each mainland generation is a large sample of the genes, so shares barely move, as ten thousand coin tosses land close to half and half." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nowhere; change needs selection" },
+      "isCorrect": false,
+      "misconception": "every-change-is-adaptation",
+      "feedback": { "en": "Chance moves gene shares too. Twenty lizards hand on only forty copies of each gene, so luck alone can push a share up or down." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both alike; selection is equal" },
+      "isCorrect": false,
+      "misconception": "every-change-is-adaptation",
+      "feedback": { "en": "Equal selection keeps big groups alike, but a small group is also pushed around by luck. Ten coin tosses can give any ratio; ten thousand cannot." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In a small group each generation is a small sample of the genes, so their shares swing by chance. This genetic drift is strongest when the group is small."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

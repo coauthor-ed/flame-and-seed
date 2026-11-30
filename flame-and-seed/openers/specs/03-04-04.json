@@ -1,0 +1,135 @@
+{
+  "lesson": "03-04-04",
+  "name": "SweatOpener",
+  "kind": "POE",
+  "motif": "cool-drop",
+  "lighting": "day",
+  "question": "Why are we not cooked by our own heat?",
+  "hook": "Drops of sweat fall and take the heat away.",
+  "alt": "A cricket ground boundary at late afternoon, a low concrete wall top.",
+  "aria": "Opening film. Kabir is red-faced and tired. Drops of sweat fall one by one into the dust and he slowly cools. Warm light shines on the field. The question appears: Why are we not cooked by our own heat?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian cricket ground at late afternoon, an open green field behind, a stack of plastic chairs at the far left. A plain low concrete boundary wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: field green, concrete grey, hot orange, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-hands-hips"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "the sun is hot"
+    ],
+    [
+      1.5,
+      "a drop falls"
+    ],
+    [
+      2.5,
+      "another"
+    ],
+    [
+      3.5,
+      "a third"
+    ],
+    [
+      4.0,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "drops",
+      [
+        672,
+        398
+      ],
+      {
+        "times": [
+          1.5,
+          2.5,
+          3.5
+        ],
+        "xs": [
+          -80,
+          0,
+          80
+        ],
+        "from": 180,
+        "tone": "water",
+        "r": 14,
+        "stay": false
+      }
+    ],
+    [
+      "sun",
+      [
+        [
+          0,
+          [
+            300,
+            120
+          ]
+        ],
+        [
+          8,
+          [
+            400,
+            100
+          ]
+        ]
+      ],
+      {
+        "r": 200,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-hands-hips",
+      "left",
+      {
+        "t": 4.0,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 48
+}

@@ -1,0 +1,135 @@
+{
+ "lesson": "03-02-01",
+ "kind": "chemistry (L03)",
+ "name": "CoinsOpener",
+ "motif": "weigh",
+ "lighting": "day",
+ "question": "How many coins, without counting a single one?",
+ "hook": "One coin goes on the balance, then a whole bagful. Nobody counts.",
+ "alt": "A small shop counter in daylight, plain wooden top, shelves of tins behind.",
+ "aria": "Opening film. On a shop counter a balance holds one coin on its right pan. A stream of coins pours onto the left pan and the beam swings down. Kabir peers at it. The question appears: How many coins, without counting a single one?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian corner shop in warm daylight, seen from the customer's side. Behind the counter, wooden shelves of plain round steel tins and glass jars of lentils and rice, all unlabelled, softly simple. A plain wooden shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: honey wood, steel grey, soft cream wall, warm daylight. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "Kabir slides in, peering"
+  ],
+  [
+   1.2,
+   "one coin drops onto the right pan; the beam dips right"
+  ],
+  [
+   2.6,
+   "coins pour onto the left pan"
+  ],
+  [
+   5.5,
+   "the beam swings hard to the left and holds"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "weigh",
+   [
+    672,
+    490
+   ],
+   {
+    "left": [
+     [
+      2.6,
+      0
+     ],
+     [
+      5.4,
+      24
+     ]
+    ],
+    "right": [
+     [
+      1.2,
+      0
+     ],
+     [
+      1.5,
+      1
+     ]
+    ],
+    "full": 4
+   }
+  ],
+  [
+   "pour",
+   "coins",
+   [
+    462,
+    -40
+   ],
+   [
+    462,
+    392
+   ],
+   {
+    "on": [
+     [
+      2.6,
+      5.2
+     ]
+    ],
+    "tone": "gold",
+    "n": 18
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "right",
+   {
+    "t": 0.6,
+    "h": 0.44
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   2.4,
+   640,
+   340,
+   1.25
+  ],
+  [
+   6.0,
+   640,
+   340,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "needsCutouts": [],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10
+}

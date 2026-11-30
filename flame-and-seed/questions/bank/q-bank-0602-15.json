@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0602-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "other-control-handles-block-reading-clear-protein",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Even if an mRNA copy has not faded yet, how else can a cell keep that protein from building up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Block reading or break protein" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stop copying so protein halts" },
+      "isCorrect": false,
+      "misconception": "stopping-copying-stops-protein-instantly",
+      "feedback": { "en": "Stopping copying does not halt protein making right away because existing mRNA copies keep getting read until they fade or are blocked." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Erase the promoter on the DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Cells do not erase promoters off DNA, and even stopping new copying leaves already-exported mRNA active in the workshop." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Use DNA itself to break protein" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA stays inside the nucleus as a stored tape; protein enzymes break down leftover proteins or block message reading." },
+      "whatIf": { "text": { "en": "Suppose DNA itself broke down leftover proteins on the workshop floor. Then DNA would leave the nucleus and act as an enzyme, yet DNA stays inside while protein tools do the cutting." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Blocking message reading or clearing finished protein stops build-up because leftover mRNAs would otherwise turn into DNA." },
+      "feedback": { "en": "Leftover mRNAs keep making protein until cut or blocked; they do not turn into DNA." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Blocking message reading or breaking down finished protein cuts levels even while old mRNAs remain." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Preventing reading or clearing protein is required because enzymes in the workshop can never cut ribose RNA." },
+      "feedback": { "en": "Enzymes do cut ribose RNA in about an hour; blocking reading and clearing protein are extra control handles." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Besides letting mRNA fade on its own, a cell has two other control handles: it can stop the workshop from reading the message, or destroy the finished protein."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

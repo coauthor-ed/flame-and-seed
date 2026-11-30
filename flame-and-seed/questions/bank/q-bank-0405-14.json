@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0405-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "acid-denatures-by-cancelling-charges",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A folded protein loses its working pocket when nimbu juice is added at room temperature. How did the acid act?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It undid the fold's charge pairs" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It heated up the protein chains" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding nimbu juice works at room temperature without heating the liquid. Acid unfolds proteins by changing charges, not by adding heat jiggle." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It snapped every peptide bond" },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Nimbu juice leaves every covalent peptide bond intact. It only undoes the weak charge pairs that helped hold the chain in its folded shape." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It removed the backbone carbons" },
+      "isCorrect": false,
+      "feedback": { "en": "No carbon atoms leave the protein when acid is added. Every atom stays in the chain, while the fold loosens and the pocket stops fitting." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Hydrogen ions from the nimbu juice attach to negatively charged side chains and cancel them, so the charge pairs holding the fold let go. The chain loosens and loses its shaped pocket without any heat."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

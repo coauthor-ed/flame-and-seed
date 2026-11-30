@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0702-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "reflex-arc-synapse-to-muscle-order",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "A fingertip touches a hot diya and pulls back in a reflex arc. Put the four steps in order, first to last, and set aside the two cards that do not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Hot touch triggers an action potential that travels along the sensory neuron to the spinal cord." } },
+    { "id": "b", "text": { "en": "Calcium enters the sensory tip, making vesicles release neurotransmitter across the spinal synapse." } },
+    { "id": "c", "text": { "en": "The motor neuron crosses threshold and fires a wave out to the arm muscle synapse." } },
+    { "id": "d", "text": { "en": "Neurotransmitter crosses the muscle gap, firing the muscle so myosin pulls the hand back." } }
+  ],
+  "correctOrder": ["a", "b", "c", "d"],
+  "decoys": [
+    { "id": "e", "text": { "en": "The brain receives the pain signal first and sends a hormone down to lift the arm." } },
+    { "id": "f", "text": { "en": "The sensory action potential leaps straight across the spinal gap into the motor neuron." } }
+  ],
+  "explanation": {
+    "en": "A reflex arc runs from fingertip to spinal cord, across one synapse to the motor neuron, and across a second synapse to contract the arm muscle in about thirty milliseconds. Electrical waves cannot leap across gaps directly, and the hand pulls back before the slower pain branch finishes reaching the brain."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

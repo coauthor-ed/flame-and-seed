@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-0603-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "universal-code-cross-species-gene",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A scientist places the human gene for a protein into harmless bacteria. The bacteria read the gene's mRNA and build the exact human protein, bead for bead. What does this show about the genetic code?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bacteria lack their own codon table, so they borrow the human cell's amino acid labels on the gene." },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bacteria already have their own codon table for their own proteins, and DNA carries only letters, not amino acid labels."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Bacteria and humans share the same codon table, so AUG and every codon name the same amino acids." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The bacterial cells rewrite their own codon table to match whatever new DNA message enters them." },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bacteria do not rewrite their codon table for incoming genes; they read the human mRNA straight off using the table they already share with us."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Because only twenty codons exist across all life, every living thing is forced to use that twenty." },
+      "isCorrect": false,
+      "feedback": {
+        "en": "There are sixty-four codons on the table, with sixty-one naming the twenty amino acids and three stop codons. Life shares the same assignment across all sixty-four."
+      },
+      "probe": {
+        "en": "How many codons are on the genetic code table, and how many amino acids do they name?"
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Human genes carry their own bacterial reader inside the DNA, so the host cell just copies the finished chain." },
+      "feedback": {
+        "en": "A gene is only a recipe of letters, not a reader. The bacterium uses its own reader, and gets the same protein because its codon table matches ours."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Nearly every living thing maps each of the sixty-four codons to the exact same stop or amino acid." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every human gene uses only UUU and AAA, which mean the same thing in all cells." },
+      "feedback": {
+        "en": "Real human genes use the full table of codons, and bacteria match all of them because nearly all life shares the same sixty-four-codon table."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A human gene works inside a bacterium because nearly every living thing uses the same genetic code. Every codon, including start and stop codons, means the same thing in both cells."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

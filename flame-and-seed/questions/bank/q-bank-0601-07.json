@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-0601-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "progeny-phosphorus-links-dna-to-recipe",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Bacteria infected by phosphorus-labelled phages burst into new phages carrying that glow. What did this prove beyond DNA entry?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Coats also sneaked inside cells" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In the sulphur-labelled batch, almost all the sulphur glow stayed in the liquid with the knocked-off coats, showing coats stayed outside."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose protein coats had sneaked inside the bacteria to build the new phages. Then the sulphur glow would have appeared in the bacterial pellet, yet almost all sulphur stayed in the liquid outside."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Injected DNA guided new phages" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bacteria changed S into P atoms" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Chemical reactions inside cells do not turn sulphur atoms into phosphorus atoms. The phosphorus glow came from the injected phage DNA."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA alone builds coats unaided" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": {
+        "en": "DNA carries the recipe, not the workshop tools. The infected bacterium's own machinery read the injected DNA to build the new coats."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Finding phosphorus glow in the burst-out offspring links the injected DNA to the recipe that built them."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Injected DNA built the new phages by itself because bacteria held no proteins or tools of their own."
+      },
+      "feedback": {
+        "en": "Bacteria hold all the protein tools and energy needed to assemble phages. The DNA only supplies the recipe."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "New phages got guided by DNA because its phosphorus atoms moved straight into every new coat's amino acids."
+      },
+      "feedback": {
+        "en": "Amino acids do not gain phosphorus atoms from DNA. The phosphorus label stayed in the new phages' DNA cores."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Because the phosphorus label appeared in the new phages after bursting, the injected DNA was used to make the next generation, showing it carried the instructions."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

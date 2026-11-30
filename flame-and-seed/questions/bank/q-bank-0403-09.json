@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0403-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "straight-tails-add-up-dispersion-pulls",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Ghee and mustard oil share the same glycerol and similar tail lengths, yet ghee sets solid at room temperature. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Straight tails pack tightly" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Double bonds lock ghee solid" },
+      "isCorrect": false,
+      "misconception": "double-bonds-make-fat-solid",
+      "feedback": { "en": "Double bonds do the opposite: each cis double bond locks a bend into a tail, holding neighbouring molecules apart so the fat melts lower and pours like mustard oil." },
+      "probe": { "en": "In the fat-packing box, how did adding double bonds to the tails change the melting point compared with straight tails?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each ghee molecule is hard" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "Hardness and being solid come from how many molecules pack and hold onto each other, not from one single molecule being hard." },
+      "whatIf": { "text": { "en": "Suppose each single ghee molecule were hard on its own. Then warming ghee on a pan would have to soften the individual molecules themselves. That does not happen: solid or liquid comes from how closely neighbouring tails pack and how strongly their dispersion pulls add up." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ghee tails form ionic grips" },
+      "isCorrect": false,
+      "feedback": { "en": "Fatty acid tails are nonpolar hydrocarbon chains held together by weak dispersion pulls, not ionic bonds. Those pulls add up only because straight tails touch along their full length." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Straight tails snap together by forming strong covalent bonds directly between neighbouring molecules." },
+      "feedback": { "en": "Neighbouring ghee molecules do not form covalent bonds with each other. They are held by many dispersion pulls adding up along their length." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Straight tails pack tightly because straight hydrocarbon chains make strong hydrogen bonds with each other." },
+      "feedback": { "en": "Hydrocarbon tails are nonpolar and have no O-H groups, so they cannot form hydrogen bonds. Their pulls are dispersion pulls." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Straight tails lie side by side, letting weak dispersion pulls add up along their whole length." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Ghee's saturated tails have no double bonds, so they stay straight and lie side by side like pencils in a box. Because they touch along their full length, weak dispersion pulls add up and lock ghee solid at room temperature."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

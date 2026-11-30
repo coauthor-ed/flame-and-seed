@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0701-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "healthy-vs-type1-vs-type2-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare a healthy sugar thermostat with two failures: missing insulin cells and deaf insulin receptors. Predict each readout after breakfast."
+  },
+  "columns": [
+    {
+      "id": "healthy",
+      "label": { "en": "Healthy thermostat" },
+      "note": { "en": "Pancreas releases insulin when glucose rises, and target cells respond normally." }
+    },
+    {
+      "id": "type1",
+      "label": { "en": "No insulin cells" },
+      "note": { "en": "The body's defences destroyed the pancreas cells that make insulin." }
+    },
+    {
+      "id": "type2",
+      "label": { "en": "Deaf insulin receptors" },
+      "note": { "en": "The pancreas still makes insulin, but muscle and fat receptors respond weakly." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Blood sugar level two hours after a paratha breakfast" },
+      "outcomes": ["normal", "high", "zero"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Insulin level measured in the blood after breakfast" },
+      "outcomes": ["normal", "high", "zero"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sugar spills into urine and draws extra water out" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Muscle and fat cells respond strongly to insulin after breakfast" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "high", "text": { "en": "High" } },
+    { "id": "normal", "text": { "en": "Normal" } },
+    { "id": "zero", "text": { "en": "Near zero" } },
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "healthy": { "r1": "normal", "r2": "normal", "r3": "no", "r4": "yes" },
+    "type1": { "r1": "high", "r2": "zero", "r3": "yes", "r4": "no" },
+    "type2": { "r1": "high", "r2": "high", "r3": "yes", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "healthy": { "en": "A healthy pancreas releases a proportional pulse of insulin after breakfast, so muscle and fat cells move carriers to their membranes and blood sugar returns to normal with no sugar in urine." },
+    "type1": { "en": "With no insulin cells, blood insulin stays near zero, cells cannot pull glucose inside, blood sugar climbs high, and excess sugar spills into urine pulling water with it." },
+    "type2": { "en": "With deaf receptors, blood sugar stays high and spills into urine just like missing insulin, but the pancreas keeps shouting so blood insulin reads high." }
+  },
+  "explanation": {
+    "en": "Both failures leave blood sugar high and spill glucose into urine, because muscle and fat cells open few or no extra carriers. Only the blood insulin readout splits them: near zero when the gland stopped, high when the receivers stopped listening."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

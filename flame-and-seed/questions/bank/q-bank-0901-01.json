@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0901-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "continuous-energy-flow-needed-for-pumps",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Kabir seals pumps, enzymes, and ATP inside a bilayer bubble with no turbine or sugar. Can it keep its inside different for 100 hours?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: stored ATP lasts for days" },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": { "en": "A cell's ATP till holds only enough coins for a few seconds. Without a turbine and fuel to recharge ADP, the pumps soon stall." },
+      "probe": { "en": "When recharging stopped in the ATP-till model, how long did a cell's own ATP reserve actually last?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No: starting ATP runs out fast" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: enzymes keep ATP rebuilt" },
+      "isCorrect": false,
+      "feedback": { "en": "Enzymes cannot recharge ADP on their own without a falling fuel and a turbine. With no energy input, no new ATP coins are made." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: bilayer lets all ions pass" },
+      "isCorrect": false,
+      "feedback": { "en": "A lipid bilayer blocks ions well enough on its own, which is why pumps are needed to cross it. The failure here is missing energy, not a leaky wall." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Starting ATP runs out fast, and without a turbine every cell explodes once the till hits zero." },
+      "feedback": { "en": "Draining the ATP till stalls pumps and lets the inside match the outside; it does not make the bubble explode." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pumps keep spending ATP to hold the inside steady, and without a turbine no coins are recharged." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pumps drain the initial ATP coins quickly because enzymes inside the bubble consume ATP just by sitting idle." },
+      "feedback": { "en": "Enzymes spend energy when they build or move things, not by sitting idle. Here the pumps spend starting ATP while no turbine recharges it." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Pumps must keep spending ATP to keep the inside different from the outside. Because the cell's ATP till empties in seconds, the loop stalls without a turbine and fuel recharging ADP."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

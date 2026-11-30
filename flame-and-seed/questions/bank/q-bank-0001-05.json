@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0001-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "maggots-come-from-flies",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Rotting fish under a fine net gets no maggots, though flies crowd the net. Open rotting fish gets maggots. Where do maggots come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "From flies that reach it" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "From the fish as it rots" },
+      "isCorrect": false,
+      "misconception": "life-from-nonlife",
+      "feedback": { "en": "Both pieces of fish rotted, yet the netted fish got no maggots. Just as in Redi's jars, rotting food does not make maggots on its own." },
+      "probe": { "en": "Both pieces of fish sat in the same heat and both rotted. Why did only the open one grow maggots?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "From the air around the fish" },
+      "isCorrect": false,
+      "feedback": { "en": "Air moves easily through a fine net, so both pieces of fish had the same air. Only flies were stopped by the net." },
+      "whatIf": { "text": { "en": "Suppose maggots came from the air. Then the netted fish would get them too, because air passes through a net. It got none." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "From the heat of the day" },
+      "isCorrect": false,
+      "feedback": { "en": "Both pieces of fish sat in the same heat, yet only the open fish grew maggots. Heat alone cannot make living things appear." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The net let air and heat through and blocked only flies, stopping maggots." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Flies crowding around food always prove they caused the maggots, even without a covered comparison." },
+      "feedback": { "en": "Watching open fish alone does not rule out air, heat or rotting food. The covered fish is what shows blocking only the flies stopped the maggots." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Flies stayed away from the covered fish and came only to the open fish." },
+      "feedback": { "en": "Flies actually crowded the net over the covered fish too. No maggots appeared there because the net stopped the flies from reaching the fish, not because flies stayed away." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The fine net kept flies off the fish while letting air through, and no maggots appeared. Just like in Redi's cloth-covered jar, maggots come from flies, not from the food itself."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

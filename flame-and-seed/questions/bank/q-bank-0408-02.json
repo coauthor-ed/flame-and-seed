@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0408-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "missing-bar-and-spacings-count-chains",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Both two-chain and three-chain spirals cast an X shape. What could actually rule out the three-chain spiral?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only a direct microscope view" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "No microscope in 1953 could see a single molecule, yet X-ray shadows still tested chain count. Three chains shift the bar spacings and bring back the missing bar." },
+      "whatIf": { "text": { "en": "Suppose only a direct microscope view could rule out three chains. Then neither X-ray shadows nor Rutherford's gold foil could find hidden shapes, yet bar spacings and the missing bar ruled out Pauling's triple spiral." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Bar spacings and a missing bar" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The X cross fitting two chains" },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "Since a three-chain spiral also casts an X cross, the cross shape alone fits both models. It cannot decide between two chains and three." },
+      "probe": { "en": "A triple spiral also casts an X shape on the film. What other clues in Photo 51 changed when Pauling's three-chain model was tested?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water erasing the third chain" },
+      "isCorrect": false,
+      "feedback": { "en": "Water around the fibre does not erase a third chain. Photo 51 ruled out three chains because a triple spiral shifts bar spacings and fills in the missing bar." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The missing bar shows a gap where water dissolved the third strand out of the dried fibre." },
+      "feedback": { "en": "Water did not dissolve a third strand; the missing bar appears at the exact spot predicted for two offset spirals, while three spirals bring it back." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Two offset chains explain the missing bar and match the measured bar spacings on film." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A triple spiral widens every bar until the bars merge into solid X arms with no gaps." },
+      "feedback": { "en": "A triple spiral still casts separate bars along the X; it fails because it shifts the bar spacings and brings back the missing bar." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because any spiral casts an X, the cross alone could not tell two chains from three. Photo 51 ruled out Pauling's triple spiral because three chains shift the bar spacings and bring back the missing bar."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

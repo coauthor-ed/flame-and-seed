@@ -1,0 +1,153 @@
+{
+  "lesson": "03-02-03",
+  "name": "MouthfulOpener",
+  "kind": "POE",
+  "motif": "pour-to-weigh",
+  "lighting": "day",
+  "question": "How did Ajji know it was exactly one mole?",
+  "hook": "A glass fills until the scale reads its number.",
+  "alt": "A garden bench at morning with a first flower behind, a plain stone bench top.",
+  "aria": "Opening film. A glass of water fills on a kitchen scale until it stops at one steady mark. Ajji holds up a finger. Kabir is not sure how she knew. The question appears: How did Ajji know it was exactly one mole?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garden at morning, a single open flower on a green bush at the far left, a clay pot at the far right. A plain stone bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: leaf green, flower pink, stone grey, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-hold-up"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "the scale and an empty glass"
+    ],
+    [
+      1.2,
+      "water pours in"
+    ],
+    [
+      4.0,
+      "the glass is full, the pour stops"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-kitchen-balance",
+      [
+        860,
+        615
+      ],
+      {
+        "h": 210
+      }
+    ],
+    [
+      "vessel",
+      "glass",
+      [
+        520,
+        615
+      ],
+      {
+        "w": 160,
+        "h": 200,
+        "level": [
+          [
+            1.2,
+            0.05
+          ],
+          [
+            4.0,
+            0.75
+          ]
+        ],
+        "tone": "water"
+      }
+    ],
+    [
+      "pour",
+      "water",
+      [
+        520,
+        343
+      ],
+      [
+        520,
+        483
+      ],
+      {
+        "on": [
+          [
+            1.2,
+            4.0
+          ]
+        ],
+        "tone": "water",
+        "liquid": true
+      }
+    ],
+    [
+      "ring",
+      [
+        520,
+        483
+      ],
+      {
+        "t0": 4.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "ajji-hold-up",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "no draw layer",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 63
+}

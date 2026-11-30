@@ -1,0 +1,14 @@
+{
+  "id": "blk-l03-06-04-g01",
+  "type": "mini-game@1",
+  "src": "simulations/L03-06-04/TwoRoomsScene-challenge.js",
+  "objective": {
+    "en": "Settle the twenty at five on the left and fifteen on the right, with people still crossing both ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-08-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-08-03/blk-l03-08-03-s01.md",
+  "image": {
+    "src": "media/L03-08-03/blk-l03-08-03-s01.jpg",
+    "alt": "A valley curve with a marble settled at the floor between two rooms of figures, and a second valley so far to one side that its far wall is out of frame."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-where-is": {
+        "x": 0.05,
+        "y": 0.3,
+        "w": 0.7,
+        "h": 0.7
+      },
+      "so-far-toward": {
+        "x": 0.333,
+        "y": 0.217,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-0301-04",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "regrip-vs-same-molecules-sort",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each card describes a familiar change from the kitchen or lab. Sort each case by whether atoms re-grip into new substances or keep their old identities."
+  },
+  "categories": [
+    {
+      "id": "reaction",
+      "label": { "en": "Chemical reaction: new substances appear" }
+    },
+    {
+      "id": "not-reaction",
+      "label": { "en": "Not a reaction: starting substances remain" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "Sugar stirred into hot tea until its crystals vanish from view." },
+      "correctCategoryId": "not-reaction"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "An iron nail turning pink in blue copper sulphate liquid." },
+      "correctCategoryId": "reaction"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "Kitchen salt stirred into water and recovered dry by boiling the water off." },
+      "correctCategoryId": "not-reaction"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "Baking soda fizzing with nimbu juice to produce water and carbon dioxide gas." },
+      "correctCategoryId": "reaction"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "Solid white ghee turning clear on a hot roti and setting white when cool." },
+      "correctCategoryId": "not-reaction"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "Steel wool heated in air gaining mass as oxygen joins the iron." },
+      "correctCategoryId": "reaction"
+    }
+  ],
+  "explanation": {
+    "en": "Ask whether atoms changed partners to build different substances. Dissolving sugar or salt and melting ghee leave the same substances intact, whereas heating steel wool in air, fizzing soda with acid, and copper coating iron all form new ones."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

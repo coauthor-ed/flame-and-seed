@@ -1,0 +1,130 @@
+{
+ "lesson": "05-05-01",
+ "kind": "biology (L05)",
+ "name": "CoupleOpener",
+ "motif": "seesaw",
+ "lighting": "day",
+ "question": "What joins a falling reaction to a rising one?",
+ "hook": "Coins drop into one pan of a balance, and the stone on the other pan is lifted.",
+ "alt": "A carpenter's yard at noon, a plain long wooden plank bench, stacked planks at the far left.",
+ "aria": "Opening film. A beam balance stands on the ledge, a heavy stone on its right pan holding that side down. Gold coins drop one by one into the left pan. The left pan falls, and the stone on the right pan is lifted up. Kabir works with busy hands. The question appears: What joins a falling reaction to a rising one?",
+ "backdropFrom": "media/L04-08-05/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian carpenter's yard at noon, stacked plain wooden planks at the far left, a corrugated shed roof above, bright light. A plain long wooden plank bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, tin grey, sky blue, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-busy"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a beam balance, level"
+  ],
+  [
+   2.0,
+   "a heap of coins drops the left pan"
+  ],
+  [
+   3.0,
+   "the right pan rises"
+  ],
+  [
+   4.6,
+   "Kabir slides in, hands busy"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "weigh",
+   [
+    672,
+    650
+   ],
+   {
+    "w": 420,
+    "left": [
+     [
+      0.6,
+      1
+     ],
+     [
+      2.0,
+      6
+     ]
+    ],
+    "right": [
+     [
+      0.6,
+      1
+     ],
+     [
+      2.0,
+      1
+     ]
+    ],
+    "full": 6,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    428
+   ],
+   {
+    "t0": 5.6,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-busy",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 98,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

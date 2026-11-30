@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0602-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "parallel-polymerases-ramp-up-mrna",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A cell suddenly needs huge amounts of one protein right away. How does it speed up recipe supply to workshops?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "DNA walks straight to workshops" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "Master DNA stays inside the nucleus so workshop enzymes do not nick it. It sends out many mRNA copies instead." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cells build extra master DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "The cell does not make hundreds of extra DNA masters. It makes many mRNA copies from the single gene already on the chromosome." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Many copyists read one gene" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both strands copy into one mRNA" },
+      "isCorrect": false,
+      "misconception": "both-strands-copied-together",
+      "feedback": { "en": "RNA polymerase reads only one strand, the template, into a single-stranded mRNA. Reading both strands would not speed up valid recipes." },
+      "probe": { "en": "When RNA polymerase transcribes a gene, which DNA strands does it read, and what kind of RNA strand peels off?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Many copyists can read one gene because each copyist snips the DNA strand out and hands it directly to the workshop." },
+      "feedback": { "en": "RNA polymerase never cuts the DNA gene out. It leaves the helix intact so the next copyist can read the exact same stretch." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Extra copyists speed up supply because the nucleus first builds hundreds of fresh master DNA copies." },
+      "feedback": { "en": "The nucleus keeps the same master DNA and sends many RNA polymerases along that one gene in a row." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Because transcription leaves the DNA intact, many polymerases can copy the same gene one right after another." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Because the DNA master stays intact, many RNA polymerase enzymes can transcribe the same gene one after another, flooding the workshops with mRNA copies."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

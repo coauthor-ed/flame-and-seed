@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0203-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "pull-score-not-atom-size",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Iodine atoms are much larger than carbon atoms, yet a carbon-iodine bond is nearly non-polar. What decides where the cloud leans?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "How many protons sit inside" },
+      "isCorrect": false,
+      "misconception": "more-protons-always-pulls-harder",
+      "feedback": { "en": "More protons alone do not always mean a stronger pull. Extra inner shells put the outer electrons further out, so a big atom like iodine pulls only about as hard as carbon." },
+      "probe": { "en": "Chlorine has more protons and more shells than oxygen. When you compared them on the dial, which atom pulled harder on shared electrons?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "How wide the larger atom is" },
+      "isCorrect": false,
+      "feedback": { "en": "Atom width does not decide where the cloud leans. Iodine is much wider than carbon, yet their pull scores are nearly equal, so the bond stays almost fair." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "How much an atom wants eight" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms do not have wants or feelings. Where the shared cloud leans comes from the real pull scores of the two atoms, not from wanting a full shell." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "How much pull scores differ" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pull score always rises with atom size, so comparing scores is another way of comparing size." },
+      "feedback": { "en": "Pull score does not rise with size. Oxygen is smaller than chlorine and iodine, yet oxygen has a stronger pull score than both." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only atoms with pull scores above three can ever make a bond lean away from the centre." },
+      "feedback": { "en": "What matters is the gap between the two pull scores, not whether one score passes three." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Iodine's pull score is very close to carbon's, so the shared cloud stays nearly centred." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The gap between the two atoms' pull scores decides whether a shared bond leans. Iodine is much bigger than carbon, but their pull scores are nearly the same, so the cloud stays nearly centred."
+  },
+  "hints": [],
+  "tags": ["mod-02-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0510-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "rubisco-reduces-carbon-not-sugar-yet",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Carbon enters RuBisCO as carbon dioxide at plus four and lands on a three-carbon piece at plus three. What happened?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It oxidised straight into sugar" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Going from plus four down to plus three is reduction, not oxidation. Sugar sits much lower on the score dial, near zero."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It reduced a step toward sugar" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Carbon turned into sugar at once" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The three-carbon piece at plus three still needs ATP and electrons from NADPH before it reaches the sugar score near zero."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon gained oxygen from air" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Gaining oxygen would push carbon's score up toward plus four, not down. Moving from plus four to plus three is a reduction step."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A drop in score from plus four to plus three means carbon has been reduced. It still needs NADPH to push more electrons onto it before it becomes sugar."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

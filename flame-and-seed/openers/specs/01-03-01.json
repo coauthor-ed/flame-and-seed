@@ -1,0 +1,124 @@
+{
+  "lesson": "01-03-01",
+  "name": "SaltFlameOpener",
+  "kind": "detective (DET)",
+  "motif": "flame-colour",
+  "lighting": "night",
+  "question": "How can a flame tell white powders apart?",
+  "hook": "Each pinch of white powder turns the flame a different colour.",
+  "alt": "An Indian kitchen at evening, a plain steel stove counter, a dark window.",
+  "aria": "Opening film. A small flame burns on the kitchen counter. A pinch of white powder falls into it and the flame flares yellow. A second pinch, and it flares lilac; a third, brick red. Kabir watches. The question appears: How can a flame tell white powders apart?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home kitchen at evening, a dark window with a deep blue sky on the left, steel vessels hanging on hooks on the back wall to the right, a tiled wall. A plain steel-topped stove counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep blue, steel, warm tile ochre. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-stand-watch"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a flame lit on the counter"
+    ],
+    [
+      1.4,
+      "pinch one falls in: the flame flares yellow"
+    ],
+    [
+      3.0,
+      "pinch two: lilac"
+    ],
+    [
+      4.6,
+      "pinch three: brick red"
+    ],
+    [
+      5.6,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "flame",
+      [
+        672,
+        655
+      ],
+      {
+        "t0": 0.4,
+        "h": 120,
+        "light": 340
+      }
+    ],
+    [
+      "drops",
+      [
+        672,
+        573
+      ],
+      {
+        "times": [
+          1.4,
+          3.0,
+          4.6
+        ],
+        "xs": [
+          0,
+          -6,
+          6
+        ],
+        "from": 200,
+        "r": 8,
+        "tone": "lite",
+        "stay": false
+      }
+    ],
+    [
+      "cast",
+      "kabir-stand-watch",
+      "left",
+      {
+        "t": 5.6,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "after each pinch lands, the flame takes a tint for ~1.2 s (tones: gold, then a violet token, then flame/warm), fading back",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      512,
+      1.5
+    ],
+    [
+      5.4,
+      672,
+      520,
+      1.55
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.55
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 103
+}

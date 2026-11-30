@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-0307-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "buffered-vs-unbuffered-response-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Two flasks start at pH 7.4: one holds buffered blood (carbonic acid and bicarbonate), and the other holds an unbuffered liquid adjusted to pH 7.4. Predict how the pH changes in each flask for four tests, then look for where the buffer holds and where it reaches its limit."
+  },
+  "columns": [
+    {
+      "id": "buffered",
+      "label": { "en": "Buffered blood (pH 7.4)" },
+      "note": { "en": "Holds carbonic acid and bicarbonate ions sitting together at equilibrium." }
+    },
+    {
+      "id": "unbuffered",
+      "label": { "en": "Unbuffered liquid (pH 7.4)" },
+      "note": { "en": "Starts at pH 7.4, with no weak acid and partner held in reserve." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "One glass of sour nimbu pani is stirred in." },
+      "outcomes": ["drops-barely", "drops-sharply", "rises-barely", "rises-sharply"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A small splash of baking-soda water (a mild base) is stirred in." },
+      "outcomes": ["drops-barely", "drops-sharply", "rises-barely", "rises-sharply"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Extra carbon dioxide is bubbled in, as happens when a person holds their breath." },
+      "outcomes": ["drops-barely", "drops-sharply", "rises-barely", "rises-sharply"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "A huge jug of strong laboratory acid is poured in, far past the bicarbonate reserve." },
+      "outcomes": ["drops-barely", "drops-sharply", "rises-barely", "rises-sharply"]
+    }
+  ],
+  "outcomes": [
+    { "id": "drops-barely", "text": { "en": "pH barely drops" } },
+    { "id": "drops-sharply", "text": { "en": "pH drops sharply" } },
+    { "id": "rises-barely", "text": { "en": "pH barely rises" } },
+    { "id": "rises-sharply", "text": { "en": "pH rises sharply" } }
+  ],
+  "answers": {
+    "buffered": {
+      "r1": "drops-barely",
+      "r2": "rises-barely",
+      "r3": "drops-barely",
+      "r4": "drops-sharply"
+    },
+    "unbuffered": {
+      "r1": "drops-sharply",
+      "r2": "rises-sharply",
+      "r3": "drops-sharply",
+      "r4": "drops-sharply"
+    }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "buffered": { "en": "With bicarbonate and carbonic acid in reserve, modest additions of nimbu pani, baking-soda water, or dissolved carbon dioxide are opposed by equilibrium shifts, so pH barely moves. Once a huge jug of strong acid uses up the bicarbonate reserve, the buffer reaches its limit and pH drops sharply." },
+    "unbuffered": { "en": "Without a weak acid and partner to take up or release hydrogen ions, even one glass of nimbu pani, extra carbon dioxide, or a small splash of base swings the pH sharply right away." }
+  },
+  "explanation": {
+    "en": "A buffer resists both acid and base pushes through equilibrium shifts, keeping pH nearly steady for modest additions. Every buffer still has a limit: once its reserve is used up, pH drops sharply just like in an unbuffered liquid."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

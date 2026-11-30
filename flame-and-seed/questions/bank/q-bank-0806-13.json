@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0806-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "penguin-in-fish-drawer-mispredicts-gills-cold-blood",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir files a penguin in the sea drawer with fish. Which unseen feature does that drawer wrongly predict?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Streamlined body for swimming" },
+      "isCorrect": false,
+      "feedback": { "en": "A penguin really does have a streamlined swimming body shaped by life in water, so that is not what the fish drawer gets wrong." },
+      "whatIf": { "text": { "en": "Suppose the sea drawer wrongly predicted a streamlined body for the penguin. Then penguins would not be shaped for swimming, yet penguins really are streamlined swimmers suited to moving fast through water." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Feathers and hard-shelled eggs" },
+      "isCorrect": false,
+      "feedback": { "en": "Feathers and hard-shelled eggs are real bird features that a penguin actually has; the fish drawer would fail to predict them, rather than wrongly predicting them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cold blood and gill breathing" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "A backbone inside its body" },
+      "isCorrect": false,
+      "feedback": { "en": "Both fish and penguins are vertebrates with backbones, so predicting a backbone is not an error of the fish drawer." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Fish traits like gills are predicted because every vertebrate living in the sea breathes water." },
+      "feedback": { "en": "Sea-living vertebrates such as whales and penguins breathe air with lungs, not water with gills." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Cold blood gets predicted when swimming animals lose feathers after entering the sea." },
+      "feedback": { "en": "Penguins keep waterproof feathers and warm blood; cold blood is simply a fish trait wrongly carried over." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Typical fish in the sea drawer have gills and cold blood, whereas penguins have lungs." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Filing a penguin in the sea drawer with fish predicts typical fish traits like gills and cold blood, even though a penguin is a warm-blooded bird that breathes with lungs."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

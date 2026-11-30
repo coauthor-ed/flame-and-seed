@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0501-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "surface-square-vs-volume-cube",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A spherical cell doubles in radius while burning fuel throughout its volume. How does feeding its inside change?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Easier as total skin area grows" },
+      "isCorrect": false,
+      "misconception": "bigger-cell-feeds-better",
+      "feedback": {
+        "en": "Total skin grows, yet volume grows faster. Every bit of skin now has twice as much inside volume to feed."
+      },
+      "probe": {
+        "en": "When you doubled the cell radius in the sphere sim, how did the surface area readout compare with the volume readout?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same as skin and volume double" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Neither simply doubles: surface area grows with the square (4x), while volume grows with the cube (8x), so feeding gets harder."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Harder as volume outpaces skin" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Harder as burning stops at skin" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every part of the cell's inside keeps burning fuel at once; the centre starves because supply through the skin cannot keep up."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Volume grows 8x while surface grows 4x, which stretches the outer bilayer so thin that food leaks back out."
+      },
+      "feedback": {
+        "en": "The bilayer does not stretch thin or leak food out. Doubling radius simply gives every square millimetre of skin twice as much burning volume inside to supply."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Volume grows 8x while surface grows 4x, so each patch of skin must feed twice as much inside."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Volume grows 8x while surface grows 4x, and the outer skin stops letting oxygen enter once radius doubles."
+      },
+      "feedback": {
+        "en": "Oxygen still enters through the skin at the same rate per area. Feeding fails because the 8x volume outpaces the 4x surface area."
+      }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When a sphere's radius doubles, surface area increases four times while volume increases eight times. Every patch of skin has twice as much burning inside to feed."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0104-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "one-failure-breaks-rule",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "Kabir's rule says any solid dissolved in water lights the LED. It matches five of Ajji's six glasses and fails only on sugar water. He says five out of six is good enough to keep the rule. Is he right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes: five right beats one odd glass" },
+      "isCorrect": false,
+      "misconception": "one-exception-does-not-count",
+      "feedback": { "en": "A rule that says every dissolved solid conducts cannot survive a solid that dissolves and stays dark. Five matching glasses do not save it from one clear failure." },
+      "probe": { "en": "If a rule claims that every dissolved solid lights the LED, what does one dissolved solid that leaves it dark do to that rule?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No: one clear failure breaks the rule" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: sugar is a food, not a real test" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar is a real solid that dissolves completely in water, so it directly tests Kabir's rule. Setting aside an awkward case does not save a broken rule." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: six glasses are too few to test" },
+      "isCorrect": false,
+      "feedback": { "en": "Six glasses were plenty to test Kabir's rule. The rule failed not because the test was too small, but because sugar water directly broke its prediction." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Any scientific rule that has even one glass staying dark can never be trusted for liquids." },
+      "feedback": { "en": "A good rule can predict that some glasses stay dark. The trouble is that Kabir's rule predicted sugar water would light the LED, and it did not." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "He tested sugar water after salt water, so the glass order ruined the whole set of tests." },
+      "feedback": { "en": "The order of testing did not cause the failure. Sugar water stays dark every time, even in a clean glass of distilled water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A good rule must match every test it claims to cover; sugar water breaks it." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A scientific rule has to survive every test it makes a prediction for. Sugar water dissolved cleanly and left the LED dark, so that one failure breaks Kabir's rule."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

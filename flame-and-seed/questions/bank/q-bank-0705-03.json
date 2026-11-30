@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0705-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "multicellular-lineages-borrowed-single-cell-tools",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Multicellular bodies evolved separately in plants, animals, and fungi. Where did all three groups get sticking, signalling, and gene switches?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Borrowed from single-cell tools" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Invented brand new each time" },
+      "isCorrect": false,
+      "feedback": { "en": "Single cells already stuck to surfaces, sensed chemicals, and turned gene pages on and off. Bodies reused those existing tools." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Built from pond-water minerals" },
+      "isCorrect": false,
+      "feedback": { "en": "Minerals cannot invent sticking, signalling, or switches. Those abilities are coded in genes already carried by single-celled ancestors." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Taken from bacteria in the soil" },
+      "isCorrect": false,
+      "feedback": { "en": "Plants, animals, and fungi did not import body tools from soil bacteria. Their own single-celled ancestors already used all three abilities." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Single cells already stuck to surfaces, passed signals, and flipped gene switches. Multicellular groups evolved separately by borrowing and combining those old tools."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-0501-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "two-tails-form-sheet-not-micelle",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Soap has one oily tail; a phospholipid has two. How does each behave when tipped into water?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Two-tail sheets; one-tail balls" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both form hollow bilayer bags" },
+      "isCorrect": false,
+      "misconception": "one-tail-makes-bilayer",
+      "feedback": {
+        "en": "Only two-tailed phospholipids are wide enough to form a flat bilayer sheet that closes into a hollow bag. Single-tailed soap packs into solid balls with no inside."
+      },
+      "probe": {
+        "en": "In the soap dial sim, when you cut open a crowd of one-tailed soap molecules in water, what was inside the ball?"
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two-tail dissolves; soap floats" },
+      "isCorrect": false,
+      "misconception": "polar-group-beats-any-tail",
+      "feedback": {
+        "en": "One charged head cannot pull two long oily tails into free solution. Water squeezes those tails together into a bilayer sheet instead."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose one charged head made two-tailed phospholipids dissolve singly. Then no lipid sheet or cell skin could ever assemble in water. That does not happen: two-tailed molecules pack tail-to-tail into a bilayer."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both float as unmixed oil drops" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Unlike plain oil, both soap and phospholipids have a charged head that stays in water. That head pulls them into neat balls or bilayers rather than bare oil drops."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two wide tails line up in a flat sheet, while soap's single tail packs into a ball."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Phospholipids are heavier than soap, so they sink into sheets while lighter soap rises into round balls."
+      },
+      "feedback": {
+        "en": "Weight does not build a bilayer. Packing shape decides: one narrow tail fits into a solid ball, whereas two wide tails line up side by side in a sheet."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Soap has no charged head, so it rolls into drops while phospholipids spread out."
+      },
+      "feedback": {
+        "en": "Soap does have a charged head, which sits on the outside of each micelle ball. It fails to make a bilayer because it has only one tail, not two."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A one-tailed soap molecule is narrow enough to pack into a solid micelle ball with no inside. Two oily tails make a phospholipid too wide for a ball, so it lines up into a two-layer sheet."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

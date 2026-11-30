@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0806-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "woese-rrna-distances-split-bacteria-and-archaea",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Carl Woese compared a ribosomal RNA gene found in every living cell. Why did his measurements split the old prokaryote kingdom into Bacteria and Archaea?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hot-spring microbes sit as far on the RNA tape from gut bacteria as bacteria sit from eukaryotes." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hot-spring microbes have a true membrane-bound nucleus, putting them closer to animals than to bacteria." },
+      "isCorrect": false,
+      "feedback": { "en": "Archaea are prokaryotes with no nucleus, just like bacteria. Woese split them because their ribosomal RNA sequences were deeply different." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Hot-spring microbes live in boiling water, and every different habitat gets its own separate domain." },
+      "isCorrect": false,
+      "misconception": "classify-by-way-of-life",
+      "feedback": { "en": "Domains are drawn from shared inheritance and gene distances, not habitat. Many archaea also live in ordinary soil or oceans." },
+      "probe": { "en": "In Woese's 1977 comparison, what evidence from inside every cell did he measure to draw the three domains?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hot-spring microbes carry peptidoglycan cell walls that gut bacteria lack, splitting prokaryotes in two." },
+      "isCorrect": false,
+      "feedback": { "en": "It is bacteria whose cell walls contain peptidoglycan; archaeal cell walls lack peptidoglycan, and Woese's split came from ribosomal RNA distances." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Comparing ribosomal RNA separates two prokaryote groups, since all true bacteria live in cold water." },
+      "feedback": { "en": "Bacteria live in many temperatures; the deep split comes from gene tape distances, not water temperature." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Archaea sit far from bacteria on the RNA tape because boiling springs damaged their genes." },
+      "feedback": { "en": "The RNA distance reflects an ancient split in descent, not heat damage to genes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Deep differences in shared ribosomal RNA sequences revealed two separate prokaryote lineages." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Woese measured distances on a shared ribosomal RNA gene and found that hot-spring archaea were as genetically distant from bacteria as bacteria are from eukaryotes."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0308-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "entropy-is-count-not-visual-mess",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Six books sit on a shelf: 1 order is neat by height and 719 are scrambled. Why does scrambling have higher entropy?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More orders fit scrambled" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Entropy means visual mess" },
+      "isCorrect": false,
+      "misconception": "entropy-means-visual-mess",
+      "feedback": { "en": "Entropy is not how messy something looks to your eye. It is simply the count of arrangements that fit a state." },
+      "probe": { "en": "Suppose you pick one specific scrambled order of the six books. How does its chance compare with the height-sorted order, and why do scrambled results appear more often?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Books push out of neat rows" },
+      "isCorrect": false,
+      "feedback": { "en": "Nothing pushes books out of neat order. Random shuffling treats all 720 orders equally, and 719 of them happen to be scrambled." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neat rows hold zero energy" },
+      "isCorrect": false,
+      "feedback": { "en": "Arranging books by height does not change their energy. Higher entropy comes from having 719 matching orders instead of 1." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every scrambled order is individually more likely than the neat height-sorted order." },
+      "feedback": { "en": "Every single exact order has the exact same 1-in-720 chance. Scrambled wins only because 719 distinct orders count as scrambled." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Entropy is a count of arrangements, and 719 orders match scrambled versus 1 for neat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Touching the books twice erases the neat order, leaving only scrambled arrangements alive." },
+      "feedback": { "en": "The neat order never vanishes; it stays one of the 720 possible orders. It is just vastly outnumbered by the 719 scrambled ones." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Entropy counts how many arrangements fit a state, not how messy it looks. All 720 orders of six books are equally likely, and 719 of them are scrambled while only 1 is sorted by height."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

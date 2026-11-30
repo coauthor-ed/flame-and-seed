@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0801-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "advantage-of-cloning-fast-keeps-fit-traits",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A plant already well suited to a hillside is spread by cuttings, not seeds. What is cloning's main advantage here?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Protects plants from disease" },
+      "isCorrect": false,
+      "feedback": { "en": "Cloning actually increases disease risk because nearly identical copies share the same locks for one disease to open." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Erases old DNA copying slips" },
+      "isCorrect": false,
+      "feedback": { "en": "Mitosis copies the parent's DNA tape along with its existing slips and even adds a few rare new ones." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Spreads fit copies quickly" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mixes traits for new climates" },
+      "isCorrect": false,
+      "feedback": { "en": "Cloning needs no partner and copies one parent's DNA, so it keeps the same traits rather than mixing two parents." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Cloning needs no partner, so a well-suited plant can quickly fill its spot with near-identical copies that keep the same useful traits. It does not erase old slips or guard against new diseases."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

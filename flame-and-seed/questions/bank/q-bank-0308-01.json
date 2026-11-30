@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0308-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-five-five-beats-ten-heads",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "You shake ten fair coins in a cup and tip them out. Why is a five-five split far more common than all heads?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Coins aim for an even balance" },
+      "isCorrect": false,
+      "feedback": { "en": "Fair coins have no aim or memory. Each single landing pattern has the exact same chance, whether it is all heads or mixed." },
+      "probe": { "en": "When you listed all sixteen ways four coins can land, how many ways gave four heads compared with two heads and two tails?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All heads is banned by chance" },
+      "isCorrect": false,
+      "feedback": { "en": "All ten heads is not banned; it is one valid outcome out of 1024. It is rare only because just one single pattern gives it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Far more ways give five-five" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Five-five looks much messier" },
+      "isCorrect": false,
+      "misconception": "entropy-means-visual-mess",
+      "feedback": { "en": "How messy an outcome looks does not decide its chance. Five heads and five tails wins only because 252 arrangements give it, against just 1 for all heads." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every exact landing pattern is equally likely, and many patterns give five-five versus 1 for all heads." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "More ways give five-five because fair coins prefer matching splits over all heads." },
+      "feedback": { "en": "Fair coins have no preference at all. Every single exact pattern has the exact same chance; five-five simply matches 252 of them." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Five-five has more ways only because the first five coins force the last five coins to land the opposite way." },
+      "feedback": { "en": "No coin forces another coin's landing. Every pattern of ten tosses has the same chance, and far more of those patterns happen to have five heads." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Each exact sequence of ten coin landings has the exact same chance. Five heads and five tails turns up far more often only because 252 distinct arrangements give it, while only 1 gives all heads."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

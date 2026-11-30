@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0803-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "independent-assortment-requires-different-pairs",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A pea plant is TtRr, with T and R on different chromosome pairs. Which gametes does meiosis produce?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Mostly TR and tr from parents" },
+      "isCorrect": false,
+      "misconception": "chromosomes-stay-bundled-by-parent",
+      "feedback": { "en": "Parent sets do not stay bundled when T and R sit on different pairs. Each pair chooses its side on its own, giving all four combinations equally." },
+      "probe": { "en": "In the Lens simulation, when T and R sit on different pairs, how do the two pairs behave relative to each other during line-up?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Mostly Tr and tR from crossing" },
+      "isCorrect": false,
+      "feedback": { "en": "Crossing over does not swap genes between non-matching pairs or force T onto r. With different pairs, random line-up gives all four types in equal shares." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Equal four types from crossing" },
+      "isCorrect": false,
+      "feedback": { "en": "Crossing over swaps parts within one pair, not between different pairs. Different pairs make all four types equally by independent line-up alone." },
+      "whatIf": {
+        "text": { "en": "Suppose crossing over were what made Tr and tR when T and R sit on different pairs. Then turning crossing over off would leave only TR and tr, yet with exchange off different pairs still give all four equally." }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Equal four types from line-up" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every pair lines up independently so that all four types stay equal even when two genes share one pair." },
+      "feedback": { "en": "Independent line-up gives equal shares only when T and R sit on different pairs. When they sit close on the same pair, they travel together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Independent line-up happens because meiosis mixes all chromosomes into one loose pool before pairing." },
+      "feedback": { "en": "Chromosomes never mix into a loose pool. Each homologous pair stays paired with its matching partner and simply chooses left or right at random." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Each homologous pair chooses its side independently, so T travels as often with r as with R." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "When T and R sit on different homologous pairs, each pair lines up independently during meiosis. That independent line-up produces TR, Tr, tR, and tr gametes in equal quarter shares."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

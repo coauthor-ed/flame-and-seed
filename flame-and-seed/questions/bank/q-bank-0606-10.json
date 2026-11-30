@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0606-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "scarcity-messenger-activates-helper",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In a dish with lactose, glucose finally runs out. What physically makes the helper protein grip before the promoter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Scarcity signal bends its fold" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lactose itself bends its shape" },
+      "isCorrect": false,
+      "feedback": { "en": "Allolactose bends the repressor, not the helper. The helper's second pocket fits a messenger molecule that rises when glucose is scarce." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Genes sense hunger and push it" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Genes cannot sense hunger or push proteins around. When glucose runs out, a rising messenger molecule bumps into the helper and bends it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Copyists drag it onto the DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "The helper binds before the promoter first and helps the copyist land, not the other way around." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "When glucose runs low, a small scarcity messenger rises in the cell and fits the helper's second pocket. Bending its fold lets the helper grip DNA just before the promoter and help the copyist land."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

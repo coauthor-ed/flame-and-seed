@@ -1,0 +1,20 @@
+{
+  "id": "blk-l06-05-03-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-05-03/blk-l06-05-03-s00-open.md",
+  "image": {
+    "src": "media/L04-04-02/open-bg.jpg",
+    "alt": "A sweet shop in the morning, a plain marble counter with trays of round cream sweets at the far right."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L06-05-03/OneGeneOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

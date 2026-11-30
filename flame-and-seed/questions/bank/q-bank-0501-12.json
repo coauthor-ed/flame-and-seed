@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-0501-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "root-vs-leaf-organelle-jobs",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "Under the Lens, a green leaf cell holds both green panels and power plants, whereas a root cell holds power plants without green panels. Why does the leaf cell still need power plants?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Green panels catch light to make sugar, while power plants burn sugar to recharge ATP."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Green panels only store DNA for the leaf, while power plants are needed to catch red and blue light."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "DNA sits in the kernel, and the green panels are what absorb red and blue light. Power plants have a different job: burning sugar to recharge ATP."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Green panels send all their light straight to the kernel, which gives orders to turn sugar into ATP."
+      },
+      "isCorrect": false,
+      "misconception": "nucleus-is-cell-boss",
+      "feedback": {
+        "en": "The kernel holds DNA and gives no orders, and green panels use light to make sugar rather than sending light onward. Power plants burn that sugar to recharge ATP."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Green panels make only water and pH 5 acid, so power plants must build cellulose for the outer wall."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Green panels make sugar from light, not pH 5 acid, and power plants burn sugar to recharge ATP rather than building cellulose walls."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Green panels (chloroplasts) catch light to make sugar, whereas power plants (mitochondria) burn sugar to recharge ATP. A leaf cell needs both because making sugar and recharging ATP from it are separate jobs."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0405-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "recipe-only-world-collapses-diversity",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "In Kabir's recipe-only world, protein chains are known only by their counts of oily, polar, plus, and minus beads. Bead order does not matter at all. How does that change the variety of protein chains available to run a living cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ignoring order still leaves the exact same huge variety of distinct proteins, because bead counts alone set every fold." },
+      "isCorrect": false,
+      "misconception": "protein-order-does-not-matter",
+      "feedback": { "en": "Counts alone do not keep the huge variety. When order stops counting, the possible chains collapse from an astronomical number down to about two thousand recipes." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ignoring order stops peptide bonds from forming along the chain, because amino acids can only join in one fixed order." },
+      "isCorrect": false,
+      "feedback": { "en": "Peptide bonds join any two amino acids in any order through their shared cores. The failure in the recipe-only world is the collapse in distinct sequences, not in bonding." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ignoring order strips nitrogen and sulphur out of every chain, leaving only ordinary sugars and fats to run the cell." },
+      "isCorrect": false,
+      "feedback": { "en": "Ignoring order does not remove any element from the amino acids. Nitrogen and sulphur are still there, yet without order there are too few distinct chains to build cell machines." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ignoring order shrinks the possible chains to a few thousand recipes, far too few distinct shapes for one yeast cell." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "When only the counts of the four bead types matter and not their order, the number of possible chains collapses to about two thousand recipes. That is far too few distinct shapes to run even a single yeast cell."
+  },
+  "hints": [],
+  "tags": ["mod-04-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

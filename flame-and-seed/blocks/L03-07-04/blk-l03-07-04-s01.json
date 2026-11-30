@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-07-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-07-04/blk-l03-07-04-s01.md",
+  "image": {
+    "src": "media/L03-07-04/blk-l03-07-04-s01.jpg",
+    "alt": "A lump of lime and a puff of breath, both oxides, one making water slippery and the other sour, beside the element chart's staircase."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-s-breath": {
+        "x": 0.375,
+        "y": 0.068,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "both-are-oxides": {
+        "x": 0.115,
+        "y": 0.015,
+        "w": 0.769,
+        "h": 0.769
+      },
+      "build-the-rest": {
+        "x": 0.206,
+        "y": 0.256,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0705-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "connective-vessels-carry-absorbed-glucose",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A gut wall has epithelial lining inside, yet zero connective tissue beneath it. Why does blood glucose stay flat after a meal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Glucose cannot cross lining" },
+      "isCorrect": false,
+      "feedback": { "en": "The epithelial lining still carries pumps and carriers that absorb glucose. Without connective tissue below, there are no vessels to carry it away." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose never reaches blood" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pepsin cannot wake in acid" },
+      "isCorrect": false,
+      "feedback": { "en": "Pepsin is not what moves absorbed glucose into blood. Blood glucose stays flat because blood vessels live in the missing connective layer." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Muscle cannot squeeze a meal" },
+      "isCorrect": false,
+      "feedback": { "en": "Muscle layers squeeze food along the tube, yet without connective tissue carrying blood vessels beneath the lining, absorbed glucose has nowhere to enter the blood." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "explanation": {
+    "en": "Epithelial cells absorb glucose from the gut, while the connective tissue beneath holds the blood vessels that carry it away. Without that layer, absorbed glucose cannot enter the bloodstream."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

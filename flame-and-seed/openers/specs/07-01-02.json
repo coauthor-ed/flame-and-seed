@@ -1,0 +1,156 @@
+{
+ "lesson": "07-01-02",
+ "kind": "biology (L05)",
+ "name": "TraceMessageOpener",
+ "motif": "relay-chain",
+ "lighting": "day",
+ "question": "Where does the message go after the gland?",
+ "hook": "A flash at a small gland sends a gold drop to the heart and the liver.",
+ "alt": "A cool hallway in the afternoon, a low stand beside a doorway.",
+ "aria": "Opening film. On the hallway stand a small gland flashes. A gold drop runs along a red tube to the heart, which starts to beat faster, and on to a liver cell that lets go of a shower of sugar beads. Kabir jumps back, startled. The question appears: Where does the message go after the gland?",
+ "backdropFrom": "media/L02-04-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home hallway in soft afternoon shade, a doorway with bright light outside on the right, a plain red-oxide floor and cream wall. A plain low wooden stand top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: red-oxide, cream, shade blue, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-startled"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a small gland at the left"
+  ],
+  [
+   0.6,
+   "it flashes"
+  ],
+  [
+   1,
+   "a gold drop runs to the heart"
+  ],
+  [
+   2.4,
+   "the heart pounds"
+  ],
+  [
+   3.4,
+   "the liver pours out sugar"
+  ],
+  [
+   4.6,
+   "Kabir slides in, startled"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    900,
+    385
+   ],
+   {
+    "r": 60,
+    "splits": [],
+    "threads": 0,
+    "tone": "warm"
+   }
+  ],
+  [
+   "zip",
+   "d1",
+   [
+    430,
+    365
+   ],
+   [
+    660,
+    295
+   ],
+   {
+    "t0": 1,
+    "dur": 0.8,
+    "tone": "gold",
+    "bend": -40
+   }
+  ],
+  [
+   "zip",
+   "d2",
+   [
+    660,
+    295
+   ],
+   [
+    890,
+    385
+   ],
+   {
+    "t0": 2.2,
+    "dur": 0.8,
+    "tone": "gold",
+    "bend": 40
+   }
+  ],
+  [
+   "ring",
+   [
+    660,
+    335
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-startled",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small gland (gold bead, r 26) at [430,420] that flashes at 0.6 s; a red tube (flame, thin) from it to a heart (flame circle at [660,330], pulsing faster from 2.4 s) and on to the liver cell; at 3.4 s small lite sugar beads pour out of the liver cell",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   375,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   380,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -45,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

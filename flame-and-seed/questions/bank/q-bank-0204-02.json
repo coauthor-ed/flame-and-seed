@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0204-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "melting-same-molecules-more-jiggle",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Solid white ghee melts to golden liquid on a hot roti, then sets white in cool air. What changed on the roti?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ghee turned into a new chemical" },
+      "isCorrect": false,
+      "misconception": "physical-chemical-by-looks",
+      "feedback": { "en": "A change in colour or state does not mean a new chemical formed. Cooling the roti brings back the exact same white ghee with the same molecules." },
+      "whatIf": { "text": { "en": "Suppose melting turned ghee into a new chemical substance. Then simply cooling the melted ghee in air would not bring back the original white ghee. That does not happen: waving the roti in cool air sets the same ghee solid again." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each ghee molecule turned soft" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "Softness and liquidity are properties of the whole crowd, not of a single molecule. The ghee chains themselves did not turn soft." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Molecules swelled up with heat" },
+      "isCorrect": false,
+      "misconception": "particles-expand-when-heated",
+      "feedback": { "en": "Heating makes molecules jiggle faster, not grow bigger. Each ghee molecule keeps the same size when the solid melts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Faster jiggle let chains slide" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat from the roti sped up the ghee molecules until their jiggle beat the dispersion pulls holding them fixed." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The hot roti made the ghee chains slide because warming breaks the covalent bonds inside each long molecule." },
+      "feedback": { "en": "Melting does not break covalent bonds inside a ghee molecule. Only the weak dispersion pulls between whole chains give way." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Chains started sliding because heating raised the jiggle and also switched off the dispersion pulls between molecules." },
+      "feedback": { "en": "Heating changes only the jiggle, not the stickiness of the molecules. The dispersion pulls are still there, which is why the ghee sets again when cooled." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Melting does not change what the ghee molecules are made of. Warmth from the roti simply increases their jiggle until the chains can slide past each other as a liquid, and cooling slows them back into a solid."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0302-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-avogadros-number-is-huge",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Why did chemists pick a huge count like Avogadro's number for one mole, instead of a neat thousand?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A thousand atoms are too light" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each element mole weighs 1 gram" },
+      "isCorrect": false,
+      "misconception": "mole-is-a-fixed-mass",
+      "feedback": { "en": "Only a mole of hydrogen atoms weighs 1 gram; one mole of carbon atoms weighs 12 grams and one mole of oxygen atoms weighs 16 grams. A mole is a fixed count, not a fixed mass." },
+      "probe": { "en": "If one mole of hydrogen atoms weighs 1 gram, how many grams did one mole of carbon atoms or oxygen atoms weigh? Does every element's mole have the same mass?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Huge piles make each atom heavy" },
+      "isCorrect": false,
+      "feedback": { "en": "Putting atoms in a big pile never changes the mass of one atom. The huge count simply gathers enough tiny atoms so a balance can read the pile." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Small atom counts cannot react" },
+      "isCorrect": false,
+      "feedback": { "en": "Chemical reactions happen molecule by molecule even with tiny numbers. Chemists needed a huge bundle only so a balance on Earth can weigh the sample." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A thousand hydrogen atoms are too light because single atoms have zero mass until billions of them stick together." },
+      "feedback": { "en": "Each single atom already has real, non-zero mass. A thousand atoms weigh so little only because one atom's mass is extremely tiny, not zero." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "No balance on Earth can read a thousand atoms; Avogadro's number makes 1 mole of hydrogen atoms weigh 1 gram." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A thousand hydrogen atoms are too light to weigh because hydrogen is a gas, whereas a thousand iron atoms weigh 1 gram." },
+      "feedback": { "en": "An iron atom is 56 times heavier than hydrogen, yet a thousand iron atoms are still far too light for any balance on Earth to detect." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A thousand hydrogen atoms weigh far less than any balance on Earth can detect. Chemists chose Avogadro's number so that one mole of hydrogen atoms weighs 1 gram, bridging atoms to real scales."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

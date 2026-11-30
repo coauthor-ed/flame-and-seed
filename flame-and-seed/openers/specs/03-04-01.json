@@ -1,0 +1,126 @@
+{
+  "lesson": "03-04-01",
+  "name": "TwoCupsOpener",
+  "kind": "POE",
+  "motif": "two-cups",
+  "lighting": "night",
+  "question": "Same flame, same time. Why is oil hotter?",
+  "hook": "Two cups on one fire, and the oil races ahead.",
+  "alt": "An Indian kitchen at evening, a plain steel stove counter, a dark window.",
+  "aria": "Opening film. Two steel cups stand over the same flame, one with water and one with oil. The oil reading climbs much faster. Kabir shakes his head. The question appears: Same flame, same time. Why is oil hotter?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian kitchen at evening, a dark window with a faint sky on the left, a steel rack of plates at the far right. A plain steel stove counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, evening blue, warm amber, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-glum"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "two cups on the counter"
+    ],
+    [
+      1.5,
+      "both heat"
+    ],
+    [
+      3.5,
+      "the oil is much hotter"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "water",
+      [
+        520,
+        655
+      ],
+      {
+        "w": 170,
+        "h": 160,
+        "level": 0.8,
+        "tone": "water"
+      }
+    ],
+    [
+      "vessel",
+      "oil",
+      [
+        820,
+        655
+      ],
+      {
+        "w": 170,
+        "h": 160,
+        "level": 0.8,
+        "tone": "gold"
+      }
+    ],
+    [
+      "ring",
+      [
+        820,
+        523
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-glum",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: two thin thermometer bars above the cups; the left rises slowly and the right rises about twice as fast from 1.5 s to 3.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.55
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "backdropFrom": "media/L01-03-01/open-bg.jpg",
+  "shifted": 103
+}

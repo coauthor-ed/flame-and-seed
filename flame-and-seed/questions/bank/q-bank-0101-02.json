@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0101-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "sealed-jar-keeps-mass",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A sparkler (phuljhari) burns down to a stub inside a sealed jar on a balance. What does the reading do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Falls: the stick burned away" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "The stick looks used up, but its stuff turned into smoke, ash and gas. All of that is still inside the sealed jar." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Falls: smoke weighs nothing" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Smoke and gas have mass. When paper burned in Ajji's sealed jar, its smoke stayed in and the reading did not change." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rises: the heat adds weight" },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "The sealed jar also got hot when the candle and the paper burned in it, and its reading did not move. Heat adds no grams." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stays: nothing left the jar" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In a sealed jar nothing can get in or out. The sparkler changes into smoke, ash and gas, but every gram stays on the balance."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

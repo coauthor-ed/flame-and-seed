@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0801-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "proofreading-and-repair-order-with-decoys",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "DNA polymerase checks each new pair, and a repair patrol checks the finished helix. Put the four steps that fix a copying slip in order, first to last, and set aside the two decoys."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "The polymerase feels the bulge, backs up one step, and clips the wrong nucleotide out." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "After copying finishes, a repair patrol checks the helix using the marked old strand to fix missed bulges." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "DNA polymerase adds a wrong nucleotide, making a bulge in the helix." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The polymerase inserts the matching nucleotide and moves forward along the template." }
+    }
+  ],
+  "correctOrder": ["c", "a", "d", "b"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "The repair patrol erases both strands and restarts replication from the beginning." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "DNA polymerase changes damaged C into U so the cell keeps the change." }
+    }
+  ],
+  "explanation": {
+    "en": "First, DNA polymerase adds a wrong nucleotide that bulges, backs up to clip it out, and inserts the matching base. Later, the repair patrol checks the finished helix using the marked old strand. The patrol never erases both strands, and any U from damaged C is flagged as an error rather than kept."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

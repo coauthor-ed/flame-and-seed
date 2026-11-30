@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0509-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "heavy-co2-oxygen-stays-in-sugar",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A sunlit plant receives carbon dioxide made with heavy oxygen and ordinary water. Where do those heavy oxygen atoms go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Into sugar and water made later" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Out in the oxygen gas bubbles" },
+      "isCorrect": false,
+      "misconception": "photosynthesis-oxygen-from-co2",
+      "feedback": { "en": "Released oxygen gas comes only from split water, not from carbon dioxide. Heavy oxygen fed in carbon dioxide stays inside sugar and newly formed water." },
+      "probe": { "en": "In Ruben and Kamen's labelled-atom test, which input molecule actually released its labelled atoms as oxygen gas?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Into the chlorophyll molecule" },
+      "isCorrect": false,
+      "feedback": { "en": "Chlorophyll only lifts electrons and returns to its starting state. It does not trap incoming carbon dioxide atoms." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Out through roots into the soil" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide enters leaves to build sugar inside chloroplasts. Roots do not push carbon dioxide's oxygen out into the soil." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heavy oxygen atoms weigh too much to bubble off, so the leaf packs them into sugar." },
+      "feedback": { "en": "Heavy oxygen fed in heavy water does rise out as oxygen gas. Mass is not what keeps carbon dioxide's oxygen inside the leaf." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Plants never let any oxygen atoms leave a leaf, so carbon dioxide builds sugar and water." },
+      "feedback": { "en": "Leaves release oxygen gas from split water all day in light. Carbon dioxide's oxygen stays in sugar and new water because the gas comes from water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water supplies the released oxygen, so carbon dioxide's oxygen enters sugar and water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Ruben and Kamen showed that released oxygen gas comes only from water. Oxygen atoms from carbon dioxide stay in the sugar and the water made later."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

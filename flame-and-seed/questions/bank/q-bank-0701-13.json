@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0701-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "same-high-sugar-hides-opposite-insulin-causes",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two patients have identical high blood sugar and constant thirst. Why must the doctor measure blood insulin before treating?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "To see how much insulin is gone" },
+      "isCorrect": false,
+      "misconception": "diabetes-always-missing-insulin",
+      "feedback": { "en": "Not every kind of diabetes lacks insulin. In the far more common kind of diabetes, blood insulin actually reads high while cells ignore it." },
+      "probe": { "en": "In the diabetes simulation, when you made the receptors deaf, what did the blood insulin readout show?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "To see which signal step failed" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "To check sugar inside the gland" },
+      "isCorrect": false,
+      "feedback": { "en": "Pancreas cells sense glucose directly in the blood. The missing piece is whether the gland stopped sending or cells stopped listening." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "To measure sugar in their urine" },
+      "isCorrect": false,
+      "feedback": { "en": "Both patients already spill sugar into urine, so it cannot tell the causes apart. Blood insulin separates a silent pancreas from deaf cell receptors." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Both conditions raise blood sugar, because deaf receptors also halt the pancreas's insulin release." },
+      "feedback": { "en": "Deaf receptors do not stop the pancreas. In the far more common kind of diabetes, the gland keeps pumping out high levels of insulin." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Blood sugar alone hides the cause, because insulin drops to zero in both of these disorders." },
+      "feedback": { "en": "Insulin only reads near zero when insulin cells are destroyed. With deaf receptors, blood insulin climbs high." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Both raise blood sugar, because blood insulin reads near zero in one and high in the other." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "High blood sugar and thirst occur whether the pancreas stops making insulin or cells stop responding to it. Measuring blood insulin separates near-zero gland failure from high-insulin receptor deafness."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

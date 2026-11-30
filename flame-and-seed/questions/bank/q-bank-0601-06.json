@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0601-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "blender-knocks-empty-coats-off",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "After letting labelled phages infect bacteria, Hershey and Chase spun the mixture in a blender. What did blending do?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Split open the infected cells" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Blending shook attached coats off the outside of the bacteria without bursting the cells open; the cells burst later on their own."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Killed all bacteria before spin" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The infected bacteria stayed alive to build new phages inside. Blending only sheared the phage coats off their outer surfaces."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Separated DNA from the bacteria" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Blending could not pull injected DNA out of the bacteria; after spinning, the phosphorus-labelled DNA stayed in the bacterial pellet."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Knocked empty phage coats off" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The kitchen blender sheared empty phage coats off the bacterial surfaces so the centrifuge could separate outer coats in the liquid from bacteria in the pellet."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

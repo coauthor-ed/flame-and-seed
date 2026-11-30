@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0705-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "repeated-branch-pruning-shapes-bush",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A gardener pinches the tips off side branches on a tulsi plant. How does pinching those branch tips affect the plant?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Halts all new shoot growth" },
+      "isCorrect": false,
+      "misconception": "pinching-tip-stops-growth",
+      "feedback": { "en": "Pinching a branch tip does not halt shoot growth. Just like the main tip, each new branch tip makes a sleep hormone, so pinching it wakes lower buds." },
+      "whatIf": {
+        "text": {
+          "en": "Suppose pinching a tip stopped all new shoot growth. Then pruning a single stalk once would leave a bare stump, yet side buds wake within days and sprout new branches."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rewrites DNA in the old stems" },
+      "isCorrect": false,
+      "feedback": { "en": "Pinching never rewrites DNA. Every bud already holds the whole tape; removing a tip simply stops the hormone keeping those buds asleep." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Stops leaves making new sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaves still capture light and make sugar when a branch tip is pinched. The change happens because the tip's sleep hormone stops reaching lower buds." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Wakes buds held shut by tips" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Each newly grown branch has its own tip meristem making sleep hormone for lower buds." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each branch tip holds lower buds shut by draining all soil water upward from the roots." },
+      "feedback": { "en": "Branch tips keep lower buds asleep with a chemical hormone flowing down the stem, not by draining away soil water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pinching branch tips sends a waking hormone from the cut wounds into every side bud." },
+      "feedback": { "en": "The cut does not send a waking hormone. Buds wake because the tip meristem that was sending the sleep hormone is gone." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every new branch builds its own tip meristem, which sends a sleep hormone down to keep its own side buds quiet. Pinching those new tips stops their hormone too, so more buds wake and shape a fuller bush."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

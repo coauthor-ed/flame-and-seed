@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0801-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "first-division-daughter-strands-semi-conservative",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Bacteria with heavy DNA divide once in light nitrogen. What do the two resulting daughter DNA helices consist of?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Untouched heavy plus all-light" },
+      "isCorrect": false,
+      "misconception": "replication-keeps-old-helix-intact",
+      "feedback": { "en": "If one helix stayed heavy and the other all-light, spinning would show two bands, one heavy and one light. One division gives only a single halfway band." },
+      "probe": { "en": "After one division in light nitrogen, how many bands appeared in Meselson and Stahl's spinning tube, and where did they sit?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Half old and half new in each" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mixed patches along both strands" },
+      "isCorrect": false,
+      "feedback": { "en": "Each daughter keeps one intact old heavy strand paired with one new light strand, not mixed patches along a strand." },
+      "whatIf": { "text": { "en": "Suppose both strands were mixed patches of old and new. Then after two divisions no pure light band could appear, yet division two shows a clean light band equal to the halfway one." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only brand-new light strands" },
+      "isCorrect": false,
+      "feedback": { "en": "The original heavy strands are never destroyed during copying. Each old strand stays intact as half of a daughter helix." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Unzipping separates the two old strands, and each builds one new light partner by pairing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heavy nitrogen breaks down after one division, leaving half of the heavy atoms in each daughter." },
+      "feedback": { "en": "Heavy nitrogen atoms do not break down. Each original heavy strand stays whole and pairs with a newly built light strand." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Both old strands stay together inside one helix, then swap half their letters with the new strand." },
+      "feedback": { "en": "Old strands unzip and separate instead of staying together and swapping letters." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "DNA replication is semi-conservative: the double helix unzips, and each original heavy strand acts as a template for one new light partner strand."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

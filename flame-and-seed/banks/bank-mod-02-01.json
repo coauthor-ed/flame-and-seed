@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-02-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "II.1 Steal, share or pool - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0201-01.json", "type": "mcq-single@2", "topicId": "no-octet-energy-hill", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-01-01.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-02.json", "type": "mcq-single@2", "topicId": "valency-from-outer-shell", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-02-01-01.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-03.json", "type": "mcq-single@2", "topicId": "why-copper-dents", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-01-01.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-04.json", "type": "sequence-order@1", "topicId": "salt-crack-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-02-01-01.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-05.json", "type": "mcq-single@2", "topicId": "six-neighbours-not-one-pair", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-01-02.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-06.json", "type": "mcq-single@2", "topicId": "cubic-lattice-makes-cube-grains", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-01-02.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-07.json", "type": "mcq-single@2", "topicId": "breaking-vs-melting-salt", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-02-01-02.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-08.json", "type": "evidence-board@1", "topicId": "salt-is-molecules-case", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-02-01-02.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-09.json", "type": "mcq-single@2", "topicId": "uneven-sharing-in-water", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-02-01-03.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-10.json", "type": "mcq-single@2", "topicId": "sugar-dissolves-as-neutral-molecules", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-01-03.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-11.json", "type": "mcq-single@2", "topicId": "nitrogen-triple-bond-sharing", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-01-03.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-12.json", "type": "mcq-single@2", "topicId": "equal-pull-h2-sharing", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-02-01-03.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-13.json", "type": "mcq-single@2", "topicId": "dented-copper-still-conducts", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-01-04.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-14.json", "type": "mcq-single@2", "topicId": "hot-wire-conducts-less", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-01-04.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-15.json", "type": "mcq-single@2", "topicId": "three-grip-dial-weak-equal", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-01-04.json", "chapterId": "flame-and-seed/mod-02-01"},
+    {"ref": "questions/bank/q-bank-0201-16.json", "type": "predict-grid@1", "topicId": "ionic-lattice-vs-electron-sea", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-02-01-04.json", "chapterId": "flame-and-seed/mod-02-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

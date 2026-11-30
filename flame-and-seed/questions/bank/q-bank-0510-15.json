@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0510-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "jar-survives-if-plant-outpaces-snail",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "On a twelve-hour day-night cycle, a sealed plant and snail both survive a month. What must be true of the plant?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Day gain beats both their uses" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Leaves stop respiring at night" },
+      "isCorrect": false,
+      "misconception": "plants-do-not-respire",
+      "feedback": {
+        "en": "Leaves keep respiring all night to make ATP. They survive because daytime photosynthesis replaces the oxygen both organisms used overnight."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Leaves release oxygen at night" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Without light, photosynthesis stops at night, so leaves take in oxygen rather than releasing it during the dark hours."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Day gain covers only the plant" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If the plant only replaced what it used itself, the snail's breathing would drain oxygen and build up carbon dioxide until both died."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both organisms respire for twenty-four hours a day, whereas photosynthesis runs only during the twelve hours of light. For both to survive, the plant must be large enough for its daytime output to cover both its own and the snail's respiration."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

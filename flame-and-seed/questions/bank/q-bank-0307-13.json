@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0307-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "metal-oxide-ionic-lattice-makes-base",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Magnesium burns in air to form a white oxide that turns cabbage water green. Why does it make water basic?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Oxide ions grab H+ from water" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "All oxides turn water basic" },
+      "isCorrect": false,
+      "misconception": "all-oxides-act-the-same",
+      "feedback": { "en": "Oxides do not all behave the same way in water. Non-metal oxides such as carbon dioxide turn water acidic instead of basic." },
+      "probe": { "en": "When Ajji breathed carbon dioxide into water and stirred chuna into water, how did the two indicator tests compare?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Magnesium gives H+ ions to water" },
+      "isCorrect": false,
+      "feedback": { "en": "Giving H+ ions to water makes a liquid acidic, not basic. Moreover, magnesium oxide contains no hydrogen atoms to give." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen always forms ionic bonds" },
+      "isCorrect": false,
+      "misconception": "bond-type-fixed-by-element",
+      "feedback": { "en": "Whether oxygen forms ionic or covalent bonds depends on its partner. Oxygen steals electrons from metals like magnesium, but shares them with non-metals like carbon." },
+      "whatIf": { "text": { "en": "Suppose oxygen always formed ionic bonds regardless of its partner. Then carbon dioxide and sulphur dioxide would also be ionic solids that turn water basic. That does not happen: with non-metals oxygen shares electrons in covalent molecules that turn water acidic." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen always steals electrons from every partner atom, letting oxide ions grab H+ from water." },
+      "feedback": { "en": "Bonding depends on the partner: oxygen steals electrons from metals like magnesium, but shares electrons with non-metals like carbon." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Magnesium oxide is an ionic lattice, so its oxide ions pull H+ off water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heating magnesium during burning is what makes its oxide ions grab H+ from water later." },
+      "feedback": { "en": "The oxide turns water basic even when completely cool; it is the ionic oxide ion, not heat, that takes H+ from water." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Magnesium is a metal, so it gives its electrons wholly to oxygen to build an ionic lattice of metal and oxide ions. In water, the oxide ion grabs H+ from a water molecule, leaving hydroxide ions (OH-) that turn cabbage water green."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0305-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "cucumber-in-salt-osmosis-direction",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A fresh cucumber slice sits in salt overnight and turns limp in a puddle. Why did water leave the cucumber?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Salt actively pumped water out" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt ions cannot reach through the tiny holes to pump anything. Water leaves simply because more water molecules cross outward than return inward by random motion." },
+      "whatIf": { "text": { "en": "Suppose salt ions actively pumped water out. Then osmosis would need a live pump or pulling agent. That does not happen: a plain dead sieve with tiny holes still raises the salty side's level by random walking alone." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water moved from salty to pure" },
+      "isCorrect": false,
+      "misconception": "osmosis-wrong-way-to-dilute",
+      "feedback": { "en": "Osmosis moves more water from the less salty side toward the saltier side, not the other way. The salt bath is far saltier than the cucumber's watery insides." },
+      "probe": { "en": "Think back to the sugary raisin placed in plain water overnight. Which way did water move between the plain water and the sugary raisin?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "More water crossed out than in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cucumber flesh turned to water" },
+      "isCorrect": false,
+      "feedback": { "en": "The cucumber flesh did not melt or change into water. Its insides already held lots of water, which walked out through its tiny sieves into the salt." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water inside the cucumber moves faster than outside water, shooting out through the holes." },
+      "feedback": { "en": "Both sides sit at the same room temperature, so water molecules move at the same speed. More cross out only because salt takes up space near the holes outside." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Dissolved salt takes up space near the outer side of the holes, so fewer water molecules bump in than out." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The cucumber's tiny sieves act as one-way flaps that let water leave while blocking entry." },
+      "feedback": { "en": "A semi-permeable wall is not a one-way flap. Water random-walks through the holes in both directions, just more often from the watery side." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Water molecules random-walk both ways through the cucumber's semi-permeable sieves, while larger wrapped salt ions cannot pass. Because salt crowds the outer side of the holes, more water crosses out of the cucumber than back in."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

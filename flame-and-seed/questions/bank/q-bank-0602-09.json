@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0602-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "short-mrna-life-is-the-off-switch",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "An mRNA copy fades in about an hour. How does that short life help a cell control protein making?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tougher mRNA would control more" },
+      "isCorrect": false,
+      "misconception": "long-lived-mrna-is-better",
+      "feedback": { "en": "Permanent mRNA would be a tap with no off switch: once made, the cell could never turn that protein down by stopping copying." },
+      "probe": { "en": "If mRNA copies were permanent instead of fading in about an hour, how could a cell ever reduce production of a protein it no longer needed?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "DNA walks out when copies fade" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "Master DNA always stays inside the nucleus. Short-lived mRNA copies carry the recipes out and fade once copying slows or stops." },
+      "whatIf": { "text": { "en": "Suppose the cell sent master DNA out to the workshop instead of relying on short-lived mRNA copies. Then only one workshop could read a gene at once and enzymes would nick the master, yet DNA stays safe inside." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells can skip using promoters" },
+      "isCorrect": false,
+      "feedback": { "en": "Promoters are still required so RNA polymerase knows where each gene starts. Short mRNA life controls how fast old messages clear away." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Stopping copying turns it down" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Stopping copying lowers protein because every existing mRNA copy vanishes the exact instant copying stops." },
+      "feedback": { "en": "Existing copies do not vanish instantly; enzymes break them down gradually over about an hour." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Once transcription stops, existing mRNAs fade on their own within an hour, so protein making winds down." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Once transcription stops, enzymes immediately rush into the nucleus to erase the gene's promoter." },
+      "feedback": { "en": "Promoters remain on the DNA; control happens because the mRNA copies out in the workshop break down on their own." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because mRNA copies wear out in about an hour, stopping transcription lets old messages clear away on their own, turning protein making down."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

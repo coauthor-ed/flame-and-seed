@@ -1,0 +1,122 @@
+{
+ "lesson": "08-08-03",
+ "kind": "biology (L05)",
+ "name": "BottleWorldOpener",
+ "motif": "sealed-bottle",
+ "lighting": "day",
+ "question": "Can a bottle world last a hundred days?",
+ "hook": "A big sealed jar holds plants and small creatures and a loop of gold dots turns inside.",
+ "alt": "A sunny verandah ledge in the afternoon, plain whitewashed wall behind.",
+ "aria": "Opening film. On the window sill stand a small plant and two snails. A glass jar comes down over them and its lid shuts. Inside, a gold bead starts going round: from the plant to a snail, from the snail to the soil, and from the soil back up into the plant, again and again. Kabir peers in. The question appears: Can a bottle world last a hundred days?",
+ "backdropFrom": "media/L05-02-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home verandah in bright afternoon light, a whitewashed wall with a wide open sky above a low parapet, a few distant palm tops. A plain terracotta-coloured verandah ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, terracotta, sky blue, warm afternoon. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-peer"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a plant and small creatures"
+  ],
+  [
+   1.0,
+   "a glass jar comes down"
+  ],
+  [
+   1.8,
+   "the lid closes"
+  ],
+  [
+   3.0,
+   "a loop of gold dots circles inside"
+  ],
+  [
+   4.8,
+   "Kabir slides in, peering"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    620,
+    556
+   ],
+   {
+    "h": 170,
+    "droop": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    384
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-peer",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a big glass jar outline (glass tone) at [672,430], 300 wide and 330 tall, coming down over the plant at 1.0 s with a lid closing at 1.8 s; two small snail shapes and a beetle (warm) beside the plant; from 3.0 s a slow ring of tiny gold dots circulates inside the jar",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   424,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   429,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ],
+  [
+   4.2,
+   0
+  ],
+  [
+   6.8,
+   0.3
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 4,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

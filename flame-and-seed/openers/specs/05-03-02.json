@@ -1,0 +1,135 @@
+{
+ "lesson": "05-03-02",
+ "kind": "biology (L05)",
+ "name": "SipOpener",
+ "motif": "bubble-pinch",
+ "lighting": "day",
+ "question": "How can a bubble choose?",
+ "hook": "A dent in a cell skin pinches off a bubble of plain water; then only the patch holding gold dots pinches off.",
+ "alt": "A monsoon courtyard at noon, puddles on the ground, a plain wet stone step across the width.",
+ "aria": "Opening film. Rain taps a bowl of water on the ledge. A lens opens over the skin of a cell. A dent in the skin deepens and pinches off into a bubble of plain water. Then gold dots drift down and stick to three marked spots, and only that patch dents and pinches off, carrying the gold dots inside. Ajji leans in. The question appears: How can a bubble choose?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. Top third: a soft overcast monsoon sky in grey-green with low rain clouds. Next, a whitewashed courtyard wall across the whole width with a plain arched doorway at the far left and the round green top of a leafy tree rising over the wall at the far right. Below the wall, a wet courtyard floor with a few flat pale puddles reflecting the sky. In the foreground a wet stone step, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and the step's plain front face fills the bottom quarter with a dark wet sheen. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: rain grey, leaf green, wet stone, whitewash. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "rain taps the bowl"
+  ],
+  [
+   3.0,
+   "a dent pinches into a bubble"
+  ],
+  [
+   4.4,
+   "a gold dot sticks first, then a second bubble"
+  ],
+  [
+   4.8,
+   "Ajji leans in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "bowl",
+   [
+    672,
+    474
+   ],
+   {
+    "w": 440,
+    "deep": 100,
+    "tone": "water"
+   }
+  ],
+  [
+   "drops",
+   [
+    672,
+    474
+   ],
+   {
+    "times": [
+     0.6,
+     1.2,
+     1.8
+    ],
+    "xs": [
+     -120,
+     40,
+     130
+    ],
+    "from": 200,
+    "r": 10,
+    "tone": "water",
+    "stay": false
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    408
+   ],
+   {
+    "t0": 5.6,
+    "r": 140,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: at 3.0 s the left wall of the bowl dents inward, pinches and a round bubble (water, r 28) drifts to the centre; at 4.4 s a gold dot clings to the right wall first, then a second bubble pinches off with the dot inside",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   468,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   473,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

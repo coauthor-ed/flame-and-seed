@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0402-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "carbon-scoreboard-longest-to-zero-fall-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Put these four carbon-bearing substances in order from the longest remaining fall when burned in air (first) down to zero fall left (last). Set aside any card that contains no carbon."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Sugar" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Methane" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Carbon dioxide" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Candle wax" }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Water" }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Sand" }
+    }
+  ],
+  "explanation": {
+    "en": "From lowest to highest carbon score: methane starts at minus 4 (an 8-point fall), candle wax near minus 2 (about 6 points), sugar at zero (4 points), and carbon dioxide at plus 4 (zero fall left). Water and sand are also at the bottom of the Hill, but neither contains carbon."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

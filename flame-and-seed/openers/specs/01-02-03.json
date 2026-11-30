@@ -1,0 +1,117 @@
+{
+  "lesson": "01-02-03",
+  "name": "CombOpener",
+  "kind": "detective (DET)",
+  "motif": "jump-up",
+  "lighting": "day",
+  "question": "Not a magnet. So what pulls the paper up?",
+  "hook": "A rubbed comb, held over torn paper, and the bits jump up to it.",
+  "alt": "A grey afternoon in a bedroom during a power cut, a desk under a window with rain clouds.",
+  "aria": "Opening film. In grey daylight, a plastic comb hangs over a few torn bits of paper on the desk. The bits jump up one by one and cling to the comb. Kabir peers at it closely. The question appears: Not a magnet. So what pulls the paper up?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A boy's bedroom on a grey monsoon afternoon with the power off, a tall window with heavy grey clouds on the right, a switched-off ceiling fan at the top, a school bag hanging on a hook at the far left. A plain light wooden study desk runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cloud grey, dusty blue wall, pale wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-peer"
+  ],
+  "beats": [
+    [
+      0.4,
+      "torn paper bits on the desk, a comb lowers above them"
+    ],
+    [
+      1.4,
+      "the first bits jump up to the comb"
+    ],
+    [
+      3.6,
+      "more bits fly up and cling"
+    ],
+    [
+      5.0,
+      "ring on the comb"
+    ],
+    [
+      5.2,
+      "Kabir slides in, peering"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "pour",
+      "bits",
+      [
+        672,
+        545
+      ],
+      [
+        672,
+        373
+      ],
+      {
+        "on": [
+          [
+            1.4,
+            4.6
+          ]
+        ],
+        "tone": "lite",
+        "n": 10
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        363
+      ],
+      {
+        "t0": 5.0,
+        "r": 110,
+        "tone": "water"
+      }
+    ],
+    [
+      "cast",
+      "kabir-peer",
+      "right",
+      {
+        "t": 5.2,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "a plastic comb (a flat bar with teeth) held at [672,370], lowering a little from 300 over 0.4-1.2 s; the risen bits stay stuck under it",
+  "camera": [
+    [
+      0,
+      672,
+      413,
+      1.3
+    ],
+    [
+      4.8,
+      672,
+      423,
+      1.45
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.25
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": -7
+}

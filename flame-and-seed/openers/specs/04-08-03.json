@@ -1,0 +1,140 @@
+{
+ "lesson": "04-08-03",
+ "kind": "biochemistry (L04)",
+ "name": "ChargaffOpener",
+ "motif": "stay-level",
+ "lighting": "night",
+ "question": "What rule hides in the four letter counts?",
+ "hook": "A balance is loaded with more and more coins on each side. It stays level every time.",
+ "alt": "An old library study at dusk, a plain wooden desk with a green lamp at the far left.",
+ "aria": "Opening film. A balance holds a heap of coins on each pan. More coins are added to both pans, then fewer, and the beam stays level every time. Kabir holds up his lens. The question appears: What rule hides in the four letter counts?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet old Indian library study at dusk, tall plain bookshelves with unlabelled spines at the back, a green-shaded lamp glowing at the far left. A plain wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, lamp green, dusk blue, paper cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-lens"
+ ],
+ "props": [],
+ "beats": [
+  [
+   1.0,
+   "a balance with empty pans"
+  ],
+  [
+   1.5,
+   "coins pile onto both pans together; the beam stays level"
+  ],
+  [
+   2.4,
+   "eight on each side"
+  ],
+  [
+   4.2,
+   "fewer on each side, still level"
+  ],
+  [
+   4.8,
+   "Kabir slides in with his lens"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "weigh",
+   [
+    672,
+    520
+   ],
+   {
+    "w": 360,
+    "left": [
+     [
+      1.0,
+      0
+     ],
+     [
+      2.4,
+      8
+     ],
+     [
+      4.2,
+      3
+     ]
+    ],
+    "right": [
+     [
+      1.0,
+      0
+     ],
+     [
+      2.4,
+      8
+     ],
+     [
+      4.2,
+      3
+     ]
+    ],
+    "full": 6
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    298
+   ],
+   {
+    "t0": 5.8,
+    "r": 150,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-lens",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "no draw layer: the weigh preset carries the beam and the coins; counts are always equal on both pans so the beam stays level",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   368,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   374,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -32
+}

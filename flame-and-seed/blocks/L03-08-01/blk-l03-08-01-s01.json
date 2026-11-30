@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-08-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-08-01/blk-l03-08-01-s01.md",
+  "image": {
+    "src": "media/L03-08-01/blk-l03-08-01-s01.jpg",
+    "alt": "A jug of evenly blue water beside four coins on a table, a grandmother's hand placing the last coin."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "it-never-goes": {
+        "x": 0,
+        "y": 0.156,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "it-could-says": {
+        "x": 0.333,
+        "y": 0.017,
+        "w": 0.667,
+        "h": 0.667
+      },
+      "she-puts-four": {
+        "x": 0.122,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

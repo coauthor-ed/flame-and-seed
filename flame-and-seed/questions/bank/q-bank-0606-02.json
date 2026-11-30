@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "uv-destroys-egg-nucleus-as-control",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Before placing a gut nucleus into a frog egg, Gurdon destroyed the egg's own nucleus with ultraviolet light. Why was that essential?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "To test only the gut DNA" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "To cut the gut chromatin up" },
+      "isCorrect": false,
+      "feedback": { "en": "Ultraviolet light was aimed at the egg before the gut nucleus arrived, so it did not touch the gut chromatin." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "To kill bacteria on the egg" },
+      "isCorrect": false,
+      "feedback": { "en": "Gurdon specifically destroyed the egg's own nucleus so it could not run development in place of the donor nucleus." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "To melt the egg's proteins" },
+      "isCorrect": false,
+      "feedback": { "en": "The egg needed its intact proteins to unwind the gut nucleus's chromatin later. Melting them would stop development." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Destroying the egg's own nucleus ensured the egg had no nuclear DNA of its own. Any tadpole that grew had to come from the gut cell's genes alone."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

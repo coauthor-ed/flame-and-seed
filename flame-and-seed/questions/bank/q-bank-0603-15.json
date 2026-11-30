@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0603-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "surface-swaps-vs-core-swaps",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "In the real code, about three-quarters of typos change an amino acid, yet most proteins still work. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells fix swapped beads at once" },
+      "isCorrect": false,
+      "feedback": { "en": "Once an amino acid is built into the chain, the cell leaves it there. The protein works because most positions sit on the tolerant surface." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Core swaps never break a fold" },
+      "isCorrect": false,
+      "feedback": { "en": "Swaps inside the tight protein core usually break the fold. Proteins survive mostly when swaps land on the surface." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Swaps mostly hit the surface" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every protein uses few beads" },
+      "isCorrect": false,
+      "feedback": { "en": "Proteins are long chains built from all twenty amino acids. Most amino acids sit on the outer surface where a change rarely ruins the fold." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Most positions in a folded protein sit on the outside surface rather than in the tight core. Swapping a surface amino acid usually leaves the fold working."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

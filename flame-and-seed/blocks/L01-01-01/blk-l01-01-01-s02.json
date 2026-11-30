@@ -1,0 +1,33 @@
+{
+  "id": "blk-l01-01-01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01-01-01/blk-l01-01-01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Less than 50 g. Burning uses the wool up.",
+      "feedback": "Kabir's card: \"Fire eats things. Eaten things are gone.\""
+    },
+    {
+      "id": "b",
+      "text": "Exactly 50 g. Nothing was added, nothing was taken.",
+      "feedback": "Kabir's card: \"It only changed colour.\""
+    },
+    {
+      "id": "c",
+      "text": "More than 50 g."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "image": {
+    "src": "media/L01-01-01/blk-l01-01-01-s02.jpg",
+    "alt": "Close view of a ball of steel wool half burnt black, an orange glow crawling across it, resting on the central post of a beam balance with both pans empty."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

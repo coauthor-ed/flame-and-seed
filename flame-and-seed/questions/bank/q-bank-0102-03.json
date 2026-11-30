@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0102-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "higher-start-faster-bottom",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "With no rubbing, identical marbles roll from rest down a ramp from step 2 and higher step 4. Which is faster at the bottom?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both reach the same speed" },
+      "isCorrect": false,
+      "feedback": { "en": "Step 4 is higher than step 2, so the marble starting there has more stored energy to turn into speed by the bottom." },
+      "whatIf": { "text": { "en": "Suppose both reached the same speed at the bottom. Then both would climb back up to the same height on the far side. That does not happen: each marble climbs back to its own starting step." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The marble from step 2" },
+      "isCorrect": false,
+      "feedback": { "en": "With no rubbing, a longer slope does not slow the marble down. Starting higher gives more potential energy, not less." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither; both come to a stop" },
+      "isCorrect": false,
+      "feedback": { "en": "At the bottom the marble has turned its stored height into speed, so that is where it moves fastest, not where it stops." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The marble from step 4" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Earth pulls harder on a marble when it starts higher up on step 4 than on step 2." },
+      "feedback": { "en": "Earth pulls equally hard on both identical marbles. Step 4 gives more speed because the marble drops through a greater height." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Starting higher stores more potential energy to turn into speed downhill." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A marble starting on a higher step grows heavier as it rolls down the ramp." },
+      "feedback": { "en": "Rolling down does not make a marble heavier. The step-4 marble is faster because it started with more stored potential energy." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Starting from step 4 stores more potential energy than starting from step 2. With no rubbing, all that extra stored energy turns into extra kinetic energy, so the marble from step 4 is faster at the bottom."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0507-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "lungs-are-main-mass-exit-for-fat",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A runner sweats heavily for a month and loses five kilograms of body fat. She says most lost fat mass left in sweat, while her friend says most left through the lungs. Who is right, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The runner: heavy sweating pours melted fat straight out through skin pores, leaving very little mass for the lungs." },
+      "isCorrect": false,
+      "feedback": { "en": "Sweat is mostly water and salts, not melted fat. Every carbon from burned fat leaves as carbon dioxide through the lungs." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Neither: body fat is converted straight into movement and heat energy, so almost no physical mass leaves the body." },
+      "isCorrect": false,
+      "misconception": "fat-turns-into-energy",
+      "feedback": { "en": "Atoms cannot become movement or heat. Mass is conserved, so every kilogram of lost fat atoms must leave the body as matter." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Her friend: every fat carbon leaves via the lungs as carbon dioxide, nearly three-quarters of the exit mass." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Her friend: the lungs themselves burn fat molecules directly into gas whenever breathing speeds up during exercise." },
+      "isCorrect": false,
+      "misconception": "respiration-is-breathing",
+      "feedback": { "en": "The lungs only breathe out gas made inside cells. Mitochondria strip the carbons from fat before the lungs exhale them." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Every carbon atom of burned fat leaves through the lungs as carbon dioxide, accounting for nearly three-quarters of the total exit mass, while the rest leaves as water in urine, sweat, and breath."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

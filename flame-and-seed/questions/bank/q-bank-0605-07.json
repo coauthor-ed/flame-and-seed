@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0605-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "poly-a-tail-sets-mrna-lifespan",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Before leaving the nucleus, mRNA gets a tail of roughly two hundred A's. Why does a limited tail help the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It adds two hundred amino acids" },
+      "isCorrect": false,
+      "feedback": { "en": "The tail of A's sits past the stop codon, so ribosomes do not translate it into amino acids. Its job is protection and timing." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It guards and times the copy" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It makes copies last forever" },
+      "isCorrect": false,
+      "misconception": "long-lived-mrna-is-better",
+      "feedback": { "en": "A message that lasted forever would keep making a protein even after the cell no longer needed it. The finite tail lets old copies fade away." },
+      "whatIf": { "text": { "en": "Suppose an mRNA tail made copies last forever. Then stopping the copying of a gene could never slow protein making down, yet cells stop making unneeded proteins once old copies wear out." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It carries DNA out of the pore" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "DNA never leaves the nucleus through a pore. Only the capped, spliced, and tailed mRNA copy is escorted out." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The A-tail shields the copy at first and wears down over time so old messages fade away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The A-tail times the copy because every ribosome turns those two hundred A's into beads." },
+      "feedback": { "en": "Ribosomes stop at the stop codon before reaching the A-tail, so those A's are never turned into amino acid beads." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Shielding and timing the copy lets DNA ride along safely beside mRNA out through pores." },
+      "feedback": { "en": "The A-tail protects and times the mRNA copy itself; master DNA stays inside the nucleus and never rides through pores." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The tail of about two hundred A's protects the mRNA from immediate breakdown and acts as a timer. As the tail wears down, the message fades so the cell can stop making that protein."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

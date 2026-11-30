@@ -1,0 +1,119 @@
+{
+ "lesson": "07-03-01",
+ "kind": "biology (L05)",
+ "name": "GlowSquidOpener",
+ "motif": "glow-grows",
+ "lighting": "night",
+ "question": "How do bacteria know when there are enough?",
+ "hook": "One dark cell divides into a crowd, and the whole crowd lights up at once.",
+ "alt": "A moonlit shallow shore at night, a flat rock shelf across the width.",
+ "aria": "Opening film. By moonlight a single dark cell sits on the rock. It divides again and again until a row of eight fills the rock. Each cell gives off small pale dots, so the dots grow thicker as the crowd grows. Then the whole crowd lights up at the same moment. Kabir kneels to look. The question appears: How do bacteria know when there are enough?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A deep navy night sky with a bright full moon at the upper left and a scatter of small stars. Shallow clear water glows in pale moonlight with a faint silver path across it, a few small dark rocks poking out far away. In the foreground a flat rock shelf at the water's edge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of dark wet stone with pale moonlit highlights. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: navy blue, moon silver, deep teal, dark stone. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-kneel-look"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a single dark cell"
+  ],
+  [
+   1.2,
+   "it divides"
+  ],
+  [
+   3.6,
+   "a crowd of cells"
+  ],
+  [
+   4,
+   "all of them glow at once"
+  ],
+  [
+   4.8,
+   "Kabir slides in, kneeling"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    504
+   ],
+   {
+    "r": 90,
+    "splits": [
+     1.2,
+     2.4,
+     3.6
+    ],
+    "threads": 0,
+    "tone": "water"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    504
+   ],
+   {
+    "t0": 5.8,
+    "r": 210,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "kabir-kneel-look",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: from 4.0 s every cell gets a pale halo (lite, alpha 0.5) at the same moment and the halo pulses once",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 104,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

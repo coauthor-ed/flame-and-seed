@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0403-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "saturated-vs-unsaturated-fat-grid",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Ghee and mustard oil are both fats, yet one sets solid and the other pours. For each statement, mark whether it fits a saturated fat, an unsaturated fat, or both."
+  },
+  "columns": [
+    {
+      "id": "sat",
+      "label": { "en": "Saturated fat" },
+      "note": { "en": "Main fat type in ghee and butter." }
+    },
+    {
+      "id": "unsat",
+      "label": { "en": "Unsaturated fat" },
+      "note": { "en": "Main fat type in mustard oil." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Built from one glycerol and three fatty acid tails joined by ester links." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every carbon along its hydrocarbon tails holds as many hydrogens as possible, with no carbon-carbon double bonds." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Locked cis bends hold neighbouring tails apart, weakening dispersion pulls between molecules." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Straight tails lie side by side so dispersion pulls hold it solid at room temperature like ghee." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "sat": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "yes" },
+    "unsat": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "sat": { "en": "A saturated fat is a triglyceride whose tails have no double bonds, so every carbon holds as many hydrogens as possible. Straight tails pack side by side, letting dispersion pulls add up so it sets solid at room temperature." },
+    "unsat": { "en": "An unsaturated fat is also a triglyceride, but its tails have cis double bonds where carbons gave up hydrogens. Those locked bends hold neighbouring tails apart, weakening dispersion pulls so it pours at room temperature." }
+  },
+  "explanation": {
+    "en": "Both saturated and unsaturated fats share the same glycerol backbone and three ester links. They differ in their tails: saturated tails stay straight and pack solid, while unsaturated tails carry locked double-bond kinks that keep neighbours apart."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

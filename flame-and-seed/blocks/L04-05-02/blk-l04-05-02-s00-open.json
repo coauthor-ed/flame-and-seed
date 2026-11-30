@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-05-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-05-02/blk-l04-05-02-s00-open.md",
+  "image": {
+    "src": "media/L04-05-02/open-bg.jpg",
+    "alt": "A bead shop in the late morning, a plain wooden counter with jars of plain coloured beads on shelves at the left."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-05-02/BeadsOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

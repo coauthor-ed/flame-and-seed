@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0808-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "usable-soil-nitrogen-caps-co2-uptake",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a well-watered test field, scientists pump extra carbon dioxide around rice plants. Growth rises only slightly and then levels off, even though air is mostly nitrogen gas. What keeps the rice from using up all the extra carbon?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Green leaves absorb air nitrogen gas too slowly unless extra carbon dioxide turns into ammonia." },
+      "isCorrect": false,
+      "misconception": "plants-take-n2-from-air",
+      "feedback": { "en": "Leaves cannot absorb nitrogen gas from air at any speed, and carbon dioxide never turns into ammonia. Plants rely on soil microbes or lightning to fix nitrogen first." },
+      "whatIf": { "text": { "en": "Suppose green leaves could take nitrogen gas straight out of the air. Then plants in a decomposer-free bottle would never run out of nitrogen and yellow in month two, yet without decomposers or fixers usable soil nitrogen runs out." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra carbon dioxide shuts off chlorophyll completely whenever bright sunlight reaches green leaves." },
+      "isCorrect": false,
+      "feedback": { "en": "Rice growth rose slightly at first, so chlorophyll clearly kept working. Growth levelled off because nitrogen and RuBisCO set a ceiling." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Roots normally pull finished sugar from soil, so adding carbon dioxide to air brings little plant food." },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Leaves make all their sugar from air's carbon dioxide and water using sunlight. Roots bring water and usable minerals like nitrogen, not finished sugar." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Scarce usable soil nitrogen and slow RuBisCO cap growth, because rice cannot grab air nitrogen gas." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Extra carbon dioxide hits a ceiling because rice roots must first convert water into soil nitrogen." },
+      "feedback": { "en": "Roots cannot turn water into nitrogen atoms. Usable nitrogen enters soil through bacteria, decomposers, or lightning." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Growth levels off quickly since rice leaves shut their pores permanently whenever nitrogen is in air." },
+      "feedback": { "en": "Air is always nearly four-fifths nitrogen gas, yet rice leaves open their pores every day to take in carbon dioxide." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Carbon fixation also needs usable soil nitrogen and is capped by RuBisCO's slow pace." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Even with plenty of water and carbon dioxide, plant growth hits a ceiling set by usable soil nitrogen and RuBisCO's slow reaction speed. Rice cannot use nitrogen gas straight from the air."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

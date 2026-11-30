@@ -1,0 +1,114 @@
+{
+ "lesson": "08-08-06",
+ "kind": "biology (L05)",
+ "name": "LedgerVIIIOpener",
+ "motif": "eight-lines",
+ "lighting": "day",
+ "question": "Can you write the Book VIII line?",
+ "hook": "Seven lines write themselves in, and the eighth waits as a gold blank.",
+ "alt": "A tea corner in the late afternoon, a plain wooden tray table under a hanging lamp.",
+ "aria": "Opening film. On the desk lies the open notebook. Line after line writes itself across the two pages, seven lines, one for each Book so far, each with a small coloured mark. The eighth place stays a dotted gold blank with a pen point blinking at its start. Kabir folds his arms. The question appears: Can you write the Book VIII line?",
+ "backdropFrom": "media/L02-01-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A cosy Indian tea corner in warm late-afternoon light, a window with a thin curtain on the left, a steel tiffin stack and a small kettle on a shelf at the far right. A plain wooden tray table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm wood, cream, steel, late-afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [
+  "prop-notebook-open"
+ ],
+ "beats": [
+  [
+   0.5,
+   "an open notebook"
+  ],
+  [
+   1.0,
+   "lines write themselves, one by one"
+  ],
+  [
+   4.0,
+   "the last line is gold"
+  ],
+  [
+   4.8,
+   "Kabir slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-notebook-open",
+   [
+    672,
+    589
+   ],
+   {
+    "h": 170
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    437
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer over the notebook page: eight short lines (lite, 120 wide) at y 480 to y 540 appearing one after another from 1.0 to 4.0 s at 0.4 s intervals; the eighth line is gold",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   472.6,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   472.6,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "prop-notebook-open"
+ ],
+ "duration": 10,
+ "shifted": 37,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

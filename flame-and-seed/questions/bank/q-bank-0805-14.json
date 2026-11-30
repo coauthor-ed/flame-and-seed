@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0805-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "interbreeding-blocks-split",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "In one big lake, some fish feed deep down and have large eyes; others feed near the surface. Both kinds do well. But the fish mate at random, deep or shallow. After many thousands of generations, what do you expect?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Two species, since selection alone splits them in time." },
+      "isCorrect": false,
+      "feedback": { "en": "While the fish mate at random, selection on its own makes variety, not species. The differences keep getting mixed away." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two species, since each kind needs a group of its own." },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Fish do not split because they need to. Something must stop them mating with each other before differences can pile up." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One species, since free mating keeps mixing them back." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Two species already, since they look and feed differently." },
+      "isCorrect": false,
+      "misconception": "species-by-looks",
+      "feedback": { "en": "Looks are not the test. Fish that mate with each other and have fertile young are one species, whatever their eyes look like." },
+      "probe": { "en": "Cabbage and cauliflower look very different. Are they one species or two, and what decided it?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Differences pile up only when two groups stop mating with each other." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Selection always splits a group in two if it acts long enough." },
+      "feedback": { "en": "Both kinds of finch on one island were favoured, but while they mated freely their beaks only spread into a range. No split formed." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Animals that look different cannot belong to one species." },
+      "feedback": { "en": "Looks do not decide it. Breeding together and having fertile young does." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every generation, mating between deep and shallow fish mixes their alleles back together. While they mate at random, selection makes variety, not two species."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

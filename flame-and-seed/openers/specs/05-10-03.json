@@ -1,0 +1,170 @@
+{
+ "lesson": "05-10-03",
+ "kind": "biology (L05)",
+ "name": "CalvinFlaskOpener",
+ "motif": "lollipop-flask",
+ "lighting": "night",
+ "question": "Which molecule carries the label first?",
+ "hook": "A gold drop goes into green algae; each sample drained later shows more gold spots.",
+ "alt": "An old darkroom at night, a plain wooden bench, a pale blank screen on the wall.",
+ "aria": "Opening film. In a dark room a flat round flask of green algae glows under a lamp. A gold drop falls into it and spreads. A sample drains along a line into the first tube, then the second, the third and the fourth. Below each tube a paper strip shows four spots: on the first strip only one spot is gold, and on each later strip one more is. Ajji watches. The question appears: Which molecule carries the label first?",
+ "backdropFrom": "media/L04-08-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian science darkroom at night, a plain pale blank screen on the back wall at the right, a dark wooden shelf at the far left. A plain dark wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, night blue, screen cream, lamp yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a green flask in the dark"
+  ],
+  [
+   1.2,
+   "a gold drop goes in"
+  ],
+  [
+   2.0,
+   "samples drain out, one after another"
+  ],
+  [
+   5.0,
+   "Ajji slides in, watching"
+  ],
+  [
+   5.6,
+   "a paper strip shows spots"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "flask",
+   [
+    672,
+    440
+   ],
+   {
+    "w": 200,
+    "h": 200,
+    "level": 0.75,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "drops",
+   [
+    672,
+    298
+   ],
+   {
+    "times": [
+     1.2
+    ],
+    "xs": [
+     0
+    ],
+    "from": 120,
+    "r": 10,
+    "tone": "gold",
+    "stay": false
+   }
+  ],
+  [
+   "pour",
+   "drain",
+   [
+    740,
+    408
+   ],
+   [
+    900,
+    428
+   ],
+   {
+    "on": [
+     [
+      2.0,
+      2.4
+     ],
+     [
+      3.0,
+      3.4
+     ],
+     [
+      4.0,
+      4.4
+     ],
+     [
+      5.0,
+      5.4
+     ]
+    ],
+    "tone": "leaf",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    288
+   ],
+   {
+    "t0": 6.0,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a pale paper strip (lite) at [1000,420] from 5.6 s with four spots; the first spot glows gold at 6.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   328,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   333,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -112,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0104-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "carriers-vs-liquid-electricity",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "Compare two models of current across four setups in Ajji's kitchen. Fill in what each model predicts for the LED, and notice which setups separate the two models."
+  },
+  "columns": [
+    {
+      "id": "carriers",
+      "label": { "en": "Moving-carriers model" },
+      "note": { "en": "Current needs free electrons in a metal wire or charged ions in water." }
+    },
+    {
+      "id": "liquid",
+      "label": { "en": "Liquid-electricity model" },
+      "note": { "en": "Electricity is a fluid that flows through wires and liquids." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "A copper wire connects the battery straight to the LED." },
+      "outcomes": ["lights", "dark"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pure water with three spoons of sugar dissolved until clear." },
+      "outcomes": ["lights", "dark"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pure water with a spoon of kitchen salt dissolved in it." },
+      "outcomes": ["lights", "dark"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "A glass of pure distilled water with nothing added." },
+      "outcomes": ["lights", "dark"]
+    }
+  ],
+  "outcomes": [
+    { "id": "lights", "text": { "en": "LED lights up" } },
+    { "id": "dark", "text": { "en": "LED stays dark" } }
+  ],
+  "answers": {
+    "carriers": { "r1": "lights", "r2": "dark", "r3": "lights", "r4": "dark" },
+    "liquid": { "r1": "lights", "r2": "lights", "r3": "lights", "r4": "lights" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "carriers": { "en": "Copper holds free electrons and salt water holds charged ions, so both light the LED. Distilled water and sugar water have no charge that can move, so both stay dark." },
+    "liquid": { "en": "If electricity flowed like a fluid through every liquid, all four setups would light the LED. Real sugar water and distilled water stay dark, so this model fails on those two tests." }
+  },
+  "explanation": {
+    "en": "Both models agree on copper wire and salt water, so those setups cannot separate them. Only sugar water and distilled water split the two models, and both stay dark in real life."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

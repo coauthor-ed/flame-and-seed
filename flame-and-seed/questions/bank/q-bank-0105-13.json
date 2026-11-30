@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0105-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "shine-alone-not-metal",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A shiny grey solid shatters under a hammer and leaves the LED dark. What does this tell you?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Metal: every shiny solid is one" },
+      "isCorrect": false,
+      "misconception": "shiny-means-metal",
+      "feedback": { "en": "Shine alone does not make an element a metal. Iodine crystals, silicon and boron all shine yet crumble or shatter." },
+      "probe": { "en": "Iodine crystals and silicon both shone brightly under the lamp. When they were tested with the hammer and the circuit, did they act like metals?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Metal: only pure iron bends" },
+      "isCorrect": false,
+      "feedback": { "en": "Copper, aluminium, magnesium, tin and sodium all bend instead of shattering. Bending and conducting are general tests for metals, not just iron." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Not a metal: shine is not all" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Not a metal: no metal is shiny" },
+      "isCorrect": false,
+      "feedback": { "en": "Metals do shine when scratched, like copper and iron. Shine simply cannot prove an element is a metal on its own." },
+      "whatIf": { "text": { "en": "Suppose no metal were shiny. Then copper, iron and aluminium would all look dull even when scratched. That does not happen: metals do shine when scratched, yet shine alone cannot prove an element is a metal." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Grey solids are never metals, because true metals only come in bright colours like copper." },
+      "feedback": { "en": "Colour does not rule out a metal. Iron, aluminium and tin are grey metals; what rules this solid out is shattering and failing to conduct." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Metals bend and conduct, so a solid that shatters and fails the LED test is not a metal." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Since it shatters and stays dark, its atoms must have no outer electrons at all to conduct." },
+      "feedback": { "en": "Non-metals still have outer electrons. They simply hold onto them tightly instead of sharing them across the whole lump." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A metal is identified by what it does, bending and conducting electricity, not by looking shiny. Because this solid shatters and leaves the LED dark, it is not a metal."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

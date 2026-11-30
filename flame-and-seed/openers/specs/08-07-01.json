@@ -1,0 +1,153 @@
+{
+ "lesson": "08-07-01",
+ "kind": "biology (L05)",
+ "name": "PinkNodulesOpener",
+ "motif": "pink-lumps",
+ "lighting": "day",
+ "question": "What deal does the plant make with bacteria?",
+ "hook": "Pink lumps form on a root and the plant and bacteria swap sugar for nitrogen.",
+ "alt": "A dug field edge in the morning, a plain earthen bank across the width.",
+ "aria": "Opening film. At the field edge a young plant stands on the bank, its roots seen in the cut soil below. Pink lumps swell on the roots. Gold sugar runs down the stem into the lumps, and blue nitrogen runs back up from them. The plant opens new leaves. Ajji leans in. The question appears: What deal does the plant make with bacteria?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright morning sky with a few clouds. A freshly dug field in the middle distance with dark brown furrows and young green plants in rows. In the foreground a low earthen field edge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of crumbly dark brown soil with a few pebbles. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: soil brown, young green, morning blue, warm light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [
+  "prop-moong-sprout"
+ ],
+ "beats": [
+  [
+   0.5,
+   "a young plant"
+  ],
+  [
+   1.2,
+   "pink lumps form on the root"
+  ],
+  [
+   2.0,
+   "sugar runs down"
+  ],
+  [
+   3.0,
+   "nitrogen runs back up"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-moong-sprout",
+   [
+    560,
+    615
+   ],
+   {
+    "h": 210
+   }
+  ],
+  [
+   "zip",
+   "s",
+   [
+    560,
+    393
+   ],
+   [
+    560,
+    583
+   ],
+   {
+    "t0": 2.0,
+    "dur": 1.0,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "n",
+   [
+    585,
+    583
+   ],
+   [
+    585,
+    393
+   ],
+   {
+    "t0": 3.0,
+    "dur": 1.0,
+    "tone": "water",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    463
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: from 1.2 s three pink lumps (flame, r 14) form on the root near [560,545]",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": 63,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-l01-05-05-s03-attack-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Kabir attacks.\n\n<!-- SAY kabir grin -->\n\"Pick my best card. Which one hits hardest?\""
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "\"The live and boiled seeds have the same elements. If elements were the difference, one of them would be missing something.\""
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "\"The seed has nitrogen and the flame does not, so nitrogen is the spark of life.\""
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The boiled seed has nitrogen too, and it is dead. And the air the flame burns in is four-fifths nitrogen. An element that dead things also have cannot be the difference."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "\"The seed has metals in it, so the seed is a bit of a machine.\""
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The boiled seed has the same metals as the live one, and it is dead. Metals alone do not make a machine."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [],
+  "tags": [
+    "mod-01-05"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

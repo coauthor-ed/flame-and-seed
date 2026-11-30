@@ -1,0 +1,26 @@
+{
+  "id": "blk-l05-02-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-02-03/blk-l05-02-03-s06.md",
+  "image": {
+    "src": "media/L05-02-03/blk-l05-02-03-s06.jpg",
+    "alt": "A pump protein actively pushing sodium out and potassium in against the crowd, powered by a glowing coin, building a battery-like charge gradient."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "you-said-water": {
+        "x": 0.167,
+        "y": 0.117,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

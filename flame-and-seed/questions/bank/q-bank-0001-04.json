@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0001-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "test-dry-seed-with-water",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A shop sells seeds stored for two years. How can you find out if they are still alive?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Watch them in the packet a month" },
+      "isCorrect": false,
+      "feedback": { "en": "Dry seeds in a packet sit still even when they are alive. Watching them stay dry cannot tell a live seed from a dead one." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Test them on the seven signs" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "A dry live seed fails all seven signs while it sits in the dabba or packet. Checking those signs now would call a live seed dead." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Weigh them again next week" },
+      "isCorrect": false,
+      "feedback": { "en": "A dry seed in storage keeps the same weight whether it can still grow or not. Weighing dry seeds does not test if they are alive." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soak them and wait for shoots" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A dry seed shows none of the seven signs while stored, so you judge it by what it can do later. Soaking a few seeds in water and waiting for shoots tests whether they are still alive."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

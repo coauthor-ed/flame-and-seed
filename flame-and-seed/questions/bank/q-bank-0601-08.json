@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-0601-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "hershey-chase-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order four steps of the Hershey-Chase experiment from labelling phages to measuring pellet versus liquid, and set aside two decoys."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Spin the mixture in a blender to knock empty phage coats off the bacterial surfaces."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Grow one phage batch with radioactive sulphur and a second batch with radioactive phosphorus."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Centrifuge to pull heavy bacteria into a pellet and measure glow in pellet versus liquid."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Let each labelled batch attach to bacteria and inject its instructions."
+      }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": {
+        "en": "Grow one phage batch with both radioactive sulphur and phosphorus together in the same tube."
+      }
+    },
+    {
+      "id": "f",
+      "text": {
+        "en": "Heat-kill the bacteria before infection so no cell enzymes can read the injected molecule."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Growing two separate labelled batches lets each glow identify one molecule, followed by infection, blending to shear off empty coats, and spinning to separate bacteria from liquid. Mixing both labels in one batch would make the glow ambiguous, and dead bacteria could not build new phages."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

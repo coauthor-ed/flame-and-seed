@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0603-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "neighbouring-codons-swap-similar-beads",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A typo hits a codon's second letter and changes the amino acid. Why does the protein often still fold and work?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One swap is too small to matter" },
+      "isCorrect": false,
+      "misconception": "one-swap-too-small-to-matter",
+      "feedback": { "en": "One wrong swap in a protein's buried core can wreck the entire fold. Proteins survive many second-letter swaps only when the new bead acts like the old one." },
+      "whatIf": { "text": { "en": "Suppose one amino-acid swap were always too small to matter. Then swapping a buried core bead would leave the protein folded, yet core swaps break the fold." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Near codons name similar beads" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Second letters skip the core" },
+      "isCorrect": false,
+      "feedback": { "en": "Second-letter typos happen randomly along the whole gene, including core positions. The fold survives because the swapped bead often shares the same behaviour." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every amino acid folds the same" },
+      "isCorrect": false,
+      "feedback": { "en": "Oily and polar amino acids behave very differently inside water. Swapping one kind for the other in the core breaks the fold." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The ribosome edits neighbouring codons so each swapped amino acid turns into a matching partner." },
+      "feedback": { "en": "The ribosome does not edit codons; it reads the altered codon as written. The real code table itself places similar beads on neighbouring codons." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because cells group matching amino acids inside one mRNA loop, nearby codons copy each other." },
+      "feedback": { "en": "mRNA carries codons in order along a single strand; it does not loop matching beads together. The buffering comes from how the code table groups similar amino acids." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A first- or second-letter slip often swaps one oily bead for oily, or one polar for polar." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The genetic code is arranged so neighbouring codons usually name chemically similar amino acids. A second-letter typo often swaps oily for oily or polar for polar, keeping the fold intact."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

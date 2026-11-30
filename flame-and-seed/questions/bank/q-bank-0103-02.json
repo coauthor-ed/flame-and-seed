@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0103-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "colour-not-from-flame-heat",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Kabir turns the kitchen stove to its highest flame and sprinkles in some kitchen salt. What colour flashes up?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "White, because it is hotter" },
+      "isCorrect": false,
+      "misconception": "flame-colour-from-heat",
+      "feedback": { "en": "A flame's colour belongs to the element, not to how hot the flame is. Turning up the heat does not turn sodium's yellow white." },
+      "whatIf": { "text": { "en": "Suppose a hotter flame changed sodium's yellow into white or blue. Then every element would shift through different colours as the heat changed, so a flame test could name nothing. That does not happen: Bunsen and Kirchhoff used fixed flame colours to identify elements and even discover new ones." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Blue, like the stove flame" },
+      "isCorrect": false,
+      "feedback": { "en": "The gas flame itself starts blue, but sodium in the salt still gives off its own bright yellow flash." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The same bright yellow" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "No flash; it is too hot" },
+      "isCorrect": false,
+      "feedback": { "en": "A hotter stove flame does not erase sodium's colour. The sodium atoms still give their fixed bright yellow." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Kitchen salt always cools any stove flame down to one exact yellow temperature." },
+      "feedback": { "en": "A pinch of salt does not control the stove's heat. The colour stays yellow because it is fixed inside the sodium atom, not set by heat." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Sodium's bright yellow is fixed by the element itself, not by how hot the flame is." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every white kitchen powder always flashes bright yellow in any blue gas flame." },
+      "feedback": { "en": "Ajji's five white powders gave five different colours, including faint lilac, brick-red and apple green." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "A flame colour is a fixed fingerprint of the element, not a reading of how hot the flame is. Whether the flame is low or high, the sodium in kitchen salt flashes the same bright yellow."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

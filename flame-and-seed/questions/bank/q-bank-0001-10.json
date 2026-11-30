@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0001-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "heat-harm-builds-with-time",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Seeds dipped in boiling water for ten seconds still sprout, a little late. Five minutes stops them all. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Harm grows with boiling time" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Short dips do not harm seeds" },
+      "isCorrect": false,
+      "feedback": { "en": "The ten-second seeds sprouted late, so the short dip did affect them. It slowed them down even though it did not stop them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Their spark was only half out" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "The spark story only has two states, spark or no spark. It cannot explain a delay from a short dip versus a full stop after five minutes." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Any boiling at all kills a seed" },
+      "isCorrect": false,
+      "feedback": { "en": "Ten seconds in boiling water did not kill the seeds; they still sprouted. It took a longer time in boiling water to stop every seed." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "explanation": {
+    "en": "Ten seconds in boiling water slowed the seeds down, while five minutes stopped every seed from sprouting. The harm from boiling builds up with time rather than switching off life in one instant."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0502-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "pump-stop-causes-sodium-and-water-entry",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In a cell with sodium crowded outside, the ATP supply cuts off and the pump stops. What happens to cell volume?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water leaves; cell shrinks" },
+      "isCorrect": false,
+      "feedback": { "en": "When the pump stops, sodium is no longer kept out. Sodium rushes into the cell down its gradient, and water follows it inward so the cell swells." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ions level; size stays same" },
+      "isCorrect": false,
+      "feedback": { "en": "As sodium floods in through open leaks, water follows the entering salt by osmosis, so the cell does not stay the same size." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sodium enters; cell swells" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Potassium enters; cell bursts" },
+      "isCorrect": false,
+      "feedback": { "en": "Potassium is thirty times more crowded inside, so when the pump stops potassium leaks outward, not inward. It is sodium that enters and brings water with it." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The sodium-potassium pump keeps sodium out of the cell. When ATP runs out and the pump stops, sodium leaks inward and water follows by osmosis, making the cell swell."
+  },
+  "hints": [],
+  "tags": ["mod-05-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

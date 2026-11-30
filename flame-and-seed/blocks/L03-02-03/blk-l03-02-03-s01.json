@@ -1,0 +1,32 @@
+{
+  "id": "blk-l03-02-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-02-03/blk-l03-02-03-s01.md",
+  "image": {
+    "src": "media/L03-02-03/blk-l03-02-03-s01.jpg",
+    "alt": "The first pale flower open on a moong seedling, and a glass of water on a balance beside it holding about a mouthful."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "then-ajji-puts": {
+        "x": 0.322,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "that-is-one": {
+        "x": 0.368,
+        "y": 0.107,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

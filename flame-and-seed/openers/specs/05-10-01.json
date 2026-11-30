@@ -1,0 +1,117 @@
+{
+ "lesson": "05-10-01",
+ "kind": "biology (L05)",
+ "name": "RubiscoOpener",
+ "motif": "catch-co2",
+ "lighting": "day",
+ "question": "How does a leaf grab carbon from the air?",
+ "hook": "A clumsy enzyme catches one small bead from the air and builds a bigger chain.",
+ "alt": "A school classroom in the afternoon, a plain teacher's table under a window.",
+ "aria": "Opening film. A big lumpy enzyme sits on the classroom table holding a row of five green beads, its mouth open on top. Small pale beads drift past in the air. One bumps off its lip; the next is caught, and the row becomes six. Then the six break into two rows of three that roll out onto the table. Ajji points. The question appears: How does a leaf grab carbon from the air?",
+ "backdropFrom": "media/L03-01-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school classroom in afternoon light, a window with leafy trees on the left, an empty blackboard with no marks on the back wall at the far right. A plain wide teacher's table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: chalk green, wood brown, cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a big enzyme holding five beads"
+  ],
+  [
+   1.0,
+   "small beads drift past"
+  ],
+  [
+   2.8,
+   "it catches one, six beads"
+  ],
+  [
+   4.4,
+   "two threes"
+  ],
+  [
+   4.8,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "gust",
+   [
+    380,
+    348
+   ],
+   {
+    "t0": 1.0,
+    "dur": 2.0,
+    "span": 500,
+    "spread": 120,
+    "n": 5
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    428
+   ],
+   {
+    "t0": 5.8,
+    "r": 180,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a large enzyme body (warm, 240 wide) at [672,400] with a mouth; five leaf beads in a row inside; light beads drift in from the left; one is caught at 2.8 s and the row becomes six; at 4.4 s it splits into two rows of three",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   453,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

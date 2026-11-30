@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0407-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nucleotide-condensation-releases-water",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two RNA nucleotides join on the bench: one's phosphate links to the next sugar's third carbon. What leaves at this join?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water leaves at the join" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "A phosphate group drops out" },
+      "isCorrect": false,
+      "feedback": { "en": "The phosphate stays in the chain to link the two sugars together. What drops out comes from an -OH and an -H at the joining ends." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No atoms leave the join" },
+      "isCorrect": false,
+      "misconception": "condensation-keeps-all-atoms",
+      "feedback": { "en": "Joining nucleotides is a condensation link, just like joining sugars or amino acids. One water molecule drops out at each join." },
+      "probe": { "en": "In earlier Book 4 chains, when two sugars or two amino acids joined, what small molecule dropped out at every link?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A base ring drops off" },
+      "isCorrect": false,
+      "feedback": { "en": "Every base ring stays attached to its sugar like a tooth on a comb. Only water leaves when the sugar and phosphate join." },
+      "whatIf": { "text": { "en": "Suppose a base ring dropped off whenever two nucleotides joined. Then a built RNA chain would lose its base teeth. That does not happen: all bases stay attached along the spine." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every molecule dissolved in water sheds extra water when pushed together." },
+      "feedback": { "en": "Dissolving does not make chains drop water. Water leaves because an -OH and an -H join to make the bond." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The phosphate and sugar hydroxyl join up, releasing -H and -OH as H2O." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sugar rings melt slightly during joining and leak water from inside." },
+      "feedback": { "en": "The ribose ring stays intact. Only one -OH and one -H come off the two joining ends to form water." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Nucleotides link by condensation: a phosphate joins the next sugar's third-carbon hydroxyl and one water molecule leaves. Sugars and phosphates then alternate down the spine while all bases stay attached."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

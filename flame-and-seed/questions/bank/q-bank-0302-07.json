@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0302-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "mole-of-laddoos-scale-sense",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "One mole of water molecules fits in a single spoon. Yet one mole of laddoos would outweigh all of Earth's ocean water about ten times over. How can one mole be so small for water and so enormous for laddoos?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A mole of laddoos holds far more items than a mole of water molecules." },
+      "isCorrect": false,
+      "feedback": { "en": "One mole is always Avogadro's number, no matter what you are counting. A mole of water molecules and a mole of laddoos have the exact same count." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "One mole is a fixed count; a laddoo weighs far more than a water molecule." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mole means a fixed weight for liquids, but a fixed count for heavy solids." },
+      "isCorrect": false,
+      "misconception": "mole-is-a-fixed-mass",
+      "feedback": { "en": "A mole never means a fixed weight for any state of matter. It is always the same fixed count, just as a dozen means twelve whether you count grapes or watermelons." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Water molecules lose most of their mass when they pack into a small spoon." },
+      "isCorrect": false,
+      "feedback": { "en": "Packing molecules together never reduces their mass. A mole of water fits in a spoon only because each single water molecule is extremely tiny." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A mole is always Avogadro's number of items, whether molecules or laddoos. Because one laddoo weighs enormously more than one water molecule, the same huge count weighs enormously more."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

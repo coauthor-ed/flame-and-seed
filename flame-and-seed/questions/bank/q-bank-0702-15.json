@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0702-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "reflex-arc-bypasses-brain-while-pain-continues",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a simulation, Kabir empties the neurotransmitter vesicles at the spinal synapse onto the motor neuron, while leaving the branch to the brain untouched. When the sim-hand touches the diya, the person feels the burn yet never pulls the hand back. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Exocytosis at the tip only removes cell waste anyway, while the brain branch uses electricity to signal pain." },
+      "isCorrect": false,
+      "misconception": "exocytosis-only-removes-waste",
+      "feedback": { "en": "At a synapse, exocytosis releases the neurotransmitter that starts the next neuron's wave, and the brain branch needs its own working synapses too." },
+      "probe": { "en": "At a normal synapse, what useful signal does exocytosis release into the gap, and how does the brain branch carry pain across its own junctions?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Empty vesicles cut the motor neuron's stored sodium gradient, while the brain branch keeps firing normally." },
+      "isCorrect": false,
+      "feedback": { "en": "The motor neuron's resting sodium gradient stays intact; it stays silent only because no neurotransmitter crosses the spinal gap to trigger it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Empty vesicles spill no messenger across the motor gap, while the brain branch keeps working synapses." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "The motor neuron fires backward toward the spinal cord, blocking the arm muscle while pain reaches the brain." },
+      "isCorrect": false,
+      "feedback": { "en": "Without neurotransmitter opening its receptors, the motor neuron does not fire at all, rather than firing backward." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Empty vesicles fail to start a motor wave because the spinal cord has no myelin sleeve." },
+      "feedback": { "en": "The spinal motor synapse fails because no chemical messenger enters the gap, not because of missing myelin." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "No motor wave fires because no neurotransmitter crosses the motor gap, while pain's branch runs." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The arm stays still while pain arrives because the sensory wave loses energy passing the spinal gap." },
+      "feedback": { "en": "Waves never pass across a gap directly; empty vesicles fail to release the chemical needed to start a fresh wave in the motor neuron." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "With empty vesicles at the spinal motor synapse, no neurotransmitter spills into the gap, so the motor neuron stays silent and the hand does not pull back. Pain still reaches the brain because its separate branch keeps working synapses."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

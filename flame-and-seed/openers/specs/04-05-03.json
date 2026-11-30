@@ -1,0 +1,115 @@
+{
+ "lesson": "04-05-03",
+ "kind": "biochemistry (L04)",
+ "name": "FoldOpener",
+ "motif": "curl-up",
+ "lighting": "day",
+ "question": "How does a loose chain fold into one shape?",
+ "hook": "A loose string of beads falls into a glass of water and curls into a tight shape.",
+ "alt": "A tailor's shop in the morning, a plain wooden cutting table, spools of plain thread on the back wall.",
+ "aria": "Opening film. A loose string of beads falls into a tall glass of water. It slowly curls up into one compact shape. Ajji holds up the glass. The question appears: How does a loose chain fold into one shape?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian tailor's shop in the morning, a back wall of pegboard with spools of plain thread at the far left, a sewing machine shape at the far right, soft light. A plain wooden cutting table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, thread white, indigo, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a tall glass of water"
+  ],
+  [
+   1.0,
+   "a loose bead string falls in"
+  ],
+  [
+   2.5,
+   "it slowly curls"
+  ],
+  [
+   5.0,
+   "it hangs as one compact shape"
+  ],
+  [
+   5.0,
+   "Ajji slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "glass",
+   [
+    672,
+    540
+   ],
+   {
+    "w": 200,
+    "h": 260,
+    "level": 0.8,
+    "tone": "water"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    318
+   ],
+   {
+    "t0": 6.0,
+    "r": 140,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a string of 26 small beads (r 9, leaf tone) falls into the glass from 1.0 to 2.0 s, then curls up slowly from 2.5 to 5.0 s into one compact coil floating mid-glass at [672,440]",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   408,
+   1.4
+  ],
+  [
+   6.5,
+   672,
+   414,
+   1.4
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -12
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0509-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "light-reactions-output-nadph-atp-not-sugar",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "When the light reactions finish inside the thylakoid membranes, what useful energy carriers wait in the chloroplast's open space?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fresh glucose and starch grains" },
+      "isCorrect": false,
+      "misconception": "light-reactions-make-sugar-directly",
+      "feedback": { "en": "Sugar is made in the next stage, outside the thylakoid discs. The light reactions only pack NADPH and ATP to spend on making sugar." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Filled NADPH and ATP coins" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pyruvate and NADH from sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Pyruvate and NADH come from breaking sugar in respiration, not from photosynthesis. The chloroplast fills NADPH and ATP instead." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen ions and oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen gas leaves as waste, and hydrogen ions sit inside the disc to spin the turbine. Neither waits in the open space as a sugar-making carrier." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The light reactions pack energy into two carriers waiting outside the discs: NADPH holding high electrons and ATP coins. The next stage spends both to build sugar."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

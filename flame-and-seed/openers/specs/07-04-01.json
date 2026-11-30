@@ -1,0 +1,158 @@
+{
+ "lesson": "07-04-01",
+ "kind": "biology (L05)",
+ "name": "AntTrailOpener",
+ "motif": "ant-line",
+ "lighting": "day",
+ "question": "Who draws the line the ants follow?",
+ "hook": "A line of ants runs to the sugar and breaks and mends when a finger smudges it.",
+ "alt": "A kitchen wall corner in morning light, a crack in the wall, a plain steel counter across the width.",
+ "aria": "Opening film. A line of ants runs along the kitchen counter from a crack in the wall to a jar of sugar, on a faint scent trail. A fingertip smudges a gap in the trail. The ants that reach the gap mill about, lost, until the trail is laid again and the line mends. Ajji leans in. The question appears: Who draws the line the ants follow?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A pale cream kitchen wall in morning light with a thin dark crack running from the upper left down toward the shelf. A small plain open shelf on the wall at the far right with an empty round steel tin. In the foreground a long steel kitchen counter, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with a plain brushed metal front and two plain drawers. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: cream, steel grey, soft morning yellow, sage green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a faint line from the crack to the jar"
+  ],
+  [
+   0.8,
+   "ants run along it"
+  ],
+  [
+   3,
+   "a gap breaks the line"
+  ],
+  [
+   4.4,
+   "the line mends"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "a1",
+   [
+    380,
+    494
+   ],
+   [
+    940,
+    494
+   ],
+   {
+    "t0": 0.8,
+    "dur": 3,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "a2",
+   [
+    380,
+    494
+   ],
+   [
+    940,
+    494
+   ],
+   {
+    "t0": 1.4,
+    "dur": 3,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "a3",
+   [
+    380,
+    494
+   ],
+   [
+    940,
+    494
+   ],
+   {
+    "t0": 2,
+    "dur": 3,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    434
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a faint trail line (lite, alpha 0.35) from the crack at [380,500] to a round jar (glass tone) at [940,490]; a gap in the line at x 660 from 3.0 s where the ants mill about, and the trail mends by 4.4 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   444,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   449,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": -6,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-0309-16",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "spontaneous-cell-vs-driven-electrolysis-sort",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each case below is an electrochemical process. Sort each one by whether its redox reaction runs on its own or needs an outside electrical push."
+  },
+  "categories": [
+    {
+      "id": "spontaneous",
+      "label": { "en": "Runs on its own (downhill)" }
+    },
+    {
+      "id": "driven",
+      "label": { "en": "Needs an outside push (uphill)" }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": { "en": "An inverter battery keeps a fridge cool during an evening power cut." },
+      "correctCategoryId": "spontaneous"
+    },
+    {
+      "id": "chip-2",
+      "text": { "en": "An iron gate slowly turns to rust in damp monsoon air." },
+      "correctCategoryId": "spontaneous"
+    },
+    {
+      "id": "chip-3",
+      "text": { "en": "A zinc strip and a copper strip light a bench lamp as zinc dissolves." },
+      "correctCategoryId": "spontaneous"
+    },
+    {
+      "id": "chip-4",
+      "text": { "en": "The mains supply restores lead plates inside a flat inverter box." },
+      "correctCategoryId": "driven"
+    },
+    {
+      "id": "chip-5",
+      "text": { "en": "Liquid water is split into hydrogen and oxygen gases in a beaker." },
+      "correctCategoryId": "driven"
+    },
+    {
+      "id": "chip-6",
+      "text": { "en": "A solar panel refills the house battery through the afternoon." },
+      "correctCategoryId": "driven"
+    }
+  ],
+  "explanation": {
+    "en": "Discharging a battery, rusting an iron gate, and lighting a lamp from zinc and copper are downhill redox reactions that run on their own. Restoring lead plates from the mains or a solar panel and splitting water by electrolysis force electrons uphill using a bigger outside voltage."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

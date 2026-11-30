@@ -1,0 +1,138 @@
+{
+ "lesson": "07-02-05",
+ "kind": "biology (L05)",
+ "name": "PufferOpener",
+ "motif": "plug-gate",
+ "lighting": "dusk",
+ "question": "What happens when a toxin plugs the sodium gates?",
+ "hook": "A wave runs along a cable and dies at a plugged gate.",
+ "alt": "A quiet wooden restaurant counter in soft lantern light, a plain counter across the width.",
+ "aria": "Opening film. In front of the counter a long nerve cable runs with a gate in its middle. A small red plug drops into the gate. A green wave runs along the cable, reaches the plug and stops dead, and the same happens again. Below it a copper wire carries a spark all the way. Ajji folds her arms. The question appears: What happens when a toxin plugs the sodium gates?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A cream wall with a plain wooden lattice panel, and two round paper lanterns hanging at the far left and far right, glowing softly. Behind the counter a plain shelf of empty ceramic cups and a wooden barrel at the far right. In the foreground a long pale wooden counter, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter with simple vertical wood grain. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: cream, pale wood, lantern red, soft gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a cable with a gate and a plug"
+  ],
+  [
+   1,
+   "a wave runs along it"
+  ],
+  [
+   1.2,
+   "a wire carries a spark all the way"
+  ],
+  [
+   2.4,
+   "it stops at the plug"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "w1",
+   [
+    400,
+    222
+   ],
+   [
+    690,
+    222
+   ],
+   {
+    "t0": 1,
+    "dur": 1.4,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "w2",
+   [
+    400,
+    312
+   ],
+   [
+    940,
+    312
+   ],
+   {
+    "t0": 1.2,
+    "dur": 0.5,
+    "tone": "warm",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    192
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a long cable (lite) at y 430 from x 400 to x 940 with a gate (two small posts) at x 700; a flame-tone round plug (r 22) sits in the gate from 0.6 s; the gold wave fades at the plug at 2.4 s; a thin wire (warm) at y 520 below",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   320,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -208,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0510-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-rebuild-depletes-acceptor",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A leaf exports every three-carbon piece made by RuBisCO instead of sending any back. What happens after a few turns?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Sugar output doubles forever" },
+      "isCorrect": false,
+      "misconception": "calvin-exports-all-carbon",
+      "feedback": {
+        "en": "Sending every piece out leaves nothing to remake the five-carbon acceptors, so sugar output stops once the acceptors are spent."
+      },
+      "probe": {
+        "en": "In Kabir's export-everything test in the sim, what happened to the wheel after six three-carbon pieces were exported?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It runs out of acceptors" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "RuBisCO builds new acceptors" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "RuBisCO only attaches carbon dioxide onto an existing acceptor. Other steps in the wheel must reshape returning three-carbon pieces into acceptors."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Carbon dioxide runs out first" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Even with plenty of carbon dioxide in the air, RuBisCO's pocket sits empty once all the leaf's acceptors have been exported."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Most of the three-carbon pieces must return to rebuild the five-carbon acceptors."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Exporting every three-carbon piece stops mitochondria from shipping replacement acceptors into the chloroplast."
+      },
+      "feedback": {
+        "en": "Mitochondria do not make or ship five-carbon acceptors. The Calvin cycle rebuilds its own acceptors using five of every six three-carbon pieces."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Leaving the cycle empty forces RuBisCO to burn up its own five-carbon acceptors instead of fixing air."
+      },
+      "feedback": {
+        "en": "RuBisCO does not burn acceptors. It joins carbon dioxide to each acceptor, so exporting every piece prevents any acceptor from being rebuilt."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A cycle keeps turning only because five of every six three-carbon pieces go back to rebuild the three five-carbon acceptors. Exporting every piece drains the acceptor pool and stops the wheel."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

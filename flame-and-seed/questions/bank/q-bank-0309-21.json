@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0309-21",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "series-jars-add-voltage-for-lamp",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "One lemon jar gives under one volt, too little to light a 1.8-volt bulb. How can Kabir raise the voltage?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Wire three jars in a row" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fit much wider metal plates" },
+      "isCorrect": false,
+      "misconception": "bigger-plates-raise-voltage",
+      "feedback": { "en": "Wider metal plates deliver more current, not higher voltage. The voltage of one jar is fixed by the two metals used." },
+      "probe": { "en": "On the monsoon-night bench, what changed when Kabir switched to bigger metal plates, and what sets the voltage of a single zinc-copper jar?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Warm one jar on the stove" },
+      "isCorrect": false,
+      "feedback": { "en": "Warming a jar makes its reaction run faster so it drains sooner, without raising the push above one volt." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Clip a bare wire across it" },
+      "isCorrect": false,
+      "feedback": { "en": "A bare wire short-circuits the jar, turning its stored energy into heat instead of lifting the voltage for the bulb." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Linking cells in a row adds their individual pushes to reach over 1.8 volts." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Three jars hold three times the lemon juice, and extra liquid always lifts a cell's voltage." },
+      "feedback": { "en": "Adding more lemon juice to one jar does not raise its voltage. Linking separate cells in a row is what adds their pushes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Wiring jars in a row lets the extra wire length generate new voltage that a single short jar cannot produce." },
+      "feedback": { "en": "Wires only carry electrons and never create voltage. The higher voltage comes from stacking the pushes of three cells." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "One lemon jar gives less than one volt, whatever its plate size. Wiring three jars in a row adds their pushes together so the total voltage passes 1.8 volts and lights the bulb."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

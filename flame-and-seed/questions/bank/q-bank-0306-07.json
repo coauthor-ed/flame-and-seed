@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0306-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "world-without-humps-stability",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In Kabir's world with zero activation-energy humps, what happens to stored wood, rice, and seeds sitting in room air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing burns without a match" },
+      "isCorrect": false,
+      "misconception": "spark-supplies-reaction-energy",
+      "feedback": { "en": "A match is needed only to lift a few collisions over a hump. With no hump in the way, room-temperature collisions with oxygen start burning immediately." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All three burn almost at once" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "All three absorb heat and cool" },
+      "isCorrect": false,
+      "feedback": { "en": "Burning wood, rice, and seeds is downhill in energy, so reacting with oxygen releases heat rather than absorbing it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing reacts until heated up" },
+      "isCorrect": false,
+      "feedback": { "en": "Heating is only needed when a hump blocks gentle room-temperature bumps. Without a hump, every downhill reaction runs right away at room temperature." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Wood, rice, and seeds are all downhill in energy with oxygen, and only activation-energy humps stop them from burning in room air. Remove the humps and every downhill reaction runs at once."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

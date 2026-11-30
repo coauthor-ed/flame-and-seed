@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "turn-one-co2-from-four-carbon-acceptor",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A labelled two-carbon acetyl piece enters the Krebs cycle. Why do both carbon dioxides released on that first turn carry no label?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Labelled carbons become body fat" },
+      "isCorrect": false,
+      "feedback": { "en": "The labelled carbons do not turn into fat; they stay on the rebuilt four-carbon acceptor and leave on the second and third turns." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Labelled carbons turn into ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon atoms never turn into ATP molecules. The labelled carbons stay on the wheel and leave as carbon dioxide on later turns." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Enzymes wait to add O2 to labels" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "Oxygen does not enter the Krebs cycle to react with carbons. The enzymes always grip the molecule one way round and strip the older end first." },
+      "probe": { "en": "In the carbon tracker simulation, what took electrons off the carbons on the wheel when carbon dioxide was released?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Enzymes cut the older end first" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Enzymes cut the older end first because the new acetyl carbons must wait for breathed-in oxygen to reach the matrix." },
+      "feedback": { "en": "Oxygen does not enter the Krebs cycle at all. The enzymes simply hold the molecule in one orientation, stripping the older end first." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The older four-carbon end leaves first because the new acetyl carbons are saved to build ATP molecules on turn one." },
+      "feedback": { "en": "Carbons never become ATP molecules; the labelled carbons remain in the four-carbon acceptor and leave on turns two and three." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Enzymes grip the molecule one way round, so turn one strips the older end and keeps the label." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The Krebs cycle enzymes grip the six-carbon molecule in one fixed orientation, so on the first turn they strip two carbons from the older four-carbon part while the labelled acetyl carbons stay to rebuild the acceptor."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

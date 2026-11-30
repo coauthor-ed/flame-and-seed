@@ -1,0 +1,146 @@
+{
+ "lesson": "06-02-04",
+ "kind": "biology (L05)",
+ "name": "TapStuckOpener",
+ "motif": "tap-runs",
+ "lighting": "day",
+ "question": "What happens when a message never wears out?",
+ "hook": "A tap that cannot shut fills a bowl until it floods.",
+ "alt": "A village hand-pump washing corner in the morning, a plain stone washing slab.",
+ "aria": "Opening film. A tap on a pipe runs into a bowl on the slab. Its red handle is turned to shut it, twice, but each time it springs back and the water keeps running. The bowl fills, froths over the rim, and a puddle spreads across the slab. Kabir looks glum. The question appears: What happens when a message never wears out?",
+ "backdropFrom": "media/L04-03-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A village washing corner in the morning, a hand pump with a long iron handle at the far left, a damp whitewashed wall, bright light. A plain stone washing slab runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: stone grey, wet blue, whitewash, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a tap runs into a bowl"
+  ],
+  [
+   3,
+   "the bowl spills over"
+  ],
+  [
+   4,
+   "the slab floods"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "bowl",
+   [
+    672,
+    468
+   ],
+   {
+    "w": 320,
+    "deep": 90,
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "tap",
+   [
+    672,
+    238
+   ],
+   [
+    672,
+    458
+   ],
+   {
+    "on": [
+     [
+      0.6,
+      -6
+     ]
+    ],
+    "tone": "water",
+    "liquid": true
+   }
+  ],
+  [
+   "foam",
+   [
+    672,
+    438
+   ],
+   {
+    "t0": 3,
+    "grow": 1.5,
+    "w": 300,
+    "up": 20,
+    "spill": 70
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    388
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "water"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   428,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   433,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -12,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

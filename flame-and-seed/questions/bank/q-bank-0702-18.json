@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0702-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "speed-loss-without-myelin-causes-burn",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A large animal loses myelin along its sensory and motor nerves. Why does touching something hot now lead to a burn?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Slow waves take about a second" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Waves turn backwards at the gap" },
+      "isCorrect": false,
+      "feedback": { "en": "Refractory lockouts and one-way synapses keep signals moving forward. Losing myelin slows signal speed without reversing direction." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Unwrapped cables run too fast" },
+      "isCorrect": false,
+      "misconception": "myelin-slows-nerve-signals",
+      "feedback": { "en": "Removing myelin forces the wave to crawl spot by spot instead of leaping from gap to gap. Bare cables run far slower than myelinated ones." },
+      "whatIf": { "text": { "en": "Suppose unwrapping myelin made nerves run faster. Then stripping myelin in the simulation would cut the reflex time below twenty milliseconds, yet stripping myelin slows the reflex to a second." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sodium channels get plugged up" },
+      "isCorrect": false,
+      "feedback": { "en": "Losing myelin leaves sodium channels open along the bare cable, not plugged. The delay occurs because every spot must refire slowly." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Bare cables crawl slowly because sodium gates stay locked for a full second." },
+      "feedback": { "en": "Each spot's refractory lockout still lasts only one millisecond; bare cables are slow because every single millimetre must refire." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A long reflex crawls for a second because the wave can no longer jump between gaps." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Unwrapped nerves take about a second because the signal must travel as blood hormones." },
+      "feedback": { "en": "Bare axons still conduct action potentials, not blood hormones; they simply crawl slowly without gap-to-gap jumping." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Without myelin, the wave cannot jump from gap to gap and must refire at every spot along the cable. A body-length reflex then crawls for about a second instead of milliseconds, long enough to burn."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

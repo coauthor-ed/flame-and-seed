@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0202-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "three-pairs-flat-120",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Four tied balloons lift into a pyramid, yet three tied balloons settle flat on a table. What angle separates three electron pairs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "90 degrees, in a flat T" },
+      "isCorrect": false,
+      "feedback": { "en": "A 90-degree flat T leaves a whole side open. Three pairs spread evenly round a full circle get further apart at 120 degrees." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "120 degrees, in a flat Y" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "180 degrees, straight across" },
+      "isCorrect": false,
+      "feedback": { "en": "180 degrees is the angle for two pairs pointing opposite ways. With three pairs around one atom, they cannot all sit 180 degrees apart." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "109 degrees, in a pyramid" },
+      "isCorrect": false,
+      "feedback": { "en": "About 109 degrees is the angle for four pairs lifted into a pyramid. Three pairs get furthest apart by lying flat at 120 degrees." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Three electron pairs around a central atom get as far apart as possible by spreading evenly in a flat Y, 120 degrees between any two pairs."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

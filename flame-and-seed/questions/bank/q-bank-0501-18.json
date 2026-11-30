@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0501-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "growth-by-many-small-cells",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A moong seedling grows much larger than one seed cell. Why does it build millions of small cells instead?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Small cells stay fed inside" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "One huge cell lacks cellulose" },
+      "isCorrect": false,
+      "feedback": { "en": "Cellulose can wrap any plant cell size. The real limit is surface-to-volume ratio and diffusion distance, which starve a huge cell's middle." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One huge cell breaks its coat" },
+      "isCorrect": false,
+      "feedback": { "en": "The limit is supply, not breaking a seed coat. Diffusion cannot feed parts farther than a tenth of a millimetre from a membrane." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Small cells pack with no gaps" },
+      "isCorrect": false,
+      "feedback": { "en": "Tight packing is not why size matters. A single huge cell starves at its centre, whereas small cells stay close to a skin." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A seedling grows by making millions of small cells so every part stays within a tenth of a millimetre of a membrane. Each small cell feeds its centre through its own skin."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

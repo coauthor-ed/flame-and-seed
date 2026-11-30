@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0605-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "five-prime-cap-marks-start-and-export",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Inside the nucleus, an enzyme adds a modified nucleotide cap to the front of an mRNA. Why does that cap matter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It cuts introns out of mRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "The splicing machine cuts introns out by reading GU and AG edge signs. The front cap is a separate mark added to the message." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It joins exons into one chain" },
+      "isCorrect": false,
+      "feedback": { "en": "Splicing joins the exons together after looping out each intron. The cap sits at the very front end of the mRNA." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It marks a real start to read" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It turns DNA into RNA letters" },
+      "isCorrect": false,
+      "feedback": { "en": "The copyist enzyme builds RNA letters while reading DNA. The cap is added onto the front of the RNA copy." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The modified nucleotide cap sits at the front end of a eukaryotic mRNA. Ribosomes read that cap as a signal that the strand is a real message ready to read, and only capped, spliced, tailed messages leave through a pore."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0602-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "lag-after-transcription-stops",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Demand for protein A drops to zero, so the cell stops copying gene A. Why does protein A not vanish immediately?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Workshops copy old mRNA again" },
+      "isCorrect": false,
+      "feedback": { "en": "Workshops read mRNA to build protein; they do not copy old mRNA into new mRNA. Existing mRNA and protein simply take time to clear." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Old copies and protein linger" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "DNA still walks out to finish" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "DNA never leaves the nucleus. Workshops keep reading the remaining mRNA copies until enzymes cut them up, and existing protein clears slowly." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Old mRNA copies never break up" },
+      "isCorrect": false,
+      "feedback": { "en": "Normal mRNA copies do break down in about an hour. They only linger for that short time before fading away." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Existing mRNA copies keep getting read for roughly an hour until enzymes break them down, and protein A already made is cleared at its own pace."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

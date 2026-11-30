@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-0101-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "compound-by-what-joined",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Kabir holds a shiny copper wire in a flame. It comes out black, and the balance shows it is heavier. Ajji tries the sieve, a magnet, more heat and a current on the black wire. Nothing splits it. What is the black stuff?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "An element, because no tool can split it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Failing every tool is not enough. The wire gained mass in the flame, so something from the air joined the copper."
+      },
+      "misconception": "unsplit-means-element",
+      "probe": {
+        "en": "The wire came out of the flame heavier than it went in. Where could that extra mass have come from?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Copper joined to oxygen taken from the air"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Copper and air only sitting side by side"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Things that only sit together can be un-mixed with gentle tools. Here no tool pulled the air back out, so it is joined, not mixed."
+      },
+      "misconception": "mixture-is-compound"
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Still copper, since it looks like one thing"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Looks do not sort stuff. Plain copper would weigh the same as before, and this wire got heavier."
+      },
+      "misconception": "looks-one-so-pure"
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The wire got heavier, so something from the air joined it."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Black stuff made in a flame is always a compound."
+      },
+      "feedback": {
+        "en": "Colour does not sort stuff. The proof is the gain on the balance."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The current split the black stuff into two gases."
+      },
+      "feedback": {
+        "en": "No tool split it here. It is a compound because of what joined it, not because of what the tools did."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The copper took something from the air, which is why it got heavier. Stuff made by joining is a compound, even when no bench tool can break it."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

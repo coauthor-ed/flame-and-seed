@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0408-20",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "rung-size-pairs-comparison-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare three kinds of DNA rung: one big with one small, two big bases forced together, and two small bases forced together. Fill in what happens on each test, and note where the two mispairs differ and where they agree."
+  },
+  "columns": [
+    {
+      "id": "big-small",
+      "label": { "en": "One big + one small" },
+      "note": { "en": "A real A-T or G-C rung with one two-ring base and one one-ring base." }
+    },
+    {
+      "id": "big-big",
+      "label": { "en": "Two big bases" },
+      "note": { "en": "A forced A-G rung with two two-ring bases facing across." }
+    },
+    {
+      "id": "small-small",
+      "label": { "en": "Two small bases" },
+      "note": { "en": "A forced C-T rung with two one-ring bases facing across." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "How does the width across the rails compare with 2.0 nm?" },
+      "outcomes": ["steady", "bulge", "pinch"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Do the facing edge groups align to form full hydrogen bonds?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Do neighbouring base pairs stay neatly lined up beside this rung?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Does this rung open first when the helix is heated gently?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "steady", "text": { "en": "Stays 2.0 nm wide" } },
+    { "id": "bulge", "text": { "en": "Bulges wider" } },
+    { "id": "pinch", "text": { "en": "Pinches narrower" } },
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "big-small": { "r1": "steady", "r2": "yes", "r3": "yes", "r4": "no" },
+    "big-big": { "r1": "bulge", "r2": "no", "r3": "no", "r4": "yes" },
+    "small-small": { "r1": "pinch", "r2": "no", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "big-small": { "en": "One big base and one small base span exactly 2.0 nm, align their hydrogen bonds, keep neighbouring rungs lined up, and hold together until normal melting heat." },
+    "big-big": { "en": "Two two-ring bases will not fit in 2.0 nm, so the rails bulge outward, edge groups miss, nearby rungs are pushed out of line, and the rung lets go first when heated." },
+    "small-small": { "en": "Two one-ring bases are too short for 2.0 nm, so they cannot touch cleanly, the rails pinch inward, nearby rungs distort, and the loose rung opens first when heated." }
+  },
+  "explanation": {
+    "en": "Big-with-big bulges while small-with-small pinches, yet both mispairs fail to line up hydrogen bonds, distort neighbouring rungs, and let go first when warmed."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

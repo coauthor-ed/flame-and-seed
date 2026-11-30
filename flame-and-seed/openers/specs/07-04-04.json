@@ -1,0 +1,157 @@
+{
+ "lesson": "07-04-04",
+ "kind": "biology (L05)",
+ "name": "NoFadeOpener",
+ "motif": "old-trail",
+ "lighting": "day",
+ "question": "What if the ant trail never fades?",
+ "hook": "The ants keep marching to the old food while new food sits ignored.",
+ "alt": "A village grain store in the morning, a plain concrete floor.",
+ "aria": "Opening film. On the grain store floor ants march along a bright trail to a small pile of food. The pile is eaten away and is gone, but the trail stays just as bright, and the ants keep walking out to the empty spot and back. A new pile of food lands further along, and no ant goes to it. Kabir looks glum. The question appears: What if the ant trail never fades?",
+ "backdropFrom": "media/L03-02-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village grain store in morning light, stacked grain sacks at the far left and far right, a high window letting in a sunbeam. A plain flat concrete floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sack brown, concrete grey, rice white, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a bright trail to an old food spot"
+  ],
+  [
+   0.8,
+   "ants march along it"
+  ],
+  [
+   2,
+   "the old spot is empty"
+  ],
+  [
+   3,
+   "a new food pile sits ignored"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "a1",
+   [
+    400,
+    508
+   ],
+   [
+    640,
+    508
+   ],
+   {
+    "t0": 0.8,
+    "dur": 1,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "a2",
+   [
+    400,
+    508
+   ],
+   [
+    640,
+    508
+   ],
+   {
+    "t0": 1.8,
+    "dur": 1,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "a3",
+   [
+    400,
+    508
+   ],
+   [
+    640,
+    508
+   ],
+   {
+    "t0": 2.8,
+    "dur": 1,
+    "tone": "flame",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a bright trail line (warm) from x 400 to x 640 at y 500 that stays full strength; a faded warm spot at [640,500] (the old food, gone); a new pile of gold dots at [900,500] that nobody visits",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,103 @@
+{
+ "lesson": "06-03-03",
+ "kind": "biology (L05)",
+ "name": "SpareWordsOpener",
+ "motif": "codon-table",
+ "lighting": "day",
+ "question": "Why do some beads have more than one word?",
+ "hook": "A wall table lights up: some beads have six words, some one, three have none.",
+ "alt": "A classroom in the afternoon, a big plain green blackboard behind a long wooden teacher's desk.",
+ "aria": "Opening film. On the blackboard is a table of sixty-four pale word boxes. Groups of boxes light up, one colour for each bead: first a group of six, then a pair, then one box on its own, then all the rest at once. Three boxes stay dark, ringed in red. Kabir counts on his fingers. The question appears: Why do some beads have more than one word?",
+ "backdropFrom": "media/L04-01-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian classroom in the afternoon, a big plain dark green blackboard on the back wall, tall windows with white light on the right. A plain wooden teacher's desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: board green, wood brown, chalk white, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a grid of sixty-four boxes"
+  ],
+  [
+   1.4,
+   "one group of six lights up"
+  ],
+  [
+   3,
+   "a single box lights"
+  ],
+  [
+   3.6,
+   "three boxes stay dark"
+  ],
+  [
+   4.8,
+   "Kabir slides in, counting"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    368
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: an 8 x 8 grid of small boxes (lite) centred at [672,340], each 40 px; from 1.2 s boxes light in groups in four tones (leaf, warm, water, gold): one group of six at 1.4 s, one pair at 2.4 s, one single at 3.0 s; at 3.6 s the last three boxes stay glass-dark",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   388,
+   1.15
+  ],
+  [
+   6.5,
+   672,
+   393,
+   1.15
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "q-bank-0103-11",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "what-change-does",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Start with a neutral oxygen atom. Each card describes one change to it. Sort each change by what happens to the atom."
+  },
+  "categories": [
+    { "id": "new-element", "label": { "en": "Becomes a new element" } },
+    { "id": "new-mass", "label": { "en": "Same element, new mass" } },
+    { "id": "now-charged", "label": { "en": "Same element, now charged" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Add one proton" }, "correctCategoryId": "new-element" },
+    { "id": "chip-2", "text": { "en": "Take away one proton" }, "correctCategoryId": "new-element" },
+    { "id": "chip-3", "text": { "en": "Add one proton and one neutron" }, "correctCategoryId": "new-element" },
+    { "id": "chip-4", "text": { "en": "Add one neutron" }, "correctCategoryId": "new-mass" },
+    { "id": "chip-5", "text": { "en": "Take away two neutrons" }, "correctCategoryId": "new-mass" },
+    { "id": "chip-6", "text": { "en": "Add one electron" }, "correctCategoryId": "now-charged" },
+    { "id": "chip-7", "text": { "en": "Take away one electron" }, "correctCategoryId": "now-charged" }
+  ],
+  "explanation": {
+    "en": "The number of protons decides which element an atom is, so any change in protons makes a new element. Changing only neutrons alters the mass of the same element, while changing only electrons gives the same element a charge."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

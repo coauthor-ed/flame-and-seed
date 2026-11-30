@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-0705-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "connective-scattered-cells-in-secreted-mesh",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Epithelial cells pack edge to edge in tight sheets. How is connective tissue, such as cartilage or the layer under the gut lining, built instead?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells sit in a secreted mesh" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cells pack in double sheets" },
+      "isCorrect": false,
+      "feedback": { "en": "Packing cells edge to edge into sheets is how epithelial tissue is built. Connective tissue scatters its cells through a mesh of fibres." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dead walls stack into tubes" },
+      "isCorrect": false,
+      "feedback": { "en": "Stacked hollow dead cell walls describe plant xylem, not animal connective tissue. Connective tissue keeps living cells scattered inside secreted fibres." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Long neurons wire a timing net" },
+      "isCorrect": false,
+      "feedback": { "en": "Neurons wired into a timing net form nervous tissue, not connective tissue. Connective tissue uses scattered cells in a fibre mesh to hold tissues together." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Connective tissue has scattered cells sitting inside a mesh of fibres they secrete." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Scattered cells sit inside a mesh because connective tissue lines hollow tubes." },
+      "feedback": { "en": "Epithelial tissue lines hollow tubes, not connective tissue. Connective tissue sits beneath linings to hold layers together and carry blood vessels." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Connective tissue spaces its cells in a loose mesh so nerve signals can jump across gaps." },
+      "feedback": { "en": "Nerve cells carry signals along wired nets, not through connective fibre gaps. Connective tissue's mesh supports organs and carries vessels." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Unlike tight epithelial sheets, connective tissue consists of scattered cells embedded in a mesh of fibres that they secrete, binding and supporting other layers."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

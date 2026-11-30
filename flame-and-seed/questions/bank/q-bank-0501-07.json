@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0501-07",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "bilayer-and-fence-in-plant-vs-animal",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Both a moong root cell and a human blood disc are eukaryotic cells. How do their outer boundaries differ?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Root cell adds cellulose fence" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Blood disc adds cellulose fence" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Human blood discs have a phospholipid bilayer skin with no outer cellulose fence. Plant cells like moong roots build the cellulose fence outside their bilayer."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Root cell lacks a lipid bilayer" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A moong root cell does have a phospholipid bilayer inside its cellulose fence. Without that bilayer, dissolved molecules would walk straight out through the fence."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Blood disc has no lipid bilayer" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every living cell, including a human blood disc, is wrapped in a phospholipid bilayer skin."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both plant root cells and animal blood discs are wrapped in a phospholipid bilayer. Only the plant root cell adds a rigid outer cellulose fence outside that skin."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-02-04-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-02-04/blk-l05-02-04-s00-open.md",
+  "image": {
+    "src": "media/L05-02-04/open-bg.jpg",
+    "alt": "A sunny verandah ledge in the afternoon, plain whitewashed wall behind."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-02-04/WiltOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-103 sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

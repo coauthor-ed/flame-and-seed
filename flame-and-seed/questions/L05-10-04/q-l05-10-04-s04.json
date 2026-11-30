@@ -1,0 +1,62 @@
+{
+  "id": "q-l05-10-04-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir says: \"A plant breathes in carbon dioxide and breathes out oxygen. An animal is the reverse.\" What is the fuller statement?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Every cell, plant or animal, breathes in oxygen and out carbon dioxide, always. Green plant cells add the reverse on top, by day, and more of it. The one-line version hides the plant's own breathing."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Plants breathe in carbon dioxide and out oxygen, and only animals do it the other way round, so they balance each other out."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A plant breathes like an animal, day and night, and the jar showed it: in the dark the plant used oxygen too. By day it adds photosynthesis on top. The balance is real, but it is not a simple swap."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Plants do not breathe; they only photosynthesise, so a plant's oxygen comes entirely from the light it catches."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every leaf cell has mitochondria and burns sugar for its coins, all night as well as by day. Light does not fill the ATP a root needs at midnight."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Animals photosynthesise a little too, and that small share is what keeps a sealed jar's air steady."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No animal cell has chloroplasts, so there is no small share. The loop runs between kinds of cell, not inside each one, and a jar that has lost its plant loses its air."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Two processes, not two kinds of breathing. Respiration is universal. Photosynthesis is added on, in green cells, in the light."
+  },
+  "hints": [],
+  "tags": [
+    "mod-05-10"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

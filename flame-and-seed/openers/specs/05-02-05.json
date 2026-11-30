@@ -1,0 +1,170 @@
+{
+ "lesson": "05-02-05",
+ "kind": "biology (L05)",
+ "name": "OrsGlassOpener",
+ "motif": "stir-glass",
+ "lighting": "night",
+ "question": "Why does the drink need sugar and salt?",
+ "hook": "Sugar, then a pinch of salt, pour into one glass of water and vanish in a swirl.",
+ "alt": "An Indian kitchen at evening, a plain steel table, a small window with a street lamp outside.",
+ "aria": "Opening film. A glass of water stands on the kitchen counter in the evening. White sugar pours in and settles on the bottom, then a small pinch of salt. A slow swirl lifts the grains and they vanish into the water, leaving a clear drink. Ajji stirs. The question appears: Why does the drink need sugar and salt?",
+ "backdropFrom": "media/L04-02-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A dim Indian kitchen at evening, a small window on the left with a street lamp glowing outside, a plain steel rack of plates at the far right. A plain steel kitchen table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, evening blue, lamp yellow, soda green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stir"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a glass of water"
+  ],
+  [
+   1.2,
+   "sugar pours in"
+  ],
+  [
+   2.8,
+   "a pinch of salt"
+  ],
+  [
+   3.6,
+   "a slow swirl"
+  ],
+  [
+   4.0,
+   "Ajji slides in, stirring"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "glass",
+   [
+    672,
+    585
+   ],
+   {
+    "w": 140,
+    "h": 190,
+    "level": [
+     [
+      0.5,
+      0.55
+     ],
+     [
+      3.8,
+      0.62
+     ]
+    ],
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "sugar",
+   [
+    650,
+    333
+   ],
+   [
+    672,
+    423
+   ],
+   {
+    "on": [
+     [
+      1.2,
+      2.6
+     ]
+    ],
+    "tone": "lite",
+    "n": 12
+   }
+  ],
+  [
+   "pour",
+   "salt",
+   [
+    694,
+    333
+   ],
+   [
+    672,
+    423
+   ],
+   {
+    "on": [
+     [
+      2.8,
+      3.6
+     ]
+    ],
+    "tone": "warm",
+    "n": 8
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    363
+   ],
+   {
+    "t0": 5.6,
+    "r": 130,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stir",
+   "left",
+   {
+    "t": 4.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer inside the glass: from 3.6 s a slow spiral swirl (lite and warm flecks) that clears to plain water by 5.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   453,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   458,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 33,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

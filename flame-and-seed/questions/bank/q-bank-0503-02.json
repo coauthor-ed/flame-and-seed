@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0503-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "swallowing-costs-outer-surface",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A macrophage swallows twenty bacteria in a row before anything gives membrane back. What happens to its outer surface?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It grows wider with each catch" },
+      "isCorrect": false,
+      "misconception": "swallowing-grows-or-keeps-surface",
+      "feedback": { "en": "Swallowing does not add lipid to the outside. Each bubble pinched inside removes a patch of outer bilayer." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stays the exact same size" },
+      "isCorrect": false,
+      "misconception": "swallowing-grows-or-keeps-surface",
+      "feedback": { "en": "With nothing returning membrane yet, each pinched bubble pulls a piece of outer surface inward, so the outside cannot stay the same size." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It shrinks as bubbles pinch in" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "It splits into twenty new cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Pinching small bubbles inward wraps bacteria inside one cell; it does not divide the macrophage into new cells." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Every swallow uses part of the outer bilayer to build the inner bubble around the bacterium. Until another process puts membrane back, the cell's outer surface shrinks."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

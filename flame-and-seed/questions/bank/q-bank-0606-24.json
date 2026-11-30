@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0606-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "four-samples-compared-on-ledger-criteria",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Four items sit on the bench: a candle flame, a cookbook, a boiled moong seed, and a live dry moong seed. Which item carries an intact tape AND intact protein-and-RNA readers ready to read, build, copy, and flip switches when water arrives?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both the live dry seed and the boiled seed, since both still carry the exact same DNA sequence from the parent plant." },
+      "isCorrect": false,
+      "feedback": { "en": "The boiled seed carries the same DNA tape, but boiling unfolded its protein and RNA readers. Without intact readers, it cannot read the tape or build anything when water arrives." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The live dry seed and the cookbook, since exact written recipes in order count as a working reader system." },
+      "isCorrect": false,
+      "feedback": { "en": "A cookbook carries ordered instructions, yet nothing inside it reads them, builds from them, or copies them. It waits for an outside cook, unlike the live seed." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both the live dry seed and the candle flame, since both release energy and respond to the air around them." },
+      "isCorrect": false,
+      "feedback": { "en": "A candle flame carries no information tape and no protein-and-RNA readers at all. Responding to air currents or burning wax is not reading a genetic tape." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only the live dry seed, since a flame has no tape, a cookbook has no readers, and boiling unfolds readers." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Only the live dry seed passes every Ledger test: the flame lacks a tape, the cookbook lacks internal readers, and the boiled seed's readers were unfolded by heat even though its DNA tape survived."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0510-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "calvin-is-anabolic-uphill-wheel",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Why does the Calvin cycle spend ATP and NADPH, whereas the Krebs cycle fills carriers instead of spending them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Calvin builds molecules uphill" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Calvin splits sugar downhill" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Breaking sugar down is what respiration and the Krebs cycle do, releasing energy to fill carriers. The Calvin cycle works in the uphill direction."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dark reactions run only at night" },
+      "isCorrect": false,
+      "misconception": "calvin-cycle-runs-at-night",
+      "feedback": {
+        "en": "The Calvin cycle runs in daylight, because it depends on ATP and NADPH filled by the light reactions. It spends them because building sugar goes uphill, not because it runs at night."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Downhill steps drain its coins" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Downhill steps release energy to charge ATP and fill carriers. Uphill anabolic steps are the ones that spend ATP and NADPH."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Building large molecules from carbon dioxide is anabolic and runs uphill, so every step of the Calvin cycle spends ATP and NADPH. The Krebs cycle runs downhill, breaking carbons apart to fill carriers."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

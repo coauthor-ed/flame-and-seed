@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-09-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-09-03/blk-l05-09-03-s06.md",
+  "image": {
+    "src": "media/L05-09-03/blk-l05-09-03-s06.jpg",
+    "alt": "Water molecules torn apart to refill an electron hole, oxygen released as bubbles, and a carrier bucket filling on the other side of a membrane disc."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-dam-says": {
+        "x": 0.444,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "the-same-turbine": {
+        "x": 0.217,
+        "y": 0.117,
+        "w": 0.667,
+        "h": 0.667
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

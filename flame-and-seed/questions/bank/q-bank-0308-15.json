@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0308-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "coupled-pair-runs-downhill-overall",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Lifting a paperclip is uphill in free energy, yet Ajji's waterwheel lifts it smoothly. Why does the linked pair run by itself?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The pair is downhill overall" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "The lift takes 100% of the fall" },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": { "en": "Nothing couples perfectly. The fall must always be bigger than the lift, and the leftover difference is wasted as heat." },
+      "whatIf": { "text": { "en": "Suppose the lift captured 100 percent of the falling water's energy with zero waste. Then no energy would end up as heat in the waterwheel. That does not happen: every gear setting in the simulation still wastes part of the fall as heat." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Wheels create extra free energy" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "A wheel only connects one change to another and moves free energy; it can never create free energy." },
+      "probe": { "en": "In the waterwheel simulation, what happened when you tried to lift a bucket heavier than the stream's fall could pay for?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Lifting runs alone near water" },
+      "isCorrect": false,
+      "misconception": "coupling-works-without-link",
+      "feedback": { "en": "A falling stream sitting next to a clip does nothing. The wheel and thread must link the two changes so the fall can pay for the lift." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Lifting a light paperclip costs zero free energy, so only the water's fall matters." },
+      "feedback": { "en": "Lifting any paperclip is still uphill in free energy. The pair runs downhill overall only because the water's fall is larger than that lift." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water's downhill fall is bigger than the clip's uphill lift, so net free energy drops." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Connecting a waterwheel reverses gravity on the paperclip so that the clip falls upward too." },
+      "feedback": { "en": "Gravity still pulls the paperclip down. The wheel does not reverse gravity; it lets a larger downhill fall pay for the smaller uphill lift." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Coupling joins the water's bigger downhill fall to the paperclip's smaller uphill lift through the wheel. Taken together, the linked pair still drops in free energy, so it runs by itself."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

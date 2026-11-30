@@ -1,0 +1,256 @@
+{
+  "lesson": "01-05-01",
+  "name": "CardsOpener",
+  "kind": "history (HIS)",
+  "motif": "deal-rows",
+  "lighting": "night",
+  "question": "What order makes the elements fall into families?",
+  "hook": "Cards dealt in rows; a new row starts when the pattern repeats, and one gap is left.",
+  "alt": "A train compartment at night, a fold-down table under a dark window.",
+  "aria": "Opening film. On a train at night, cards are dealt onto the fold-down table, one row, then a new row under it when the pattern starts again. One place is left empty. A ring lights on the gap. Kabir rests his chin in his hands. The question appears: What order makes the elements fall into families?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. The inside of an Indian train sleeper compartment at night, a wide dark window with a few far-off lights blurred outside, a folded blanket on the upper berth at the top right, soft yellow cabin light. A plain fold-down table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: night navy, cabin yellow, berth blue-green. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-chin-in-hands"
+  ],
+  "props": [
+    "prop-card-blank"
+  ],
+  "needsCutouts": [
+    "prop-card-blank"
+  ],
+  "beats": [
+    [
+      0.4,
+      "the table is empty"
+    ],
+    [
+      0.8,
+      "row one dealt, left to right"
+    ],
+    [
+      2.4,
+      "a new row starts under it"
+    ],
+    [
+      4.0,
+      "one place in row two stays empty"
+    ],
+    [
+      4.6,
+      "ring on the gap"
+    ],
+    [
+      5.0,
+      "Kabir slides in, chin in hands"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        470,
+        488
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            0.8,
+            0
+          ],
+          [
+            1.0,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        590,
+        488
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            1.1,
+            0
+          ],
+          [
+            1.3,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        710,
+        488
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            1.4,
+            0
+          ],
+          [
+            1.6,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        830,
+        488
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            1.7,
+            0
+          ],
+          [
+            1.9,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        470,
+        588
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            2.4,
+            0
+          ],
+          [
+            2.6,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        590,
+        588
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            2.8,
+            0
+          ],
+          [
+            3.0,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "prop",
+      "prop-card-blank",
+      [
+        830,
+        588
+      ],
+      {
+        "h": 80,
+        "alpha": [
+          [
+            3.4,
+            0
+          ],
+          [
+            3.6,
+            1
+          ]
+        ]
+      }
+    ],
+    [
+      "ring",
+      [
+        710,
+        548
+      ],
+      {
+        "t0": 4.6,
+        "r": 60,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-chin-in-hands",
+      "right",
+      {
+        "t": 5.0,
+        "h": 0.4
+      }
+    ]
+  ],
+  "draw": "none needed; if the same cutout cannot repeat, P-105 uses one small draw of plain card rectangles",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      0.6,
+      650,
+      473,
+      1.3
+    ],
+    [
+      6.4,
+      650,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.4
+    ]
+  ],
+  "duration": 10,
+  "shifted": 48
+}

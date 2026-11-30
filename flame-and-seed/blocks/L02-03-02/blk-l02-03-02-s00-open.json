@@ -1,0 +1,20 @@
+{
+  "id": "blk-l02-03-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-03-02/blk-l02-03-02-s00-open.md",
+  "image": {
+    "src": "media/L02-03-02/open-bg.jpg",
+    "alt": "A school laboratory bench in daylight, a plain bench top under a window."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L02-03-02/TwoGlassesOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T09:11:10.996Z"
+  }
+}

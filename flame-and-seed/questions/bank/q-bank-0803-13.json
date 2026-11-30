@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0803-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "sperm-carries-x-or-y-mother-gives-only-x",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does the father's sperm, not the mother's egg or diet, decide whether a human baby is XX or XY?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Eggs carry X or Y from diet" },
+      "isCorrect": false,
+      "feedback": { "en": "Every normal human egg carries only an X chromosome. Diet cannot put a Y chromosome into an egg." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sperm picks X or Y from food" },
+      "isCorrect": false,
+      "feedback": { "en": "Half of a father's sperm carry X and half carry Y because meiosis separates his XY pair. Food does not change which chromosome a sperm carries." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Eggs give X while sperm varies" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sperm delivers X and Y together" },
+      "isCorrect": false,
+      "feedback": { "en": "Meiosis separates the XY pair so each sperm carries either X or Y, never both together. Only after fertilisation does the joined cell have XX or XY." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A human mother is XX, so every egg carries X. A father is XY, so meiosis puts X into half his sperm and Y into the other half, making the sperm decide XX or XY at random."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

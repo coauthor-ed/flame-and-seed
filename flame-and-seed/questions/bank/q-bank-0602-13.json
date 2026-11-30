@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0602-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "ribose-hydroxyl-makes-rna-cuttable",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "DNA lasts for years while mRNA breaks down in about an hour. What chemical difference between their sugars causes this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "DNA has an extra reactive OH" },
+      "isCorrect": false,
+      "feedback": { "en": "It is RNA's ribose sugar that carries the reactive hydroxyl group. DNA's deoxyribose lacks that oxygen, which keeps its backbone stable." },
+      "probe": { "en": "Look back at the name deoxyribose from Book IV: what does the prefix deoxy- tell you about DNA's sugar compared with RNA's ribose?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "RNA has an extra reactive OH" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "RNA uses twenty amino acids" },
+      "isCorrect": false,
+      "feedback": { "en": "Proteins use twenty kinds of amino acids; RNA is built from four nucleotide letters whose sugar is ribose." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "DNA lacks any phosphate links" },
+      "isCorrect": false,
+      "feedback": { "en": "Both DNA and RNA have sugar-phosphate backbones. The stability difference comes from the hydroxyl group present on ribose and missing on deoxyribose." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Ribose holds a hydroxyl group that leaves RNA's backbone open to cutting, whereas deoxyribose lacks that oxygen." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Ribose holds that reactive hydroxyl so enzymes can split its sugar rings directly into DNA." },
+      "feedback": { "en": "Enzymes use that hydroxyl to cut RNA apart so old messages clear out; they do not turn ribose into DNA." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "RNA's sugar carries a hydroxyl group that attracts workshop enzymes to recycle old copies back into DNA letters." },
+      "feedback": { "en": "Cutting mRNA removes old messages; it does not convert mRNA letters into DNA." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "RNA's ribose sugar has a hydroxyl group that leaves its backbone open to enzyme cutting, whereas DNA's deoxyribose lacks that oxygen so the master lasts."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

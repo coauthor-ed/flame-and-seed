@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0801-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "second-division-splits-semi-conservative-from-patchwork",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "After one division in light nitrogen, only one halfway band appears. Why did Meselson and Stahl run a second division to decide?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Whole-kept also gives halfway" },
+      "isCorrect": false,
+      "feedback": { "en": "The whole-kept model predicted two bands after one division, one heavy and one light, so division one already ruled it out." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Halfway DNA breaks on spin one" },
+      "isCorrect": false,
+      "feedback": { "en": "Spinning separates DNA by density without breaking helices. A second division was needed to test the two models that both predicted one halfway band." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Patchwork also gives halfway" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Light nitrogen acts after two" },
+      "isCorrect": false,
+      "feedback": { "en": "Light nitrogen is already built into new strands during the very first division, which is why the single band sits halfway instead of heavy." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both semi-conservative and patchwork copying predict one halfway band after one division. A second division splits them: half-and-half makes equal halfway and light bands, whereas patchwork makes one band drifting toward light."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

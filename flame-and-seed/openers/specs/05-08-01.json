@@ -1,0 +1,150 @@
+{
+ "lesson": "05-08-01",
+ "kind": "biology (L05)",
+ "name": "IdliBatterOpener",
+ "motif": "rising-batter",
+ "lighting": "day",
+ "question": "How did the batter rise all night without air?",
+ "hook": "A bowl of batter swells overnight into a foam of bubbles.",
+ "alt": "A kitchen utility corner in the morning, a plain cement platform by a whitewashed wall.",
+ "aria": "Opening film. At night a steel bowl of batter stands on the kitchen counter, shut with a plate on top. Small bubbles prick the surface of the batter. It swells up over the rim and lifts the plate. Morning light comes in on a bowl of foam. Ajji leans in. The question appears: How did the batter rise all night without air?",
+ "backdropFrom": "media/L04-02-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A narrow Indian kitchen utility corner in the morning, a whitewashed wall with a small high window on the left, a tiled floor line below. A plain cement platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, brick red, tile blue, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a bowl of batter in the dark"
+  ],
+  [
+   1.0,
+   "bubbles rise"
+  ],
+  [
+   3.0,
+   "the batter swells over the rim"
+  ],
+  [
+   4.5,
+   "morning light"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "bowl",
+   [
+    672,
+    408
+   ],
+   {
+    "w": 360,
+    "deep": 110,
+    "tone": "lite"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    672,
+    428
+   ],
+   {
+    "t0": 1.0,
+    "dur": 4.0,
+    "n": 16,
+    "r": 8,
+    "rise": 90,
+    "w": 200,
+    "tone": "lite"
+   }
+  ],
+  [
+   "foam",
+   [
+    672,
+    378
+   ],
+   {
+    "t0": 1.5,
+    "grow": 3.0,
+    "w": 250,
+    "up": 100,
+    "spill": 20
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    338
+   ],
+   {
+    "t0": 5.8,
+    "r": 170,
+    "tone": "lite"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   388,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   393,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.45
+  ],
+  [
+   4.5,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": -62,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

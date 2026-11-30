@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-01-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-01-02/blk-l05-01-02-s01.md",
+  "image": {
+    "src": "media/L05-01-02/blk-l05-01-02-s01.jpg",
+    "alt": "A brass lens over a root tip revealing tiny stacked box-like cells, like bricks, with a seventeenth-century scientist looking at cork in an inset."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "boxes-says-kabir": {
+        "x": 0.444,
+        "y": 0.402,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "robert-hooke-said": {
+        "x": 0.444,
+        "y": 0,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

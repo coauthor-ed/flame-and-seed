@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0605-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "alternative-splicing-multiplies-proteome",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A rice plant has more genes than a human. What decides how many protein types an organism can build?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only the total count of genes" },
+      "isCorrect": false,
+      "misconception": "one-gene-one-protein-only",
+      "feedback": { "en": "One gene can be spliced in several ways, so twenty thousand human genes produce over a hundred thousand proteins. Gene count alone does not fix protein variety." },
+      "probe": { "en": "In the lesson, how did the number of human genes compare with the number of human proteins, and what could explain that gap?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Which amino acids are eaten" },
+      "isCorrect": false,
+      "feedback": { "en": "Amino acids are the twenty kinds of beads used to build chains; they do not decide how many distinct recipes a genome can spell." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "How many introns get thrown out" },
+      "isCorrect": false,
+      "feedback": { "en": "Introns are removed and thrown away from every finished mRNA. What multiplies protein types is which exons are kept and joined." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "How exons are spliced together" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Different exon sets build new proteins because introns are translated in the cell." },
+      "feedback": { "en": "Introns are cut out and thrown away before export; only the chosen exons reach the ribosome to be translated." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Splicing one gene in several ways builds extra proteins because each exon holds its own promoter." },
+      "feedback": { "en": "A single gene shares one promoter; different proteins come from alternative splicing of the RNA copy, not separate promoters on every exon." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Keeping different exon sets from one gene lets each gene produce several distinct folds." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Most human genes can be spliced in more than one way, keeping different combinations of exons. That alternative splicing lets roughly twenty thousand genes make over a hundred thousand proteins."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

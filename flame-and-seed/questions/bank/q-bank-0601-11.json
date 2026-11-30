@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0601-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "scale-forces-eukaryotes-to-spool-dna",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A human cell winds its DNA onto protein spools, whereas a bacterium keeps one simple loop. What forces humans to spool?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bacteria hold no recipes at all" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A bacterium also carries genes on its DNA loop to build its proteins; it simply has far less DNA than a human cell."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Human DNA has twenty bead types" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "All DNA uses four nucleotide letters, not twenty amino-acid beads. Human cells spool DNA because of its huge two-metre length."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Human DNA is two metres long" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Spools help DNA run cell work" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": {
+        "en": "DNA does not run cell work at all; proteins do the work. Spooling packs two metres of DNA neatly so genes stay accessible."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A human cell must pack two metres of DNA across forty-six chromosomes into a nucleus five micrometres wide, whereas a bacterium has just one small loop."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

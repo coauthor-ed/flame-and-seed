@@ -1,0 +1,14 @@
+{
+  "id": "blk-l04-05-03-g01",
+  "type": "mini-game@1",
+  "src": "simulations/L04-05-03/FoldItGridScene-challenge.js",
+  "objective": {
+    "en": "Fold the chain until every oily bead is inside the fold and touching another oily bead."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

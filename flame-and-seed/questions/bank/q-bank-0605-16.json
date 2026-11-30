@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0605-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "bacterium-vs-normal-vs-mis-spliced-plant-cell",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Compare a bacterium, a normal plant cell, and a plant cell whose splicing machine cuts one letter too early. Predict Yes or No for each step."
+  },
+  "columns": [
+    {
+      "id": "bact",
+      "label": { "en": "Bacterium" },
+      "note": { "en": "No nuclear wall and essentially no introns; DNA and ribosomes share one room." }
+    },
+    {
+      "id": "normal-plant",
+      "label": { "en": "Normal plant cell" },
+      "note": { "en": "DNA sits inside a nuclear envelope; introns are cut cleanly at GU and AG signs." }
+    },
+    {
+      "id": "bad-splice",
+      "label": { "en": "Plant cell with 1-letter-off splice" },
+      "note": { "en": "DNA sits inside a nuclear envelope; splicing cuts one intron one letter too early." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Ribosomes translate the mRNA while the copyist is still writing it" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A splicing machine cuts introns out inside a nucleus before export" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The cell finishes the first protein in about a minute" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "The ribosome builds the intended full-length working protein" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "bact": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "yes" },
+    "normal-plant": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" },
+    "bad-splice": { "r1": "no", "r2": "yes", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "bact": { "en": "With no nucleus and no introns, ribosomes read the message while copying runs, finishing a working protein in about a minute without splicing." },
+    "normal-plant": { "en": "The plant cell splices introns cleanly inside the nucleus before export, taking several extra minutes to yield the full working protein." },
+    "bad-splice": { "en": "The nucleus still separates rooms and splices before export, but cutting one letter early shifts the reading frame so the chain stops short and fails." }
+  },
+  "explanation": {
+    "en": "Bacteria couple copying and reading for speed with no splicing, while plant cells trade minutes for nuclear splicing. If that splice lands even one letter off target, the frameshift ruins the protein."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

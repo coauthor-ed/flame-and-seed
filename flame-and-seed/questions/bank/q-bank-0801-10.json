@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0801-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-chromosomes-wind-into-short-rods",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Before the nuclear envelope dissolves for mitosis, why does each long DNA chromosome wind tightly into a short rod?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "To copy its letters faster" },
+      "isCorrect": false,
+      "feedback": { "en": "DNA copying already finished before mitosis begins. Winding turns long, delicate threads into compact rods so they can be pulled apart cleanly." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "To shrink the cell in half" },
+      "isCorrect": false,
+      "feedback": { "en": "Winding compacts the chromosomes themselves, not the whole cell. Compact rods can be separated to opposite ends without breaking or tangling." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "To hide errors from repair" },
+      "isCorrect": false,
+      "feedback": { "en": "Repair patrols check finished helices after copying, not by hiding wound-up rods. Winding keeps long DNA threads from tangling as they move." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "To move without tangling" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Unwound DNA threads are metres long and would tangle or snap when pulled apart. Winding each copied chromosome tightly into a short rod lets protein threads haul one copy to each end cleanly."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,116 @@
+{
+ "lesson": "08-05-06",
+ "kind": "biology (L05)",
+ "name": "RnaWorldOpener",
+ "motif": "self-copy",
+ "lighting": "dusk",
+ "question": "What is the smallest thing that can copy itself?",
+ "hook": "A short strand picks beads from the pool and peels off a copy of itself.",
+ "alt": "A steaming volcanic pool shore at dawn, a flat dark rock shelf across the width.",
+ "aria": "Opening film. Over the dark rock shelf by a steaming pool floats a short strand of four orange beads. Loose blue beads drift in from the pool and stick beside them one by one, then join up into a second strand. The new strand peels away and floats beside the first. Then loose beads start gathering on both strands. Kabir kneels to look. The question appears: What is the smallest thing that can copy itself?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A hazy orange dawn sky over a barren young Earth, with the faint disc of a large sun low at the right. Steam rises from a shallow warm pool in the middle distance and black volcanic hills line the horizon. In the foreground a flat dark volcanic rock shelf beside the pool, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of rough black basalt with orange-lit edges. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: volcanic black, ember orange, steam white, hazy rose. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-kneel-look"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a steaming pool and a short strand"
+  ],
+  [
+   1.4,
+   "loose beads stick to it"
+  ],
+  [
+   3.4,
+   "the new strand peels away"
+  ],
+  [
+   4.0,
+   "two strands side by side"
+  ],
+  [
+   4.8,
+   "Kabir slides in, kneeling"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "steam",
+   [
+    450,
+    528
+   ],
+   {
+    "t0": 0.4,
+    "t1": 6.0,
+    "n": 5,
+    "rise": 140,
+    "w": 140
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    428
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-kneel-look",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a short strand of four beads (warm, r 14) at [672,470]; from 1.4 s loose lite beads from the pool stick to it one by one; at 3.4 s the new strand (lite) peels away and the two strands stand side by side",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   453,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.2
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

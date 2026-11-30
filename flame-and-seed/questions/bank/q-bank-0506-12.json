@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0506-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "broken-step-stalls-pathway",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Halfway down glycolysis, one enzyme stops working. Glucose is still plentiful. What happens to the pipeline?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pieces pile up; it stalls" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Runs on while glucose lasts" },
+      "isCorrect": false,
+      "misconception": "pathway-stops-only-without-fuel",
+      "feedback": { "en": "Each step needs its own enzyme. With one broken, pieces pile up before it and nothing comes out after it, however much glucose is left." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Skips that step and goes on" },
+      "isCorrect": false,
+      "feedback": { "en": "Each enzyme fits only its own step. The others cannot do its job, so no piece gets past the broken one." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Switches to needing oxygen" },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": { "en": "Glycolysis never uses oxygen, so oxygen cannot carry a piece past a broken enzyme." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A piece moves on only when the next enzyme takes it, and a broken enzyme takes nothing." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A pipeline stops only when its fuel runs out." },
+      "feedback": { "en": "Fuel is only one need. A broken step stops a pipeline too, with fuel to spare." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The other enzymes can share the broken one's work." },
+      "feedback": { "en": "Each enzyme fits one step, like a key fits one lock. The others cannot take its place." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A pathway flows only while every step passes its product to the next. Break one enzyme and the pieces before it pile up, while the steps after it get nothing, however much glucose there is."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0306-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "seed-vs-flame-same-valley-different-hump",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A sprouting moong seed breaks down sugar with oxygen at room temperature, while a kitchen flame burns sugar at high heat. Both turn sugar and oxygen into carbon dioxide and water. How do the seed's catalysts change the reaction compared with burning it in a flame?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They get used up one by one as extra fuel so the sprouting seed can break down sugar without a match." },
+      "isCorrect": false,
+      "misconception": "catalyst-is-consumed",
+      "feedback": { "en": "Catalysts are not fuel and are not consumed in the reaction. Like the grated potato in peroxide, each catalyst comes out unchanged and works again." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They push the products lower on the Hill so the seed gets more total energy from each sugar molecule than a flame." },
+      "isCorrect": false,
+      "misconception": "catalyst-changes-energy-or-yield",
+      "feedback": { "en": "No catalyst can move the product valley, or a cycle would create energy from nowhere. The seed and the flame have the exact same total energy drop." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They offer lower-hump paths so the same reaction runs at room temperature with the exact same total energy drop." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "They heat tiny pockets inside the seed to flame heat so sugar and oxygen molecules can jump the high hump." },
+      "isCorrect": false,
+      "feedback": { "en": "A flame temperature would cook and kill the seed. The seed runs the reaction at room temperature by lowering the hump, not by raising the heat." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The seed and the flame run the same downhill reaction with the same total energy drop. The seed's catalysts lower the activation-energy humps so collisions can cross at room temperature instead of flame heat."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-l08-06-01-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir groups the whale with the fish, \"because it swims and has fins\". The board files it in the scaled box. What does it mark, and what else is wrong with Kabir's evidence?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One thing: the whale has no scales. And the board is only asking about tags. What it inherited runs deeper than that: lungs, milk, warm blood, a hand's bones inside the flipper, and a tail that moves up and down like a running mammal's spine, not side to side like a fish's. One way of life says fish; a whole inheritance says mammal."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "None; whales are fish."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The board marks one: no scales. And everything the whale inherited, from bones to milk, is a mammal's. Swimming is what it does, not what it is."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only the milk."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The one tag the board marks is scales, not milk, and it marks only tags. What the whale inherited runs deeper than any tag: the flipper's five fingers, the lungs, the blood, the spine."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The whale is its own group."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its DNA, from tomorrow's lesson, sits it next to hippos. It has a place on the tree, and it is not among the fish."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Ask of every feature: inherited from an ancestor, or shaped by a way of life? Fins and a streamlined body are the second kind and turn up in fish, whales and penguins alike. Bones and milk are the first kind."
+  },
+  "hints": [],
+  "tags": [
+    "mod-08-06"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

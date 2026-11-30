@@ -1,0 +1,44 @@
+{
+  "id": "blk-l00-01-02-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L00-01-02/blk-l00-01-02-s07.md",
+  "image": {
+    "src": "media/L00-01-02/blk-l00-01-02-s07.jpg",
+    "alt": "A clay dahi pot receiving a spoonful of yesterday's curd, with a sprouting seed bowl and a lit diya standing beside them."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-smiles-and": {
+        "x": 0.218,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "but-notice-something": {
+        "x": 0.088,
+        "y": 0.308,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "the-flame-came": {
+        "x": 0.49,
+        "y": 0.43,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "write-that-in": {
+        "x": 0.1,
+        "y": 0.2,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

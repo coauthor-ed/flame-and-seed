@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0303-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "rusty-nail-gains-oxygen-mass",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A clean iron nail sits in damp air until coated in flaky rust. Compared with before, how does its mass compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Less: rust ate the iron away" },
+      "isCorrect": false,
+      "misconception": "rust-weighs-less",
+      "feedback": { "en": "Flaky rust looks weak, so iron seems eaten away, yet nothing vanished. Oxygen from the air joined the iron to make heavier iron oxide." },
+      "probe": { "en": "When steel wool burned into iron oxide, did the balance show that the wool got lighter or heavier?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same: only its look changed" },
+      "isCorrect": false,
+      "feedback": { "en": "Rusting is a chemical change, not just a colour change. New atoms from the air bonded with the iron, adding mass." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "More: oxygen joined the iron" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "More: water soaked into iron" },
+      "isCorrect": false,
+      "feedback": { "en": "Solid iron does not soak up water like a sponge. The extra mass comes from oxygen atoms chemically joining the iron to form rust, with some water tangled in." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Rust is iron joined to oxygen with some water tangled in, so the rusty nail holds the iron plus those added atoms." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen atoms weigh more than iron atoms, so swapping iron for oxygen makes the nail heavier." },
+      "feedback": { "en": "Oxygen does not replace the iron atoms, and an oxygen atom is actually lighter than an iron atom. The nail weighs more because oxygen joins onto the iron already there." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Flaky orange rust puffs up to take far more space than shiny iron, and anything bigger in size must weigh far more." },
+      "feedback": { "en": "Taking up more space does not add grams. The nail weighs more only because oxygen and water joined the iron." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Rust is iron joined with oxygen from the air, with some water tangled in. Because those added atoms have mass, the rusty nail weighs more than the clean nail did."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

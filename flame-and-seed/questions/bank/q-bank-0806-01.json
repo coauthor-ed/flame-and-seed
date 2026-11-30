@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0806-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "binomial-first-word-shows-shared-genus",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Two cats are named Panthera tigris and Panthera leo. What does sharing the first word mean?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both belong to the same species" },
+      "isCorrect": false,
+      "feedback": { "en": "In a two-word binomial name, the second word names the species. Tigers and lions are different species, so their second words differ." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both belong to the same genus" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both share the same habitat" },
+      "isCorrect": false,
+      "misconception": "classify-by-way-of-life",
+      "feedback": { "en": "Binomial names sort living things into nested groups by inheritance, not by where they live. Lions and tigers share a genus even in different habitats." },
+      "probe": { "en": "In Linnaeus's two-word names like Homo sapiens and Vigna radiata, what does each word tell you about the organism?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One descended from the other" },
+      "isCorrect": false,
+      "misconception": "descended-from-living-species",
+      "feedback": { "en": "Two living species in one genus are sister branches from an earlier shared ancestor, not parent and offspring." },
+      "whatIf": { "text": { "en": "Suppose one living cat descended directly from the other because they share a genus. Then one modern cat would be the ancestor, not a side branch. That does not happen: nested groups are branches splitting from shared earlier ancestors." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Two-word binomial names place the shared genus first and the species word second." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Matching first words show one genus because big cats that hunt alike share a genus." },
+      "feedback": { "en": "Hunting style is a way of life, not the rule for a genus. Shared inherited traits place both cats in one genus." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The first word names the genus, which groups animals that live in the same region." },
+      "feedback": { "en": "Binomial names group organisms by nested inherited features, not by region." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "In Linnaeus's binomial system, the first word is the genus and the second is the species. Sharing Panthera means both cats sit inside the same genus."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

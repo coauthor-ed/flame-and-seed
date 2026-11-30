@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0307-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "nonmetal-oxide-covalent-releases-h",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Ajji blows through a straw into plain water with cabbage indicator, and it turns reddish. Why does carbon dioxide make water acidic?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its oxide ion pulls H+ from H2O" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide is a covalent molecule, not an ionic lattice with free oxide ions, and pulling H+ from water makes a base rather than an acid." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Every oxide turns water acidic" },
+      "isCorrect": false,
+      "misconception": "all-oxides-act-the-same",
+      "feedback": { "en": "Metal oxides like chuna (calcium oxide) and magnesium oxide turn water basic, not acidic. Non-metal oxides like carbon dioxide join water and release H+ instead." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It joins water and frees H+" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Breath carries stomach acid out" },
+      "isCorrect": false,
+      "feedback": { "en": "Exhaled breath carries carbon dioxide gas from your lungs, not stomach acid. Carbon dioxide from a fire turns rainwater slightly acidic the exact same way." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Carbon is a non-metal, so carbon dioxide is a covalent molecule rather than an ionic lattice. In water it joins with a water molecule to form carbonic acid and lets a hydrogen ion (H+) go, turning cabbage indicator reddish."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

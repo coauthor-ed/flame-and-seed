@@ -1,0 +1,143 @@
+{
+ "lesson": "05-09-04",
+ "kind": "biology (L05)",
+ "name": "IsotopeOpener",
+ "motif": "heavy-atom",
+ "lighting": "night",
+ "question": "Does the oxygen come from water or carbon dioxide?",
+ "hook": "A marked atom in water leaves in a bubble; one in carbon dioxide stays behind.",
+ "alt": "A library reading table in the late afternoon, a plain table under a lamp.",
+ "aria": "Opening film. Two jars of water, each with a green sprig, stand on the library table under the lamp. In the left jar a water molecule carries a gold atom; in the right jar a carbon dioxide molecule carries one. Both sprigs give off bubbles. On the left the gold atom goes into the sprig and leaves again in a bubble that floats up out of the jar. On the right the gold atom goes into the sprig and stays there. Ajji watches. The question appears: Does the oxygen come from water or carbon dioxide?",
+ "backdropFrom": "media/L02-02-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian school library at late afternoon, tall shelves of plain book spines on the left and right, a standing lamp glowing at the far left. A plain long wooden reading table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, warm lamp yellow, cream, deep blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two jars, a gold dot in each"
+  ],
+  [
+   2.4,
+   "the gold dot in the water rises as a bubble"
+  ],
+  [
+   3.4,
+   "the gold dot in the gas stays"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "w",
+   [
+    470,
+    549
+   ],
+   {
+    "w": 130,
+    "h": 150,
+    "level": 0.7,
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "c",
+   [
+    874,
+    549
+   ],
+   {
+    "w": 130,
+    "h": 150,
+    "level": 0.7,
+    "tone": "lite"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    470,
+    497
+   ],
+   {
+    "t0": 2.4,
+    "dur": 2.4,
+    "n": 6,
+    "r": 8,
+    "rise": 80,
+    "w": 60,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    397
+   ],
+   {
+    "t0": 5.8,
+    "r": 210,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: in the left jar a three-ball shape (lite) with one gold ball; at 2.4 s the gold ball rises out as a bubble; in the right jar a three-ball shape with a gold ball stays still",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   427,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   432,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.1
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -3,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

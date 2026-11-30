@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0506-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "uncaught-fall-keeps-you-warm",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "You sit still in a cool room for an hour, yet your body stays near 37 degrees. Where does the warmth come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Warm air from your breathing" },
+      "isCorrect": false,
+      "misconception": "respiration-is-breathing",
+      "feedback": { "en": "Breathing only brings oxygen in and takes carbon dioxide out. The heat is made inside your cells, as glucose is broken down." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Outside heat; cells waste none" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": { "en": "The room is cool, so the warmth is not from outside. Cells catch only about a third of each fall as ATP; the rest leaves as heat." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra steps make extra heat" },
+      "isCorrect": false,
+      "misconception": "steps-make-more-energy",
+      "feedback": { "en": "Steps add no energy. They split the same fall into small pieces, so the heat comes out a little at a time." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mostly the uncaught energy" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Each step of glucose's fall is only partly caught as ATP. The uncaught part leaves as heat, a little at a time, and that keeps you warm. The ATP your cells spend later ends as heat too."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

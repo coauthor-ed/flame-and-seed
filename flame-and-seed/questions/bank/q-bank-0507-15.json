@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0507-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "closed-turbine-vs-oxygen-cutoff",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "A working mitochondrion has plentiful NADH. Trial 1 shuts the ATP synthase channel with oxygen plentiful. Trial 2 cuts off oxygen with the channel open. How do the proton dam and electron chain end up in each trial?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Trial 1 drains the dam while the chain stops, whereas Trial 2 fills the dam to the brim until oxygen use halts." },
+      "isCorrect": false,
+      "feedback": { "en": "That reverses the two trials. Closing the channel traps pumped protons so the dam fills until the chain stalls, whereas cutting oxygen halts pumping so protons drain through the open channel." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both trials keep making normal ATP because the Krebs cycle presses most ATP directly even when the turbine stops." },
+      "isCorrect": false,
+      "misconception": "krebs-makes-most-atp",
+      "feedback": { "en": "The Krebs cycle makes only two direct ATP per glucose; about twenty-six come from the turbine. Shutting the channel or draining the dam both stop ATP synthase." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Trial 1 keeps electrons flowing to oxygen because NADH and oxygen remain plentiful, while Trial 2 drains the dam." },
+      "isCorrect": false,
+      "misconception": "pathway-stops-only-without-fuel",
+      "feedback": { "en": "Even with plentiful NADH and oxygen, shutting the turbine channel fills the proton dam to the brim until the electron chain cannot push against it and stops." },
+      "whatIf": { "text": { "en": "Suppose the electron chain could only stop when NADH or oxygen ran out. Then shutting the turbine channel with plentiful NADH and oxygen would let electrons keep falling, yet the proton dam fills to the brim until back pressure stalls the chain." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Trial 1 fills the dam until back pressure stalls the chain, whereas Trial 2 stalls the chain so the dam drains." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Shutting the channel fills the dam by blocking oxygen at the outer wall. Cutting oxygen stops pumping, letting ions drain straight across the bilayer." },
+      "feedback": { "en": "Oxygen is not blocked at the outer wall; back pressure from the full dam stalls the chain, and in Trial 2 ions drain through the open turbine channel, not the lipid bilayer." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Trapping protons fills the dam because a shut turbine stops pressing new NADH. Cutting oxygen halts pumping, so remaining ions leave through the open channel." },
+      "feedback": { "en": "ATP synthase presses ATP from ADP and phosphate, not NADH. Shutting the channel stops the chain because the full proton dam prevents further pumping." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Shutting the channel traps pumped protons until back pressure stalls the chain. Cutting oxygen stops pumping, so remaining ions drain through the open turbine." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Shutting the ATP synthase channel traps pumped hydrogen ions in the gap until back pressure stalls the electron chain, stopping oxygen use and ATP. Cutting oxygen with the channel open halts pumping first, so remaining ions drain through the turbine until the dam empties."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

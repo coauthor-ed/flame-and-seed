@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0808-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "sealed-bottle-still-needs-outside-light",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A sealed glass bottle holds plants, snails, soil, water, and decomposers. What single input must still enter from outside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Light energy; it never cycles" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "New carbon atoms for the plants" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon atoms cycle between plants, snails, and decomposers inside the bottle, so none need to come in from outside." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fresh oxygen gas for the snails" },
+      "isCorrect": false,
+      "feedback": { "en": "Plants release oxygen as they build sugar, and the same atoms keep cycling in the bottle. No new oxygen has to come in." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing; decomposers recycle all" },
+      "isCorrect": false,
+      "misconception": "energy-cycles-in-webs",
+      "feedback": { "en": "Decomposers recycle atoms, not energy. Every step releases some energy as heat that leaves the bottle for good, so light must keep arriving." },
+      "whatIf": { "text": { "en": "Suppose decomposers recycled energy as well as atoms. Then a sealed bottle placed in a dark cupboard would thrive for months without sunlight, yet in the dark energy runs out and everything dies." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sunlight must enter daily because decomposers destroy half the carbon atoms in every dead leaf." },
+      "feedback": { "en": "Decomposers never destroy carbon atoms. They return them to the bottle as carbon dioxide, so atoms are not why light must enter." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Atoms cycle inside the bottle, whereas energy flows one way and leaves as heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Light energy is needed daily because snails cannot breathe plant oxygen in a sealed jar." },
+      "feedback": { "en": "Snails breathe the oxygen that plants release in the bottle just fine. Light is needed because energy leaves as heat and does not cycle." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Atoms cycle through plants, snails, and decomposers, but energy flows through and leaves as heat. A sealed bottle stays alive only while light keeps entering."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

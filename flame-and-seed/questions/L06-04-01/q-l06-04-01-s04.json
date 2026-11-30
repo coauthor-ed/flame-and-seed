@@ -1,0 +1,62 @@
+{
+  "id": "q-l06-04-01-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir asks why the code is \"nearly the same in every living thing\". What sets it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The charging enzymes' pockets. Every living thing inherited the same twenty enzymes, each one putting the same bead on every tRNA that reads for it. Change one and every protein in the cell would be spelt wrong at once."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A law of chemistry."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing about AAA resembles lysine. No enzyme ever reads a codon either: the pairing is held in an enzyme's two pockets, one for the bead and one for the part of the tRNA every tRNA for that bead shares. It could in principle be otherwise."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The ribosome decides."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ribosome checks codon against anticodon and takes whatever bead is on the hook. It does not know beads."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The DNA."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The tape spells codons, but nothing on the tape says which bead a codon means. That is set by which tRNA carries which bead, and the charging enzymes are what set it."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Find where the pairing is physically held. It is in twenty proteins' pockets, one enzyme per bead, each charging every tRNA that reads for that bead. The code is a set of shapes, inherited."
+  },
+  "hints": [],
+  "tags": [
+    "mod-06-04"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

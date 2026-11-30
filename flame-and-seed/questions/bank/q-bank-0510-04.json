@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-0510-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "no-rubisco-stalls-nadph-and-food-web",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In a sunlit garden, every green leaf loses RuBisCO while its thylakoid discs still receive plenty of light and water. How do the leaf's NADPH and ATP pools and the garden's animals respond?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Leaves still build glucose from soil minerals, so NADPH empties normally and garden animals survive."
+      },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Soil minerals do not supply the carbon for glucose. Nearly every carbon in plant food enters from the air through RuBisCO's pocket."
+      },
+      "probe": {
+        "en": "In van Helmont's five-year willow test, how did the change in the dry soil's mass compare with the huge mass the tree gained?"
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Oxygen from the sunlit discs turns directly into leaf sugar, so NADPH stays full and garden animals survive."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Oxygen released by splitting water escapes as gas and contains no carbon. Without carbon fixed by RuBisCO, leaves make no sugar and animals starve."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "NADPH and ATP keep emptying into heat while the five-carbon acceptor attaches carbon dioxide on its own."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Carbon dioxide cannot climb the reaction hump onto the acceptor without RuBisCO's pocket. With fixation stopped, NADPH and ATP are not spent."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose carbon dioxide bonded to the five-carbon acceptor without an enzyme pocket. Then removing RuBisCO would still let sugar form in sunlight. That does not happen: without the pocket, carbon dioxide drifts past the acceptor and no sugar is made."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "NADPH and ATP sit full and unused without carbon fixation, and animals starve as plant food runs out."
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Without RuBisCO, chloroplasts trap NADPH and ATP inside their membranes as waste, blocking animals from absorbing leaf minerals."
+      },
+      "feedback": {
+        "en": "Animals eat plant sugars and tissues, not leaf minerals blocked by carriers. NADPH and ATP sit unused simply because the cycle cannot fix carbon without RuBisCO."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Thylakoid discs keep filling NADPH and ATP, yet those coins stay trapped because leaves normally export them directly to feed animals."
+      },
+      "feedback": {
+        "en": "Leaves do not export ATP and NADPH to animals. Leaves spend those carriers inside the chloroplast to make sugars, which animals then eat."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Thylakoid discs keep filling NADPH and ATP in sunlight, but without RuBisCO the Calvin cycle cannot spend them or make plant food."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Light reactions keep filling NADPH and ATP, yet without RuBisCO carbon dioxide drifts past the acceptor and the Calvin cycle stalls. Because nearly all living things eat what leaves make, the garden's animals starve once plant stores run out."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

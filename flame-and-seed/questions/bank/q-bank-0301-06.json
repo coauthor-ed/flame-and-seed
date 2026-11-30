@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0301-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "unbalanced-breaks-mass-conservation",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Does H2 + O2 gives H2O match a sealed-bottle balance test?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: an oxygen atom vanishes" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: oxygen gas weighs zero" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Oxygen gas has real mass. Losing an oxygen atom would make a sealed bottle weigh less, so the unbalanced equation fails the balance test." },
+      "whatIf": { "text": { "en": "Suppose oxygen gas weighed nothing. Then losing an oxygen atom would not show up on a balance. That does not happen: Lavoisier's balance showed oxygen from air adds real grams to heated tin." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: gases cannot make liquid" },
+      "isCorrect": false,
+      "feedback": { "en": "Hydrogen and oxygen gases really do combine to form liquid water. The equation fails the balance test because an oxygen atom is missing, not because of the state change." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: burning always loses mass" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning only looks lighter when gas escapes into open air. Inside a sealed container, the total mass never drops, so the unbalanced equation fails." },
+      "probe": { "en": "When nimbu and soda fizzed, or when tin was heated inside a sealed jar, did the balance reading ever drop?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One oxygen atom disappears on paper, and only equations with equal total formulas on both sides work." },
+      "feedback": { "en": "Total molecule counts do not have to match: 2 H2 + O2 has three molecules on the left and two on the right. It is each element's atom count that must match." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Two oxygens enter but only one leaves, which claims mass vanished inside a sealed bottle." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "An oxygen atom vanishes because gases always leave a sealed bottle as water forms." },
+      "feedback": { "en": "Nothing can leave a sealed bottle. The unbalanced equation fails because atoms cannot disappear in real reactions." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "H2 + O2 giving H2O starts with two oxygen atoms and ends with one, which predicts a sealed bottle loses mass. Balancing an equation is conservation of mass written in symbols."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,135 @@
+{
+ "lesson": "05-07-05",
+ "kind": "biology (L05)",
+ "name": "SabotageOpener",
+ "motif": "spanner",
+ "lighting": "night",
+ "question": "What fails first when you break the powerhouse?",
+ "hook": "A spanner drops across the end of a rail and the beads pile up behind it.",
+ "alt": "An electronics repair stall at dusk, a plain steel bench, a row of plain battery boxes on a shelf at the far right.",
+ "aria": "Opening film. At night, gold beads run along a rail on the bench into a round lamp, and the lamp glows bright. A spanner drops across the rail near its end. The beads stop and pile up behind it, and the lamp fades to a dim glow. Kabir stands with hands on hips. The question appears: What fails first when you break the powerhouse?",
+ "backdropFrom": "media/L04-06-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian electronics repair stall at dusk, a shelf of plain grey battery boxes at the far right, a hanging bulb at the far left, a dim street outside. A plain steel repair bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, dusk blue, bulb yellow, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-hips"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "beads run along a rail, the lamp glows"
+  ],
+  [
+   3.4,
+   "a spanner drops across the end"
+  ],
+  [
+   3.8,
+   "the beads pile up, the lamp dims"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands on hips"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "e1",
+   [
+    400,
+    298
+   ],
+   [
+    940,
+    298
+   ],
+   {
+    "t0": 0.8,
+    "dur": 1.6,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "zip",
+   "e2",
+   [
+    400,
+    298
+   ],
+   [
+    940,
+    298
+   ],
+   {
+    "t0": 1.4,
+    "dur": 1.6,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    238
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-hips",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a rail at y 440 from x 400 to x 940 (lite), a round lamp (gold, r 22) at [940,340] that glows; at 3.4 s a spanner (a long rounded bar, glass tone) drops across the rail at x 900, the beads pile up behind it from 3.8 s and the lamp dims to alpha 0.3",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   320,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -142,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

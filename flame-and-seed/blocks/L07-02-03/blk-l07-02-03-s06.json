@@ -1,0 +1,32 @@
+{
+  "id": "blk-l07-02-03-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-02-03/blk-l07-02-03-s06.md",
+  "image": {
+    "src": "media/L07-02-03/blk-l07-02-03-s06.jpg",
+    "alt": "A bare nerve fibre wound with a blue helix on the left, a pale glial cell and a gap in the middle, and a myelin-wrapped fibre in white segments on the right."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-wave-reaches": {
+        "x": 0.126,
+        "y": 0.206,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "there-is-a": {
+        "x": 0.27,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

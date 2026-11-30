@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0303-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "electron-rule-vs-oxygen-rule-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Two rules for deciding whether a change is oxidation: the new electron-loss rule and the old oxygen-joining rule. For each test, fill in what each rule calls it. Notice which tests split the two rules."
+  },
+  "columns": [
+    {
+      "id": "electron-rule",
+      "label": { "en": "Electron-loss rule" },
+      "note": { "en": "Oxidation means an atom loses electrons." }
+    },
+    {
+      "id": "oxygen-rule",
+      "label": { "en": "Old oxygen rule" },
+      "note": { "en": "Oxidation means a substance joins with oxygen." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Iron steel wool is heated in air and turns into black iron oxide." },
+      "outcomes": ["oxidation", "not-oxidation"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Soft sodium metal burns in pure chlorine gas to form white salt." },
+      "outcomes": ["oxidation", "not-oxidation"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "An iron nail sits in blue copper sulphate and gets coated with pink copper." },
+      "outcomes": ["oxidation", "not-oxidation"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Dry sugar crystals are stirred into warm water until the liquid turns clear." },
+      "outcomes": ["oxidation", "not-oxidation"]
+    }
+  ],
+  "outcomes": [
+    { "id": "oxidation", "text": { "en": "Oxidation" } },
+    { "id": "not-oxidation", "text": { "en": "Not oxidation" } }
+  ],
+  "answers": {
+    "electron-rule": { "r1": "oxidation", "r2": "oxidation", "r3": "oxidation", "r4": "not-oxidation" },
+    "oxygen-rule": { "r1": "oxidation", "r2": "not-oxidation", "r3": "not-oxidation", "r4": "not-oxidation" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "electron-rule": { "en": "Iron loses electrons to oxygen in steel wool and to copper ions in solution, and sodium loses an electron to chlorine. All three are oxidation under the electron-loss rule. Stirring sugar into water moves no electrons, so it is not oxidation." },
+    "oxygen-rule": { "en": "The old rule calls heated steel wool oxidation because oxygen joins the iron, and rejects sugar dissolving. Yet it cannot call sodium in chlorine or iron in copper sulphate oxidation, even though the metal loses electrons in the exact same way." }
+  },
+  "explanation": {
+    "en": "Steel wool burning and sugar dissolving get the same label under both rules. Sodium in chlorine and iron in copper sulphate split the two rules, showing why losing electrons is the consistent definition."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

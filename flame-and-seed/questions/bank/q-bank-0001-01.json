@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0001-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "seven-signs-do-not-prove-life",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A grass fire takes in dry grass, needs air, spreads and starts new fires. What does this tell you about the seven signs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fire is alive while it burns" },
+      "isCorrect": false,
+      "misconception": "alive-means-seven-signs",
+      "feedback": { "en": "Passing a checklist of actions does not make a thing alive. A grass fire acts like the diya flame, and neither is a living thing." },
+      "probe": { "en": "Ajji's dry moong seed does none of the seven signs, yet it is alive. If doing the signs makes a thing alive, what does that make the seed?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The signs are always wrong" },
+      "isCorrect": false,
+      "feedback": { "en": "The seven signs are not always wrong, because most living things do show them. They just cannot decide what is alive on their own." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It fails the 'responds' sign" },
+      "isCorrect": false,
+      "feedback": { "en": "Under the loose checklist, a flame leaning in wind counts as responding, and fire spreads into fresh fuel. Even passing every sign does not prove life." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They do not prove life" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A non-living fire passes the list, so the list cannot prove life." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The seven signs only work for animals and never fit plants or flames." },
+      "feedback": { "en": "The signs do not fail just because plants or flames are involved. Even a living animal like a mule fails one sign while still being alive." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Seven signs are too few; adding an eighth sign would make the list work." },
+      "feedback": { "en": "Adding another action runs into the same trap, because a dry moong seed does none of them and is still alive." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A checklist of actions describes what most living things do, not what makes something alive. A grass fire passes the signs without being alive, so the list cannot prove life."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

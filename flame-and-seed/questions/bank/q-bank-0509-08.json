@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0509-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "fixed-rungs-hold-electron-for-capture",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In Kabir's design, a leaf has molecules with a smooth energy ladder instead of fixed rungs. It looks pitch black because it absorbs every photon of every colour, yet it produces zero sugar and heats up. Why do fixed rungs make a green leaf work better than this black one?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fixed rungs hold a lifted electron to be caught, whereas without rungs it slides straight into heat." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Fixed rungs warm the leaf to the exact temperature sugar needs, while a smooth ladder heats it too much." },
+      "isCorrect": false,
+      "misconception": "light-drives-reaction-by-heat",
+      "feedback": { "en": "Sugar-making is not driven by reaching a set temperature. Fixed rungs keep a lifted electron up long enough for another molecule to catch it instead of losing the lift as heat." },
+      "whatIf": { "text": { "en": "Suppose fixed rungs worked by gently warming the leaf. Then warming a dark leaf to that exact temperature would make sugar too, yet a warm dark leaf burns its stored sugar and dies." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fixed rungs hand photon energy straight to carbon dioxide, whereas a smooth ladder stops at the ring." },
+      "isCorrect": false,
+      "feedback": { "en": "Chlorophyll's fixed rungs do not hand energy straight to carbon dioxide. They hold a lifted electron at a high rung long enough for the next carrier to catch it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fixed rungs keep energy from vanishing in the ring, whereas a smooth ladder destroys photon energy." },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy is never destroyed in the black leaf; the absorbed photons turn into heat, which is why the black leaf gets hot." },
+      "probe": { "en": "In Book 1, when friction slowed a rolling marble on a track, what happened to the energy it seemed to lose?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Wide rungs cool the chlorophyll ring so lifted electrons slow down to be caught." },
+      "feedback": { "en": "Fixed rungs do not cool the chlorophyll ring. They hold lifted electrons at a high energy rung long enough for the next molecule to catch them." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Fixed rungs lock a lifted electron in place forever so it can never lose energy back as heat." },
+      "feedback": { "en": "The lifted electron does not stay locked forever. It pauses at the high rung just long enough to be passed on to the next molecule." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Gaps between rungs keep a lifted electron from sliding into heat before it is caught." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Without gaps between rungs, an excited electron slides smoothly back down and turns the photon's energy into heat before anything can catch it. Fixed rungs let a lifted electron pause long enough to be captured."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

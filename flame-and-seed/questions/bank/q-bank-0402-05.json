@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0402-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "isomers-differ-in-properties",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Straight C4H10 boils near zero degrees while branched C4H10 boils at minus twelve. Why do they differ?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each layout is another molecule" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same molecule just shifts shape" },
+      "isCorrect": false,
+      "misconception": "same-formula-means-same-molecule",
+      "feedback": { "en": "Straight and branched C4H10 cannot turn into each other just by bending. Their carbons are bonded in different connections, so they are two distinct molecules with different boiling points." },
+      "probe": { "en": "Straight and branched C4H10 share the exact same atoms, yet they boil twelve degrees apart. Look at which carbons are bonded to which in both structures: what actually changes between the two?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra branches drop its mass" },
+      "isCorrect": false,
+      "feedback": { "en": "Both molecules contain four carbons and ten hydrogens, so their mass is identical. Only the arrangement of bonds differs." },
+      "whatIf": { "text": { "en": "Suppose adding a branch made a C4H10 molecule weigh less than the straight one. Then the branched chain would have to hold fewer atoms. That does not happen: both molecules have the exact same four carbons and ten hydrogens, so their mass is identical." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Branched chains snap C-C bonds" },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": { "en": "Boiling neither straight nor branched C4H10 breaks carbon-carbon covalent bonds. Boiling only pulls whole molecules apart against dispersion forces." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Branched chains carry extra double bonds that straight chains lack." },
+      "feedback": { "en": "Both straight and branched C4H10 have only single bonds. What makes them different molecules is how their carbons are connected." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Changing the arrangement swaps some carbon atoms for lighter hydrogen atoms." },
+      "feedback": { "en": "Both molecules contain the exact same four carbons and ten hydrogens. No atom changes kind; only the connections change." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The atoms are joined in a different pattern, so the two structures are separate molecules with different boiling points." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Straight and branched C4H10 are isomers: same atoms, different connections. Because their atoms are linked differently, they are two distinct substances with different boiling points."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

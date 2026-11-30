@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0807-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "pink-leghaemoglobin-keeps-o2-off-nitrogenase",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Slice open a healthy moong root nodule and it looks pink inside. What job does that pink protein do there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Shields the enzyme from oxygen" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Brings extra oxygen to enzymes" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen poisons the nitrogen-fixing enzyme. The pink protein keeps free oxygen away from that enzyme." },
+      "whatIf": { "text": { "en": "Suppose the pink protein pumped extra oxygen onto the nitrogen-fixing enzyme. Then adding oxygen would help fixation run faster, yet oxygen poisons that enzyme and stops fixation." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Absorbs red light underground" },
+      "isCorrect": false,
+      "feedback": { "en": "Root nodules sit underground in the dark, not in sunlight. The pink protein handles oxygen, not light." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pulls sugar out of moist soil" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Soil holds water and minerals, not plant-made sugar. The plant builds sugar in green leaves and sends it down to the roots." },
+      "probe": { "en": "Where does a green moong plant actually build its sugar, and which way does sugar move between plant and root bacteria?" }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen poisons the nitrogen-fixing enzyme, so the pink protein keeps oxygen away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Keeping oxygen off the enzyme works only because rhizobia never use ATP coins." },
+      "feedback": { "en": "Rhizobia spend a large amount of ATP to break nitrogen's triple bond. The pink protein protects the enzyme from oxygen poisoning." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Shielding the enzyme from oxygen allows the root nodule to pull finished sugar from soil." },
+      "feedback": { "en": "Moong makes its own sugar in green leaves and sends it to the nodules; roots do not pull sugar from soil." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The nitrogen-fixing enzyme is poisoned by oxygen. The pink protein inside a moong nodule binds oxygen and keeps it off that enzyme so fixation can continue."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

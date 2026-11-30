@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0403-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "two-watery-ends-cannot-lift-grease",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Kabir tries to wash a greasy plate using a molecule with two water-loving ends and no oily tail. What happens to the grease?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It stays stuck on the plate" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It breaks down and washes off" },
+      "isCorrect": false,
+      "misconception": "soap-destroys-grease",
+      "feedback": { "en": "Neither real soap nor a two-watery-ends molecule chemically destroys grease. Without an oily tail, this molecule dissolves in water and ignores the grease." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It lifts off inside micelles" },
+      "isCorrect": false,
+      "feedback": { "en": "Forming a micelle around grease requires an oily tail that burrows into the grease drop. A molecule with two water-loving ends dissolves in water and leaves the grease untouched." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It swells into a bigger blob" },
+      "isCorrect": false,
+      "feedback": { "en": "Swelling into a bigger greasy blob happens with a two-oily-ends molecule, which water squeezes into the grease. A two-watery-ends molecule simply dissolves in water and ignores the grease." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A molecule with two water-loving ends simply dissolves in water and has no oily tail to burrow into the grease. Cleaning requires a molecule with both worlds: an oily tail to enter the grease and a charged head to stay in water."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

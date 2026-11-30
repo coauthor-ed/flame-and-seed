@@ -1,0 +1,26 @@
+{
+  "id": "blk-l03-06-05-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-06-05/blk-l03-06-05-s06.md",
+  "image": {
+    "src": "media/L03-06-05/blk-l03-06-05-s06.jpg",
+    "alt": "A spread blue ink cloud in a jug that will not gather back, beside a burned-down lamp, with a one-way door drawn between two rooms."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-drops-the": {
+        "x": 0.188,
+        "y": 0.088,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

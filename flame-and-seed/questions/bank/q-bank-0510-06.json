@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0510-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "three-turns-for-one-g3p",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Why must the Calvin cycle turn three times just to export one three-carbon G3P without shrinking the leaf's acceptor pool?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One G3P needs three ATP rounds" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Three turns are about counting carbons, not charging ATP. Exporting one three-carbon G3P without losing acceptors requires three new carbons from air."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "RuBisCO needs three CO2 at once" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "RuBisCO binds one carbon dioxide per turn, not three at once. Three turns are needed so three separate single carbons add up to one exported G3P."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Two carbons leave as waste gas" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Calvin cycle takes carbon dioxide in rather than releasing it as waste. It takes three turns because each turn adds just one carbon from the air."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One turn adds only one carbon" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Each turn brings in one carbon dioxide, adding just one new carbon while the five carbons of the acceptor stay as working capital. After three turns, fifteen carbons rebuild three acceptors and one three-carbon G3P leaves as profit."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

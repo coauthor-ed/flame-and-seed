@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0303-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "submerged-vs-waterline-nail",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "One iron nail sits fully under still water; another sits half in, half out. Why does the half-wet nail rust far more?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both water and air reach it" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dry air alone rusts iron most" },
+      "isCorrect": false,
+      "misconception": "rust-needs-only-oxygen",
+      "feedback": { "en": "Iron needs both oxygen and water together to rust. In the four-nail test, the nail kept in dry air barely rusted at all." },
+      "probe": { "en": "In the four-nail test, did the nail left in dry air rust faster than the half-wet nail, or barely at all?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Still water washes rust away" },
+      "isCorrect": false,
+      "feedback": { "en": "Still water does not wash rust off iron. The submerged nail rusted less because oxygen crosses still water slowly." },
+      "whatIf": { "text": { "en": "Suppose still water simply washed rust off iron as it formed. Then a nail sitting in salt water would stay bright too. It does not: the salt-water nail rusted the most and the fastest." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No oxygen can enter water" },
+      "isCorrect": false,
+      "feedback": { "en": "A little oxygen does cross into still water, which is why the fully submerged nail still formed a little rust." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water dissolves the iron first, and open air just dries the wet surface so orange flakes appear right away." },
+      "feedback": { "en": "Air does not merely dry the nail; oxygen from the air actually joins the iron to build iron oxide." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Rust needs water and oxygen together, and oxygen reaches wet iron much faster from air than through water." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water and air together warm the iron up enough to start the metal burning slowly into orange ash." },
+      "feedback": { "en": "Rusting does not need a jump in temperature; the half-wet nail stays at the same room temperature as the submerged nail." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Rusting needs both oxygen and water at the same spot on the iron. Oxygen crosses still water slowly, so the half-wet nail gets far more oxygen where wet metal meets the air."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

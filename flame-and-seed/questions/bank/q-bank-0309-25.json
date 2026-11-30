@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0309-25",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "burned-vs-eaten-peanut-same-energy",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "One peanut burns in a minute, and an identical peanut is eaten over a day. How do their total energy drops compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Burning gives more: runs faster" },
+      "isCorrect": false,
+      "misconception": "faster-burn-means-more-energy",
+      "feedback": { "en": "Speed changes how quickly the energy comes out, not the total size of the drop. Both peanuts react the same fuel with oxygen to release about 24 kilojoules." },
+      "whatIf": { "text": { "en": "Suppose running faster released more total energy from the same store. Then warming a lemon jar on the stove would let it deliver more total energy than a cool matching jar. That does not happen: the warm jar drains sooner and gives the same total." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both are equal: same reaction" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Eating gives more: adds work" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Doing work inside the body does not add extra energy on top of the fuel's drop. Eaten or burned, the peanut releases the same total of about 24 kilojoules." },
+      "probe": { "en": "When the Lens placed the burned peanut's readings beside the eaten peanut's readings, how did their starting fuel, final products, and total kilojoules compare?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flames give less: heat vanishes" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Heat does not vanish when a peanut burns. The water and surrounding air absorb the full 24 kilojoules from the flame." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Both peanuts have the same mass, and any two equal masses give equal energy." },
+      "feedback": { "en": "Equal mass alone does not guarantee equal energy: a gram of water gives zero fuel energy. The drops match because both peanuts undergo the same chemical reaction." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Both give equal total energy because the body also runs a short circuit that turns every bit of food into warmth." },
+      "feedback": { "en": "The body is not a short circuit: part of the eaten peanut's 24 kilojoules leaves as mechanical work, not only warmth." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Both react the same fuel with oxygen, turning carbon and hydrogen into the same products with the same energy drop." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Burning and eating react the same peanut fuel with oxygen, turning its carbon and hydrogen into carbon dioxide and water for the same total of about 24 kilojoules. The body catches part of that drop as work instead of turning all of it into heat."
+  },
+  "hints": [],
+  "tags": ["mod-03-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

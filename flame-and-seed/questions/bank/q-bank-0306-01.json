@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0306-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "flour-dust-surface-area-rate",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A sack of flour barely burns, yet a cloud of fine flour dust can explode. Why is dust so much faster?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Far more flour touches the air" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Crushing adds extra fuel energy" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Crushing a solid only breaks it into smaller bits; it creates no extra fuel energy. The jump in speed comes from exposing far more surface to air collisions." },
+      "whatIf": { "text": { "en": "Suppose crushing a solid created extra energy inside the flour. Then crushing any lump would give out more energy than went into it. That does not happen: crushing only exposes more surface area." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Every bump in dust must react" },
+      "isCorrect": false,
+      "misconception": "every-collision-reacts",
+      "feedback": { "en": "Even in a fine dust cloud, most collisions between flour and oxygen still bounce off. The reaction speeds up because far more collisions happen per second on the huge surface." },
+      "probe": { "en": "In Kabir's world where every collision counted, what happened to shelf milk, diya oil and the dry seed even at room temperature?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Powder weighs less than a lump" },
+      "isCorrect": false,
+      "feedback": { "en": "Breaking a lump into powder does not change the total mass of flour, and less mass would not make burning explosive. Exposing the buried inside to oxygen is what raises the rate." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Particles inside a sack cannot be hit by oxygen, whereas fine grains expose almost every bit." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Touching more air warms each grain of flour up to flame heat even before any match comes near it." },
+      "feedback": { "en": "Sitting in air does not heat flour up. Extra surface speeds up burning only because oxygen collides with far more flour particles per second." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Air pulls each tiny grain apart into separate gases on contact, so the flour disappears before it burns." },
+      "feedback": { "en": "Flour dust stays solid grains in air. It burns rapidly because oxygen can strike the huge total surface of all those grains at once." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Reactions happen only where colliding particles meet. Inside a sack, most flour is buried away from oxygen, whereas a fine dust cloud exposes almost every bit of flour so collisions per second jump sharply."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

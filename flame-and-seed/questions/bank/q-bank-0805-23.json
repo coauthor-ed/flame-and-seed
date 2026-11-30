@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0805-23",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "selection-among-copiers",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A warm pool holds many RNA copiers, each copying with a few errors. After many rounds, which copiers become most common?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "None; selection needs a cell" },
+      "isCorrect": false,
+      "misconception": "all-parts-at-once",
+      "feedback": { "en": "Selection needs only things that copy with some variation. A pool of copiers has both, with or without a wall around it." },
+      "whatIf": { "text": { "en": "Suppose selection could act only inside a cell. Then a pool of loose RNA copiers would stay the same, round after round. It does not: in the copier pool, the faster folds came to dominate with no wall around them." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The biggest, longest strands" },
+      "isCorrect": false,
+      "feedback": { "en": "Size alone does not win; a long strand takes longer to copy. What spreads is whatever leaves the most good copies each round." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The faster, more accurate ones" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "None; errors only spoil copies" },
+      "isCorrect": false,
+      "misconception": "mutations-always-harmful",
+      "feedback": { "en": "Errors are what make the copiers differ. Now and then one makes a better copier, and that one spreads." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A copier that copies more leaves more copies of itself behind." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Molecules aim to improve themselves." },
+      "feedback": { "en": "A strand has no aim. Faster copiers win only because they make more copies." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every error makes a copier worse." },
+      "feedback": { "en": "Many errors spoil a copy, but now and then one makes a better copier, and that one spreads." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Copying errors make the copiers differ, and the ones that copy faster or better leave more copies. Selection can run on molecules, with no cell needed."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

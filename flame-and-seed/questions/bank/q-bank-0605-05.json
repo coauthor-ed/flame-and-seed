@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0605-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "boundary-markers-guide-exact-cuts",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Introns differ wildly in length across a gene. How does the splicing machine cut each intron out to the exact letter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It reads GU and AG edge signs" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It trims every hundredth letter" },
+      "isCorrect": false,
+      "feedback": { "en": "Because introns vary widely in length, cutting at a fixed letter count would cut inside exons or leave intron letters behind." },
+      "probe": { "en": "If introns in a human gene can be much longer or shorter than exons, what happens if you cut every hundred letters blindly?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It cuts only when ribosomes ask" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribosomes stay outside the nuclear envelope and never see RNA that still holds introns. Splicing finishes inside the nucleus before export." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It waits for the tail to cut" },
+      "isCorrect": false,
+      "feedback": { "en": "The tail of A's is added to the back end after splicing to protect the message and set its lifespan; it does not cut introns." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Matching GU and AG marks the cuts because ribosomes read the raw RNA inside pores." },
+      "feedback": { "en": "GU and AG do mark the cuts, but ribosomes stay outside the nucleus and never read raw RNA inside pores." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Matching GU at the front and AG at the back locates each intron's exact join in the RNA." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Reading GU and AG marks the cuts because the tail of A's pulls the exons together." },
+      "feedback": { "en": "The splicing machine of small RNAs and proteins loops each intron out; the tail of A's is added afterward." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Almost all introns have GU at their front boundary and AG at their back boundary. The splicing machine reads those short edge signs, with other nearby signals, so it cuts each intron out to the exact letter."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

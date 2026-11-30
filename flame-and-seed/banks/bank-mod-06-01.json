@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-06-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VI.1 Which molecule holds the instructions? - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0601-01.json", "type": "mcq-single@2", "topicId": "live-smooth-progeny-rules-out-toxin", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-01-01.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-02.json", "type": "mcq-single@2", "topicId": "heat-survival-rules-out-folded-protein", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-01-01.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-03.json", "type": "mcq-single@2", "topicId": "avery-dnase-stops-transformation", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-01-01.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-04.json", "type": "mcq-single@2", "topicId": "four-letters-still-spell-endless-recipes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-06-01-01.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-05.json", "type": "mcq-single@2", "topicId": "sulphur-labels-protein-not-dna", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-01-02.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-06.json", "type": "mcq-single@2", "topicId": "blender-knocks-empty-coats-off", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-01-02.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-07.json", "type": "mcq-single@2", "topicId": "progeny-phosphorus-links-dna-to-recipe", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-01-02.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-08.json", "type": "sequence-order@1", "topicId": "hershey-chase-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-06-01-02.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-09.json", "type": "mcq-single@2", "topicId": "ordered-spooling-allows-selective-unwinding", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-01-03.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-10.json", "type": "mcq-single@2", "topicId": "most-human-dna-lies-between-genes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-01-03.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-11.json", "type": "mcq-single@2", "topicId": "scale-forces-eukaryotes-to-spool-dna", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-01-03.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-12.json", "type": "mcq-single@2", "topicId": "gene-is-bead-recipe-not-trait-drawing", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-06-01-03.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-13.json", "type": "mcq-single@2", "topicId": "copyability-by-pairing-beats-alphabet-richness", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-01-04.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-14.json", "type": "mcq-single@2", "topicId": "dna-lacks-hydroxyl-so-dry-seeds-last", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-01-04.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-15.json", "type": "mcq-single@2", "topicId": "protein-tape-fails-copying-and-stability", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-01-04.json", "chapterId": "flame-and-seed/mod-06-01"},
+    {"ref": "questions/bank/q-bank-0601-16.json", "type": "predict-grid@1", "topicId": "dna-vs-protein-tape-world-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-06-01-04.json", "chapterId": "flame-and-seed/mod-06-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

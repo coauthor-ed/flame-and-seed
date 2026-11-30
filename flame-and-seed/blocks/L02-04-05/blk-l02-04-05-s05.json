@@ -1,0 +1,44 @@
+{
+  "id": "blk-l02-04-05-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-04-05/blk-l02-04-05-s05.md",
+  "image": {
+    "src": "media/L02-04-05/blk-l02-04-05-s05.jpg",
+    "alt": "An open fridge with a jug of milk that has turned, a grandmother pointing at it, a boy holding two mangoes."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "ajji-is-not": {
+        "x": 0.138,
+        "y": 0.088,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "does": {
+        "x": 0.444,
+        "y": 0.422,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "things-change-the": {
+        "x": 0.1,
+        "y": 0.1,
+        "w": 0.8,
+        "h": 0.8
+      },
+      "she-opens-the": {
+        "x": 0,
+        "y": 0.106,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

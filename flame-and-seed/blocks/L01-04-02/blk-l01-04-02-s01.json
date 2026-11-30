@@ -1,0 +1,50 @@
+{
+  "id": "blk-l01-04-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-04-02/blk-l01-04-02-s01.md",
+  "image": {
+    "src": "media/L01-04-02/blk-l01-04-02-s01.jpg",
+    "alt": "A boy imagining electricity as blue liquid flowing through a wire like water through a pipe, with a brass lens ready to look inside."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "then-what-flows": {
+        "x": 0.17,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "electricity": {
+        "x": 0.342,
+        "y": 0.172,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "and-through-the": {
+        "x": 0.31,
+        "y": 0,
+        "w": 0.5,
+        "h": 0.5
+      },
+      "kabir-frowns-electricity": {
+        "x": 0.318,
+        "y": 0.107,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "take-the-lens": {
+        "x": 0.186,
+        "y": 0.256,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

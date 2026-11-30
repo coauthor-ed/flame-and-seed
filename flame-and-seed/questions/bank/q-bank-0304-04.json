@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0304-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "sea-vs-sand-coastal-climate",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "At noon on a sunny beach, dry sand burns your bare feet while the shallow sea beside it feels cool. At midnight, the same sand feels cool while the sea still feels mild and warm. Why does the sea's temperature swing so much less than the sand's?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water's high specific heat capacity makes the sea warm slowly by day and cool slowly at night." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sunlight delivers far less heat energy to the shallow sea than to the beach sand right beside it." },
+      "isCorrect": false,
+      "misconception": "heat-and-temperature-same",
+      "feedback": { "en": "The same sun shines on the beach and the shallow water right beside it. The sand gets hotter because sand needs far less heat per gram to raise its temperature." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sea water has a higher specific heat capacity only because the ocean holds so much more water." },
+      "isCorrect": false,
+      "misconception": "specific-heat-changes-with-amount",
+      "feedback": { "en": "A large sea holds more total energy, yet even one gram of water has about five times the specific heat capacity of one gram of sand." },
+      "probe": { "en": "When you halved the amount of water in the two-cups sim, what happened to the energy needed per gram to warm water by one degree compared with sand?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cool night air pushes coldness into dry sand faster than coldness can sink into the sea water." },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Coldness is not a stuff that flows into sand. At night, heat leaves both surfaces, and sand's temperature drops much faster for each bit of heat lost." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water warms and cools slowly only because its specific heat capacity grows larger with the ocean's size." },
+      "feedback": { "en": "Specific heat capacity is a per-gram property of water itself, not of ocean size. One gram of water beats one gram of sand by five to one." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each gram of water needs about five times as much heat per degree as sand, keeping the sea steady." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water warms and cools slowly because liquid surfaces always reflect almost all sunlight off." },
+      "feedback": { "en": "Even when water and sand receive the same heat energy on a burner, water's temperature still rises about five times less per gram." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Water's specific heat capacity is about five times that of sand, so each gram of water needs far more heat to warm up by day and must lose far more heat to cool down at night."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

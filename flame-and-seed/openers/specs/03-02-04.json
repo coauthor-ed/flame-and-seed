@@ -1,0 +1,331 @@
+{
+ "lesson": "03-02-04",
+ "kind": "story-heavy (L03, also imageless)",
+ "name": "LaddooOpener",
+ "motif": "pour",
+ "lighting": "day",
+ "question": "Which jar runs out first, and why?",
+ "hook": "Three jars pour into the bowl, batch after batch, until one stops.",
+ "alt": "A bright kitchen counter in the morning, an open shelf above.",
+ "aria": "Opening film. In Ajji's kitchen three jars stand by a mixing bowl: gram flour, ghee and sugar. They pour into the bowl together, batch after batch, and each time the jars get lower. On the third batch the ghee jar sputters empty while the others still have plenty. Ajji and Kabir look on. The question appears: Which jar runs out first, and why?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian home kitchen in the morning, sunlight from a window on the left, an open wooden shelf high on the back wall with a few plain steel tins, a hanging ladle rack on the right. A plain light wooden kitchen counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sunny yellow, cream, light wood, steel. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stir",
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "needsCutouts": [
+  "ajji-stir",
+  "kabir-count-fingers"
+ ],
+ "beats": [
+  [
+   0.4,
+   "three jars: besan full, ghee low, sugar high"
+  ],
+  [
+   1.0,
+   "Ajji slides in"
+  ],
+  [
+   1.4,
+   "batch 1: all three pour"
+  ],
+  [
+   4.6,
+   "batch 3: the ghee stream thins and stops; its jar is empty"
+  ],
+  [
+   4.6,
+   "batch 3: ghee sputters empty"
+  ],
+  [
+   5.2,
+   "ring on the empty ghee jar"
+  ],
+  [
+   5.6,
+   "Kabir counts on his fingers"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "besan",
+   [
+    400,
+    392
+   ],
+   {
+    "w": 120,
+    "h": 170,
+    "tone": "gold",
+    "level": [
+     [
+      1.4,
+      0.95
+     ],
+     [
+      2.4,
+      0.8
+     ],
+     [
+      3.0,
+      0.8
+     ],
+     [
+      4.0,
+      0.65
+     ],
+     [
+      4.6,
+      0.65
+     ],
+     [
+      5.6,
+      0.5
+     ]
+    ]
+   }
+  ],
+  [
+   "vessel",
+   "ghee",
+   [
+    530,
+    392
+   ],
+   {
+    "w": 100,
+    "h": 140,
+    "tone": "warm",
+    "level": [
+     [
+      1.4,
+      0.62
+     ],
+     [
+      2.4,
+      0.42
+     ],
+     [
+      3.0,
+      0.42
+     ],
+     [
+      4.0,
+      0.22
+     ],
+     [
+      4.6,
+      0.22
+     ],
+     [
+      5.0,
+      0
+     ]
+    ]
+   }
+  ],
+  [
+   "vessel",
+   "sugar",
+   [
+    660,
+    392
+   ],
+   {
+    "w": 110,
+    "h": 160,
+    "tone": "lite",
+    "level": [
+     [
+      1.4,
+      0.9
+     ],
+     [
+      2.4,
+      0.78
+     ],
+     [
+      3.0,
+      0.78
+     ],
+     [
+      4.0,
+      0.66
+     ],
+     [
+      4.6,
+      0.66
+     ],
+     [
+      5.6,
+      0.54
+     ]
+    ]
+   }
+  ],
+  [
+   "bowl",
+   [
+    860,
+    322
+   ],
+   {
+    "w": 240,
+    "deep": 70,
+    "tone": "gold"
+   }
+  ],
+  [
+   "pour",
+   "p-besan",
+   [
+    430,
+    232
+   ],
+   [
+    820,
+    322
+   ],
+   {
+    "on": [
+     [
+      1.4,
+      2.4
+     ],
+     [
+      3.0,
+      4.0
+     ],
+     [
+      4.6,
+      5.6
+     ]
+    ],
+    "tone": "gold"
+   }
+  ],
+  [
+   "pour",
+   "p-ghee",
+   [
+    550,
+    262
+   ],
+   [
+    855,
+    322
+   ],
+   {
+    "on": [
+     [
+      1.4,
+      2.4
+     ],
+     [
+      3.0,
+      4.0
+     ],
+     [
+      4.6,
+      4.95
+     ]
+    ],
+    "tone": "warm",
+    "liquid": true
+   }
+  ],
+  [
+   "pour",
+   "p-sugar",
+   [
+    685,
+    242
+   ],
+   [
+    895,
+    322
+   ],
+   {
+    "on": [
+     [
+      1.4,
+      2.4
+     ],
+     [
+      3.0,
+      4.0
+     ],
+     [
+      4.6,
+      5.6
+     ]
+    ],
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    530,
+    320
+   ],
+   {
+    "t0": 5.1,
+    "r": 110,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stir",
+   "left",
+   {
+    "t": 1.0,
+    "h": 0.42
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "right",
+   {
+    "t": 5.6,
+    "h": 0.4
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   640,
+   340,
+   1.2
+  ],
+  [
+   5.0,
+   600,
+   340,
+   1.35
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10
+}

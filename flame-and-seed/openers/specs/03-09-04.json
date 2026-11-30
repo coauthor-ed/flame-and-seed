@@ -1,0 +1,97 @@
+{
+  "lesson": "03-09-04",
+  "name": "PushUpOpener",
+  "kind": "DET",
+  "motif": "push-uphill",
+  "lighting": "day",
+  "question": "Why does charging cost more than it gives back?",
+  "hook": "More goes into the climb than comes back down.",
+  "alt": "A playground slide platform in the morning, a plain flat platform.",
+  "aria": "Opening film. A marble is pushed up a slope step by step. Each time, some of it rolls back. Kabir pants with effort. The question appears: Why does charging cost more than it gives back?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school playground in the morning, a plain slide ramp on the left and a green field behind, a swing frame at the far right. A plain flat concrete platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: slide yellow, field green, concrete grey, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-hands-hips"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a marble at the bottom"
+    ],
+    [
+      1.5,
+      "pushed up"
+    ],
+    [
+      3.0,
+      "it rolls partly back"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        528
+      ],
+      {
+        "t0": 3.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-hands-hips",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a slope from [420,552] to [900,330] and a marble pushed from the bottom to the top between 1.5 s and 3.5 s, rolling back a little at 3.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 58
+}

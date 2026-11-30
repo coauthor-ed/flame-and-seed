@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-0101-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "sealed-jar-change-needs-opening",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A candle burns out inside a sealed jar on a balance. The jar cools, then someone opens the lid. When can the reading first change?"
+  },
+  "confidence": true,
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Only once the lid opens" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "While the candle burns" },
+      "isCorrect": false,
+      "misconception": "mass-lost-when-burning",
+      "feedback": { "en": "Burning does not destroy mass. In Ajji's sealed jar, the reading stayed the same all through the burn." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Never: gas weighs nothing" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Gas has mass. Once the lid is open, gases can move in or out, and the balance will show it." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "As the jar cools down" },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat has no mass, so losing it changes nothing on the balance. The jar is still sealed while it cools." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "While the jar is sealed, nothing gets in or out, so the reading cannot change, hot or cold. Only an open lid lets gases move, and gases have mass."
+  },
+  "hints": [],
+  "tags": ["mod-01-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

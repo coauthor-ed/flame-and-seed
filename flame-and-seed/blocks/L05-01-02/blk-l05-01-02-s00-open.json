@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-01-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-01-02/blk-l05-01-02-s00-open.md",
+  "image": {
+    "src": "media/L01-04-02/open-bg.jpg",
+    "alt": "A sunny study desk by a window in the late morning, a plain desk top across."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-01-02/LensRootOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

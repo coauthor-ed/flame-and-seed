@@ -1,0 +1,41 @@
+{
+  "id": "bank-mod-05-07",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.7 Respiration II: the powerhouse - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0507-01.json", "type": "mcq-single@2", "topicId": "nested-membranes-make-three-spaces", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-07-01.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-02.json", "type": "mcq-single@2", "topicId": "tight-inner-wall-needs-carrier", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-07-01.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-03.json", "type": "mcq-single@2", "topicId": "pyruvate-to-acetyl-coa-fills-nad", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-05-07-01.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-04.json", "type": "mcq-single@2", "topicId": "matrix-link-step-independent-of-inner-wall", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-07-01.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-05.json", "type": "mcq-single@2", "topicId": "turn-one-co2-from-four-carbon-acceptor", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-07-02.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-06.json", "type": "mcq-single@2", "topicId": "krebs-oxidises-carbon-to-plus-four", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-07-02.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-07.json", "type": "mcq-single@2", "topicId": "acceptor-regeneration-keeps-cycle-running", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-07-02.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-08.json", "type": "mcq-single@2", "topicId": "krebs-yield-is-carriers-not-direct-atp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-07-02.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-09.json", "type": "mcq-single@2", "topicId": "chain-order-weak-to-strong-pullers", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-07-03.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-10.json", "type": "mcq-single@2", "topicId": "oxygen-takes-electrons-and-h-plus-to-water", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-07-03.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-11.json", "type": "mcq-single@2", "topicId": "later-entry-carrier-pumps-fewer-ions", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-07-03.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-12.json", "type": "mcq-single@2", "topicId": "coupling-electron-fall-to-proton-pumping", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-07-03.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-13.json", "type": "mcq-single@2", "topicId": "proton-gradient-has-concentration-and-charge", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-07-04.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-14.json", "type": "mcq-single@2", "topicId": "cytosol-nadh-entry-cost", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-07-04.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-15.json", "type": "mcq-single@2", "topicId": "closed-turbine-vs-oxygen-cutoff", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-05-07-04.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-16.json", "type": "sequence-order@1", "topicId": "oxygen-cutoff-cascade-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-07-04.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-17.json", "type": "mcq-single@2", "topicId": "brown-fat-leak-protein-heats-baby", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-07-05.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-18.json", "type": "mcq-single@2", "topicId": "cyanide-vs-oligomycin-dam-state", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-07-05.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-19.json", "type": "mcq-single@2", "topicId": "blocking-last-puller-jams-krebs", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-07-05.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-20.json", "type": "predict-grid@1", "topicId": "three-sabotages-compared-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-05-07-05.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-21.json", "type": "mcq-single@2", "topicId": "oxygen-adds-mass-to-fat-products", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-07-06.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-22.json", "type": "mcq-single@2", "topicId": "labelled-o2-exits-as-water", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-07-06.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-23.json", "type": "mcq-single@2", "topicId": "fat-atoms-conserved-energy-is-not-stuff", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-07-06.json", "chapterId": "flame-and-seed/mod-05-07"},
+    {"ref": "questions/bank/q-bank-0507-24.json", "type": "mcq-single@2", "topicId": "lungs-are-main-mass-exit-for-fat", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-05-07-06.json", "chapterId": "flame-and-seed/mod-05-07"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

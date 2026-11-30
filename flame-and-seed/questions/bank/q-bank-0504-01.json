@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0504-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "starch-downhill-blocked-by-hump",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Starch in water is bumped by water molecules billions of times a second. What happens without a cutter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every bump splits a sugar link" },
+      "isCorrect": false,
+      "misconception": "every-collision-reacts",
+      "feedback": { "en": "Only bumps strong enough to cross the energy hump can split a bond. Without a cutter lowering that hump, almost every bump simply bounces off." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Almost all bumps bounce off" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bumps push starch more uphill" },
+      "isCorrect": false,
+      "feedback": { "en": "Random water bumps do not drive an uphill build. Splitting starch is already downhill, yet it stays stalled behind its high energy hump." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Starch waits for an ATP coin" },
+      "isCorrect": false,
+      "feedback": { "en": "Splitting starch into sugar runs downhill, so it needs no ATP coin to pay for it. It waits only because the hump is too high without a cutter." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Even a downhill reaction like starch splitting sits behind an energy hump. Without a cell cutter to lower that hump, ordinary water bumps lack the energy to cross it and simply bounce off."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

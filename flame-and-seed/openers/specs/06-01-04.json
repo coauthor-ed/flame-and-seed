@@ -1,0 +1,99 @@
+{
+ "lesson": "06-01-04",
+ "kind": "biology (L05)",
+ "name": "ProteinTapeOpener",
+ "motif": "which-tape",
+ "lighting": "day",
+ "question": "What if protein were the tape instead?",
+ "hook": "A board holds twenty kinds of bead on one side and four letters on the other.",
+ "alt": "A living room wall with a big plain blank board, a low shelf across.",
+ "aria": "Opening film. On the wall board are two rows: twenty beads of many kinds, and below them four big letter boxes in four colours. A gold frame sits round the four letters. Then it lifts and moves up to the row of twenty beads. Kabir folds his arms. The question appears: What if protein were the tape instead?",
+ "backdropFrom": "media/L01-05-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian living room in soft afternoon light, a large plain blank cream board hanging on a sage green wall, a tall brass lamp at the far left, a window with a curtain at the far right. A plain low wooden shelf top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sage green, cream, brass, soft afternoon. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "twenty beads and four letters"
+  ],
+  [
+   1.2,
+   "a ring rests on the beads"
+  ],
+  [
+   3.6,
+   "it moves to the letters"
+  ],
+  [
+   4.8,
+   "Kabir slides in, arms crossed"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    496
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two rows on the board: twenty small beads in four tones (leaf, warm, water, lite) in a row at y 360 from x 400 to x 940, and four large plain bars (gold) in a row at y 470; a gold ring rests on the bead row at 1.2 s and moves to the bars at 3.6 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 116,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

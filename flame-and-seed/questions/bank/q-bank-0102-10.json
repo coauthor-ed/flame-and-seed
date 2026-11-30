@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0102-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "rubbed-pull-not-magnetism",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A rubbed plastic ruler lifts torn paper bits, while a strong magnet held over the same bits does nothing. What does this show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The ruler is a stronger magnet" },
+      "isCorrect": false,
+      "misconception": "charge-is-magnetism",
+      "feedback": { "en": "Even a strong magnet does nothing to paper bits at all, so the ruler cannot be pulling them by magnetism." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Paper is too light for magnets" },
+      "isCorrect": false,
+      "feedback": { "en": "Being light would make paper easier to lift, not harder. The magnet does not pull paper because paper is not magnetic." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The pull is not magnetism" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Magnets work only when rubbed" },
+      "isCorrect": false,
+      "feedback": { "en": "Magnets pull magnetic materials without rubbing. Rubbing moves electric charge, which follows different rules from magnetism." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A magnet does not pull paper bits at all, while a rubbed ruler does. That difference shows the rubbed ruler's pull comes from electric charge, not magnetism."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

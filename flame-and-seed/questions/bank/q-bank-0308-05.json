@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0308-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "temperature-weighs-ways-in-ice-melting",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Ice melting always takes in heat and always gains ways. Why does ice melt at +10 C yet stay frozen at -10 C?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cold flows into ice at -10 C" },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a substance that flows into ice. Ice stays frozen at -10 C because at low temperature the gain in ways counts too little to beat the heat cost." },
+      "whatIf": { "text": { "en": "Suppose cold were a substance flowing into water at -10 C to freeze it. Then a sealed bottle of water would gain mass as that substance flowed in to freeze it. That does not happen: the sealed bottle keeps the exact same mass frozen or liquid, because cooling removes heat energy rather than adding a substance." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Ways count more when warmer" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ice gives out heat at +10 C" },
+      "isCorrect": false,
+      "misconception": "only-exothermic-runs-alone",
+      "feedback": { "en": "Melting ice always takes in heat from the room; it never gives out heat. A heat-taking change can still run by itself when temperature-weighted ways outweigh the heat cost." },
+      "probe": { "en": "On the Lens bars for ice melting, how did the heat bar and the ways bar point, and what changed as temperature rose from -10 C to +10 C?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No heat enters melting ice" },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": { "en": "Even though melting ice stays at 0 C, heat continuously enters from the room to loosen the ice lattice." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Higher temperature creates extra water molecules with more ways." },
+      "feedback": { "en": "Warming does not create extra water molecules. The same molecules are there; higher temperature simply scales up how strongly the gain in ways counts." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Temperature makes the ways gain outweigh the heat cost only because ice stops taking in heat above 0 C." },
+      "feedback": { "en": "Ice still takes in heat to melt above 0 C. Melting runs because higher temperature gives the gain in ways enough weight to beat that heat cost." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Temperature scales the ways push, so at +10 C ways outweigh the heat cost while at -10 C heat cost wins." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Free energy weighs the gain in ways by temperature against the heat cost. At +10 C the temperature-weighted ways win so ice melts, whereas at -10 C the heat cost wins so ice stays frozen."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

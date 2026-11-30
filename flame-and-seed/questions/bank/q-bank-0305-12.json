@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0305-12",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "diffusion-alone-in-minutes-evidence-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "Random-walk diffusion by itself carries ink across a jug and agarbatti scent across a verandah in minutes."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Nobody stirred the jug, yet the ink drop blurred and turned the whole jug faintly blue in ten minutes." },
+      "source": { "en": "Jug observation" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Nobody fanned the air, yet an agarbatti lit at one end of the verandah reached Kabir at the other end in forty seconds." },
+      "source": { "en": "Verandah timing" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "An ink drop is denser than water, so it sinks and pulls its colour down much faster than random steps can." },
+      "source": { "en": "Ink density check" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Warm air rising off the agarbatti and moving room air carry the scent across the verandah far faster than random walking." },
+      "source": { "en": "Air-movement check" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Under the Lens, each particle bounces randomly at every bump, making pure random walking very slow over jug-sized distances." },
+      "source": { "en": "Lens random-walk test" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "The agarbatti gave off a sandalwood scent while the drop of ink in the jug was dark blue." },
+      "source": { "en": "Scent and colour note" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim holds, because nobody stirred the water or fanned the air while both spread in minutes." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim fails: sinking ink and moving air did the fast trip, while slow random walking ran underneath." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim fails because random-walk diffusion happens only in gases like air, never inside liquids like water." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c3", "c4"],
+    "feedback": { "en": "The sinking ink and moving air cards carry the case against the claim. They show what actually moved the colour and scent in minutes, whereas pure random walking is far too slow at that scale." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Seeing the ink blur in ten minutes and smelling the agarbatti in forty seconds without fanning seem to fit fast diffusion at first glance. Yet sinking dense ink, moving air currents, and the slow random walk seen under the Lens show diffusion alone cannot cover those distances in minutes. The sandalwood scent and blue ink colour describe the samples, not what moved them across the room or jug."
+  },
+  "explanation": {
+    "en": "Sinking ink and moving room air carried the colour and scent across the jug and verandah in minutes. Random-walk diffusion works quietly underneath, but it is far too slow to do those trips by itself."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

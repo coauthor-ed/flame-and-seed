@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-03-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-03-01/blk-l05-03-01-s06.md",
+  "image": {
+    "src": "media/L05-03-01/blk-l05-03-01-s06.jpg",
+    "alt": "Three panels inside a cell. The wall folds down into a cup round a striped rod bacterium. The cup closes and pinches off, sealing the bacterium inside a bubble of wall. In the last panel the bacterium inside the bubble has broken down into a soft pale lump. Kabir stands outside the cell for size."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "can-the-cell": {
+        "x": 0.444,
+        "y": 0.342,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "two-ways-says": {
+        "x": 0.08,
+        "y": 0,
+        "w": 0.8,
+        "h": 0.8
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

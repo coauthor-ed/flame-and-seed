@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0301-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "decomposition-needs-uphill-push",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Splitting water takes electricity, and splitting chuna-stone takes strong heat. Why do decompositions usually need an outside push?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat brings weight to split it" },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat is energy, not stuff with weight. It supplies the uphill energy push to split the compound, not extra mass." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Products are locked inside it" },
+      "isCorrect": false,
+      "misconception": "products-hiding-inside-reactants",
+      "feedback": { "en": "The products are not pre-made and locked inside. Atoms are bonded in the starting compound, and energy is needed to pull those grips apart." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pulling atoms apart is uphill" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Every reaction needs flame" },
+      "isCorrect": false,
+      "feedback": { "en": "Many reactions run without any flame, such as baking soda in nimbu juice or an iron nail in copper sulphate. Only uphill splits need a steady energy push." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In a decomposition, bonded atoms must be pulled apart to form simpler substances, which usually runs uphill. That is why splitting water or chuna-stone needs an energy push such as electricity, heat, or light."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

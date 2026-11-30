@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0504-20",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "feedback-inhibition-causal-sequence",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Demand for an amino acid made by a five-enzyme pathway suddenly drops. Put the four steps of feedback inhibition in order from first to last, and set aside the two decoys."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Binding at the notch bends the fold and squeezes the active site shut." } },
+    { "id": "b", "text": { "en": "Demand drops, so the pathway's final product builds up in the cell." } },
+    { "id": "c", "text": { "en": "The first enzyme slows down, saving ATP coins without any manager." } },
+    { "id": "d", "text": { "en": "Product molecules enter the allosteric notch on the first enzyme." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "The built-up product snaps the first enzyme's peptide bonds permanently." } },
+    { "id": "f", "text": { "en": "The fifth enzyme runs backwards to turn final product back into starting fuel for free." } }
+  ],
+  "explanation": {
+    "en": "When demand falls, the final product accumulates and occupies the allosteric notch on the first enzyme. That bends the fold and squeezes the active site shut, throttling the pathway without any manager or broken backbone."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

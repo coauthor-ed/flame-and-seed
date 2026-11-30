@@ -1,0 +1,97 @@
+{
+  "lesson": "03-01-03",
+  "name": "SortChalkOpener",
+  "kind": "SKL",
+  "motif": "sort-groups",
+  "lighting": "day",
+  "question": "How many kinds of rearranging are there?",
+  "hook": "Chalk pieces slide into four groups.",
+  "alt": "A school verandah at noon, a low plain wall top across the width.",
+  "aria": "Opening film. Eight chalk pieces lie in a heap. They slide into four small groups, two in each. Kabir points at them. The question appears: How many kinds of rearranging are there?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school verandah at noon, pillars and a bright courtyard behind, a water pot stand at the far left. A plain low whitewashed wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: whitewash, sky blue, brick red, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-point"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a heap of eight chalk pieces"
+    ],
+    [
+      2.0,
+      "they slide into groups"
+    ],
+    [
+      3.5,
+      "four groups of two"
+    ],
+    [
+      4.5,
+      "Kabir slides in, pointing"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        588
+      ],
+      {
+        "t0": 3.5,
+        "r": 110,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-point",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: eight chalk sticks at [672,540] that slide apart into four pairs at [470,540], [620,540], [770,540], [920,540] between 2.0 s and 3.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 88
+}

@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-0510-23",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "fermentation-leaves-energy-in-waste",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A flooded moong seed makes only two ATP per sugar instead of thirty. Where did most of the missing energy go?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Used up destroying the NAD+" },
+      "isCorrect": false,
+      "misconception": "nad-used-up",
+      "feedback": {
+        "en": "NAD+ is recycled rather than destroyed during fermentation. Most of the sugar's energy remains unspent inside the leftover ethanol."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Lost as NADH emptied itself" },
+      "isCorrect": false,
+      "misconception": "nadh-empties-itself",
+      "feedback": {
+        "en": "Full NADH cannot empty itself on its own. Without air, it hands its electrons to pyruvate's piece to make ethanol, where most of the energy stays."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Left inside the ethanol" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Escaped completely as oxygen" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A flooded seed is running without oxygen and does not release oxygen. Most of the sugar's energy stays locked in ethanol."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Without air, glycolysis takes only the first small steps and stops. Most of the sugar's unspent energy remains inside the ethanol left behind by the flooded seed."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0102-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "still-at-top-has-energy",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A marble rolls up a ramp and stops for an instant at the top of its climb. Does it have energy then?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No, it is not moving now" },
+      "isCorrect": false,
+      "misconception": "still-means-no-energy",
+      "feedback": { "en": "Moving is only one form of energy. Even while paused at the top, the marble holds potential energy because it is high up." },
+      "probe": { "en": "Wait one second after the marble pauses at the top. Does it stay put, or does it roll back and pick up speed on its own?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No, the climb spent it all" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Climbing does not use energy up. It turns energy of movement back into stored potential energy at the top." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes, stored by its height" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes, kept as hidden speed" },
+      "isCorrect": false,
+      "feedback": { "en": "At the instant it stops, its speed is zero, so it has no kinetic energy. Its energy is stored by its height instead." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Its height stores potential energy, ready to turn into speed going down." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The marble still hides a tiny bit of leftover speed inside it while it pauses." },
+      "feedback": { "en": "At the top of its climb the marble's speed is zero, so it holds no kinetic energy there. Its energy is stored by its height." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Reaching the top of the ramp loads fresh energy into the marble from the track." },
+      "feedback": { "en": "The ramp only guides the marble and adds no energy. The energy was already in the marble, turned from speed into stored height." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "At the top of the climb the marble's speed is zero, but all its kinetic energy has turned into potential energy stored by its height. That stored energy turns back into speed as soon as it rolls down."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

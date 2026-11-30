@@ -1,0 +1,162 @@
+{
+ "lesson": "04-06-03",
+ "kind": "biochemistry (L04)",
+ "name": "RechargeOpener",
+ "motif": "drain-refill",
+ "lighting": "night",
+ "question": "How does the seed's battery charge itself again?",
+ "hook": "A tall tank of energy runs down and the lamp dims. Then it fills up and the lamp shines again.",
+ "alt": "An electronics repair stall at dusk, a plain steel bench, a row of plain battery boxes on a shelf at the far right.",
+ "aria": "Opening film. A tall tank of gold energy runs down while a small lamp above it dims. A thin stream fills the tank again and the lamp shines bright. Kabir folds his arms. The question appears: How does the seed's battery charge itself again?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian electronics repair stall at dusk, a shelf of plain grey battery boxes at the far right, a hanging bulb at the far left, a dim street outside. A plain steel repair bench runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: steel grey, dusk blue, bulb yellow, soft cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-arms-crossed"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.6,
+   "a full tank and a bright lamp"
+  ],
+  [
+   2.4,
+   "the tank runs down"
+  ],
+  [
+   3.6,
+   "the lamp dims"
+  ],
+  [
+   4.4,
+   "a stream fills the tank again"
+  ],
+  [
+   5.8,
+   "full again, the lamp shines"
+  ],
+  [
+   5.5,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "tank",
+   [
+    640,
+    410
+   ],
+   {
+    "w": 150,
+    "h": 210,
+    "level": [
+     [
+      1,
+      0.9
+     ],
+     [
+      2.4,
+      0.9
+     ],
+     [
+      3.6,
+      0.12
+     ],
+     [
+      4.4,
+      0.12
+     ],
+     [
+      5.8,
+      0.9
+     ]
+    ],
+    "tone": "gold"
+   }
+  ],
+  [
+   "pour",
+   "refill",
+   [
+    640,
+    88
+   ],
+   [
+    640,
+    228
+   ],
+   {
+    "on": [
+     [
+      4.4,
+      5.8
+     ]
+    ],
+    "tone": "gold",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    640,
+    158
+   ],
+   {
+    "t0": 6.3,
+    "r": 130,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-arms-crossed",
+   "left",
+   {
+    "t": 5.5,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a small round lamp (gold disc r 26 with a soft glow) at [860,380] that is bright while the tank is full, dims from 3.6 s, and is bright again from 5.8 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   700,
+   307,
+   1.25
+  ],
+  [
+   6.5,
+   700,
+   307,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -142
+}

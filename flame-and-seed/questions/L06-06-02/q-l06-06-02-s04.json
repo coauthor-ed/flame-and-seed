@@ -1,0 +1,62 @@
+{
+  "id": "q-l06-06-02-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Ajji says the bacterium \"makes it only when milk sugar is there\". Why does the cell save coins when there is no lactose in the bath?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "In a bath with no lactose the always-on cell spends six coins on six cutters and cuts nothing. A cell that spends only when there is work to do keeps them."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It would be safer."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Ready costs. In a bath with no lactose, the always-on cell spends coins on nothing and grows slower."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It cannot make a little; it is on or off."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is not the reason, and the real switch is not quite all-or-nothing: a trickle leaks through. The saving comes from being nearly off when there is nothing to cut."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Milk sugar would poison it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cutter without its substrate does nothing. The cost is the waste, not poison."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Every protein costs coins to make. A switch that makes it only when it can earn its keep is a cheaper cell, and cheaper cells win."
+  },
+  "hints": [],
+  "tags": [
+    "mod-06-06"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

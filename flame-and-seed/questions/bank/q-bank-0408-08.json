@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0408-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "rna-self-cleavage-mechanism-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Order the four causal steps showing why an RNA message breaks down quickly in water while DNA survives. Put them first to last, and set aside any card that does not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Water finishes splitting the attacked link by hydrolysis, breaking the RNA backbone" } },
+    { "id": "b", "text": { "en": "Ribose carries an extra hydroxyl group on its second carbon, sitting right next to the backbone link" } },
+    { "id": "c", "text": { "en": "Repeated cuts tear the working RNA message into pieces within hours so the cell can switch it off" } },
+    { "id": "d", "text": { "en": "That second-carbon hydroxyl swings round and attacks the neighbouring phosphate link" } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Thymine's extra carbon pulls oxygen off the DNA sugar to repair the backbone" } },
+    { "id": "f", "text": { "en": "Water adds a new hydroxyl onto deoxyribose so DNA breaks at the same speed" } }
+  ],
+  "explanation": {
+    "en": "RNA breaks fast because ribose's second-carbon hydroxyl sits next to the phosphate link and attacks it. Water completes the hydrolysis cut so messages expire within hours. Thymine flags damaged cytosine rather than stripping oxygen from sugar, and water does not turn deoxyribose into ribose."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

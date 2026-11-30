@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-03-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-03-01/blk-l06-03-01-s06.md",
+  "image": {
+    "src": "media/L06-03-01/blk-l06-03-01-s06.jpg",
+    "alt": "A grid of three-letter code groups fills the upper half of the picture, and dashed lines fan down from a figure holding them to eleven bead types in a row along the bottom, several groups pointing at the same bead."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "which-codon-is": {
+        "x": 0.0,
+        "y": 0.12,
+        "w": 0.855,
+        "h": 0.855
+      },
+      "nobody-knew-says": {
+        "x": 0.16,
+        "y": 0.12,
+        "w": 0.84,
+        "h": 0.84
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

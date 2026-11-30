@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-07-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-07-02/blk-l04-07-02-s00-open.md",
+  "image": {
+    "src": "media/L04-07-02/open-bg.jpg",
+    "alt": "A locksmith's shop at noon, a plain steel workbench, rows of plain keys hanging on a board at the back left."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-07-02/PairsOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

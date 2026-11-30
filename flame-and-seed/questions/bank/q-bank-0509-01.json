@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0509-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "van-helmont-missed-air-carbon",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Van Helmont grew a willow in a weighed tub of soil, adding only water. Why was his water-only conclusion wrong?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Carbon in wood came from air" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sunlight gave all the dry mass" },
+      "isCorrect": false,
+      "misconception": "light-gives-plant-mass",
+      "feedback": { "en": "Sunlight brings energy, not grams of matter. The tree's carbon atoms came from carbon dioxide in the air." },
+      "whatIf": { "text": { "en": "Suppose sunlight supplied the dry mass. Then a watered sapling kept in bright light inside a sealed box with only its starting air would keep growing heavy, yet it stops growing once the box's carbon dioxide runs out." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Soil food still built the wood" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Over five years the dried soil lost almost no mass while the willow gained 74 kilograms, so the wood could not have come from the soil." },
+      "probe": { "en": "In van Helmont's five-year tub test, how did the dried soil's final mass compare with the 74 kilograms the willow gained?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The shoot already held the mass" },
+      "isCorrect": false,
+      "feedback": { "en": "The starting shoot weighed only two kilograms and grew to over seventy-six kilograms, so the extra mass had to enter from outside." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oxygen gas in the air turns into wood carbon inside leaves once sunlight hits them." },
+      "feedback": { "en": "Oxygen cannot turn into carbon. Leaves take in carbon dioxide gas and build sugar from its carbon atoms." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Dry wood is about half carbon, and carbon dioxide in the air is what supplies those carbon atoms." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water brings zero atoms into sugar, so every single atom of a growing tree's wood must come from air." },
+      "feedback": { "en": "Water does supply hydrogen atoms to sugar. What water lacks is carbon, which comes from carbon dioxide in the air." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Van Helmont weighed the soil and water but did not measure the air. Dry wood is about half carbon, and those carbon atoms came from carbon dioxide in the air."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,108 @@
+{
+  "lesson": "03-09-05",
+  "name": "ShortOpener",
+  "kind": "DET",
+  "motif": "work-or-heat",
+  "lighting": "night",
+  "question": "Where does a battery's fall go if nothing works?",
+  "hook": "A bare wire glows hot while the motor sits still.",
+  "alt": "A hostel desk at night under a lamp, a plain tabletop.",
+  "aria": "Opening film. A small battery is joined to a bare wire. The wire glows warm while a small motor beside it stays still. Kabir works with his hands. The question appears: Where does a battery's fall go if nothing works?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian hostel room at night, a desk lamp glowing at the far left, a dark window with stars behind. A plain wooden desk top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: desk brown, lamp yellow, dark blue, warm cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-hands-busy"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a battery, a bare wire, a motor"
+    ],
+    [
+      2.0,
+      "the wire glows warm"
+    ],
+    [
+      4.0,
+      "the motor still sits idle"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "prop",
+      "prop-led-battery",
+      [
+        672,
+        600
+      ],
+      {
+        "h": 150
+      }
+    ],
+    [
+      "ring",
+      [
+        850,
+        548
+      ],
+      {
+        "t0": 2.5,
+        "r": 120,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "kabir-hands-busy",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a bare wire from the battery at [790,520] to [900,520] that glows from dark to orange between 2.0 s and 3.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.55
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 48
+}

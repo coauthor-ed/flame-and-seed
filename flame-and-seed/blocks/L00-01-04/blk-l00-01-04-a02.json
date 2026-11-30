@@ -1,0 +1,13 @@
+{
+  "id": "blk-l00-01-04-a02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L00-01-04/blk-l00-01-04-a02.md",
+  "simulation": {
+    "src": "simulations/L00-01-04/BreakKabirsRuleScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-24T10:03:34.431Z"
+  }
+}

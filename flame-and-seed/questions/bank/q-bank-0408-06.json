@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0408-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "ice-age-dna-dry-cold-preservation",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "DNA lasts years in warm water, yet stays readable for millennia in dry, frozen ice-age bones. What preserves it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Dry bones turn DNA into stone" },
+      "isCorrect": false,
+      "feedback": { "en": "Ice-age bones preserve original DNA molecules rather than turning them into mineral stone; dry, cold conditions slow water-driven backbone cuts." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dry cold slows hydrolysis cuts" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cold fuses base pairs covalently" },
+      "isCorrect": false,
+      "feedback": { "en": "Cold does not turn weak hydrogen bonds between bases into covalent links. Dry, cold conditions simply slow down hydrolysis cuts along the backbone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Thymine pushes all water away" },
+      "isCorrect": false,
+      "feedback": { "en": "Thymine helps the cell spot damaged cytosine; it does not repel water. DNA survives in ice-age bones because deoxyribose lacks a self-cutting second-carbon hydroxyl and dry cold slows hydrolysis." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Deoxyribose already lacks ribose's second-carbon hydroxyl, so it cannot self-cut quickly. Keeping DNA dry and cold removes water and slows molecular motion, slowing hydrolysis enough for bones to stay readable for tens of thousands of years."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

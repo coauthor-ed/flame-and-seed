@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-24",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "test-rna-world-by-prediction",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Scientists want to test the RNA world idea. Which new finding would most strengthen it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "RNA found in yet more cells" },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "RNA is already known in every cell, so one more adds little. The idea's open gap is a strand that copies itself." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "None; nobody saw the first life" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "No one watched life begin, but an idea about the past can still be tested by what it says we should be able to find or make today." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "DNA shown to copy itself alone" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "That would weaken the idea, not strengthen it. The RNA world rests on DNA being unable to start alone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A lab RNA that copies itself" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The RNA world predicts that an RNA strand can copy itself, and no one has made one yet. A lab self-copier would fill exactly that gap."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

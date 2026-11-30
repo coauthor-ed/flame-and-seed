@@ -1,0 +1,44 @@
+{
+  "id": "blk-l04-05-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-05-01/blk-l04-05-01-s06.md",
+  "image": {
+    "src": "media/L04-05-01/blk-l04-05-01-s06.jpg",
+    "alt": "Twenty beads of four personalities laid out in a row, all sharing one core shape, and a boy sighing as a water drop falls between two beads."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "how-do-the": {
+        "x": 0,
+        "y": 0.38,
+        "w": 0.62,
+        "h": 0.62
+      },
+      "how-does-everything": {
+        "x": 0.1,
+        "y": 0,
+        "w": 0.9,
+        "h": 0.9
+      },
+      "he-sighs-lose": {
+        "x": 0,
+        "y": 0.38,
+        "w": 0.62,
+        "h": 0.62
+      },
+      "the-amine-of": {
+        "x": 0.3,
+        "y": 0.33,
+        "w": 0.67,
+        "h": 0.67
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

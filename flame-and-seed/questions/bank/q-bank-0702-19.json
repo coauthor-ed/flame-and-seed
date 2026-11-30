@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0702-19",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-nerve-is-far-slower-than-copper-wire",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A copper wire crosses one metre four million times faster than a fast nerve. Why is the nerve so much slower?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hormones carry the fast message" },
+      "isCorrect": false,
+      "feedback": { "en": "Hormones travel through blood over seconds to minutes. Nerves use ion-channel relays and synapses, which are far faster than blood hormones yet much slower than copper." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Shape changes take milliseconds" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Nerve cables are curled in loops" },
+      "isCorrect": false,
+      "feedback": { "en": "Even over the same straight one-metre distance, a nerve takes twenty milliseconds while a copper wire takes five nanoseconds." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Electrons drag through wet salt" },
+      "isCorrect": false,
+      "misconception": "nerve-carries-electrons-like-wire",
+      "feedback": { "en": "A nerve does not send electrons down its core. Each step relies on channel proteins changing shape and neurotransmitters diffusing across synapses." },
+      "whatIf": { "text": { "en": "Suppose a nerve carried electrons dragging through wet salt like a wire. Then the signal would cross the synapse gap electrically without needing vesicles, yet chemical diffusion across gaps is needed and takes half a millisecond per synapse." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every protein shape change takes time because nerves lack any electric charge." },
+      "feedback": { "en": "Nerves do have resting voltage and moving charged ions; the delay comes from protein gates shifting shape and molecules crossing gaps." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Channel folds and gap diffusion take time because copper wires use sodium gates too." },
+      "feedback": { "en": "Copper wires carry electrons directly through metal with no protein gates or chemical gaps, which is why copper is millions of times faster." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Nerves take milliseconds as protein gates change shape and molecules cross gaps." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Copper pushes electrons across a metre in nanoseconds, whereas a nerve is a chain of chemical relays. Voltage-gated proteins changing shape and neurotransmitters diffusing across synapses take milliseconds, making nerves millions of times slower."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

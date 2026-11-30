@@ -1,0 +1,139 @@
+{
+ "lesson": "02-01-04",
+ "name": "CopperOpener",
+ "kind": "RUN",
+ "motif": "dent-glow",
+ "lighting": "day",
+ "question": "Hammered copper still lights the LED. How?",
+ "hook": "The dented copper strip still makes the LED shine.",
+ "alt": "A workshop bench in the morning, a plain wooden worktop under a high window.",
+ "aria": "Opening film. A flat copper strip lies on a workbench and a hammer dents it twice. Then the strip is wired into a loop with a small battery, and the LED glows bright. Kabir stands with his hands on his hips. The question appears: Hammered copper still lights the LED. How?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian carpenter's workshop in morning light, a high window with sunbeams, a pegboard of plain tools on the back wall on the left, a stack of planks at the far right. A plain wooden workbench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: warm wood, copper orange, cream, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-hips"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a copper strip on the bench; a hammer rises above it"
+  ],
+  [
+   1.35,
+   "the hammer dents it"
+  ],
+  [
+   2.55,
+   "a second dent"
+  ],
+  [
+   3.4,
+   "the LED and its battery stand on the bench, wires to the strip"
+  ],
+  [
+   4.25,
+   "the LED glows"
+  ],
+  [
+   4.8,
+   "Kabir slides in"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ledCircuit",
+   [
+    400,
+    335
+   ],
+   [
+    400,
+    366
+   ],
+   {
+    "batW": 210,
+    "probes": [
+     [
+      640,
+      392
+     ],
+     [
+      830,
+      392
+     ]
+    ],
+    "lit": [
+     [
+      3.9,
+      0
+     ],
+     [
+      4.25,
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   "ring",
+   [
+    400,
+    264
+   ],
+   {
+    "t0": 4.2,
+    "r": 80,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-hips",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   0.8,
+   680,
+   400,
+   1.5
+  ],
+  [
+   6.5,
+   680,
+   410,
+   1.5
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "draw": "one draw layer: a copper strip lying on the bench top, and a hammer that falls on it twice (1.35 s, 2.55 s), leaving two dents",
+ "shifted": -176
+}

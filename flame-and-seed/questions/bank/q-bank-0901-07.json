@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0901-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-turbine-drains-till-in-seconds-even-with-sugar",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Kabir removes the turbine from a running bubble, leaving sugar outside and pumps working inside. What happens to the ATP till?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Reserve ATP lasts for many days" },
+      "isCorrect": false,
+      "misconception": "cells-store-large-atp-reserves",
+      "feedback": { "en": "Cells hold only a few seconds' worth of ATP at a time. With no turbine to recharge ADP, working pumps drain the till at once." },
+      "whatIf": { "text": { "en": "Suppose a cell stored a large reserve of ATP that lasted for days without recharging. Then removing the turbine would leave the bubble running steadily for days on its stored coins. That does not happen: with no turbine, the ATP till empties in seconds and the bubble sinks." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Coins pile up unused in the till" },
+      "isCorrect": false,
+      "feedback": { "en": "ATP coins pile up only when pumps are removed while the turbine keeps turning. Here the pumps keep spending coins while the turbine is gone." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The till empties within seconds" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pumps recharge ATP from sugar" },
+      "isCorrect": false,
+      "feedback": { "en": "Pumps spend ATP to move ions; they cannot make ATP from sugar. Only the staircase and turbine recharge ADP into ATP." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Working pumps drain the small ATP till fast because the bubble leaks its DNA tape out in seconds." },
+      "feedback": { "en": "The bilayer wall still holds DNA inside. The till empties because pumps keep spending ATP while no turbine recharges it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pumps keep spending the tiny ATP till, and with no turbine to recharge ADP, it cannot last." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sugar outside pulls ATP out through the wall, draining the small till right away." },
+      "feedback": { "en": "ATP does not leak out to sugar. Pumps inside spend the small till while no turbine makes new coins." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Even with sugar nearby, removing the ATP turbine stops coin recharging. Working pumps empty the small ATP till within seconds and the bubble sinks."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

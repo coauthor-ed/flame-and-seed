@@ -1,0 +1,20 @@
+{
+  "id": "blk-l01-01-01-s00-title",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-01-01/blk-l01-01-01-s00-title.md",
+  "image": {
+    "src": "media/part-01/title-card.jpg",
+    "alt": "Title card for Book I, The Grain of Things: a kitchen scale under a lamp at night."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L01-01-01/GrainOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (P-088 contact sheet)",
+    "flags": [],
+    "reviewedAt": "2026-11-24"
+  }
+}

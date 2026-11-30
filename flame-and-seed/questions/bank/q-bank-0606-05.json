@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0606-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "repressor-blocks-polymerase-movement",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "When there is no lactose in the bath, how does the lac repressor keep the lactose-cutter genes turned off?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It grips DNA past the promoter" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It chews up the lactose mRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "The repressor acts on DNA before any mRNA is made. It does not chew up messages after copying." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It destroys the copyist enzyme" },
+      "isCorrect": false,
+      "feedback": { "en": "The copyist still lands on the promoter unharmed; the repressor sits just past it and blocks the road." },
+      "whatIf": { "text": { "en": "Suppose the repressor destroyed the copyist. Then the copyist could never be seen sitting on the promoter, yet in the lesson the copyist lands on the promoter and is stopped just past it." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It senses no lactose and waits" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "A protein cannot sense an empty bath or wait on purpose. With no allolactose to bend it, its resting shape simply grips the DNA site." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sitting past the promoter stops copying because it breaks the copyist apart." },
+      "feedback": { "en": "The repressor never breaks the copyist. It simply sits in the way so the landed copyist cannot move forward." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Gripping past the promoter keeps the gene off because the protein senses an empty bath." },
+      "feedback": { "en": "The protein senses nothing. Its normal fold grips the DNA site by shape until allolactose bumps into it and bends it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Gripping past the promoter blocks the landed copyist from moving down the gene." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Without lactose, the repressor's shape grips a short DNA site just past the promoter. The copyist can land on the promoter, but the road ahead is blocked."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

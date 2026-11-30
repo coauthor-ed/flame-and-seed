@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0703-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "positive-feedback-makes-flip-sharp",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Near the threshold, adding one small drop of signal flips the whole dish bright at once. What makes that flip so sharp?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells divide much faster then" },
+      "isCorrect": false,
+      "feedback": { "en": "The dish flips bright right after the drop, far faster than cells can divide. Bent switches drive extra signal production." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Signal drains back out faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Draining signal out would drop concentration, not flip the colony bright. Positive feedback pushes concentration up sharply." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells decide together at once" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "Cells do not vote or agree together. A self-reinforcing loop makes extra signal bend even more switches across the dish." },
+      "whatIf": {
+        "text": { "en": "Suppose cells simply decided to glow at a chosen headcount without feedback. Then cutting the feedback loop in the linear colony would still leave a sharp flip, yet without feedback the glow only creeps up dimly." }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Signal triggers more signal" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Bent switches make extra signal, which bends even more switches in a runaway loop." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Signal molecules split inside the dish, doubling the whole supply on each contact." },
+      "feedback": { "en": "Signal molecules cannot split or copy themselves in the dish. Bent switches inside each cell drive extra signal production, creating the loop." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Adding one drop makes cells fire nerves to release extra signal across the dish." },
+      "feedback": { "en": "Bacteria have no nerves or nerve spikes. Instead, bent switch proteins directly turn on genes that make more signal inside each cell." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "The flip is sharp because positive feedback links signal to more signal: once enough switches bend, cells make extra signal and flip the colony fully on."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

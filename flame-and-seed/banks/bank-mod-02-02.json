@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-02-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "II.2 Shapes and clouds - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0202-01.json", "type": "mcq-single@2", "topicId": "why-electron-pairs-repel", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-02-01.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-02.json", "type": "mcq-single@2", "topicId": "orbital-cloud-not-rings", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-02-01.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-03.json", "type": "mcq-single@2", "topicId": "no-repulsion-random-shapes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-02-02-01.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-04.json", "type": "mcq-single@2", "topicId": "three-pairs-flat-120", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-02-01.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-05.json", "type": "mcq-single@2", "topicId": "co2-double-bonds-linear", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-02-02.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-06.json", "type": "mcq-single@2", "topicId": "double-plus-two-singles-trigonal", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-02-02-02.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-07.json", "type": "mcq-single@2", "topicId": "becl2-vs-bf3-angle", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-02-02-02.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-08.json", "type": "mcq-single@2", "topicId": "hcn-triple-bond-linear", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-02-02-02.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-09.json", "type": "mcq-single@2", "topicId": "phosphine-pyramidal-lone-pair", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-02-02-03.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-10.json", "type": "mcq-single@2", "topicId": "why-lone-pairs-shrink-angle", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-02-03.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-11.json", "type": "mcq-single@2", "topicId": "no-lone-pair-world-ammonia", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-02-02-03.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-12.json", "type": "predict-grid@1", "topicId": "all-groups-vs-bonds-only", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-02-02-03.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-13.json", "type": "mcq-single@2", "topicId": "why-carbon-builds-chains-branches", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-02-04.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-14.json", "type": "mcq-single@2", "topicId": "three-bond-flat-carbon-no-inside", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-02-02-04.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-15.json", "type": "mcq-single@2", "topicId": "carbon-shape-follows-group-count", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-02-02-04.json", "chapterId": "flame-and-seed/mod-02-02"},
+    {"ref": "questions/bank/q-bank-0202-16.json", "type": "mcq-single@2", "topicId": "atta-stick-model-vs-reality", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-02-02-04.json", "chapterId": "flame-and-seed/mod-02-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

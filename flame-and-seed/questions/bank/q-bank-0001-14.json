@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0001-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "unseen-life-below-eye-limit",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Kabir says nothing can live smaller than a root hair because his eyes see nothing there. What is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Unseen means nothing is there" },
+      "isCorrect": false,
+      "misconception": "only-seen-counts",
+      "feedback": { "en": "Things too small for bare eyes are still real. In Pasteur's flask, unseen microbes riding on dust still clouded the broth." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Life exists too small to see" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only dead things are that small" },
+      "isCorrect": false,
+      "feedback": { "en": "Living things go much smaller than a root hair. A small bacterium is about a millionth of a metre across, and the smallest living cells are smaller still." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "We can never test unseen things" },
+      "isCorrect": false,
+      "feedback": { "en": "Even without seeing microbes directly, Pasteur tested for them with swan-neck flasks and proved they rode on dust. What fits on the size scale can be tested and studied." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pasteur's broth clouded from unseen microbes on dust, proving tiny life exists." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Everything smaller than a root hair is a living microbe, not non-living dust." },
+      "feedback": { "en": "Not everything at tiny sizes is alive. Tiny non-living specks of dust can also be too small for bare eyes to spot." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Air itself is made of living microbes, so living things fill all unseen space." },
+      "feedback": { "en": "Air is not made of microbes. Pasteur's swan-neck flask let air in freely while keeping dust out, and the broth stayed clear because microbes rode on dust, not air." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Bare eyes cannot see everything that is real. Living microbes such as bacteria sit far below a root hair on the size scale, as Pasteur's clouded broth showed."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

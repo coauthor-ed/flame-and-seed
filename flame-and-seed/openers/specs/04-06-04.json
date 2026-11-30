@@ -1,0 +1,123 @@
+{
+ "lesson": "04-06-04",
+ "kind": "biochemistry (L04)",
+ "name": "BigNoteOpener",
+ "motif": "big-note",
+ "lighting": "day",
+ "question": "Why doesn't the seed pay with sugar?",
+ "hook": "A huge gold note is put down for a tiny toffee, and the shop cannot give change.",
+ "alt": "A school tuck shop in the afternoon, a plain counter with a sliding window, a jar of plain sweets on a shelf.",
+ "aria": "Opening film. A huge gold note lies on a counter next to a tiny toffee. The note cannot be spent for something so small. A few small coins fall beside the toffee instead. Kabir looks glum. The question appears: Why doesn't the seed pay with sugar?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school tuck shop in the afternoon, a sliding window frame behind the counter, a shelf with a jar of plain sweets at the far right. A plain tuck shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, mint green, cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   1.2,
+   "a huge gold note floats down onto the counter"
+  ],
+  [
+   2.0,
+   "a tiny toffee beside it"
+  ],
+  [
+   3.8,
+   "the note fades; it cannot be broken down"
+  ],
+  [
+   4.4,
+   "a few small coins fall by the toffee"
+  ],
+  [
+   5.0,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "pour",
+   "coins",
+   [
+    880,
+    140
+   ],
+   [
+    880,
+    360
+   ],
+   {
+    "on": [
+     [
+      4.4,
+      5.6
+     ]
+    ],
+    "tone": "gold",
+    "n": 10
+   }
+  ],
+  [
+   "ring",
+   [
+    880,
+    340
+   ],
+   {
+    "t0": 5.8,
+    "r": 110,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a big gold note (rounded rectangle 220 x 110, tone gold, no marks) floats down onto the counter at [520,480] between 1.2 and 2.0 s; a tiny red toffee (flame tone, r 12) lies at [880,540]; from 3.8 s the note fades out",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   320,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   320,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -160
+}

@@ -1,0 +1,26 @@
+{
+  "id": "blk-l02-04-02-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-04-02/blk-l02-04-02-s01.md",
+  "image": {
+    "src": "media/L02-04-02/blk-l02-04-02-s01.jpg",
+    "alt": "Five cards on a table showing methane, water, salt, iron and diamond as molecule pictures with no numbers, waiting to be ranked."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "rank-them-says": {
+        "x": 0.272,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

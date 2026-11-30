@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0301-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "balanced-equation-that-never-runs",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Cu + FeSO4 gives CuSO4 + Fe uses real substances and balances every atom. Does it describe a true reaction?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: the left and right mismatch" },
+      "isCorrect": false,
+      "feedback": { "en": "Count both sides: one copper, one iron, one sulphur and four oxygens appear on each side. The counts match; the problem is that the reaction does not happen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: copper pushes iron out too" },
+      "isCorrect": false,
+      "misconception": "displacement-runs-both-ways",
+      "feedback": { "en": "Displacement runs one way only. In solution, copper holds its electrons harder than iron, so a copper nail sitting in pale green iron sulphate shows no change at all." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes: balanced formulas must run" },
+      "isCorrect": false,
+      "misconception": "balanced-means-real-reaction",
+      "feedback": { "en": "A balanced equation with real formulas is necessary, not enough. The reaction itself must actually happen, and copper cannot push iron out of solution." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No: copper cannot push iron out" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Every atom balances and every formula is real, yet the reaction does not run. In solution, copper holds its electrons harder than iron, so a copper nail in iron sulphate does nothing."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

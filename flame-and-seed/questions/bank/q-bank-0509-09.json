@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0509-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-two-lifts-are-needed",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In Kabir's one-tower leaf, a photon gives an electron one lift, yet no NADPH is filled. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat in the disc spent the lift" },
+      "isCorrect": false,
+      "feedback": { "en": "The electron does not lose its lift because of warmth in the disc. Walking down the short chain of pullers spends the lift by pumping ions." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The short chain spent that lift" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Carbon dioxide blocked the end" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide does not block NADP+. The electron simply drops too low along the staircase to land on NADP+ without a second photon lift." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Energy in that electron vanished" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "The electron's energy does not vanish into nothing. As the electron falls down the short chain, it does work pumping hydrogen ions into the disc." },
+      "whatIf": { "text": { "en": "Suppose the lifted electron's energy vanished as it walked down the short chain. Then nothing useful would happen during that fall, yet the falling electron pumps hydrogen ions into the disc to fill the dam." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Friction along the short chain wastes the lift purely as heat in the disc." },
+      "feedback": { "en": "The fall is not wasted as pure heat. It pumps hydrogen ions across the thylakoid membrane to fill the ion dam." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pumping ions drops the electron below NADP+, so a second photon lift is needed." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Moving along the chain destroys that energy completely, leaving the electron too weak for NADP+." },
+      "feedback": { "en": "Energy is never destroyed. The energy the electron gives up while falling goes into pumping hydrogen ions into the thylakoid disc." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "One photon lift puts the electron high enough, but walking down the short staircase pumps ions and spends that height. A second photon lift at a second tower is needed to raise it onto NADP+."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,167 @@
+{
+ "lesson": "04-08-06",
+ "kind": "biochemistry (L04)",
+ "name": "LedgerOpener",
+ "motif": "three-dishes",
+ "lighting": "night",
+ "question": "What molecules fill oil, a seed, a boiled seed?",
+ "hook": "Three small dishes sit in a row. A ring lights over each in turn.",
+ "alt": "An Indian home study at night, a plain round table under a hanging lamp.",
+ "aria": "Opening film. Three small dishes stand in a row: lamp oil, a live seed and a boiled seed. A ring lights over each in turn. Ajji watches. The question appears: What molecules fill oil, a seed, a boiled seed?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home study at night, a plain round table in the pool of a hanging lamp, the room dark around it, a bookshelf in shadow at the far right. A plain round wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, lamp yellow, night blue, cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "three small dishes in a row"
+  ],
+  [
+   2.0,
+   "a ring lights over the oil"
+  ],
+  [
+   3.4,
+   "over the live seed"
+  ],
+  [
+   4.8,
+   "over the boiled seed"
+  ],
+  [
+   5.0,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "oil",
+   [
+    480,
+    618
+   ],
+   {
+    "w": 130,
+    "h": 90,
+    "level": 0.7,
+    "tone": "gold"
+   }
+  ],
+  [
+   "vessel",
+   "seed",
+   [
+    672,
+    618
+   ],
+   {
+    "w": 130,
+    "h": 90,
+    "level": 0.7,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "vessel",
+   "boiled",
+   [
+    864,
+    618
+   ],
+   {
+    "w": 130,
+    "h": 90,
+    "level": 0.7,
+    "tone": "warm"
+   }
+  ],
+  [
+   "ring",
+   [
+    480,
+    536
+   ],
+   {
+    "t0": 2.0,
+    "r": 90,
+    "tone": "gold"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    536
+   ],
+   {
+    "t0": 3.4,
+    "r": 90,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "ring",
+   [
+    864,
+    536
+   ],
+   {
+    "t0": 4.8,
+    "r": 90,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "no draw layer: three vessel dishes and three rings",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   434,
+   1.15
+  ],
+  [
+   6.5,
+   672,
+   434,
+   1.15
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.4
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": 66
+}

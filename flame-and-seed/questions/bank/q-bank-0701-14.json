@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0701-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "missing-insulin-makes-body-burn-fat-and-waste",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A child with zero blood insulin has plenty of glucose in the blood, yet keeps losing weight. Why does the body waste away?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "High blood sugar melts muscle" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose does not dissolve muscle directly. Without insulin to open cell carriers, cells cannot pull blood glucose inside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose breaks down inside blood" },
+      "isCorrect": false,
+      "feedback": { "en": "Blood glucose stays high and even spills into urine. Weight loss happens because cells cannot take that glucose in." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells starve and burn body fat" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Glucagon drains all stored fuel" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucagon only releases stored sugar; it does not starve cells. They are locked out of the glucose already in blood." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Without insulin, muscle and fat cells cannot move glucose carriers to their membranes to take blood sugar in. Starving for fuel, the body burns its own fat reserves and wastes away."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "q-l08-08-06-s03-attack-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Kabir attacks.\n\n<!-- SAY kabir grin -->\n\"Pick my best card. Which one hits hardest?\""
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "\"I laid every card against every line. The flame fails all eight. The boiled seed fails six: it passes C H O N P S and the right grips, and fails everything after. The mule fails only the copying line and is alive. The virus fails four: the load on the burn, the energy caught in steps, the tape it cannot read, and its own sensors. It passes the copying line, and you have not said what it is. No single line separates the live seed from every other card. Your Ledger is a list, and a list is what we said at the start would not work.\""
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "\"The flame makes baby flames, so it copies itself.\""
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A flame lights a second flame the way a match does: it hands on heat, not a tape. There is nothing in the second flame that was in the first except the reaction. That card was played on the first night."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "\"The salt crystal grows and makes more crystals of exactly the same pattern. That is copying with a template.\""
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A crystal's pattern is one arrangement repeated; it carries no information: one kind of letter. It cannot vary, so it cannot be selected, so it has no kind that changes."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [],
+  "tags": [
+    "mod-08-08"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

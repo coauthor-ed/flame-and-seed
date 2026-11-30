@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0605-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "chromatin-packing-blocks-copyist",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Inside a nucleus, the same copyist enzyme reaches Gene X in a leaf cell, yet skips Gene X in a root cell. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Tight pores keep copyists out" },
+      "isCorrect": false,
+      "feedback": { "en": "The copyist is already inside the nucleus in both cells, as the setup states. The difference is how tightly Gene X's DNA is packed." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Loose chromatin hides Gene X" },
+      "isCorrect": false,
+      "feedback": { "en": "Loosely wound chromatin leaves the promoter open so a copyist can land. It is tight packing that blocks the copyist." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tight chromatin hides Gene X" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Loose pores let Gene X leave" },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "DNA never leaves the nucleus through pores. Only mRNA copies are escorted out, while DNA stays inside on its spools." },
+      "whatIf": { "text": { "en": "Suppose Gene X could leave through pores. Then the master DNA would sit in the open workshop among the cell's cutters, yet the cutters damage open DNA, which is why only copies are sent out." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Tightly wound spools pack Gene X away because the nucleus pushes unused DNA out through pores." },
+      "feedback": { "en": "Tight chromatin keeps Gene X out of reach inside the nucleus. DNA is never pushed out through pores." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Tightly wound spools cover Gene X's promoter, so the copyist cannot land there." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Packed spools block Gene X because copyists can only read DNA outside the wall." },
+      "feedback": { "en": "Copyists enter the nucleus to read loose DNA inside it. Packed spools block them because the promoter is buried, not because DNA must leave." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "DNA is wound on spools inside the nucleus. In a root cell, Gene X is packed into tight chromatin so the copyist cannot reach its promoter, even though the enzyme is inside."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

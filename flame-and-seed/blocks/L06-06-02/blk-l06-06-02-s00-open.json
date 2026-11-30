@@ -1,0 +1,20 @@
+{
+  "id": "blk-l06-06-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-06-02/blk-l06-06-02-s00-open.md",
+  "image": {
+    "src": "media/L04-03-02/open-bg.jpg",
+    "alt": "A dairy shop in the morning, a plain white marble counter with steel milk cans at the far right."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L06-06-02/LacSwitchOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

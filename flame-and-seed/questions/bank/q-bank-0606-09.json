@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0606-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "glucose-preference-saves-coins",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A dish holds both glucose and lactose. Why does the bacterium gain an advantage by leaving the lactose gene quiet?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Glucose blocks lactose enzymes" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose does not block or break lactose enzymes. It keeps the helper protein unbent so the cell avoids building unneeded cutters." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glucose needs no extra cutters" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells decide to save milk sugar" },
+      "isCorrect": false,
+      "misconception": "genes-sense-and-decide",
+      "feedback": { "en": "A bacterium does not make plans for later. Low scarcity messenger simply leaves the helper unbent, so the gene stays nearly off." },
+      "probe": { "en": "In the lesson's switch, what changes inside the cell when glucose is plentiful, rather than the bacterium making a plan?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Lactose poisons cells on glucose" },
+      "isCorrect": false,
+      "feedback": { "en": "Lactose does not poison the cell. Building extra cutters while glucose is still plentiful simply wastes energy coins." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Using glucose saves coins because glucose stops all ribosomes from working." },
+      "feedback": { "en": "Ribosomes keep building cell proteins on glucose. Coins are saved specifically because the lactose cutters do not need to be built." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Using glucose requires no lactose cutters, so skipping cutter synthesis saves energy coins." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Leaving the gene quiet saves coins because glucose gives twice the energy of any protein." },
+      "feedback": { "en": "The saving comes from not spending coins to build unneeded cutter enzymes while glucose is already usable without cutting." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Glucose is ready to use without special cutting enzymes, whereas breaking lactose requires building cutters first. Leaving the lactose gene quiet while glucose lasts saves coins and lets the cell grow faster."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

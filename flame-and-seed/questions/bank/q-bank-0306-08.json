@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0306-08",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-one-twig-burns-wood-pile-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "One burning twig placed under a dry wood pile starts a fire that burns for an hour after the twig is gone. Put the four steps in causal order to explain how, and set aside the two cards that do not belong."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "A burning twig heats one small patch of wood and air until collisions there are hard enough to cross the hump." } },
+    { "id": "b", "text": { "en": "That released heat warms the next patch of wood over the hump, so the fire keeps going after the twig is gone." } },
+    { "id": "c", "text": { "en": "Crossing molecules form new bonds and release far more heat than the twig spent lifting them over the hump." } },
+    { "id": "d", "text": { "en": "At room temperature, wood and oxygen sit behind a high activation-energy hump, so almost no collisions cross." } }
+  ],
+  "correctOrder": ["d", "a", "c", "b"],
+  "decoys": [
+    { "id": "e", "text": { "en": "The burning twig supplies all the heat energy that the wood pile gives off over the whole hour." } },
+    { "id": "f", "text": { "en": "The twig permanently lowers the wood's activation-energy hump down to zero for the whole pile." } }
+  ],
+  "explanation": {
+    "en": "The wood pile waits behind a high activation-energy hump at room temperature. One twig heats a single patch over the hump, and the much larger heat released by forming new bonds lifts each neighbouring patch over the hump on its own. The twig neither supplies the whole fire's energy nor removes the hump."
+  },
+  "hints": [],
+  "tags": ["mod-03-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0807-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "plants-cannot-break-n2-triple-bond",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Air is four-fifths nitrogen, yet unfertilised moong without root nodules turns pale. Why can the plant not use air's nitrogen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Leaves block air from entering" },
+      "isCorrect": false,
+      "feedback": { "en": "Air enters leaf pores freely. The plant simply lacks an enzyme able to break nitrogen gas once inside." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Plants never need any nitrogen" },
+      "isCorrect": false,
+      "feedback": { "en": "Every protein and nucleotide in a plant holds nitrogen. Without fixed nitrogen, leaves turn pale and pods stay few." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its triple bond is too strong" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Soil microbes poison the roots" },
+      "isCorrect": false,
+      "misconception": "all-microbes-are-harmful",
+      "feedback": { "en": "Not all soil microbes harm roots. Rhizobia bacteria fix air nitrogen into ammonia that makes moong green and full of pods." },
+      "probe": { "en": "In the sterile-soil test, what happened to the pale moong's leaves and pods after Kabir added rhizobia bacteria?" }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Green leaves carry zero ATP coins, so they cannot break that triple bond." },
+      "feedback": { "en": "Green leaves do make ATP in light and respiration. Plants lack the fixing enzyme, not ATP." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Nitrogen's triple bond stays unbroken because leaf pores block every air gas from entering." },
+      "feedback": { "en": "Leaf pores let air gases move in and out. Even inside a cell, nitrogen's triple bond holds fast without a bacterial enzyme." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "No plant enzyme can break nitrogen's tight triple bond, so bacteria must fix it." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Nitrogen gas in air is locked by a tight triple bond that no plant enzyme can split. Rhizobia bacteria spend ATP to turn it into ammonia for the plant."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

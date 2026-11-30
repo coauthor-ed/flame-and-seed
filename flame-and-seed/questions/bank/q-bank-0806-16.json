@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0806-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "rna-viruses-evolve-faster-without-proofreading",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Flu and many other viruses carry RNA tapes instead of DNA. Why do these RNA viruses change far faster than a bacterium or a human cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "RNA viruses sense human medicines and purposely invent new coats whenever they need to escape." },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Viruses cannot sense medicines or invent helpful changes on demand. Unchecked copying slips occur by chance, and selection keeps the ones that escape." },
+      "whatIf": { "text": { "en": "Suppose RNA viruses only mutated when they sensed a new medicine. Then an RNA virus grown without any drug would never change its coat, yet RNA copying slips happen constantly because proofreading is absent." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "RNA viruses carry their own ribosomes and mitochondria that build brand-new proteins from scratch." },
+      "isCorrect": false,
+      "feedback": { "en": "Viruses have no ribosomes or mitochondria at all; they rely on host cell machines to copy their tape and build proteins." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "RNA viruses swap genes directly with non-living salt crystals outside host cells to change." },
+      "isCorrect": false,
+      "feedback": { "en": "Outside a host cell, a virus is inert and does not copy or swap genes. Rapid change comes from unproofread RNA copying inside host cells." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "RNA virus copying lacks proofreading, so copying slips occur much more often than in a cell." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "More copying slips arise when host cells purposefully rewrite viral RNA after drugs arrive." },
+      "feedback": { "en": "Host cells do not try to help viruses escape drugs; errors happen randomly during unproofread copying." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without proofreading during copying, more random letter errors stay in new RNA tapes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Lack of proofreading speeds change because viruses run their own ATP power plants." },
+      "feedback": { "en": "Viruses have no metabolism or ATP production of their own; fast change comes directly from unproofread RNA copying." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Cells proofread their DNA copies to fix errors, whereas RNA virus copying lacks proofreading, leaving far more copying slips in every new generation."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

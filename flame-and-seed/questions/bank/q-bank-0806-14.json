@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0806-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "bat-filed-with-mammals-predicts-fur-and-milk",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A biologist files a newly found bat by descent with mammals rather than with birds. What does that predict?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Fur and feeding young milk" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Feathers, as wings mean birds" },
+      "isCorrect": false,
+      "misconception": "same-use-means-related",
+      "feedback": { "en": "Wings do the same flying job in bats and birds, but a bat's wing is built on mammal hand bones, not bird feathers." },
+      "probe": { "en": "Inside a bat's wing, what kind of bones do you find supporting the membrane?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cold blood and egg laying" },
+      "isCorrect": false,
+      "feedback": { "en": "Filing with mammals predicts warm blood and live young fed on milk, not cold blood and eggs." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Dry scales covering the body" },
+      "isCorrect": false,
+      "feedback": { "en": "Dry scales are a reptile feature; filing a bat with mammals predicts fur instead." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Shared mammal descent predicts inherited mammal features such as fur and milk glands." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Filing with mammals predicts milk, since bats fly at night instead of in daylight." },
+      "feedback": { "en": "Night flying is a habit, not why bats have milk; shared mammal ancestry predicts fur and milk." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Mammals have fur and milk because living in dark caves always turns feathers into fur." },
+      "feedback": { "en": "Cave life does not turn feathers into fur; bats inherited fur and milk glands from mammal ancestors." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Filing a bat by descent inside mammals predicts inherited mammal traits that have not yet been checked, including fur and feeding young with milk."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0407-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "kabir-base-to-base-ribbon-world",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "In Kabir's world, nucleotide bases join directly edge to edge while sugars and phosphates sit out of the way behind. Why can this ribbon not carry a readable message like real RNA?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Joining bases edge to edge forces every ribose sugar to lose water twice, which breaks the chain into separate nucleotides." },
+      "isCorrect": false,
+      "feedback": { "en": "The edge-to-edge ribbon still forms a continuous stiff strip rather than breaking apart. It fails to be readable because its step spacing is uneven and it lacks directional ends." },
+      "whatIf": { "text": { "en": "Suppose joining bases edge to edge broke the chain into separate nucleotides. Then Kabir's dial would show loose pieces instead of a chain. That does not happen: it builds a stiff flat ribbon with uneven spacing and no start." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Joining bases edge to edge leaves the ribbon only one letter wide, so every chain carries the exact same order of bases." },
+      "isCorrect": false,
+      "feedback": { "en": "Real RNA also has one base per position, yet carries varied sequences. The ribbon fails because bases differ in size, making spacing uneven with no directional reading start." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Joined bases form a flat ribbon that dissolves in cell water faster than a sugar-phosphate spine can hold it together." },
+      "isCorrect": false,
+      "feedback": { "en": "The defect is not dissolving in water. Without a uniform sugar-phosphate spine, step sizes vary between big and small bases and neither end marks where reading starts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Joined bases vary in size, leaving uneven spacing and no directional ends for a steady frame or reading start." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Big and small bases differ in width, and edge-to-edge links erase the 5'-to-3' backbone ends." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Big and small bases twist into random coils, hiding both ends so no steady spacing can be read." },
+      "feedback": { "en": "The joined bases form a stiff flat ribbon rather than random coils; the frame fails because base steps vary in width and no 5'-to-3' ends remain." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Joining bases directly stretches every ribose ring unevenly and strips the phosphates off both ends." },
+      "feedback": { "en": "The ribose rings and phosphates stay intact behind the bases; uneven spacing comes from joining big and small bases directly edge to edge." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A real sugar-phosphate spine is uniform everywhere and has distinct 5' and 3' ends, so the bases hang like evenly spaced teeth. Joining bases directly makes step sizes uneven and removes any reading start."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

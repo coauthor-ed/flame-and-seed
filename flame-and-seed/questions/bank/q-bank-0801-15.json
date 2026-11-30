@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0801-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-clonal-crops-fall-to-one-disease",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Every Cavendish banana plantation grows cuttings from one original plant. Why can a single new fungus wipe out whole plantations?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Clones never get copying slips" },
+      "isCorrect": false,
+      "misconception": "dna-copying-is-exact",
+      "feedback": { "en": "Clones do pick up rare copying slips, only too slowly to change most plants in a plantation. They fall because nearly all still share the same DNA." },
+      "whatIf": { "text": { "en": "Suppose clones never picked up any copying slips at all. Then in Kabir's cutting-field simulation with slips switched on, all sixteen plants would still die when disease struck, yet with slips on three plants survived." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All plants share the same lock" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cuttings lack any immune genes" },
+      "isCorrect": false,
+      "feedback": { "en": "A cutting copies the full DNA of the parent plant, including its defence genes. The trouble is that every cutting holds the same version." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mitosis deletes defence genes" },
+      "isCorrect": false,
+      "feedback": { "en": "Mitosis copies the whole chromosome set to each daughter cell rather than deleting defence genes." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Because mitosis makes zero DNA copying slips, every plant in the plantation shares the exact same lock." },
+      "feedback": { "en": "Cuttings do share nearly the same DNA, but not because copying is 100 percent exact. Rare slips still happen, only too slowly to protect most of the field." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because cuttings come from one parent by mitosis, nearly every plant carries the same DNA lock." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every cutting shares the same lock because mitosis deletes all defence genes." },
+      "feedback": { "en": "Mitosis copies the parent's genes, including its defence genes. The problem is not missing defence genes, it is that every plant has the same version of them." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because cuttings grow by mitosis from one plant, almost every banana plant carries nearly the same DNA. One fungus that unlocks one plant can infect the whole plantation."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

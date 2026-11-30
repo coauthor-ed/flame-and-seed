@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0602-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "meal-enzyme-three-cells-grid",
+  "estimatedTimeSec": 150,
+  "stem": {
+    "en": "A cell makes digestive enzyme B only when food arrives, then stops copying gene B after the meal. Compare three cells across four checks. Fill in Yes or No for each cell."
+  },
+  "columns": [
+    {
+      "id": "normal",
+      "label": { "en": "Normal cell" },
+      "note": { "en": "Gene B has an intact promoter and normal fading mRNA." }
+    },
+    {
+      "id": "immortal",
+      "label": { "en": "Immortal-copy cell" },
+      "note": { "en": "Gene B's mRNA has a DNA-like sugar backbone that never breaks down." }
+    },
+    {
+      "id": "no-promoter",
+      "label": { "en": "Deleted-promoter cell" },
+      "note": { "en": "Gene B has no promoter before it, so RNA polymerase cannot grip it." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Gene B mRNA copies are made during the meal." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Two hours after stopping transcription, gene B mRNAs are still abundant." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "All night with no food, the cell keeps making enzyme B." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "The cell can turn enzyme B up after food and back down later." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "normal": { "r1": "yes", "r2": "no", "r3": "no", "r4": "yes" },
+    "immortal": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "no" },
+    "no-promoter": { "r1": "no", "r2": "no", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "normal": { "en": "With a promoter and fading mRNA, the normal cell copies gene B during the meal and its copies fade within about an hour after stopping, turning enzyme B back down." },
+    "immortal": { "en": "The immortal-copy cell copies gene B during the meal, but its messages never fade, so enzyme B keeps being made all night and cannot be turned down." },
+    "no-promoter": { "en": "Without a promoter, RNA polymerase cannot grip gene B at all, so no mRNA or enzyme B is ever made, and the cell cannot turn enzyme B up for a meal." }
+  },
+  "explanation": {
+    "en": "Turning a protein up needs a promoter to start copying, and turning it back down needs mRNA that fades on its own. Removing either breaks control."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

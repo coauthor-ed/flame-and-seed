@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0802-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-two-traits-make-sixteen-boxes",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Crossing two double hybrids (TtRr) gives a 9:3:3:1 ratio. Why do two 3:1 traits produce sixteen boxes, not eight?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Two traits add their boxes up" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding two sets of four gives eight. But each of the four combinations from one parent meets all four from the other, which gives sixteen boxes."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each trait's chances combine" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each trait builds eight boxes" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One trait between two hybrids builds four boxes, not eight. Two independent traits multiply four parent combinations by four to make sixteen."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Peas carry four height factors" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each pea carries only two factors per trait. The four choices along each side of the grid are combinations of one height factor and one shape factor."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each TtRr parent makes four independent combinations (TR, Tr, tR, tr). Four choices from one parent multiplied by four from the other gives sixteen boxes."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

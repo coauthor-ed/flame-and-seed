@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0508-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "waterlogged-roots-ferment-and-die",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A potted seedling's leaves are in bright air, yet too much water in the soil kills the roots. Why do waterlogged roots fail?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Plants never respire; roots rot" },
+      "isCorrect": false,
+      "misconception": "plants-do-not-respire",
+      "feedback": { "en": "Every living plant cell respires to make ATP. Roots fail because water fills soil air spaces, cutting off oxygen so roots ferment into toxic ethanol." },
+      "probe": { "en": "In this lesson, what did every living cell of the seedling run to get ATP when air was present, and what happens to a living cell if it cannot make enough ATP?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Roots need sunlight to breathe" },
+      "isCorrect": false,
+      "feedback": { "en": "Roots live underground in the dark and never use sunlight to breathe. They need oxygen gas in soil air pockets so their mitochondria can make ATP." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Roots ferment to toxic alcohol" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Air is needed to split glucose" },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": { "en": "Root cells can still split sugar by glycolysis without air, and then ferment. The trouble is that ethanol fermentation builds up toxic alcohol and yields only two ATP per glucose." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water fills soil air spaces, forcing roots to ferment sugar into ethanol that poisons them." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Water fills soil air spaces, stopping glycolysis completely so roots die from excess alcohol." },
+      "feedback": { "en": "Glycolysis does not stop when roots ferment; it keeps running to make two ATP per glucose while fermentation turns pyruvate into ethanol." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Wet soil washes oxygen out of leaf pores so the roots make alcohol from sunlight." },
+      "feedback": { "en": "Leaves still sit in bright air and do not supply oxygen down to soaked roots, and roots never use sunlight to make alcohol." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Too much water fills the air pockets in soil, cutting off oxygen to the roots. Root cells switch to ethanol fermentation, yield too little ATP, and drown in their own alcohol."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0803-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "homologous-pair-same-genes-different-spellings",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "In a pea cell, one chromosome of a homologous pair carries T and its partner carries t. What matches between them?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Same genes in a random order" },
+      "isCorrect": false,
+      "feedback": { "en": "A homologous pair does not scatter its genes randomly. Each gene sits at the same matching place along both partner chromosomes." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Same genes in the same order" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Only the height gene on both" },
+      "isCorrect": false,
+      "feedback": { "en": "Height is only one gene among many along the thread. Both chromosomes of a pair match gene for gene all along their length." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only their outer thread shape" },
+      "isCorrect": false,
+      "feedback": { "en": "Partner chromosomes match in far more than shape alone. They carry the very same set of genes in the same order, though spellings like T and t can differ." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The two chromosomes of a homologous pair carry the same genes in the same order, one from each parent, even when their spellings differ like T and t."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

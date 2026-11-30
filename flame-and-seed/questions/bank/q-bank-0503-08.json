@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0503-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "drinking-vs-receptor-pickup-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "A cell takes in dissolved molecules in two ways: plain drinking and receptor pickup. Predict what each route does in these four cases."
+  },
+  "columns": [
+    {
+      "id": "drinking",
+      "label": { "en": "Drinking" },
+      "note": { "en": "Vesicles pinch off anywhere on the outer membrane." }
+    },
+    {
+      "id": "pickup",
+      "label": { "en": "Receptor pickup" },
+      "note": { "en": "Vesicles pinch off only at receptor-lined pits." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Takes in dissolved bath molecules in the bath's proportions" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Concentrates one target molecule far above the bath" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Keeps pinching off vesicles when the target molecule is absent" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Traps the taken-in cargo inside a bilayer vesicle" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "drinking": { "r1": "yes", "r2": "no", "r3": "yes", "r4": "yes" },
+    "pickup": { "r1": "no", "r2": "yes", "r3": "no", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "drinking": { "en": "Pinching anywhere simply gulps a drop of the bath in its exact mix, even when a target molecule is missing, inside a bilayer vesicle." },
+    "pickup": { "en": "Receptor pockets bind only their matching target molecule, concentrating it inside a bilayer vesicle and leaving pits open when that target is absent." }
+  },
+  "explanation": {
+    "en": "Both routes wrap cargo inside a bilayer vesicle, but only receptor pickup chooses and concentrates one molecule and waits when that molecule is missing."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

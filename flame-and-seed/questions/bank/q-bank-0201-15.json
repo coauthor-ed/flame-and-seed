@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0201-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "three-grip-dial-weak-equal",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two atoms meet. Neither pulls much harder than the other, and both hold their outer electrons loosely. Which grip forms?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Steal: ions locked in a grid" },
+      "isCorrect": false,
+      "feedback": { "en": "A steal happens when one atom pulls far harder than the other, not when both pull almost equally and weakly." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Share: tight covalent pairs" },
+      "isCorrect": false,
+      "feedback": { "en": "Sharing into covalent molecules happens when two atoms pull almost equally and both pull hard on their outer electrons." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pool: ions in a loose sea" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "None: weak pull cannot bond" },
+      "isCorrect": false,
+      "feedback": { "en": "Atoms with weak outer pull still bond strongly: they pool their outer electrons into a shared sea that holds all the positive ions together." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "On the bonding dial, a small difference in pull where both atoms hold outer electrons loosely makes a pool: positive ions held together by a shared sea of loose electrons."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

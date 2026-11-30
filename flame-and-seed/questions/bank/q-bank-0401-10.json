@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0401-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "si-o-stronger-than-si-si-crust",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does Earth's crust hold silicon locked with oxygen as sand and rock instead of long silicon chains?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Si-O bonds beat Si-Si bonds" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pure silicon cannot self-bond" },
+      "isCorrect": false,
+      "feedback": { "en": "Silicon atoms can bond to each other and form short chains. In air, however, oxygen tears those weaker Si-Si chains apart and replaces them with much stronger Si-O bonds." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Silicon wants oxygen to be full" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms have no feelings or wishes. Silicon ends up bonded to oxygen because Si-O bonds are far stronger than Si-Si bonds, so that arrangement sits lower in energy." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Weak Si-O bonds cool into sand" },
+      "isCorrect": false,
+      "feedback": { "en": "Si-O bonds are not weak; they are more than twice as strong as Si-Si bonds. That high strength is why silicon and oxygen stay tightly locked in rock and sand." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Silicon's bond to oxygen is far stronger than its bond to itself. Wherever oxygen is present, silicon chains break down and lock up with oxygen as sand and rock."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

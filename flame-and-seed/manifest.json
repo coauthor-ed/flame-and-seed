@@ -1,0 +1,1869 @@
+{
+  "bundleId": "flame-and-seed",
+  "title": {
+    "en": "The Flame and the Seed"
+  },
+  "subject": "science",
+  "grade": null,
+  "cast": "story/cast.json",
+  "look": "comic",
+  "tests": [],
+  "banks": [
+    "banks/bank-mod-01-01.json",
+    "banks/bank-mod-05-06.json",
+    "banks/bank-mod-08-05.json",
+    "banks/bank-mod-00-01.json",
+    "banks/bank-mod-01-02.json",
+    "banks/bank-mod-01-03.json",
+    "banks/bank-mod-01-04.json",
+    "banks/bank-mod-01-05.json",
+    "banks/bank-mod-02-01.json",
+    "banks/bank-mod-02-02.json",
+    "banks/bank-mod-02-03.json",
+    "banks/bank-mod-02-04.json",
+    "banks/bank-mod-03-01.json",
+    "banks/bank-mod-03-02.json",
+    "banks/bank-mod-03-03.json",
+    "banks/bank-mod-03-04.json",
+    "banks/bank-mod-03-05.json",
+    "banks/bank-mod-03-06.json",
+    "banks/bank-mod-03-07.json",
+    "banks/bank-mod-03-08.json",
+    "banks/bank-mod-03-09.json",
+    "banks/bank-mod-04-01.json",
+    "banks/bank-mod-04-02.json",
+    "banks/bank-mod-04-03.json",
+    "banks/bank-mod-04-04.json",
+    "banks/bank-mod-04-05.json",
+    "banks/bank-mod-04-06.json",
+    "banks/bank-mod-04-07.json",
+    "banks/bank-mod-04-08.json",
+    "banks/bank-mod-05-01.json",
+    "banks/bank-mod-05-02.json",
+    "banks/bank-mod-05-03.json",
+    "banks/bank-mod-05-04.json",
+    "banks/bank-mod-05-05.json",
+    "banks/bank-mod-05-07.json",
+    "banks/bank-mod-05-08.json",
+    "banks/bank-mod-05-09.json",
+    "banks/bank-mod-05-10.json",
+    "banks/bank-mod-06-01.json",
+    "banks/bank-mod-06-02.json",
+    "banks/bank-mod-06-03.json",
+    "banks/bank-mod-06-04.json",
+    "banks/bank-mod-06-05.json",
+    "banks/bank-mod-06-06.json",
+    "banks/bank-mod-07-01.json",
+    "banks/bank-mod-07-02.json",
+    "banks/bank-mod-07-03.json",
+    "banks/bank-mod-07-04.json",
+    "banks/bank-mod-07-05.json",
+    "banks/bank-mod-08-01.json",
+    "banks/bank-mod-08-02.json",
+    "banks/bank-mod-08-03.json",
+    "banks/bank-mod-08-04.json",
+    "banks/bank-mod-08-06.json",
+    "banks/bank-mod-08-07.json",
+    "banks/bank-mod-08-08.json",
+    "banks/bank-mod-09-01.json"
+  ],
+  "generatedAt": "2026-11-09T08:06:44.786Z",
+  "schemaVersion": 1,
+  "description": {
+    "en": "A story course on one question: why is a seed alive when a flame is not? It teaches the chemistry and biology of Classes 9 to 12 as one subject, with a simulation on almost every slide."
+  },
+  "audience": "school",
+  "subjects": [
+    "chemistry",
+    "biology"
+  ],
+  "languages": [
+    "en"
+  ],
+  "features": {
+    "story": true,
+    "narration": false,
+    "games": true,
+    "practice": true
+  },
+  "estHours": 36,
+  "repository": {
+    "url": "https://github.com/coauthor-ed/flame-and-seed",
+    "issues": "https://github.com/coauthor-ed/flame-and-seed/issues"
+  },
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-27",
+  "showcase": "showcase.json",
+  "glossary": "glossary.json",
+  "requires": {
+    "engine": "1.0"
+  },
+  "modules": [
+    "modules/mod-00-01.json",
+    "modules/mod-01-01.json",
+    "modules/mod-01-02.json",
+    "modules/mod-01-03.json",
+    "modules/mod-01-04.json",
+    "modules/mod-01-05.json",
+    "modules/mod-02-01.json",
+    "modules/mod-02-02.json",
+    "modules/mod-02-03.json",
+    "modules/mod-02-04.json",
+    "modules/mod-03-01.json",
+    "modules/mod-03-02.json",
+    "modules/mod-03-03.json",
+    "modules/mod-03-04.json",
+    "modules/mod-03-05.json",
+    "modules/mod-03-06.json",
+    "modules/mod-03-07.json",
+    "modules/mod-03-08.json",
+    "modules/mod-03-09.json",
+    "modules/mod-04-01.json",
+    "modules/mod-04-02.json",
+    "modules/mod-04-03.json",
+    "modules/mod-04-04.json",
+    "modules/mod-04-05.json",
+    "modules/mod-04-06.json",
+    "modules/mod-04-07.json",
+    "modules/mod-04-08.json",
+    "modules/mod-05-01.json",
+    "modules/mod-05-02.json",
+    "modules/mod-05-03.json",
+    "modules/mod-05-04.json",
+    "modules/mod-05-05.json",
+    "modules/mod-05-06.json",
+    "modules/mod-05-07.json",
+    "modules/mod-05-08.json",
+    "modules/mod-05-09.json",
+    "modules/mod-05-10.json",
+    "modules/mod-06-01.json",
+    "modules/mod-06-02.json",
+    "modules/mod-06-03.json",
+    "modules/mod-06-04.json",
+    "modules/mod-06-05.json",
+    "modules/mod-06-06.json",
+    "modules/mod-07-01.json",
+    "modules/mod-07-02.json",
+    "modules/mod-07-03.json",
+    "modules/mod-07-04.json",
+    "modules/mod-07-05.json",
+    "modules/mod-08-01.json",
+    "modules/mod-08-02.json",
+    "modules/mod-08-03.json",
+    "modules/mod-08-04.json",
+    "modules/mod-08-05.json",
+    "modules/mod-08-06.json",
+    "modules/mod-08-07.json",
+    "modules/mod-08-08.json",
+    "modules/mod-09-01.json"
+  ],
+  "lessons": [
+    "lessons/les-00-01-01.json",
+    "lessons/les-00-01-02.json",
+    "lessons/les-00-01-03.json",
+    "lessons/les-00-01-04.json",
+    "lessons/les-01-01-01.json",
+    "lessons/les-01-01-02.json",
+    "lessons/les-01-01-03.json",
+    "lessons/les-01-01-04.json",
+    "lessons/les-01-02-01.json",
+    "lessons/les-01-02-02.json",
+    "lessons/les-01-02-03.json",
+    "lessons/les-01-02-04.json",
+    "lessons/les-01-03-01.json",
+    "lessons/les-01-03-02.json",
+    "lessons/les-01-03-03.json",
+    "lessons/les-01-03-04.json",
+    "lessons/les-01-04-01.json",
+    "lessons/les-01-04-02.json",
+    "lessons/les-01-04-03.json",
+    "lessons/les-01-04-04.json",
+    "lessons/les-01-05-01.json",
+    "lessons/les-01-05-02.json",
+    "lessons/les-01-05-03.json",
+    "lessons/les-01-05-04.json",
+    "lessons/les-01-05-05.json",
+    "lessons/les-01-05-06.json",
+    "lessons/les-02-01-01.json",
+    "lessons/les-02-01-02.json",
+    "lessons/les-02-01-03.json",
+    "lessons/les-02-01-04.json",
+    "lessons/les-02-02-01.json",
+    "lessons/les-02-02-02.json",
+    "lessons/les-02-02-03.json",
+    "lessons/les-02-02-04.json",
+    "lessons/les-02-03-01.json",
+    "lessons/les-02-03-02.json",
+    "lessons/les-02-03-03.json",
+    "lessons/les-02-03-04.json",
+    "lessons/les-02-04-01.json",
+    "lessons/les-02-04-02.json",
+    "lessons/les-02-04-03.json",
+    "lessons/les-02-04-04.json",
+    "lessons/les-02-04-05.json",
+    "lessons/les-03-01-01.json",
+    "lessons/les-03-01-02.json",
+    "lessons/les-03-01-03.json",
+    "lessons/les-03-01-04.json",
+    "lessons/les-03-02-01.json",
+    "lessons/les-03-02-02.json",
+    "lessons/les-03-02-03.json",
+    "lessons/les-03-02-04.json",
+    "lessons/les-03-03-01.json",
+    "lessons/les-03-03-02.json",
+    "lessons/les-03-03-03.json",
+    "lessons/les-03-03-04.json",
+    "lessons/les-03-04-01.json",
+    "lessons/les-03-04-02.json",
+    "lessons/les-03-04-03.json",
+    "lessons/les-03-04-04.json",
+    "lessons/les-03-05-01.json",
+    "lessons/les-03-05-02.json",
+    "lessons/les-03-05-03.json",
+    "lessons/les-03-05-04.json",
+    "lessons/les-03-06-01.json",
+    "lessons/les-03-06-02.json",
+    "lessons/les-03-06-03.json",
+    "lessons/les-03-06-04.json",
+    "lessons/les-03-06-05.json",
+    "lessons/les-03-07-01.json",
+    "lessons/les-03-07-02.json",
+    "lessons/les-03-07-03.json",
+    "lessons/les-03-07-04.json",
+    "lessons/les-03-07-05.json",
+    "lessons/les-03-08-01.json",
+    "lessons/les-03-08-02.json",
+    "lessons/les-03-08-03.json",
+    "lessons/les-03-08-04.json",
+    "lessons/les-03-08-05.json",
+    "lessons/les-03-09-01.json",
+    "lessons/les-03-09-02.json",
+    "lessons/les-03-09-03.json",
+    "lessons/les-03-09-04.json",
+    "lessons/les-03-09-05.json",
+    "lessons/les-03-09-06.json",
+    "lessons/les-03-09-07.json",
+    "lessons/les-04-01-01.json",
+    "lessons/les-04-01-02.json",
+    "lessons/les-04-01-03.json",
+    "lessons/les-04-01-04.json",
+    "lessons/les-04-02-01.json",
+    "lessons/les-04-02-02.json",
+    "lessons/les-04-02-03.json",
+    "lessons/les-04-02-04.json",
+    "lessons/les-04-03-01.json",
+    "lessons/les-04-03-02.json",
+    "lessons/les-04-03-03.json",
+    "lessons/les-04-03-04.json",
+    "lessons/les-04-04-01.json",
+    "lessons/les-04-04-02.json",
+    "lessons/les-04-04-03.json",
+    "lessons/les-04-04-04.json",
+    "lessons/les-04-05-01.json",
+    "lessons/les-04-05-02.json",
+    "lessons/les-04-05-03.json",
+    "lessons/les-04-05-04.json",
+    "lessons/les-04-05-05.json",
+    "lessons/les-04-06-01.json",
+    "lessons/les-04-06-02.json",
+    "lessons/les-04-06-03.json",
+    "lessons/les-04-06-04.json",
+    "lessons/les-04-07-01.json",
+    "lessons/les-04-07-02.json",
+    "lessons/les-04-07-03.json",
+    "lessons/les-04-07-04.json",
+    "lessons/les-04-08-01.json",
+    "lessons/les-04-08-02.json",
+    "lessons/les-04-08-03.json",
+    "lessons/les-04-08-04.json",
+    "lessons/les-04-08-05.json",
+    "lessons/les-04-08-06.json",
+    "lessons/les-05-01-01.json",
+    "lessons/les-05-01-02.json",
+    "lessons/les-05-01-03.json",
+    "lessons/les-05-01-04.json",
+    "lessons/les-05-01-05.json",
+    "lessons/les-05-02-01.json",
+    "lessons/les-05-02-02.json",
+    "lessons/les-05-02-03.json",
+    "lessons/les-05-02-04.json",
+    "lessons/les-05-02-05.json",
+    "lessons/les-05-03-01.json",
+    "lessons/les-05-03-02.json",
+    "lessons/les-05-03-03.json",
+    "lessons/les-05-03-04.json",
+    "lessons/les-05-04-01.json",
+    "lessons/les-05-04-02.json",
+    "lessons/les-05-04-03.json",
+    "lessons/les-05-04-04.json",
+    "lessons/les-05-04-05.json",
+    "lessons/les-05-05-01.json",
+    "lessons/les-05-05-02.json",
+    "lessons/les-05-05-03.json",
+    "lessons/les-05-05-04.json",
+    "lessons/les-05-05-05.json",
+    "lessons/les-05-06-01.json",
+    "lessons/les-05-06-02.json",
+    "lessons/les-05-06-03.json",
+    "lessons/les-05-06-04.json",
+    "lessons/les-05-07-01.json",
+    "lessons/les-05-07-02.json",
+    "lessons/les-05-07-03.json",
+    "lessons/les-05-07-04.json",
+    "lessons/les-05-07-05.json",
+    "lessons/les-05-07-06.json",
+    "lessons/les-05-08-01.json",
+    "lessons/les-05-08-02.json",
+    "lessons/les-05-08-03.json",
+    "lessons/les-05-08-04.json",
+    "lessons/les-05-09-01.json",
+    "lessons/les-05-09-02.json",
+    "lessons/les-05-09-03.json",
+    "lessons/les-05-09-04.json",
+    "lessons/les-05-09-05.json",
+    "lessons/les-05-10-01.json",
+    "lessons/les-05-10-02.json",
+    "lessons/les-05-10-03.json",
+    "lessons/les-05-10-04.json",
+    "lessons/les-05-10-05.json",
+    "lessons/les-05-10-06.json",
+    "lessons/les-05-10-07.json",
+    "lessons/les-06-01-01.json",
+    "lessons/les-06-01-02.json",
+    "lessons/les-06-01-03.json",
+    "lessons/les-06-01-04.json",
+    "lessons/les-06-02-01.json",
+    "lessons/les-06-02-02.json",
+    "lessons/les-06-02-03.json",
+    "lessons/les-06-02-04.json",
+    "lessons/les-06-03-01.json",
+    "lessons/les-06-03-02.json",
+    "lessons/les-06-03-03.json",
+    "lessons/les-06-03-04.json",
+    "lessons/les-06-04-01.json",
+    "lessons/les-06-04-02.json",
+    "lessons/les-06-04-03.json",
+    "lessons/les-06-04-04.json",
+    "lessons/les-06-04-05.json",
+    "lessons/les-06-05-01.json",
+    "lessons/les-06-05-02.json",
+    "lessons/les-06-05-03.json",
+    "lessons/les-06-05-04.json",
+    "lessons/les-06-06-01.json",
+    "lessons/les-06-06-02.json",
+    "lessons/les-06-06-03.json",
+    "lessons/les-06-06-04.json",
+    "lessons/les-06-06-05.json",
+    "lessons/les-06-06-06.json",
+    "lessons/les-07-01-01.json",
+    "lessons/les-07-01-02.json",
+    "lessons/les-07-01-03.json",
+    "lessons/les-07-01-04.json",
+    "lessons/les-07-02-01.json",
+    "lessons/les-07-02-02.json",
+    "lessons/les-07-02-03.json",
+    "lessons/les-07-02-04.json",
+    "lessons/les-07-02-05.json",
+    "lessons/les-07-03-01.json",
+    "lessons/les-07-03-02.json",
+    "lessons/les-07-03-03.json",
+    "lessons/les-07-03-04.json",
+    "lessons/les-07-04-01.json",
+    "lessons/les-07-04-02.json",
+    "lessons/les-07-04-03.json",
+    "lessons/les-07-04-04.json",
+    "lessons/les-07-05-01.json",
+    "lessons/les-07-05-02.json",
+    "lessons/les-07-05-03.json",
+    "lessons/les-07-05-04.json",
+    "lessons/les-07-05-05.json",
+    "lessons/les-07-05-06.json",
+    "lessons/les-08-01-01.json",
+    "lessons/les-08-01-02.json",
+    "lessons/les-08-01-03.json",
+    "lessons/les-08-01-04.json",
+    "lessons/les-08-01-05.json",
+    "lessons/les-08-02-01.json",
+    "lessons/les-08-02-02.json",
+    "lessons/les-08-02-03.json",
+    "lessons/les-08-02-04.json",
+    "lessons/les-08-03-01.json",
+    "lessons/les-08-03-02.json",
+    "lessons/les-08-03-03.json",
+    "lessons/les-08-03-04.json",
+    "lessons/les-08-04-01.json",
+    "lessons/les-08-04-02.json",
+    "lessons/les-08-04-03.json",
+    "lessons/les-08-04-04.json",
+    "lessons/les-08-05-01.json",
+    "lessons/les-08-05-02.json",
+    "lessons/les-08-05-03.json",
+    "lessons/les-08-05-04.json",
+    "lessons/les-08-05-05.json",
+    "lessons/les-08-05-06.json",
+    "lessons/les-08-06-01.json",
+    "lessons/les-08-06-02.json",
+    "lessons/les-08-06-03.json",
+    "lessons/les-08-06-04.json",
+    "lessons/les-08-07-01.json",
+    "lessons/les-08-07-02.json",
+    "lessons/les-08-07-03.json",
+    "lessons/les-08-07-04.json",
+    "lessons/les-08-08-01.json",
+    "lessons/les-08-08-02.json",
+    "lessons/les-08-08-03.json",
+    "lessons/les-08-08-04.json",
+    "lessons/les-08-08-05.json",
+    "lessons/les-08-08-06.json",
+    "lessons/les-09-01-01.json",
+    "lessons/les-09-01-02.json",
+    "lessons/les-09-01-03.json",
+    "lessons/les-09-01-04.json"
+  ],
+  "blurb": {
+    "en": "Why is a seed alive when a flame is not?"
+  },
+  "highlights": [
+    {
+      "en": "One story that teaches Class 9 to 12 chemistry and biology as one subject"
+    },
+    {
+      "en": "Follow Kabir and Ajji through eight Books"
+    },
+    {
+      "en": "A simulation on almost every slide"
+    },
+    {
+      "en": "Short questions after each idea"
+    }
+  ],
+  "cover": "showcase/cover.jpg",
+  "screenshots": [
+    {
+      "src": "media/L01-04-04/blk-l01-04-04-s01.jpg",
+      "caption": {
+        "en": "Kabir tries to make sugar water carry current"
+      }
+    },
+    {
+      "src": "media/L02-03-01/blk-l02-03-01-s06.jpg",
+      "caption": {
+        "en": "Water is bent, oil is even"
+      }
+    },
+    {
+      "src": "media/L07-03-01/blk-l07-03-01-s01.jpg",
+      "caption": {
+        "en": "A squid that glows to hide its shadow"
+      }
+    },
+    {
+      "src": "media/L09-01-03/blk-l09-01-03-s01.jpg",
+      "caption": {
+        "en": "The list from the first night, tested"
+      }
+    }
+  ],
+  "screencast": {
+    "src": "showcase/trailer.webm",
+    "poster": "showcase/trailer-poster.jpg"
+  },
+  "sizeMB": 92,
+  "digest": {
+    "v": 1,
+    "modules": [
+      {
+        "id": "mod-00-01",
+        "title": "P.1 Is the flame alive?",
+        "lessons": [
+          {
+            "ref": "lessons/les-00-01-01.json",
+            "title": "The diya and the question"
+          },
+          {
+            "ref": "lessons/les-00-01-02.json",
+            "title": "Life from nowhere?"
+          },
+          {
+            "ref": "lessons/les-00-01-03.json",
+            "title": "The spark nobody can see"
+          },
+          {
+            "ref": "lessons/les-00-01-04.json",
+            "title": "The ladder and the Ledger"
+          }
+        ]
+      },
+      {
+        "id": "mod-01-01",
+        "title": "I.1 What fire leaves behind",
+        "lessons": [
+          {
+            "ref": "lessons/les-01-01-01.json",
+            "title": "Ajji's balance"
+          },
+          {
+            "ref": "lessons/les-01-01-02.json",
+            "title": "Phlogiston or oxygen?"
+          },
+          {
+            "ref": "lessons/les-01-01-03.json",
+            "title": "Sorting the shelf"
+          },
+          {
+            "ref": "lessons/les-01-01-04.json",
+            "title": "Grains and recipes"
+          }
+        ]
+      },
+      {
+        "id": "mod-01-02",
+        "title": "I.2 The Hill and the Spark",
+        "lessons": [
+          {
+            "ref": "lessons/les-01-02-01.json",
+            "title": "The marble run on the stairs"
+          },
+          {
+            "ref": "lessons/les-01-02-02.json",
+            "title": "Nothing is lost"
+          },
+          {
+            "ref": "lessons/les-01-02-03.json",
+            "title": "The spark"
+          },
+          {
+            "ref": "lessons/les-01-02-04.json",
+            "title": "Charges on the Hill"
+          }
+        ]
+      },
+      {
+        "id": "mod-01-03",
+        "title": "I.3 Inside the atom",
+        "lessons": [
+          {
+            "ref": "lessons/les-01-03-01.json",
+            "title": "Salt in the flame"
+          },
+          {
+            "ref": "lessons/les-01-03-02.json",
+            "title": "Rutherford's black box"
+          },
+          {
+            "ref": "lessons/les-01-03-03.json",
+            "title": "Counting the pieces"
+          },
+          {
+            "ref": "lessons/les-01-03-04.json",
+            "title": "Shells and the colour of light"
+          }
+        ]
+      },
+      {
+        "id": "mod-01-04",
+        "title": "I.4 Ions and electricity",
+        "lessons": [
+          {
+            "ref": "lessons/les-01-04-01.json",
+            "title": "Will salt water carry current?"
+          },
+          {
+            "ref": "lessons/les-01-04-02.json",
+            "title": "What moves in the wire"
+          },
+          {
+            "ref": "lessons/les-01-04-03.json",
+            "title": "Splitting water"
+          },
+          {
+            "ref": "lessons/les-01-04-04.json",
+            "title": "The sugar puzzle"
+          }
+        ]
+      },
+      {
+        "id": "mod-01-05",
+        "title": "I.5 The great table",
+        "lessons": [
+          {
+            "ref": "lessons/les-01-05-01.json",
+            "title": "Mendeleev's card game"
+          },
+          {
+            "ref": "lessons/les-01-05-02.json",
+            "title": "Why the columns repeat"
+          },
+          {
+            "ref": "lessons/les-01-05-03.json",
+            "title": "Size, cost, pull"
+          },
+          {
+            "ref": "lessons/les-01-05-04.json",
+            "title": "Metals, non-metals, in-betweens"
+          },
+          {
+            "ref": "lessons/les-01-05-05.json",
+            "title": "Ledger duel I"
+          },
+          {
+            "ref": "lessons/les-01-05-06.json",
+            "title": "The missing cards"
+          }
+        ]
+      },
+      {
+        "id": "mod-02-01",
+        "title": "II.1 Steal, share or pool",
+        "lessons": [
+          {
+            "ref": "lessons/les-02-01-01.json",
+            "title": "Why salt shatters and copper dents"
+          },
+          {
+            "ref": "lessons/les-02-01-02.json",
+            "title": "Steal: ions and lattices"
+          },
+          {
+            "ref": "lessons/les-02-01-03.json",
+            "title": "Share: the covalent grip"
+          },
+          {
+            "ref": "lessons/les-02-01-04.json",
+            "title": "Pool: the electron sea"
+          }
+        ]
+      },
+      {
+        "id": "mod-02-02",
+        "title": "II.2 Shapes and clouds",
+        "lessons": [
+          {
+            "ref": "lessons/les-02-02-01.json",
+            "title": "Four balloons at the neck"
+          },
+          {
+            "ref": "lessons/les-02-02-02.json",
+            "title": "Naming the shapes"
+          },
+          {
+            "ref": "lessons/les-02-02-03.json",
+            "title": "Lone pairs bend things"
+          },
+          {
+            "ref": "lessons/les-02-02-04.json",
+            "title": "Carbon's four directions"
+          }
+        ]
+      },
+      {
+        "id": "mod-02-03",
+        "title": "II.3 Lopsided molecules",
+        "lessons": [
+          {
+            "ref": "lessons/les-02-03-01.json",
+            "title": "Oil beads in the dal"
+          },
+          {
+            "ref": "lessons/les-02-03-02.json",
+            "title": "Polar bonds, polar molecules"
+          },
+          {
+            "ref": "lessons/les-02-03-03.json",
+            "title": "The forces between molecules"
+          },
+          {
+            "ref": "lessons/les-02-03-04.json",
+            "title": "Straight water"
+          }
+        ]
+      },
+      {
+        "id": "mod-02-04",
+        "title": "II.4 Solid, liquid, gas",
+        "lessons": [
+          {
+            "ref": "lessons/les-02-04-01.json",
+            "title": "Ghee on a hot roti"
+          },
+          {
+            "ref": "lessons/les-02-04-02.json",
+            "title": "Rank the boiling points"
+          },
+          {
+            "ref": "lessons/les-02-04-03.json",
+            "title": "Pressure and the cooling matka"
+          },
+          {
+            "ref": "lessons/les-02-04-04.json",
+            "title": "Ice floats"
+          },
+          {
+            "ref": "lessons/les-02-04-05.json",
+            "title": "Ledger duel II"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-01",
+        "title": "III.1 Atoms rearrange",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-01-01.json",
+            "title": "A reaction is a re-gripping"
+          },
+          {
+            "ref": "lessons/les-03-01-02.json",
+            "title": "The atom accountant"
+          },
+          {
+            "ref": "lessons/les-03-01-03.json",
+            "title": "Four kinds of rearranging"
+          },
+          {
+            "ref": "lessons/les-03-01-04.json",
+            "title": "Which equation is lying?"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-02",
+        "title": "III.2 The chemist's dozen",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-02-01.json",
+            "title": "Counting coins by weighing"
+          },
+          {
+            "ref": "lessons/les-03-02-02.json",
+            "title": "The mole"
+          },
+          {
+            "ref": "lessons/les-03-02-03.json",
+            "title": "Molar mass"
+          },
+          {
+            "ref": "lessons/les-03-02-04.json",
+            "title": "Laddoo kitchen"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-03",
+        "title": "III.3 Who lost the electrons?",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-03-01.json",
+            "title": "The apple and the gate"
+          },
+          {
+            "ref": "lessons/les-03-03-02.json",
+            "title": "Take oxygen away"
+          },
+          {
+            "ref": "lessons/les-03-03-03.json",
+            "title": "The Tug-of-War scoreboard"
+          },
+          {
+            "ref": "lessons/les-03-03-04.json",
+            "title": "Thieves and givers"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-04",
+        "title": "III.4 Heat is not temperature",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-04-01.json",
+            "title": "Same flame, water and oil"
+          },
+          {
+            "ref": "lessons/les-03-04-02.json",
+            "title": "Where the heat goes"
+          },
+          {
+            "ref": "lessons/les-03-04-03.json",
+            "title": "The bond ledger"
+          },
+          {
+            "ref": "lessons/les-03-04-04.json",
+            "title": "Water with oil's heat capacity"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-05",
+        "title": "III.5 Disappearing acts",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-05-01.json",
+            "title": "Where did the sugar go?"
+          },
+          {
+            "ref": "lessons/les-03-05-02.json",
+            "title": "Full up"
+          },
+          {
+            "ref": "lessons/les-03-05-03.json",
+            "title": "The random walk"
+          },
+          {
+            "ref": "lessons/les-03-05-04.json",
+            "title": "Pickle master"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-06",
+        "title": "III.6 How fast, how far",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-06-01.json",
+            "title": "Milk on the shelf"
+          },
+          {
+            "ref": "lessons/les-03-06-02.json",
+            "title": "The hump"
+          },
+          {
+            "ref": "lessons/les-03-06-03.json",
+            "title": "Catalysts"
+          },
+          {
+            "ref": "lessons/les-03-06-04.json",
+            "title": "Two rooms"
+          },
+          {
+            "ref": "lessons/les-03-06-05.json",
+            "title": "Push it"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-07",
+        "title": "III.7 Sour and slippery",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-07-01.json",
+            "title": "The turmeric stain"
+          },
+          {
+            "ref": "lessons/les-03-07-02.json",
+            "title": "Ten times each step"
+          },
+          {
+            "ref": "lessons/les-03-07-03.json",
+            "title": "Stop on the drop"
+          },
+          {
+            "ref": "lessons/les-03-07-04.json",
+            "title": "Oxides, sour and sweet"
+          },
+          {
+            "ref": "lessons/les-03-07-05.json",
+            "title": "Blood with no buffer"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-08",
+        "title": "III.8 Why anything happens",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-08-01.json",
+            "title": "Ink never gathers back"
+          },
+          {
+            "ref": "lessons/les-03-08-02.json",
+            "title": "Why ice melts"
+          },
+          {
+            "ref": "lessons/les-03-08-03.json",
+            "title": "Downhill by itself"
+          },
+          {
+            "ref": "lessons/les-03-08-04.json",
+            "title": "The waterwheel"
+          },
+          {
+            "ref": "lessons/les-03-08-05.json",
+            "title": "The Levelling"
+          }
+        ]
+      },
+      {
+        "id": "mod-03-09",
+        "title": "III.9 The electron waterfall",
+        "lessons": [
+          {
+            "ref": "lessons/les-03-09-01.json",
+            "title": "The inverter dies"
+          },
+          {
+            "ref": "lessons/les-03-09-02.json",
+            "title": "Steepness"
+          },
+          {
+            "ref": "lessons/les-03-09-03.json",
+            "title": "Volts times charge"
+          },
+          {
+            "ref": "lessons/les-03-09-04.json",
+            "title": "Pushing electrons uphill"
+          },
+          {
+            "ref": "lessons/les-03-09-05.json",
+            "title": "The short circuit"
+          },
+          {
+            "ref": "lessons/les-03-09-07.json",
+            "title": "Light till dawn"
+          },
+          {
+            "ref": "lessons/les-03-09-06.json",
+            "title": "Ledger duel III"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-01",
+        "title": "IV.1 Why carbon?",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-01-01.json",
+            "title": "Wohler's flask"
+          },
+          {
+            "ref": "lessons/les-04-01-02.json",
+            "title": "Four directions, strong bonds"
+          },
+          {
+            "ref": "lessons/les-04-01-03.json",
+            "title": "Silicon life"
+          },
+          {
+            "ref": "lessons/les-04-01-04.json",
+            "title": "Spot the skeleton"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-02",
+        "title": "IV.2 Hydrocarbons",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-02-01.json",
+            "title": "The gas cylinder"
+          },
+          {
+            "ref": "lessons/les-04-02-02.json",
+            "title": "Double, triple, and the isomer hunt"
+          },
+          {
+            "ref": "lessons/les-04-02-03.json",
+            "title": "Oily and full of fall"
+          },
+          {
+            "ref": "lessons/les-04-02-04.json",
+            "title": "Try burning CO2"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-03",
+        "title": "IV.3 Add a little oxygen: fats",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-03-01.json",
+            "title": "Ghee is solid, oil pours"
+          },
+          {
+            "ref": "lessons/les-04-03-02.json",
+            "title": "Fat builder"
+          },
+          {
+            "ref": "lessons/les-04-03-03.json",
+            "title": "Kinks"
+          },
+          {
+            "ref": "lessons/les-04-03-04.json",
+            "title": "Soap"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-04",
+        "title": "IV.4 Add more oxygen: sugars",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-04-01.json",
+            "title": "Chew the roti"
+          },
+          {
+            "ref": "lessons/les-04-04-02.json",
+            "title": "Join by losing water"
+          },
+          {
+            "ref": "lessons/les-04-04-03.json",
+            "title": "Same bead, different link"
+          },
+          {
+            "ref": "lessons/les-04-04-04.json",
+            "title": "Flip every link in rice"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-05",
+        "title": "IV.5 Add nitrogen and sulphur: proteins",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-05-01.json",
+            "title": "Paneer"
+          },
+          {
+            "ref": "lessons/les-04-05-02.json",
+            "title": "The chain"
+          },
+          {
+            "ref": "lessons/les-04-05-03.json",
+            "title": "Fold-it"
+          },
+          {
+            "ref": "lessons/les-04-05-04.json",
+            "title": "Shape is the job"
+          },
+          {
+            "ref": "lessons/les-04-05-05.json",
+            "title": "Swap one bead"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-06",
+        "title": "IV.6 Add phosphorus: the energy coin",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-06-01.json",
+            "title": "The crowded tail"
+          },
+          {
+            "ref": "lessons/les-04-06-02.json",
+            "title": "Bases and the nucleotide"
+          },
+          {
+            "ref": "lessons/les-04-06-03.json",
+            "title": "Spend and recharge"
+          },
+          {
+            "ref": "lessons/les-04-06-04.json",
+            "title": "Pay for everything in glucose"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-07",
+        "title": "IV.7 RNA: the tape that folds",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-07-01.json",
+            "title": "The spine"
+          },
+          {
+            "ref": "lessons/les-04-07-02.json",
+            "title": "Pairs"
+          },
+          {
+            "ref": "lessons/les-04-07-03.json",
+            "title": "Hairpin"
+          },
+          {
+            "ref": "lessons/les-04-07-04.json",
+            "title": "One kind of letter"
+          }
+        ]
+      },
+      {
+        "id": "mod-04-08",
+        "title": "IV.8 DNA: the tape that lasts",
+        "lessons": [
+          {
+            "ref": "lessons/les-04-08-01.json",
+            "title": "Photo 51"
+          },
+          {
+            "ref": "lessons/les-04-08-02.json",
+            "title": "One oxygen fewer"
+          },
+          {
+            "ref": "lessons/les-04-08-03.json",
+            "title": "Chargaff detective"
+          },
+          {
+            "ref": "lessons/les-04-08-04.json",
+            "title": "Zipper"
+          },
+          {
+            "ref": "lessons/les-04-08-05.json",
+            "title": "Big with big"
+          },
+          {
+            "ref": "lessons/les-04-08-06.json",
+            "title": "Ledger duel IV"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-01",
+        "title": "V.1 The wall that builds itself",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-01-01.json",
+            "title": "Lipid drop"
+          },
+          {
+            "ref": "lessons/les-05-01-02.json",
+            "title": "The first lenses"
+          },
+          {
+            "ref": "lessons/les-05-01-03.json",
+            "title": "Rooms that are chemistry"
+          },
+          {
+            "ref": "lessons/les-05-01-04.json",
+            "title": "Why cells are small"
+          },
+          {
+            "ref": "lessons/les-05-01-05.json",
+            "title": "A cell the size of a mango"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-02",
+        "title": "V.2 Gates, channels and pumps",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-02-01.json",
+            "title": "A refugee camp, 1971"
+          },
+          {
+            "ref": "lessons/les-05-02-02.json",
+            "title": "Channels and carriers"
+          },
+          {
+            "ref": "lessons/les-05-02-03.json",
+            "title": "Pumps"
+          },
+          {
+            "ref": "lessons/les-05-02-04.json",
+            "title": "Osmosis in real cells"
+          },
+          {
+            "ref": "lessons/les-05-02-05.json",
+            "title": "ORS designer"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-03",
+        "title": "V.3 Swallow and spit",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-03-01.json",
+            "title": "Play the macrophage"
+          },
+          {
+            "ref": "lessons/les-05-03-02.json",
+            "title": "Drinking and pickup"
+          },
+          {
+            "ref": "lessons/les-05-03-03.json",
+            "title": "Spit and recycle"
+          },
+          {
+            "ref": "lessons/les-05-03-04.json",
+            "title": "Block the exit"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-04",
+        "title": "V.4 Enzymes: the hump-lowerers",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-04-01.json",
+            "title": "Downhill and uphill work"
+          },
+          {
+            "ref": "lessons/les-05-04-02.json",
+            "title": "The docking bay"
+          },
+          {
+            "ref": "lessons/les-05-04-03.json",
+            "title": "The dial lab"
+          },
+          {
+            "ref": "lessons/les-05-04-04.json",
+            "title": "The gallery"
+          },
+          {
+            "ref": "lessons/les-05-04-05.json",
+            "title": "Feedback factory"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-05",
+        "title": "V.5 Spending ATP",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-05-01.json",
+            "title": "Coupling through ATP"
+          },
+          {
+            "ref": "lessons/les-05-05-02.json",
+            "title": "The sugar bank: deposit"
+          },
+          {
+            "ref": "lessons/les-05-05-03.json",
+            "title": "The sugar bank: withdraw"
+          },
+          {
+            "ref": "lessons/les-05-05-04.json",
+            "title": "Myosin"
+          },
+          {
+            "ref": "lessons/les-05-05-05.json",
+            "title": "Rigor"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-06",
+        "title": "V.6 Respiration I: splitting sugar",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-06-01.json",
+            "title": "One drop or a staircase"
+          },
+          {
+            "ref": "lessons/les-05-06-02.json",
+            "title": "The electron carrier"
+          },
+          {
+            "ref": "lessons/les-05-06-03.json",
+            "title": "The pipeline"
+          },
+          {
+            "ref": "lessons/les-05-06-04.json",
+            "title": "Let NAD+ run out"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-07",
+        "title": "V.7 Respiration II: the powerhouse",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-07-01.json",
+            "title": "Two membranes"
+          },
+          {
+            "ref": "lessons/les-05-07-02.json",
+            "title": "The carbon tracker"
+          },
+          {
+            "ref": "lessons/les-05-07-03.json",
+            "title": "The staircase of pullers"
+          },
+          {
+            "ref": "lessons/les-05-07-04.json",
+            "title": "Dam and turbine"
+          },
+          {
+            "ref": "lessons/les-05-07-05.json",
+            "title": "Sabotage round"
+          },
+          {
+            "ref": "lessons/les-05-07-06.json",
+            "title": "Where does lost fat go?"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-08",
+        "title": "V.8 Life without air",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-08-01.json",
+            "title": "Idli batter"
+          },
+          {
+            "ref": "lessons/les-05-08-02.json",
+            "title": "Two ways out"
+          },
+          {
+            "ref": "lessons/les-05-08-03.json",
+            "title": "Sprint or marathon"
+          },
+          {
+            "ref": "lessons/les-05-08-04.json",
+            "title": "Pasteur's yeast"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-09",
+        "title": "V.9 Photosynthesis: catching light",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-09-01.json",
+            "title": "Where does a tree's mass come from?"
+          },
+          {
+            "ref": "lessons/les-05-09-02.json",
+            "title": "Green panels"
+          },
+          {
+            "ref": "lessons/les-05-09-03.json",
+            "title": "Two lifts"
+          },
+          {
+            "ref": "lessons/les-05-09-04.json",
+            "title": "Isotope detective"
+          },
+          {
+            "ref": "lessons/les-05-09-05.json",
+            "title": "Green light only"
+          }
+        ]
+      },
+      {
+        "id": "mod-05-10",
+        "title": "V.10 Photosynthesis: sugar from air",
+        "lessons": [
+          {
+            "ref": "lessons/les-05-10-01.json",
+            "title": "RuBisCO"
+          },
+          {
+            "ref": "lessons/les-05-10-02.json",
+            "title": "Carbon count"
+          },
+          {
+            "ref": "lessons/les-05-10-03.json",
+            "title": "Calvin's labelled carbon"
+          },
+          {
+            "ref": "lessons/les-05-10-04.json",
+            "title": "One loop, two halves"
+          },
+          {
+            "ref": "lessons/les-05-10-05.json",
+            "title": "An Earth with no photosynthesis"
+          },
+          {
+            "ref": "lessons/les-05-10-07.json",
+            "title": "The slow fire"
+          },
+          {
+            "ref": "lessons/les-05-10-06.json",
+            "title": "Ledger duel V"
+          }
+        ]
+      },
+      {
+        "id": "mod-06-01",
+        "title": "VI.1 Which molecule holds the instructions?",
+        "lessons": [
+          {
+            "ref": "lessons/les-06-01-01.json",
+            "title": "Griffith's mice"
+          },
+          {
+            "ref": "lessons/les-06-01-02.json",
+            "title": "Two labels"
+          },
+          {
+            "ref": "lessons/les-06-01-03.json",
+            "title": "Spools"
+          },
+          {
+            "ref": "lessons/les-06-01-04.json",
+            "title": "Suppose protein were the tape"
+          }
+        ]
+      },
+      {
+        "id": "mod-06-02",
+        "title": "VI.2 Copy the working page: transcription",
+        "lessons": [
+          {
+            "ref": "lessons/les-06-02-01.json",
+            "title": "The master book"
+          },
+          {
+            "ref": "lessons/les-06-02-02.json",
+            "title": "Start here"
+          },
+          {
+            "ref": "lessons/les-06-02-03.json",
+            "title": "Why a copy?"
+          },
+          {
+            "ref": "lessons/les-06-02-04.json",
+            "title": "A tap that cannot shut"
+          }
+        ]
+      },
+      {
+        "id": "mod-06-03",
+        "title": "VI.3 Cracking the code",
+        "lessons": [
+          {
+            "ref": "lessons/les-06-03-01.json",
+            "title": "How many words?"
+          },
+          {
+            "ref": "lessons/les-06-03-02.json",
+            "title": "Codebreaker"
+          },
+          {
+            "ref": "lessons/les-06-03-03.json",
+            "title": "Spare words"
+          },
+          {
+            "ref": "lessons/les-06-03-04.json",
+            "title": "A code with no spare words"
+          }
+        ]
+      },
+      {
+        "id": "mod-06-04",
+        "title": "VI.4 The ribosome",
+        "lessons": [
+          {
+            "ref": "lessons/les-06-04-01.json",
+            "title": "The true translators"
+          },
+          {
+            "ref": "lessons/les-06-04-02.json",
+            "title": "Run the ribosome"
+          },
+          {
+            "ref": "lessons/les-06-04-03.json",
+            "title": "The tape editor"
+          },
+          {
+            "ref": "lessons/les-06-04-04.json",
+            "title": "One letter"
+          },
+          {
+            "ref": "lessons/les-06-04-05.json",
+            "title": "Ribosome sabotage"
+          }
+        ]
+      },
+      {
+        "id": "mod-06-05",
+        "title": "VI.5 Inside the nucleus",
+        "lessons": [
+          {
+            "ref": "lessons/les-06-05-01.json",
+            "title": "The pores"
+          },
+          {
+            "ref": "lessons/les-06-05-02.json",
+            "title": "Splice editor"
+          },
+          {
+            "ref": "lessons/les-06-05-03.json",
+            "title": "One gene, several proteins"
+          },
+          {
+            "ref": "lessons/les-06-05-04.json",
+            "title": "One letter off"
+          }
+        ]
+      },
+      {
+        "id": "mod-06-06",
+        "title": "VI.6 Switches",
+        "lessons": [
+          {
+            "ref": "lessons/les-06-06-01.json",
+            "title": "Gurdon's frog"
+          },
+          {
+            "ref": "lessons/les-06-06-02.json",
+            "title": "The lac switch"
+          },
+          {
+            "ref": "lessons/les-06-06-03.json",
+            "title": "Only when needed"
+          },
+          {
+            "ref": "lessons/les-06-06-04.json",
+            "title": "Pick the switches"
+          },
+          {
+            "ref": "lessons/les-06-06-05.json",
+            "title": "All genes on"
+          },
+          {
+            "ref": "lessons/les-06-06-06.json",
+            "title": "Ledger duel VI"
+          }
+        ]
+      },
+      {
+        "id": "mod-07-01",
+        "title": "VII.1 Messages that change shapes",
+        "lessons": [
+          {
+            "ref": "lessons/les-07-01-01.json",
+            "title": "One molecule in"
+          },
+          {
+            "ref": "lessons/les-07-01-02.json",
+            "title": "Trace the message"
+          },
+          {
+            "ref": "lessons/les-07-01-03.json",
+            "title": "Steady sugar"
+          },
+          {
+            "ref": "lessons/les-07-01-04.json",
+            "title": "Two ways to lose it"
+          }
+        ]
+      },
+      {
+        "id": "mod-07-02",
+        "title": "VII.2 Neurons",
+        "lessons": [
+          {
+            "ref": "lessons/les-07-02-01.json",
+            "title": "The hot diya"
+          },
+          {
+            "ref": "lessons/les-07-02-02.json",
+            "title": "The wave"
+          },
+          {
+            "ref": "lessons/les-07-02-03.json",
+            "title": "Reset, and the jumps"
+          },
+          {
+            "ref": "lessons/les-07-02-04.json",
+            "title": "The gap"
+          },
+          {
+            "ref": "lessons/les-07-02-05.json",
+            "title": "Pufferfish"
+          }
+        ]
+      },
+      {
+        "id": "mod-07-03",
+        "title": "VII.3 Quorum",
+        "lessons": [
+          {
+            "ref": "lessons/les-07-03-01.json",
+            "title": "The glowing squid"
+          },
+          {
+            "ref": "lessons/les-07-03-02.json",
+            "title": "The threshold"
+          },
+          {
+            "ref": "lessons/les-07-03-03.json",
+            "title": "Plaque"
+          },
+          {
+            "ref": "lessons/les-07-03-04.json",
+            "title": "Cheaters and jammers"
+          }
+        ]
+      },
+      {
+        "id": "mod-07-04",
+        "title": "VII.4 Smells, alarms and the forest underground",
+        "lessons": [
+          {
+            "ref": "lessons/les-07-04-01.json",
+            "title": "Ant trail"
+          },
+          {
+            "ref": "lessons/les-07-04-02.json",
+            "title": "The wounded leaf"
+          },
+          {
+            "ref": "lessons/les-07-04-03.json",
+            "title": "The trade underground"
+          },
+          {
+            "ref": "lessons/les-07-04-04.json",
+            "title": "A trail that never fades"
+          }
+        ]
+      },
+      {
+        "id": "mod-07-05",
+        "title": "VII.5 Many cells, one body",
+        "lessons": [
+          {
+            "ref": "lessons/les-07-05-01.json",
+            "title": "Why go big?"
+          },
+          {
+            "ref": "lessons/les-07-05-02.json",
+            "title": "Staff a leaf"
+          },
+          {
+            "ref": "lessons/les-07-05-03.json",
+            "title": "Staff a gut"
+          },
+          {
+            "ref": "lessons/les-07-05-04.json",
+            "title": "Prune the tip"
+          },
+          {
+            "ref": "lessons/les-07-05-05.json",
+            "title": "A cell that ignores stop"
+          },
+          {
+            "ref": "lessons/les-07-05-06.json",
+            "title": "Ledger duel VII"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-01",
+        "title": "VIII.1 Copy the whole tape",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-01-01.json",
+            "title": "Band predictor"
+          },
+          {
+            "ref": "lessons/les-08-01-02.json",
+            "title": "Proofreader"
+          },
+          {
+            "ref": "lessons/les-08-01-03.json",
+            "title": "The choreography"
+          },
+          {
+            "ref": "lessons/les-08-01-04.json",
+            "title": "Cuttings"
+          },
+          {
+            "ref": "lessons/les-08-01-05.json",
+            "title": "Goldilocks"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-02",
+        "title": "VIII.2 Mendel's peas",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-02-01.json",
+            "title": "The pea garden"
+          },
+          {
+            "ref": "lessons/les-08-02-02.json",
+            "title": "Pairs of factors"
+          },
+          {
+            "ref": "lessons/les-08-02-03.json",
+            "title": "Two traits at once"
+          },
+          {
+            "ref": "lessons/les-08-02-04.json",
+            "title": "Paint"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-03",
+        "title": "VIII.3 Meiosis",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-03-01.json",
+            "title": "Half"
+          },
+          {
+            "ref": "lessons/les-08-03-02.json",
+            "title": "The shuffle"
+          },
+          {
+            "ref": "lessons/les-08-03-03.json",
+            "title": "Where Mendel's laws live"
+          },
+          {
+            "ref": "lessons/les-08-03-04.json",
+            "title": "X and Y"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-04",
+        "title": "VIII.4 Alleles",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-04-01.json",
+            "title": "Why wrinkled peas wrinkle"
+          },
+          {
+            "ref": "lessons/les-08-04-02.json",
+            "title": "Working and broken"
+          },
+          {
+            "ref": "lessons/les-08-04-03.json",
+            "title": "Pink flowers and blood groups"
+          },
+          {
+            "ref": "lessons/les-08-04-04.json",
+            "title": "Carriers"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-05",
+        "title": "VIII.5 Evolution",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-05-01.json",
+            "title": "The pigeon loft"
+          },
+          {
+            "ref": "lessons/les-08-05-02.json",
+            "title": "Build the case"
+          },
+          {
+            "ref": "lessons/les-08-05-03.json",
+            "title": "Superbug"
+          },
+          {
+            "ref": "lessons/les-08-05-04.json",
+            "title": "New kinds"
+          },
+          {
+            "ref": "lessons/les-08-05-05.json",
+            "title": "Lamarck's mice"
+          },
+          {
+            "ref": "lessons/les-08-05-06.json",
+            "title": "The RNA world"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-06",
+        "title": "VIII.6 The family tree of life",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-06-01.json",
+            "title": "A map of descent"
+          },
+          {
+            "ref": "lessons/les-08-06-02.json",
+            "title": "File it"
+          },
+          {
+            "ref": "lessons/les-08-06-03.json",
+            "title": "From DNA"
+          },
+          {
+            "ref": "lessons/les-08-06-04.json",
+            "title": "Whale with fish"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-07",
+        "title": "VIII.7 Living together",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-07-01.json",
+            "title": "Pink nodules"
+          },
+          {
+            "ref": "lessons/les-08-07-02.json",
+            "title": "Who pays?"
+          },
+          {
+            "ref": "lessons/les-08-07-03.json",
+            "title": "Running to stay in place"
+          },
+          {
+            "ref": "lessons/les-08-07-04.json",
+            "title": "The bacteria inside you"
+          }
+        ]
+      },
+      {
+        "id": "mod-08-08",
+        "title": "VIII.8 The whole Earth's chemistry",
+        "lessons": [
+          {
+            "ref": "lessons/les-08-08-01.json",
+            "title": "One carbon atom"
+          },
+          {
+            "ref": "lessons/les-08-08-02.json",
+            "title": "Webs"
+          },
+          {
+            "ref": "lessons/les-08-08-03.json",
+            "title": "Bottle world"
+          },
+          {
+            "ref": "lessons/les-08-08-04.json",
+            "title": "Biomes"
+          },
+          {
+            "ref": "lessons/les-08-08-05.json",
+            "title": "Ancient sunlight"
+          },
+          {
+            "ref": "lessons/les-08-08-06.json",
+            "title": "Ledger duel VIII"
+          }
+        ]
+      },
+      {
+        "id": "mod-09-01",
+        "title": "E.1 The loop",
+        "lessons": [
+          {
+            "ref": "lessons/les-09-01-01.json",
+            "title": "The rains end"
+          },
+          {
+            "ref": "lessons/les-09-01-02.json",
+            "title": "The loop"
+          },
+          {
+            "ref": "lessons/les-09-01-03.json",
+            "title": "The torn page"
+          },
+          {
+            "ref": "lessons/les-09-01-04.json",
+            "title": "The final duel"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 261,
+    "narrated": false,
+    "chapterIds": [
+      null
+    ]
+  }
+}

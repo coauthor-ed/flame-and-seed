@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-07-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VII.2 Neurons - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0702-01.json", "type": "mcq-single@2", "topicId": "resting-voltage-needs-leak-channels-not-bare-bilayer", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-01.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-02.json", "type": "mcq-single@2", "topicId": "pumps-spend-atp-to-maintain-gradient-against-leaks", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-01.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-03.json", "type": "mcq-single@2", "topicId": "pump-shutoff-drains-battery-gradually", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-07-02-01.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-04.json", "type": "mcq-single@2", "topicId": "sodium-leak-shifts-resting-voltage-from-k-balance", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-02-01.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-05.json", "type": "mcq-single@2", "topicId": "above-threshold-pokes-give-identical-peak-height", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-02.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-06.json", "type": "mcq-single@2", "topicId": "action-potential-uses-stored-gradient-downhill", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-02.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-07.json", "type": "mcq-single@2", "topicId": "thresholdless-cable-fades-within-millimetres", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-02.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-08.json", "type": "mcq-single@2", "topicId": "potassium-gates-reset-voltage-after-peak", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-02-02.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-09.json", "type": "mcq-single@2", "topicId": "poking-middle-sends-two-waves-outward", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-03.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-10.json", "type": "mcq-single@2", "topicId": "myelin-speeds-conduction-by-gap-jumping", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-03.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-11.json", "type": "mcq-single@2", "topicId": "zero-lockout-causes-ringing-muscle-cramp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-07-02-03.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-12.json", "type": "predict-grid@1", "topicId": "thin-bare-vs-thick-bare-vs-myelinated-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-07-02-03.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-13.json", "type": "mcq-single@2", "topicId": "chemical-messenger-crosses-synapse-via-exocytosis", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-02-04.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-14.json", "type": "mcq-single@2", "topicId": "subthreshold-synapse-input-fires-no-wave", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-04.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-15.json", "type": "mcq-single@2", "topicId": "reflex-arc-bypasses-brain-while-pain-continues", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-07-02-04.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-16.json", "type": "sequence-order@1", "topicId": "reflex-arc-synapse-to-muscle-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-07-02-04.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-17.json", "type": "mcq-single@2", "topicId": "tetrodotoxin-kills-by-plugging-sodium-gates", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-05.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-18.json", "type": "mcq-single@2", "topicId": "speed-loss-without-myelin-causes-burn", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-07-02-05.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-19.json", "type": "mcq-single@2", "topicId": "why-nerve-is-far-slower-than-copper-wire", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-07-02-05.json", "chapterId": "flame-and-seed/mod-07-02"},
+    {"ref": "questions/bank/q-bank-0702-20.json", "type": "match-categorize@1", "topicId": "four-nerve-sabotage-failure-modes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-07-02-05.json", "chapterId": "flame-and-seed/mod-07-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

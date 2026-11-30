@@ -1,0 +1,45 @@
+{
+  "id": "bank-mod-05-10",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.10 Photosynthesis: sugar from air - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0510-01.json", "type": "mcq-single@2", "topicId": "six-carbon-product-unstable", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-10-01.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-02.json", "type": "mcq-single@2", "topicId": "rubisco-binds-oxygen-wastes-energy", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-01.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-03.json", "type": "mcq-single@2", "topicId": "rubisco-reduces-carbon-not-sugar-yet", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-10-01.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-04.json", "type": "mcq-single@2", "topicId": "no-rubisco-stalls-nadph-and-food-web", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-10-01.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-05.json", "type": "mcq-single@2", "topicId": "no-rebuild-depletes-acceptor", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-02.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-06.json", "type": "mcq-single@2", "topicId": "three-turns-for-one-g3p", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-10-02.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-07.json", "type": "mcq-single@2", "topicId": "calvin-spends-atp-and-nadph-roles", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-10-02.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-08.json", "type": "mcq-single@2", "topicId": "g3p-starts-all-plant-molecules", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-05-10-02.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-09.json", "type": "mcq-single@2", "topicId": "boiling-alcohol-freezes-enzymes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-03.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-10.json", "type": "mcq-single@2", "topicId": "label-in-acceptor-proves-cycle", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-10-03.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-11.json", "type": "mcq-single@2", "topicId": "calvin-is-anabolic-uphill-wheel", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-10-03.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-12.json", "type": "sequence-order@1", "topicId": "lights-off-calvin-cascade-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-10-03.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-13.json", "type": "mcq-single@2", "topicId": "plant-only-jar-oxygen-lowest-at-dawn", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-04.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-14.json", "type": "mcq-single@2", "topicId": "dark-jar-snail-dies-first-co2-buildup", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-04.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-15.json", "type": "mcq-single@2", "topicId": "jar-survives-if-plant-outpaces-snail", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-10-04.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-16.json", "type": "match-categorize@1", "topicId": "gas-loop-net-exchange-rule", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-10-04.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-17.json", "type": "mcq-single@2", "topicId": "no-co2-jar-stalls-in-full-light", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-10-05.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-18.json", "type": "mcq-single@2", "topicId": "fossil-fuels-and-oils-from-leaves", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-10-05.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-19.json", "type": "mcq-single@2", "topicId": "vent-bacteria-fix-carbon-without-light", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-10-05.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-20.json", "type": "predict-grid@1", "topicId": "three-sabotages-compared-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-05-10-05.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-21.json", "type": "mcq-single@2", "topicId": "medium-steps-catch-atp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-07.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-22.json", "type": "mcq-single@2", "topicId": "tiny-steps-too-small-for-atp", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-10-07.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-23.json", "type": "mcq-single@2", "topicId": "fermentation-leaves-energy-in-waste", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-10-07.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-24.json", "type": "mcq-single@2", "topicId": "aerated-vs-flooded-root-atp-yield", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-05-10-07.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-25.json", "type": "mcq-single@2", "topicId": "internal-self-work-vs-external-load", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-10-06.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-26.json", "type": "mcq-single@2", "topicId": "cell-vs-steam-engine-fraction-caught", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-10-06.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-27.json", "type": "mcq-single@2", "topicId": "green-cell-refuels-itself-from-air", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-05-10-06.json", "chapterId": "flame-and-seed/mod-05-10"},
+    {"ref": "questions/bank/q-bank-0510-28.json", "type": "evidence-board@1", "topicId": "steam-engine-vs-ledger-evidence", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-05-10-06.json", "chapterId": "flame-and-seed/mod-05-10"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

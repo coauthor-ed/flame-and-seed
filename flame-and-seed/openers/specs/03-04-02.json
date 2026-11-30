@@ -1,0 +1,123 @@
+{
+  "lesson": "03-04-02",
+  "name": "IceStuckOpener",
+  "kind": "POE",
+  "motif": "stuck-zero",
+  "lighting": "day",
+  "question": "Where does the heat go while ice melts?",
+  "hook": "The flame burns and the thermometer will not move.",
+  "alt": "A winter-morning verandah ledge with soft mist, a plain stone ledge.",
+  "aria": "Opening film. A pan with an ice cube sits on a small flame. The ice shrinks into water but a thermometer beside it stays on the same mark for a long time. Ajji watches. The question appears: Where does the heat go while ice melts?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian verandah on a misty winter morning, pale grey-blue light and soft white mist beyond the pillars, a woollen shawl on a chair at the far right. A plain stone ledge runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: mist grey-blue, stone, wool orange, pale white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-stand-watch"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a pan with an ice cube"
+    ],
+    [
+      1.5,
+      "the flame starts"
+    ],
+    [
+      4.0,
+      "the ice is gone"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "pan",
+      [
+        600,
+        480
+      ],
+      {
+        "w": 260,
+        "h": 100,
+        "level": [
+          [
+            0.5,
+            0.1
+          ],
+          [
+            1.5,
+            0.1
+          ],
+          [
+            4.5,
+            0.6
+          ]
+        ],
+        "tone": "water"
+      }
+    ],
+    [
+      "flame",
+      [
+        900,
+        480
+      ],
+      {
+        "t0": 0.5,
+        "h": 90
+      }
+    ],
+    [
+      "cast",
+      "ajji-stand-watch",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "one small draw layer: an ice cube in the pan that shrinks from 1.5 s to 4.0 s while a thin thermometer bar beside it does not move",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      368,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      368,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -72
+}

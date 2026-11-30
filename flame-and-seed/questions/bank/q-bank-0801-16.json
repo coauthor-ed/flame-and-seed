@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0801-16",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "slips-on-vs-off-in-cutting-field-simulation",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Kabir compares a cutting field with copying slips turned OFF, a cutting field with slips ON, and a seed-grown field when a new disease strikes. Why did three plants survive in the slips-ON cutting field while all sixteen died in the slips-OFF field?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A few rare copying slips changed the lock on three cuttings enough to resist the disease." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Turning copying slips ON let the plants invent a new defence slip after the disease arrived." },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Copying slips are random and cannot be invented in response to a disease. Three cuttings happened to pick up helpful slips before the disease struck." },
+      "probe": { "en": "In the cutting-field simulation, when did the rare copying slips appear relative to the arrival of the disease?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Copying slips are only harmful, so the three survivors must have escaped the disease by pure luck." },
+      "isCorrect": false,
+      "misconception": "mutations-always-harmful",
+      "feedback": { "en": "Most slips change nothing or harm, but a rare slip can change a lock for the better. With slips ON, three rare slips saved three plants." },
+      "whatIf": { "text": { "en": "Suppose copying slips could only ever harm a plant. Then turning slips ON in a cutting field grown from one plant could not create any helpful resistance, so slips ON would save no more plants than slips OFF, yet three plants survived only with slips ON." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Turning copying slips ON mixed genes from two different parent plants inside each cutting." },
+      "isCorrect": false,
+      "feedback": { "en": "Cuttings still come from one parent by mitosis alone. Only the seed-grown field mixed genes from two parents." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Even at a tiny error rate, those three cuttings sensed the arriving fungus and aimed their slips at the lock." },
+      "feedback": { "en": "Cells cannot sense a disease or aim a slip at a needed change. The helpful slips were already there by chance before the fungus arrived." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Copying slips changed three locks because slips ON doubles the chromosome count." },
+      "feedback": { "en": "Turning copying slips ON does not change chromosome count. Mitosis keeps the count the same and only lets rare letter slips remain." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Over cell divisions, random copying slips built up and three happened to alter the lock." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Rare copying slips happen by chance as cells divide, not in answer to a disease. Most slips do nothing or harm, but a few changed the lock on three cuttings before the fungus arrived."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0401-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "closing-ring-reduces-hydrogens",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "You join the two ends of a single-bond carbon chain into a ring. What happens to the hydrogen count?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Drops: end carbons now link" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stays same: four H per carbon" },
+      "isCorrect": false,
+      "misconception": "carbon-always-holds-four-hydrogens",
+      "feedback": { "en": "Each carbon forms four bonds in total, not four hydrogens. When the two end carbons bond to each other, each spends one bond on its new carbon neighbour and holds one fewer hydrogen." },
+      "whatIf": { "text": { "en": "Suppose every carbon kept four hydrogens even after the chain ends joined into a ring. Then each carbon in the ring would hold four hydrogens plus two carbon neighbours, making six bonds per carbon. That does not happen: carbon only ever forms four bonds, so closing a chain drops two hydrogens." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Rises: rings hold extra atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Closing a chain adds a new carbon-to-carbon bond between the two ends. That uses up bonds that had held hydrogens, so the hydrogen count goes down, not up." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Drops: rings break bond rules" },
+      "isCorrect": false,
+      "feedback": { "en": "Rings follow carbon's four-bond rule just like open chains. The drop happens precisely because each end carbon keeps exactly four bonds when it links to the other end." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Bending a chain into a ring pushes two middle carbons out so fewer atoms stay." },
+      "feedback": { "en": "Closing a chain keeps the exact same number of carbons. Only the bond between the two ends replaces two hydrogens." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Carbons in a closed ring can only form two bonds each, so every carbon in the ring loses its hydrogens." },
+      "feedback": { "en": "Every carbon in a ring still forms four bonds: two to neighbouring carbons and two to hydrogens." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Linking the two ends uses one bond on each end carbon, leaving two fewer bonds for hydrogen." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In an open single-bond chain, each end carbon bonds to one carbon and three hydrogens. Joining the two ends spends one bond on each end carbon, so two hydrogens are lost."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

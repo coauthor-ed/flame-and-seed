@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0204-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "frozen-bottle-bulges-open-cage",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "You fill a glass bottle to the brim with water, cap it tightly, and freeze it overnight. The bottle cracks. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cold flowed in and took room" },
+      "isCorrect": false,
+      "misconception": "cold-flows-in",
+      "feedback": { "en": "Cold is not a substance that enters the bottle and adds volume. The bottle cracked because the same water molecules locked into a wider shape." },
+      "probe": { "en": "Is cold a kind of stuff that can push through a sealed bottle and take up space, or did the same water inside change how it packs?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Each water molecule grew fat" },
+      "isCorrect": false,
+      "feedback": { "en": "Each H2O molecule keeps the same size when water freezes. The extra volume comes from open holes between molecules in the ice lattice." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Molecules packed with no gaps" },
+      "isCorrect": false,
+      "misconception": "particles-of-matter-touch-no-gaps",
+      "feedback": { "en": "Packing with no gaps would shrink the water into less space, the way ghee shrinks when it sets. Ice takes up more space because its lattice leaves holes." },
+      "whatIf": { "text": { "en": "Suppose water molecules packed tighter with no gaps when they froze. Then solid ice would take up less space than liquid water and shrink inside the bottle, like setting ghee. That does not happen: freezing water takes up more space and cracks the bottle." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Open cage spread same water" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Freezing breaks the O-H covalent bonds inside water, letting loose H and O atoms spread into a cage." },
+      "feedback": { "en": "Freezing leaves every H2O molecule intact. It is the hydrogen bonds between whole molecules, not broken covalent bonds, that build the open cage." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Frozen water pulls air bubbles through the glass, and those air pockets push the molecules into a cage." },
+      "feedback": { "en": "The bottle is capped tightly, and ice forms the same open lattice even with zero air. The holes sit between water molecules, not around air bubbles." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "At freezing, each water molecule locks into four hydrogen bonds, forming rings with holes inside." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "When water freezes, each molecule locks into four hydrogen bonds that form hexagonal rings with empty holes in the middle. The same molecules take up more space, pushing out and cracking the bottle."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

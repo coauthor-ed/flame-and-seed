@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0204-16",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "water-freezing-vs-ghee-setting",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Water freezing into ice and melted ghee setting solid in a cool jar both turn a liquid into a solid. For each question, fill in what happens in water and in ghee, then notice which ones split them."
+  },
+  "columns": [
+    {
+      "id": "water",
+      "label": { "en": "Water freezing into ice" },
+      "note": { "en": "Pure liquid water cooled below freezing." }
+    },
+    {
+      "id": "ghee",
+      "label": { "en": "Melted ghee setting solid" },
+      "note": { "en": "Melted kitchen ghee cooled in a jar." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Do the molecules slow down and stop tumbling past neighbours?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Does the solid take up more space than the same mass of liquid?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Does a solid lump float when dropped into its own liquid?" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Do four hydrogen bonds per molecule lock it into a cage with holes?" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "water": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "yes" },
+    "ghee": { "r1": "yes", "r2": "no", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "water": { "en": "Water molecules slow down at freezing and lock into four hydrogen bonds each, making hexagonal rings with empty holes. Because the open cage spreads the same molecules into more space, ice is less dense than liquid water and floats." },
+    "ghee": { "en": "Ghee chains also slow down and stop sliding when they set, but without hydrogen bonds they simply pack tighter together. Solid ghee takes up less space than the same mass of melted ghee, so a solid lump sinks." }
+  },
+  "explanation": {
+    "en": "Both liquids freeze when their molecules slow down and lock in place, yet only water expands and floats. Water's four-bond open lattice makes it the rare exception to the rule that solids pack tighter than liquids."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

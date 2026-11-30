@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-03-07",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.7 Sour and slippery - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0307-01.json", "type": "mcq-single@2", "topicId": "acid-gives-h-base-takes-h", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-07-01.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-02.json", "type": "mcq-single@2", "topicId": "sweet-juice-hides-acid-from-taste", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-07-01.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-03.json", "type": "mcq-single@2", "topicId": "indicator-colour-from-electron-sharing", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-07-01.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-04.json", "type": "mcq-single@2", "topicId": "rinsing-reverses-turmeric-stain", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-03-07-01.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-05.json", "type": "mcq-single@2", "topicId": "lower-ph-means-more-h-ions", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-07-02.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-06.json", "type": "mcq-single@2", "topicId": "diluting-acid-approaches-seven", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-07-02.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-07.json", "type": "mcq-single@2", "topicId": "strong-vs-weak-acid-same-concentration", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-07-02.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-08.json", "type": "mcq-single@2", "topicId": "why-ten-times-ph-scale-needed", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-03-07-02.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-09.json", "type": "mcq-single@2", "topicId": "neutralisation-removes-both-ions", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-07-03.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-10.json", "type": "mcq-single@2", "topicId": "chemist-salt-is-any-leftover-pair", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-07-03.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-11.json", "type": "mcq-single@2", "topicId": "titration-exact-drop-and-concentration", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-03-07-03.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-12.json", "type": "sequence-order@1", "topicId": "why-titration-flips-on-one-drop-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-03-07-03.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-13.json", "type": "mcq-single@2", "topicId": "metal-oxide-ionic-lattice-makes-base", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-07-04.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-14.json", "type": "mcq-single@2", "topicId": "nonmetal-oxide-covalent-releases-h", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-07-04.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-15.json", "type": "mcq-single@2", "topicId": "staircase-border-oxide-exceptions", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-03-07-04.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-16.json", "type": "match-categorize@1", "topicId": "oxide-behaviour-periodic-table-sort", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-07-04.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-17.json", "type": "mcq-single@2", "topicId": "buffer-releases-h-when-base-arrives", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-07-05.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-18.json", "type": "mcq-single@2", "topicId": "holding-breath-shifts-blood-acid", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-07-05.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-19.json", "type": "mcq-single@2", "topicId": "uneven-buffer-split-still-works", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-07-05.json", "chapterId": "flame-and-seed/mod-03-07"},
+    {"ref": "questions/bank/q-bank-0307-20.json", "type": "predict-grid@1", "topicId": "buffered-vs-unbuffered-response-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-03-07-05.json", "chapterId": "flame-and-seed/mod-03-07"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

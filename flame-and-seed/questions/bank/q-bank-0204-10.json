@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0204-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "heating-sealed-gas-raises-pressure",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A sealed plastic bottle of air sits in bright afternoon sun without changing size. Why does the air pressure inside rise?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Air particles swell with heat" },
+      "isCorrect": false,
+      "misconception": "particles-expand-when-heated",
+      "feedback": { "en": "Individual particles do not grow larger when heated. Warmer air pushes harder on the bottle because its particles move faster, not because they swell." },
+      "probe": { "en": "In the Crowd sim, did each ball grow wider when you turned up the temperature, or did the balls keep the same size and change their motion?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Warm air creates new particles" },
+      "isCorrect": false,
+      "feedback": { "en": "The bottle is sealed, so the number of air particles inside cannot change. Heating raises their speed, not their count." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sunlight adds heavy heat stuff" },
+      "isCorrect": false,
+      "misconception": "heat-has-mass",
+      "feedback": { "en": "Heat is not a heavy substance that enters and crowds the bottle. Warming makes the existing air particles jiggle and fly faster." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Particles hit walls harder" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Warming makes each air particle heavier, so its hits land harder and more often on the walls." },
+      "feedback": { "en": "Heat adds no mass to particles. Each particle weighs the same; it hits harder and more often only because it moves faster." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Higher temperature makes the same particles move faster, hitting harder and more often." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Warming turns off the pull between air particles, so they suddenly hit harder and more often." },
+      "feedback": { "en": "Gas particles are already far apart with almost no pull between them. They hit harder and more often because warming speeds them up." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Raising the temperature speeds up the gas particles inside the sealed bottle. Faster particles hit the walls both harder and more often, so the steady push on the walls rises."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

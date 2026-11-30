@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-06-04",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VI.4 The ribosome - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0604-01.json", "type": "mcq-single@2", "topicId": "charging-enzyme-is-sole-bead-check", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-01.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-02.json", "type": "mcq-single@2", "topicId": "twenty-enzymes-for-61-codons", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-04-01.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-03.json", "type": "mcq-single@2", "topicId": "trna-two-ends-no-self-knowledge", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-04-01.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-04.json", "type": "mcq-single@2", "topicId": "translation-means-changing-alphabets", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-04-01.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-05.json", "type": "mcq-single@2", "topicId": "why-one-slot-fails-to-keep-chain", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-02.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-06.json", "type": "mcq-single@2", "topicId": "large-subunit-rna-makes-peptide-bond", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-04-02.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-07.json", "type": "mcq-single@2", "topicId": "stop-codon-release-factor-ends-chain", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-02.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-08.json", "type": "sequence-order@1", "topicId": "ribosome-elongation-cycle-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-06-04-02.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-09.json", "type": "mcq-single@2", "topicId": "nonsense-mutation-truncates-protein", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-04-03.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-10.json", "type": "mcq-single@2", "topicId": "three-letter-deletion-preserves-frame", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-04-03.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-11.json", "type": "mcq-single@2", "topicId": "why-cells-lack-codon-markers", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-06-04-03.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-12.json", "type": "match-categorize@1", "topicId": "classify-four-mutation-outcomes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-06-04-03.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-13.json", "type": "mcq-single@2", "topicId": "sickle-haemoglobin-still-folds-and-binds-oxygen", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-04.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-14.json", "type": "mcq-single@2", "topicId": "one-surface-swap-can-clump-copies", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-04.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-15.json", "type": "mcq-single@2", "topicId": "other-swaps-at-position-six", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-04-04.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-16.json", "type": "mcq-single@2", "topicId": "muscle-low-oxygen-sickling-chain-of-events", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-06-04-04.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-17.json", "type": "mcq-single@2", "topicId": "charging-enzymes-must-proofread", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-05.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-18.json", "type": "mcq-single@2", "topicId": "one-letter-vs-three-letter-deletion-survival", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-04-05.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-19.json", "type": "mcq-single@2", "topicId": "antibiotic-wedge-fits-bacterial-slot-shape", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-04-05.json", "chapterId": "flame-and-seed/mod-06-04"},
+    {"ref": "questions/bank/q-bank-0604-20.json", "type": "predict-grid@1", "topicId": "three-ribosome-sabotages-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-06-04-05.json", "chapterId": "flame-and-seed/mod-06-04"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

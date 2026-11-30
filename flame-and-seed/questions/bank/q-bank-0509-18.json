@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0509-18",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "helper-pigments-catch-green-for-chlorophyll",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A single chlorophyll molecule seldom catches green photons, yet a whole leaf absorbs most green light. What helps catch it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Helper pigments pass energy on" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Dense chlorophyll prefers green" },
+      "isCorrect": false,
+      "misconception": "plants-use-green-light-best",
+      "feedback": { "en": "Even in a whole leaf, chlorophyll's rungs match red and blue best and dip in green. Orange and yellow helper pigments catch some green, and light bouncing inside the leaf gives chlorophyll more chances." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Leaf warmth traps green photons" },
+      "isCorrect": false,
+      "feedback": { "en": "Warmth does not catch photons or drive sugar making. Pigments absorb photons when their electron rungs match the photon's energy." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Thylakoids turn green into red" },
+      "isCorrect": false,
+      "feedback": { "en": "Thylakoid membranes do not repaint green photons into red ones. Helper pigments absorb some green photons and hand that energy to chlorophyll." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Orange and yellow helper pigments inside the leaf absorb some green photons and pass that energy on to chlorophyll. Internal bouncing also gives light more chances to be caught."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0305-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-diffusion-goes-crowded-to-empty",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A thousand dye particles start on the left of a box and spread evenly. Why do they move to the empty half?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Particles aim for empty spaces" },
+      "isCorrect": false,
+      "misconception": "particles-aim-during-diffusion",
+      "feedback": { "en": "No particle aims anywhere. Each bump sends a particle in a fresh random direction that ignores where empty space is." },
+      "probe": { "en": "Think back to Kabir's aimed-particle world under the Lens. What happened to the ink drop there, and how did that differ from the smooth blur in our jug?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The left wall pushes them out" },
+      "isCorrect": false,
+      "feedback": { "en": "The walls only bounce particles back randomly; they do not launch dye in a straight stream to the other side." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Dye tries to spread out evenly" },
+      "isCorrect": false,
+      "feedback": { "en": "Particles have no feelings or wishes. Spreading happens by blind chance, not because dye tries to reach equal spacing." },
+      "whatIf": { "text": { "en": "Suppose particles felt crowded and rushed toward empty spots to stay even. Then any tiny imbalance would make them overshoot, turning a still jug into sloshing ink waves. That does not happen: real ink spreads in a smooth blur." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "More start on the crowded side" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Because more start there, they walk straight out until both halves match." },
+      "feedback": { "en": "Random walkers do not walk in straight lines. Each collision bounces a particle in a fresh random direction." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Every particle walks blindly, so more happen to wander out of the crowded half." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "More start there, so once half cross over, every walker stops moving permanently." },
+      "feedback": { "en": "Walkers never stop moving once the halves match. Equal numbers keep crossing both ways at random." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Each dye particle takes a blind random walk in any direction. Because far more walkers begin on the crowded side, more wander out of it than wander back in until both halves match."
+  },
+  "hints": [],
+  "tags": ["mod-03-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

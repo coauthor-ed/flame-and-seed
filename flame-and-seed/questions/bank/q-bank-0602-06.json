@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0602-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "opposite-genes-use-opposite-template-strands",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Gene X uses the top DNA strand as its template, while Gene Y faces the other way. Which strand does Gene Y use?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The top strand in reverse order" },
+      "isCorrect": false,
+      "feedback": { "en": "RNA polymerase can only read a template strand from three-prime to five-prime. Going the opposite way along the top strand runs five-prime to three-prime." },
+      "probe": { "en": "Because RNA polymerase adds letters only at the copy's three-prime end and DNA strands run antiparallel, which way can it read along the top strand?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The bottom strand as template" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both strands read together" },
+      "isCorrect": false,
+      "misconception": "both-strands-copied-together",
+      "feedback": { "en": "RNA polymerase reads only one strand for any gene, peeling off a single-stranded mRNA copy." },
+      "whatIf": { "text": { "en": "Suppose RNA polymerase copied both strands together for Gene Y. Then the mRNA would be a double strand matching both DNA strands, yet only one strand is read to make a single-stranded mRNA." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Neither strand as a template" },
+      "isCorrect": false,
+      "feedback": { "en": "Every gene still needs a DNA template strand to pair RNA letters against. Facing the opposite way simply puts that template on the bottom strand." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Facing the other way puts the bottom strand in use because two genes on one chromosome cannot share the same strand." },
+      "feedback": { "en": "Many genes share the same DNA strand; Gene Y uses the bottom strand only because facing the opposite way puts three-prime to five-prime there." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Facing the other way puts three-prime to five-prime on the bottom strand, since DNA strands run antiparallel." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Gene Y uses the bottom strand because RNA polymerase swaps its RNA letters backwards on the top strand." },
+      "feedback": { "en": "RNA polymerase always builds its copy by adding letters at the three-prime end, never backwards." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "DNA strands run antiparallel, and RNA polymerase only reads a template three-prime to five-prime. A gene facing the opposite way therefore uses the bottom strand as its template."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

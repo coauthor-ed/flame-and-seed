@@ -1,0 +1,103 @@
+{
+ "lesson": "06-03-04",
+ "kind": "biology (L05)",
+ "name": "NoSparesOpener",
+ "motif": "typo-race",
+ "lighting": "day",
+ "question": "Which code survives typos better, spares or none?",
+ "hook": "A typo breaks a message in a code with no spares and barely harms one with spares.",
+ "alt": "A school corridor in the afternoon, a plain bench across the width.",
+ "aria": "Opening film. Two rows of eight coloured beads float over the corridor bench. A small red typo drops on the fourth bead of each row. In the top row the bead flickers and settles back to the same green. In the bottom row the bead goes grey and every bead after it drops away. Ajji watches. The question appears: Which code survives typos better, spares or none?",
+ "backdropFrom": "media/L03-06-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian school corridor in afternoon light, tall plain windows on the left, a row of plain classroom doors on the back wall at the far right. A plain long bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: corridor cream, door brown, window blue, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "two rows of blocks"
+  ],
+  [
+   2,
+   "a typo drops on each row"
+  ],
+  [
+   2.4,
+   "the top row hardly changes"
+  ],
+  [
+   3,
+   "the bottom row breaks"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    408
+   ],
+   {
+    "t0": 5.8,
+    "r": 220,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: two rows of eight blocks (lite) at y 380 and y 480 from x 440 to x 900; a warm typo drops on one block in each row at 2.0 s; in the top row the block turns a similar leaf-tone, in the bottom row the block goes dark and the blocks after it fade",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   438,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   443,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

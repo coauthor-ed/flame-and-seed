@@ -1,0 +1,191 @@
+{
+  "lesson": "01-03-02",
+  "name": "HaystackOpener",
+  "kind": "history (HIS)",
+  "motif": "throw-bounce",
+  "lighting": "day",
+  "question": "Almost everything passes through. What bounces back?",
+  "hook": "Tiny fast things fly through the box; one in a thousand bounces straight back.",
+  "alt": "A village threshing ground at golden evening, a low mud wall across the frame.",
+  "aria": "Opening film. Tiny fast specks fly from the left across an empty space and out the other side. One after another passes straight through. Then one hits something hidden in the middle and bounces straight back. Ajji points. The question appears: Almost everything passes through. What bounces back?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian village threshing ground at golden evening, a wide open sky with long soft clouds, distant trees on the horizon, a bullock cart wheel leaning at the far right. A plain low smooth mud wall runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: golden evening, ochre earth, soft sky blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-point-explain"
+  ],
+  "beats": [
+    [
+      0.6,
+      "the first specks fly across and through"
+    ],
+    [
+      1.6,
+      "more pass straight through"
+    ],
+    [
+      3.6,
+      "one hits the hidden centre and bounces back"
+    ],
+    [
+      4.4,
+      "ring on the hidden centre"
+    ],
+    [
+      4.8,
+      "Ajji slides in, pointing"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "zip",
+      "a",
+      [
+        300,
+        428
+      ],
+      [
+        1060,
+        408
+      ],
+      {
+        "t0": 0.6,
+        "dur": 0.5,
+        "bend": 10,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "b",
+      [
+        300,
+        488
+      ],
+      [
+        1060,
+        498
+      ],
+      {
+        "t0": 1.4,
+        "dur": 0.5,
+        "bend": -10,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "c",
+      [
+        300,
+        378
+      ],
+      [
+        1060,
+        348
+      ],
+      {
+        "t0": 2.2,
+        "dur": 0.5,
+        "bend": 15,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "d",
+      [
+        300,
+        458
+      ],
+      [
+        1060,
+        468
+      ],
+      {
+        "t0": 2.9,
+        "dur": 0.5,
+        "bend": 0,
+        "tone": "gold"
+      }
+    ],
+    [
+      "zip",
+      "e",
+      [
+        300,
+        448
+      ],
+      [
+        672,
+        448
+      ],
+      {
+        "t0": 3.4,
+        "dur": 0.4,
+        "bend": 0,
+        "back": true,
+        "tone": "flame"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        448
+      ],
+      {
+        "t0": 4.4,
+        "r": 60,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "ajji-point-explain",
+      "right",
+      {
+        "t": 4.8,
+        "h": 0.42
+      }
+    ]
+  ],
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      0.5,
+      672,
+      434,
+      1.15
+    ],
+    [
+      6.5,
+      672,
+      448,
+      1.2
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": 48
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-l08-04-01-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Kabir asks why the Rr seed is \"fully round, not half round, since it has only half the working genes\". What does the flip show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "One working copy makes enough branching enzyme, because the job is already saturated. A second copy of the same enzyme has nothing left to do. So the phenotype is the same as RR. That is why R is dominant."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is half round; Mendel did not look closely."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Mendel's hybrids were as round as the pure line. The starch in the sim's Rr seed is fully branched."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The R copy repairs the r copy."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing repairs the r spelling. It stays broken and is passed on. The R copy simply does the job alone."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The seed uses only the R copy."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both are read. The r message makes a chain that stops early and does nothing, and the R message makes enough."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Dominance is often just this: one working copy of an enzyme is enough. It is not that a catalyst is not used up, which is just as true of RR's two copies. Branching is simply no longer the slow step. And pea carries a second branching-enzyme gene, which this mutation does not touch, so an Rr plant is not running on half the enzyme at all."
+  },
+  "hints": [],
+  "tags": [
+    "mod-08-04"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

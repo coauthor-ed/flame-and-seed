@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0509-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "green-lit-seedling-grows-less-not-zero",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Identical watered seedlings sit for a week under green, red, or black filters. How does the green-lit seedling grow?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More than under the red filter" },
+      "isCorrect": false,
+      "misconception": "plants-use-green-light-best",
+      "feedback": { "en": "Chlorophyll absorbs red light far better than green light, so the seedling under green grows less than the one under red." },
+      "probe": { "en": "In the leaf's light-absorption graph, which colours did chlorophyll absorb strongly, and where did the curve dip?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "None at all, just like darkness" },
+      "isCorrect": false,
+      "feedback": { "en": "A leaf still absorbs about three green photons in four using helper pigments and internal bouncing, so the green-lit seedling still grows." },
+      "whatIf": { "text": { "en": "Suppose a leaf absorbed zero green light at all. Then the seedling under the green filter would make no sugar, just like the dark one. That does not happen: it grows about two-thirds as much as under red." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Exactly the same as under red" },
+      "isCorrect": false,
+      "feedback": { "en": "Green photons miss chlorophyll's rungs more often than red photons do, so the green-lit seedling grows about two-thirds as much." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Less than red, yet gains mass" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Leaves catch less green than red, yet inner bouncing and helper pigments catch most." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Leaves bounce away all green light, so the seedling gains a little mass from water alone." },
+      "feedback": { "en": "Water alone cannot build sugar without light, as the dark seedling shows. The green-lit seedling gains mass because a leaf still absorbs most green light." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Green light heats the leaves slightly less than red light does, slowing growth down." },
+      "feedback": { "en": "Light drives sugar-making by lifting electrons on pigment rungs, not by warming the leaf. Green light grows less because chlorophyll's rungs catch red much better than green." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Chlorophyll absorbs red light far better than green, so the green-lit seedling grows less. Still, a whole leaf and its helper pigments absorb most green photons, keeping it alive and growing."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

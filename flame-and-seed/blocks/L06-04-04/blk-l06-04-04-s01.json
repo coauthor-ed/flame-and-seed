@@ -1,0 +1,32 @@
+{
+  "id": "blk-l06-04-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-04-04/blk-l06-04-04-s01.md",
+  "image": {
+    "src": "media/L06-04-04/blk-l06-04-04-s01.jpg",
+    "alt": "A red blood cell protein chain with one surface bead circled, the same swap from Book IV that turned a minus bead oily and made rods."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "which-letter": {
+        "x": 0.444,
+        "y": 0.442,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "find-it-it": {
+        "x": 0.088,
+        "y": 0,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

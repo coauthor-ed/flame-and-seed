@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-0510-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "plant-only-jar-oxygen-lowest-at-dawn",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A healthy green plant sits alone in a sealed jar on a twelve-hour light cycle. When is jar oxygen lowest?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Never, as plants do not respire" },
+      "isCorrect": false,
+      "misconception": "plants-do-not-respire",
+      "feedback": {
+        "en": "Every plant cell respires day and night to make its ATP coins. Without light at night, the plant consumes oxygen without replacing it."
+      },
+      "probe": {
+        "en": "In the sealed-jar simulation with the snail removed and the lamp off overnight, how did the jar's oxygen reading change?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "At dawn, after night breathing" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "At dusk, after full sunlight" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In sunlight, photosynthesis makes far more oxygen than the plant uses in respiration, so jar oxygen climbs through the day and peaks at dusk."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose jar oxygen fell all day and hit its lowest level at dusk. Then leaves in sunlight would use up oxygen faster than they release it. That does not happen: by day photosynthesis outpaces respiration, so oxygen rises until dusk."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "At noon, when light hits leaves" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Bright noon light drives photosynthesis faster than respiration, adding oxygen to the jar rather than draining it."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Green plants absorb oxygen only in the dark because their chloroplasts turn into mitochondria at night."
+      },
+      "feedback": {
+        "en": "Chloroplasts never turn into mitochondria, and plant cells respire during the day too. Oxygen drops at night only because photosynthesis stops in the dark."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Air cools down overnight and shrinks the oxygen gas into water droplets, until morning sunlight boils it back out."
+      },
+      "feedback": {
+        "en": "Oxygen gas does not turn into water droplets overnight. The plant consumes oxygen in cellular respiration throughout the dark hours."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The plant respires all night without light for photosynthesis, so oxygen keeps dropping until sunrise."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Plants respire continuously, day and night. In darkness, photosynthesis stops while respiration continues, so jar oxygen falls all night and reaches its lowest point at dawn."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

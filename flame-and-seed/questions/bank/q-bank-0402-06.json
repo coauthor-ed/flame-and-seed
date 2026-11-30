@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0402-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-c2h4-needs-double-bond",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two carbons have only four hydrogens in ethene (C2H4). Why must the two carbons share two electron pairs?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Each carbon still takes four H" },
+      "isCorrect": false,
+      "misconception": "carbon-always-holds-four-hydrogens",
+      "feedback": { "en": "There are only four hydrogens in all, two on each carbon. Each carbon uses its other two bonds to share two electron pairs with its carbon partner." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Two sticks keep carbons steady" },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "Covalent bonds are shared electron pairs, not physical sticks. Two pairs are shared because each carbon has only two hydrogens left to bond with." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each carbon forms four bonds" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Hydrogen shares two pairs too" },
+      "isCorrect": false,
+      "feedback": { "en": "Each hydrogen forms only one single bond. The second shared pair has to sit between the two carbon atoms." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each carbon atom forms four covalent bonds in total. With only two hydrogens on each carbon in C2H4, the two carbons must share two electron pairs in a double bond to reach four bonds each."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

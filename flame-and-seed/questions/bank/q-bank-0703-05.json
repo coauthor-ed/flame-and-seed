@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0703-05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "pocket-fit-sets-threshold-concentration",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A mutation loosens the switch protein's binding pocket so signal leaves faster. What happens to the colony's quorum threshold?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It rises; more signal needed" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It falls; less signal needed" },
+      "isCorrect": false,
+      "feedback": { "en": "A tighter pocket lowers the threshold. When the pocket is looser and signal unbinds sooner, higher concentration is needed to keep switches bent." },
+      "probe": { "en": "If each signal molecule drops out of the looser pocket sooner, what happens to the fraction of switches bent at the old threshold concentration?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It vanishes; glow never stops" },
+      "isCorrect": false,
+      "feedback": { "en": "A looser pocket does not lock switches in the bent position. With less tight binding, the colony still stays dark until concentration rises higher." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It stays fixed; same cell count" },
+      "isCorrect": false,
+      "feedback": { "en": "The threshold is set by the fit of the switch pocket. Changing how tightly the pocket holds signal shifts how many cells must gather." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A looser pocket lets the signal molecule leak out of the bacterium into open seawater." },
+      "feedback": { "en": "The switch pocket does not control how signal leaks through the cell wall. A looser pocket makes the signal unbind faster, so more signal is needed to keep switches bent." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because signal unbinds faster, more outside signal is needed to keep switches bent." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "When the pocket loosens, each cell destroys half of its signal before it reaches DNA." },
+      "feedback": { "en": "A looser pocket does not destroy signal molecules. They simply unbind sooner, so higher concentration is needed to keep enough switches bent." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Because signal molecules leave a looser pocket faster, a higher signal concentration is needed to keep enough switches bent at any moment, so the threshold rises."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

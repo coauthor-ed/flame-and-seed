@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0504-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "boiled-seed-death-enzyme-unfolding",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A moong seed is boiled for five minutes and cooled. Its starch, DNA, and water are all still present, yet it stays at the valley floor forever. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Its thousands of enzyme folds tangled past 60 degrees, leaving no pockets to cut starch or recharge ATP coins." },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Minutes in boiling water drove out its vital spark, which never returns even after the seed cools back down." },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "There is no hidden vital spark leaving the seed. Life runs on folded protein machines, and boiling ruins their shapes." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Boiling snapped every peptide bond along its enzymes' backbones, turning its protein machines into loose amino acids." },
+      "isCorrect": false,
+      "misconception": "denaturing-breaks-protein-chain",
+      "feedback": { "en": "Boiling does not break covalent peptide bonds into loose amino acids. It breaks the weak pulls that hold each enzyme's folded pocket." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The heat changed the seed's carbon and nitrogen atoms into dead mineral elements that cannot drive growth or life." },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "A boiled seed keeps the exact same carbon, hydrogen, oxygen, and nitrogen atoms as a live seed. What changed is the folded shape of its enzymes." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A boiled seed still holds its starch, DNA, water, and atoms, but heating past 60 degrees unfolds every enzyme. With its active sites tangled, the seed can no longer cut starch, read DNA, or recharge ATP."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

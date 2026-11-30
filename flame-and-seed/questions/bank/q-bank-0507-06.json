@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0507-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "krebs-oxidises-carbon-to-plus-four",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Carbons leave the Krebs cycle as carbon dioxide at plus four. How did those carbons reach plus four?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They gained electrons from NAD+" },
+      "isCorrect": false,
+      "feedback": { "en": "Gaining electrons lowers a carbon's oxidation state toward minus four, whereas losing electrons raises it to plus four." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They lost electrons to carriers" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "They burned directly in oxygen" },
+      "isCorrect": false,
+      "misconception": "oxidation-needs-oxygen",
+      "feedback": { "en": "No oxygen enters the Krebs cycle. Carbons reach plus four by losing electrons to carriers such as NAD+, not by burning in oxygen." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They traded protons to make ATP" },
+      "isCorrect": false,
+      "feedback": { "en": "A carbon's oxidation state depends on losing or gaining electrons, not on trading protons for ATP." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "As carbons move round the Krebs cycle, they lose electrons step by step to carriers like NAD+, raising their oxidation state to plus four in carbon dioxide."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

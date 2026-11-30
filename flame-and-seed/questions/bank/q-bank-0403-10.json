@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0403-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "count-of-kinked-tails-sets-state",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In the packing box at room temperature, a fat has one kinked tail and two straight tails. Does it set solid or pour?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pours: any single kink melts it" },
+      "isCorrect": false,
+      "feedback": { "en": "One bent tail lowers the melting point slightly, but it does not make the fat pour at room temperature. Two straight tails still pack closely enough to set; pouring starts at two kinks." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sets: two straight tails pack" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Sets: double bonds make it hard" },
+      "isCorrect": false,
+      "misconception": "double-bonds-make-fat-solid",
+      "feedback": { "en": "Double bonds do not harden a fat; they bend a tail and weaken packing. This fat sets in spite of its one double bond, because its other two straight tails still pack closely." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pours: straight tails slip past" },
+      "isCorrect": false,
+      "feedback": { "en": "Straight tails do not slip freely past each other at room temperature. They lie side by side so dispersion pulls add up and hold the fat solid." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "A fat pours only when all three of its tails have a double bond in the middle." },
+      "feedback": { "en": "You do not need all three tails bent to pour. In the packing box, bending two of the three tails is already enough to hold molecules apart so the fat pours." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "How many tails are kinked decides the state: two straight tails still pack closely enough to set." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "One kinked tail fits neatly into the bend of a neighbour, making packing even tighter." },
+      "feedback": { "en": "A kink never tightens packing; it pushes neighbours apart and lowers the melting point. The fat sets only because the two straight tails still pack well." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Whether a fat sets or pours depends on how many of its three tails are kinked, not merely whether any kink exists. With only one tail bent, the two straight tails still pack closely enough for dispersion pulls to hold the fat solid at room temperature."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

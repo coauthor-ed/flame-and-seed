@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0402-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-cylinder-gas-is-liquid-inside",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "Propane and butane sit as liquid inside a red kitchen cylinder, yet hiss out as gas at the stove. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Opening snaps the C-C bonds" },
+      "isCorrect": false,
+      "misconception": "boiling-breaks-covalent-bonds",
+      "feedback": { "en": "Turning from liquid to gas never breaks the covalent bonds inside propane or butane. The exact same intact molecules simply move farther apart." },
+      "probe": { "en": "Think back to boiling water and melting wax. When a molecular liquid turns into a gas, what changes between the molecules compared with the bonds inside each molecule?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "State change makes a new gas" },
+      "isCorrect": false,
+      "misconception": "physical-chemical-by-looks",
+      "feedback": { "en": "Changing from liquid to gas is only a physical change in spacing, not a chemical change. No new substance forms at the valve." },
+      "whatIf": { "text": { "en": "Suppose turning from liquid to gas at the valve made a new substance. Then propane and butane would have to rearrange into different molecules before reaching the flame. That does not happen: the exact same three- and four-carbon chains leave the cylinder as gas." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Each molecule is a liquid bit" },
+      "isCorrect": false,
+      "misconception": "particles-have-the-property",
+      "feedback": { "en": "A single molecule is neither liquid nor gas on its own. Liquid and gas describe how closely many molecules sit together and how freely they move." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pressure held the gas liquid" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Squeezing inside the cylinder shrinks every propane molecule until it flows." },
+      "feedback": { "en": "Pressure does not shrink individual molecules. It pushes the same unchanged molecules close together until they sit as a liquid." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Squeezing pushes the chains close enough to stay liquid, and opening the valve lets them spread." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "High pressure forces extra hydrogens onto the short chains so they stay liquid until the valve lets them fall off." },
+      "feedback": { "en": "Pressure does not add or remove atoms from a molecule. The chains stay propane and butane both inside the cylinder and at the burner." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Short alkanes like propane and butane have weak dispersion pulls, so they are gases at ordinary room pressure. Squeezing them tightly inside the cylinder holds the same intact molecules as a liquid until the valve opens."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

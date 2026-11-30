@@ -1,0 +1,32 @@
+{
+  "id": "blk-l07-02-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-02-04/blk-l07-02-04-s06.md",
+  "image": {
+    "src": "media/L07-02-04/blk-l07-02-04-s06.jpg",
+    "alt": "A gap between two nerve fibres bridged by small molecules spat across, triggering the next fibre's own wave."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "three-sabotages-tomorrow": {
+        "x": 0.123,
+        "y": 0.113,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "because-it-is": {
+        "x": 0.412,
+        "y": 0,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

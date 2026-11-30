@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0204-20",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "matter-and-grips-miss-what-life-does",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "Two tests on a live seed and a boiled seed find the same elements and the same proportions of chemical grips. Why can science still tell a living seed apart from a boiled one?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "A stronger laboratory test will still uncover a special hidden life element in the live seed." },
+      "isCorrect": false,
+      "misconception": "life-has-special-elements",
+      "feedback": { "en": "Element tests already show both live and boiled seeds are built from the same ordinary elements. There is no hidden life element to find." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Boiling erased a vital spark that no chemical grip test can ever measure or detect." },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "No vital spark showed up in either test. Telling a live seed from a boiled one does not require an invisible spark; it comes down to the reactions a living thing runs." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Those tests check only parts and grips, not the reactions living things run." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Matching twice proves that living seeds and boiled seeds follow no science rules at all." },
+      "isCorrect": false,
+      "feedback": { "en": "Life follows the exact same rules of elements and grips as non-life. What sets a living seed apart is the reactions and changes it runs using those ordinary rules." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Checking parts and grips misses reactions because living things change only while their elements turn into new elements." },
+      "feedback": { "en": "Reactions do not turn one element into another. Atoms stay the same elements while letting go of old grips and taking new ones." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "What a living thing does uses a separate kind of energy that obeys none of the bonding rules." },
+      "feedback": { "en": "Living things use the exact same elements and grips as flames and rocks; reactions simply let atoms trade one ordinary grip for another." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Live and boiled seeds share the same parts and grips, yet only the live seed runs reactions and grows." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The first two tests show that living and non-living things share the exact same elements and chemical grips. Science still tells them apart by what living things do, such as running reactions and growing."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

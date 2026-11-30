@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0701-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "phosphate-relay-switches-synthase-off",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In a startled liver cell, the cyclic AMP relay adds phosphates to enzymes. Why does the sugar bank stop taking deposits?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Glucose runs out inside the cell" },
+      "isCorrect": false,
+      "feedback": { "en": "Glucose is being released, not used up. Deposits stop because the deposit enzyme itself gets switched off." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Adrenaline enters to block it" },
+      "isCorrect": false,
+      "misconception": "signal-must-enter-cell",
+      "feedback": { "en": "Adrenaline never enters the cell. The phosphate relay inside switches off glycogen synthase." },
+      "probe": { "en": "Where does adrenaline stay during the liver response, and what happens inside the cell to bend its enzymes?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cyclic AMP eats the synthase" },
+      "isCorrect": false,
+      "feedback": { "en": "Cyclic AMP does not destroy enzymes. It triggers a phosphate relay that bends glycogen synthase shut." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Phosphates switch synthase off" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Added phosphates stop deposits because they destroy glycogen synthase completely." },
+      "feedback": { "en": "Phosphates do not destroy the enzyme; they bend its fold shut so it pauses deposits until the phosphate is removed." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Deposits stop because a phosphate bends synthase shut while phosphorylase turns on." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The same phosphate step blocks synthase because adrenaline locks inside the liver cell." },
+      "feedback": { "en": "Adrenaline stays outside on the surface receptor; the cyclic AMP relay adds the phosphates inside." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The phosphate relay adds a phosphate to both sugar-bank enzymes. That bend switches glycogen phosphorylase on to withdraw glucose and switches glycogen synthase off to stop deposits."
+  },
+  "hints": [],
+  "tags": ["mod-07-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

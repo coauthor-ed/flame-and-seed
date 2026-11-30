@@ -1,0 +1,20 @@
+{
+  "id": "blk-l01-02-02-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-02-02/blk-l01-02-02-s00-open.md",
+  "image": {
+    "src": "media/L01-02-02/open-bg.jpg",
+    "alt": "A living room in the evening, a curtain rail across a window above a low cabinet."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L01-02-02/PulleyOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T01:54:31.257Z"
+  }
+}

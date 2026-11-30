@@ -1,0 +1,115 @@
+{
+  "lesson": "03-03-02",
+  "name": "SodiumOpener",
+  "kind": "POE",
+  "motif": "burst",
+  "lighting": "night",
+  "question": "How does a metal burn with no oxygen?",
+  "hook": "A soft lump drops into green gas and bursts into yellow flame.",
+  "alt": "An old laboratory bench at dusk, a plain bench top.",
+  "aria": "Opening film. A tall jar holds pale green gas. A soft lump drops in and bursts into yellow flame. White crystals coat the glass. Ajji holds her phone up and Kabir stares. The question appears: How does a metal burn with no oxygen?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian laboratory at dusk, dark wooden cupboards on the back wall at the far left, a single window with a purple sky. A plain dark wooden bench top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dark wood, dusk purple, glass green, warm lamp yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-hold-up"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a jar of pale green gas"
+    ],
+    [
+      1.5,
+      "a lump drops in"
+    ],
+    [
+      2.0,
+      "yellow flash"
+    ],
+    [
+      4.0,
+      "white crystals on the glass"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "jar",
+      [
+        672,
+        580
+      ],
+      {
+        "w": 200,
+        "h": 300,
+        "level": 0.85,
+        "tone": "leaf"
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        428
+      ],
+      {
+        "t0": 2.0,
+        "r": 140,
+        "tone": "flame"
+      }
+    ],
+    [
+      "cast",
+      "ajji-hold-up",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a lump falls from y 200 into the jar at 1.5 s, a yellow burst at 2.0 s, and white crystals fade in on the glass from 3.0 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      468,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      468,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.55
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 28
+}

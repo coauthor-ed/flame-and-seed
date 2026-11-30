@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-0505-03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "coupled-pair-still-downhill-with-heat",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Hexokinase couples ATP breaking to tagging glucose with phosphate. How does ATP's energy fall compare with glucose's climb?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Smaller fall; enzyme adds rest" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": {
+        "en": "Enzymes add no energy of their own. A coupled pair can run only if ATP's fall is larger than glucose's climb."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose hexokinase could make a smaller ATP fall lift a larger climb on its own. Then an enzyme could run any uphill reaction with no net energy drop. That does not happen: both the hexokinase sim ledger and the waterwheel sim show the fall always exceeds the lift, with the excess escaping as heat."
+        }
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Exact match; zero heat escapes" },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": {
+        "en": "Nothing couples with zero waste. If the fall only matched the climb, the pair would not run downhill at all."
+      },
+      "probe": {
+        "en": "In Book 3's waterwheel sim, even at the best gear setting, where did part of every falling stream's energy always end up?"
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Bigger fall; rest goes to heat" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Bigger fall; rest stays in ADP" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The leftover energy does not sit stored inside ADP. Once the phosphate moves to glucose, the excess leaves as heat."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "The enzyme turns part of ATP's energy into heat first, then uses whatever is left to tag glucose."
+      },
+      "feedback": {
+        "en": "Hexokinase does not waste energy first and use leftovers. It transfers the phosphate directly, and the net excess exits as heat."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Tagging glucose costs almost zero energy, so nearly all of ATP's fall escapes as waste heat."
+      },
+      "feedback": {
+        "en": "Tagging glucose is an endergonic climb that takes a real share of ATP's fall, though less than the whole fall."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "The coupled pair must still go downhill overall, so ATP falls further than glucose climbs."
+      }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Just like the waterwheel, ATP's free-energy fall must exceed glucose's climb so the coupled pair runs downhill overall. The difference escapes as heat."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

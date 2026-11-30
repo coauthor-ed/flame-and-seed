@@ -1,0 +1,117 @@
+{
+ "lesson": "05-07-03",
+ "kind": "biology (L05)",
+ "name": "PullersOpener",
+ "motif": "stairs-down",
+ "lighting": "day",
+ "question": "Why do electrons fall in steps, not at once?",
+ "hook": "One bead hops down four ledges; another drops straight and flashes.",
+ "alt": "An indoor stair landing on a rainy day, a plain wooden floor and a rain-streaked window.",
+ "aria": "Opening film. Four shelves step down the wall, each lower one a deeper colour. A gold bead hops from shelf to shelf, and each landing gives a small spark, until it reaches the floor. Then a second bead falls from the same height straight to the floor: one big flash, a scorch, and nothing else. Kabir cups his hands. The question appears: Why do electrons fall in steps, not at once?",
+ "backdropFrom": "media/L01-02-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home stair landing on a rainy afternoon, a tall window with grey rain streaks on the left, the bottom of a staircase with a wooden handrail at the far right. A plain smooth wooden floor runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: rain grey, soft teal wall, honey wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-cupped"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "four ledges stepping down"
+  ],
+  [
+   1.0,
+   "a bead hops down, sparks"
+  ],
+  [
+   3.2,
+   "a second bead drops straight, one flash"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands cupped"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "drop",
+   [
+    860,
+    218
+   ],
+   [
+    860,
+    498
+   ],
+   {
+    "t0": 3.2,
+    "dur": 0.5,
+    "tone": "gold",
+    "bend": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    348
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-cupped",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer: four ledges (warm) stepping down from [440,300] to [740,500] and a gold bead that hops down them between 1.0 and 3.0 s with a small spark at each landing; at 3.2 s a second bead falls from [860,250] to the floor at [860,530] with one big flash",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   378,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   383,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.1
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -32,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

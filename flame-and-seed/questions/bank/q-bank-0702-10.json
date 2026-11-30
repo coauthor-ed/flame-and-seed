@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0702-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "myelin-speeds-conduction-by-gap-jumping",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A thin nerve cable gets a myelin sleeve with bare gaps every millimetre. How does adding myelin change the signal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Insulation slows the signal" },
+      "isCorrect": false,
+      "misconception": "myelin-slows-nerve-signals",
+      "feedback": { "en": "Bare cable is actually the slow case. Voltage spreads rapidly beneath the wrapped sleeve and refires at each bare gap." },
+      "whatIf": { "text": { "en": "Suppose adding myelin slowed the nerve signal because it insulates the membrane. Then a bare thin nerve would outrun a myelinated one, yet the sleeved cable runs roughly ten times faster than the same cable bare." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Voltage spikes grow much taller" },
+      "isCorrect": false,
+      "feedback": { "en": "Action potentials are all or none and always peak at the same height. Myelin changes signal speed, not spike size." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Waves jump gap to gap faster" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Signals travel both ways now" },
+      "isCorrect": false,
+      "feedback": { "en": "One-way travel comes from the sodium gates' refractory lockout, which the myelin sleeve does not remove." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Signal speed rises because wrapped parts pass voltage fast to bare gaps." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Myelin speeds the jump because sodium gates fire right under the sleeve." },
+      "feedback": { "en": "Wrapped stretches cannot fire because the sleeve covers them; only the bare gaps refire the flip." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bare gaps pass faster waves because the sleeve pushes sodium ions down the core." },
+      "feedback": { "en": "Myelin is a passive wrapping that stops current leak across the membrane; it does not pump or push ions." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Myelin lets the voltage change spread rapidly along wrapped stretches, and each bare gap refires a full action potential. Jumping from gap to gap makes the signal roughly ten times faster."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

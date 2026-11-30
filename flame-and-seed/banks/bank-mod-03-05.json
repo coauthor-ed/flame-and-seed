@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-03-05",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.5 Disappearing acts - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0305-01.json", "type": "mcq-single@2", "topicId": "salt-dissolves-into-wrapped-ions", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-05-01.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-02.json", "type": "mcq-single@2", "topicId": "sugar-molecules-stay-whole-in-water", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-05-01.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-03.json", "type": "mcq-single@2", "topicId": "wax-squeezed-out-by-water-hbonds", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-05-01.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-04.json", "type": "mcq-single@2", "topicId": "straight-water-cannot-dissolve-salt", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-03-05-01.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-05.json", "type": "mcq-single@2", "topicId": "cooling-hot-syrup-grows-crystals", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-05-02.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-06.json", "type": "mcq-single@2", "topicId": "warm-pond-holds-less-oxygen", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-05-02.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-07.json", "type": "mcq-single@2", "topicId": "warm-vs-cold-fizzy-drink-jiggle", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-05-02.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-08.json", "type": "predict-grid@1", "topicId": "real-world-vs-warm-holds-more-gas-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-03-05-02.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-09.json", "type": "mcq-single@2", "topicId": "why-diffusion-goes-crowded-to-empty", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-05-03.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-10.json", "type": "mcq-single@2", "topicId": "scent-in-air-vs-sugar-in-water", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-05-03.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-11.json", "type": "mcq-single@2", "topicId": "larger-particles-diffuse-slower", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-05-03.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-12.json", "type": "evidence-board@1", "topicId": "diffusion-alone-in-minutes-evidence-board", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-03-05-03.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-13.json", "type": "mcq-single@2", "topicId": "cucumber-in-salt-osmosis-direction", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-05-04.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-14.json", "type": "mcq-single@2", "topicId": "water-crosses-both-ways-at-sieve", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-05-04.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-15.json", "type": "mcq-single@2", "topicId": "wide-holes-destroy-osmosis", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-03-05-04.json", "chapterId": "flame-and-seed/mod-03-05"},
+    {"ref": "questions/bank/q-bank-0305-16.json", "type": "sequence-order@1", "topicId": "why-grape-shrivels-in-syrup-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-05-04.json", "chapterId": "flame-and-seed/mod-03-05"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

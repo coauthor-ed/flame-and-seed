@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0702-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "subthreshold-synapse-input-fires-no-wave",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "At a synapse, neurotransmitter opens a few channels on the next neuron, lifting voltage to minus sixty-two millivolts. What happens next?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Full waves run down the axon" },
+      "isCorrect": false,
+      "feedback": { "en": "Minus sixty-two millivolts is still below the minus fifty-five millivolt threshold, so voltage-gated sodium channels stay shut." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No new wave starts along it" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Smaller waves travel slowly" },
+      "isCorrect": false,
+      "feedback": { "en": "Action potentials are all or none, so a neuron never fires a smaller travelling wave. Subthreshold bumps simply fade away." },
+      "whatIf": { "text": { "en": "Suppose a rise below threshold launched a smaller travelling wave. Then a weak touch would send a tiny wave all the way down the axon, yet below minus fifty-five millivolts any small bump fades out and only full-sized waves travel." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Backward waves cross the gap" },
+      "isCorrect": false,
+      "feedback": { "en": "Only the sending tip holds neurotransmitter vesicles, and minus sixty-two millivolts fails to trigger a wave anyway." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "No wave fires because neurotransmitter lowers the next cell's stored sodium gradient." },
+      "feedback": { "en": "Opening a few receptor channels lifts voltage slightly upward; no wave fires only because the lift falls short of threshold." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Threshold stays unmet because resting sodium channels only snap open above zero millivolts." },
+      "feedback": { "en": "Voltage-gated sodium channels snap open near minus fifty-five millivolts, well below zero, not above zero." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Sodium gates stay shut because minus sixty-two stays below the minus fifty-five threshold." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "To fire an action potential, the next neuron must reach its minus fifty-five millivolt threshold. Lifting voltage only to minus sixty-two millivolts leaves sodium gates shut, so the small bump fades out."
+  },
+  "hints": [],
+  "tags": ["mod-07-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

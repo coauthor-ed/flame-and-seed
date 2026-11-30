@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0807-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "crop-clones-vulnerable-to-one-beetle-key",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A farmer plants a field of identical crop clones. Soon a beetle eats the whole crop. Why did cloning help the beetle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Clones drop all their cell walls" },
+      "isCorrect": false,
+      "feedback": { "en": "Cloned plants still build normal cell walls; their weakness is having only one identical defence across the whole field." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "One beetle key fits every plant" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Beetles grew a key on demand" },
+      "isCorrect": false,
+      "misconception": "mutations-arrive-when-needed",
+      "feedback": { "en": "Copying slips are not created on demand. A chance beetle slip that overcomes the single crop lock spreads quickly across identical plants." },
+      "probe": { "en": "In the finch and antibiotic lessons, did helpful copying slips arrive when needed, or how did selection act on chance slips?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Sexual crops carry zero locks" },
+      "isCorrect": false,
+      "feedback": { "en": "Sexual crops carry defence locks too, and gene shuffling creates many different lock combinations across the field." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Identical clones share one defence lock, so one matching beetle key overcomes all." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "One key sweeps the field when clones drop all cell walls to save ATP coins." },
+      "feedback": { "en": "Plant clones keep their cell walls. They fail because every plant carries the exact same lock." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A single beetle key fits every clone because beetles invent new keys whenever crops sit near." },
+      "feedback": { "en": "Beetles cannot invent keys on demand; selection favours a chance beetle key that already overcomes that one lock." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every clone in the field carries the same genetic lock. Once one beetle lineage has a key that fits that lock, it can feed on every plant without meeting a new defence."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

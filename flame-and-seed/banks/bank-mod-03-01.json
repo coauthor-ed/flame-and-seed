@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-03-01",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.1 Atoms rearrange - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0301-01.json", "type": "mcq-single@2", "topicId": "open-vs-sealed-fizz-mass", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-01-01.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-02.json", "type": "mcq-single@2", "topicId": "nail-copper-sulphate-mass-shift", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-01-01.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-03.json", "type": "mcq-single@2", "topicId": "soda-in-water-kills-stored-gas", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-03-01-01.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-04.json", "type": "match-categorize@1", "topicId": "regrip-vs-same-molecules-sort", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-03-01-01.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-05.json", "type": "mcq-single@2", "topicId": "front-vs-inside-numbers-role", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-03-01-02.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-06.json", "type": "mcq-single@2", "topicId": "unbalanced-breaks-mass-conservation", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-01-02.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-07.json", "type": "mcq-single@2", "topicId": "whole-tiles-never-cut", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-01-02.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-08.json", "type": "mcq-single@2", "topicId": "count-match-guarantees-mass-match", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 115, "practice": "weekly", "afterLesson": "lessons/les-03-01-02.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-09.json", "type": "mcq-single@2", "topicId": "displacement-driven-by-electron-pull", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-01-03.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-10.json", "type": "mcq-single@2", "topicId": "decomposition-needs-uphill-push", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-01-03.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-11.json", "type": "mcq-single@2", "topicId": "overlapping-families-chemists-labels", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-03-01-03.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-12.json", "type": "predict-grid@1", "topicId": "one-way-vs-both-ways-metal-ladder", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-03-01-03.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-13.json", "type": "mcq-single@2", "topicId": "lone-o-balanced-but-unreal", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-01-04.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-14.json", "type": "mcq-single@2", "topicId": "balanced-equation-that-never-runs", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-01-04.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-15.json", "type": "mcq-single@2", "topicId": "seed-and-leaf-same-accountant", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-01-04.json", "chapterId": "flame-and-seed/mod-03-01"},
+    {"ref": "questions/bank/q-bank-0301-16.json", "type": "evidence-board@1", "topicId": "balanced-not-enough-evidence-board", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-03-01-04.json", "chapterId": "flame-and-seed/mod-03-01"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

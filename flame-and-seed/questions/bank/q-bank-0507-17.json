@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0507-17",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "brown-fat-leak-protein-heats-baby",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Newborn babies stay warm without shivering using brown fat, whose inner walls carry a leak protein. How does it make heat?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Leaked ions bypass the turbine" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stops oxygen to trap heat" },
+      "isCorrect": false,
+      "misconception": "dam-leak-stops-oxygen-use",
+      "feedback": { "en": "A leak does not stop oxygen use. Electrons keep falling to oxygen, and the proton fall becomes heat instead of ATP." },
+      "whatIf": { "text": { "en": "Suppose a leak protein stopped oxygen from being used. Then electrons could not fall down the chain and would release no energy. That does not happen: brown fat uses oxygen rapidly and turns the fall into heat." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It splits extra ATP for warmth" },
+      "isCorrect": false,
+      "feedback": { "en": "The leak bypasses ATP synthase altogether, so fewer ATP coins are pressed and the proton fall goes straight to heat." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Leaked ions run turbine faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaking ions slip through the leak protein around the turbine, so they do not spin it to make ATP." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Protons cross back through the leak instead of spinning the turbine, releasing heat." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Leaked ions cool the matrix down, so the baby's body makes extra heat back." },
+      "feedback": { "en": "Ions do not cool the matrix; the energy of their fall down the gradient is released directly as heat." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Bypassing the turbine breaks the proton ions into pure heat inside the mitochondrial wall." },
+      "feedback": { "en": "Protons are not destroyed or broken into heat; they return to the matrix while their stored energy becomes heat." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Brown fat's leak protein lets hydrogen ions flow back into the matrix without turning ATP synthase. The energy of the gradient is released directly as heat, keeping the baby warm."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

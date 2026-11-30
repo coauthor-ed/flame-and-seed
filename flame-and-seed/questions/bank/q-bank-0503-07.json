@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0503-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "non-choosy-receptor-world",
+  "estimatedTimeSec": 115,
+  "stem": {
+    "en": "In Kabir's world, the receptors lining a cell's pits are altered so their pockets stick to any dissolved molecule that bumps into them. What happens inside the pit-vesicles?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They concentrate the cell's needed packets even faster, because more collisions result in binding." },
+      "isCorrect": false,
+      "feedback": { "en": "When every pocket grabs any abundant molecule that hits it, junk fills the pockets before the rare needed packets can get a place." },
+      "probe": { "en": "In the dial run with non-choosy receptors, when abundant junk molecules fill almost every pocket first, what happens to the count of rare needed packets?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "They refuse to pinch off at all, because wrong molecules block the membrane from bending inward." },
+      "isCorrect": false,
+      "feedback": { "en": "In Kabir's world the altered pockets bind everything and the pits still pinch off, carrying the bath's ordinary mix instead of the rare nutrient." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "They fill with the bath's ordinary mix of junk, while needed rare packets fall near zero." },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "They sort the bound molecules afterwards inside the vesicle, keeping only what the cell needs." },
+      "isCorrect": false,
+      "feedback": { "en": "Once the pit pinches off, whatever filled its pockets is sealed inside the vesicle. Choosiness has to happen at binding, or the vesicle fills with junk." },
+      "whatIf": { "text": { "en": "Suppose a pinched vesicle sorted out junk inside itself afterwards. Then changing receptors to bind everything would do no harm. That does not happen: in the simulation, unwanted molecules jump from 8 to about 71 while needed packets drop near zero." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Binding wrong molecules turns the needed packets into useless junk inside the pit before it can pinch off." },
+      "feedback": { "en": "Receptor binding does not chemically change the needed packets; they simply lose pocket spots to the far more common junk molecules." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Because any molecule sticks, the pit membrane leaks rare needed packets back into the bath while it bends inward." },
+      "feedback": { "en": "The bilayer does not leak the needed packets out; they never get bound in the first place because common solutes occupy almost all pockets." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Abundant junk molecules crowd the non-choosy pockets first, so rare needed packets rarely find an empty spot." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "A receptor's value lies in what it refuses. If a pocket binds every molecule in the bath, abundant unwanted solutes crowd out the rare packets the cell actually needs."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

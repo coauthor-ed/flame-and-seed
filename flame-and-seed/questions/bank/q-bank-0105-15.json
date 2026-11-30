@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0105-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "metalloid-intermediate-pull",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Silicon shines like a metal, shatters like a non-metal, and lights the LED only faintly. What explains its place on the staircase?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It is shiny, so it is a metal" },
+      "isCorrect": false,
+      "misconception": "shiny-means-metal",
+      "feedback": { "en": "Shine alone never makes an element a metal. Silicon shines yet shatters instead of bending, so it is a metalloid, not a metal." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It has medium electron pull" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It mixes metal and other atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Silicon is a pure element made of one kind of atom, all with 14 protons. Its mixed behaviour comes from its own atoms' intermediate pull on outer electrons." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It holds a full outer shell" },
+      "isCorrect": false,
+      "feedback": { "en": "Elements with a full outer shell, like neon and argon, are gases that do not conduct. Silicon's outer shell is not full; its electron pull sits between metals and non-metals." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Weak pull on outer electrons makes a metal and strong pull makes a non-metal. Silicon sits on the staircase between them because its pull on outer electrons is in between, giving it mixed properties as a metalloid."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

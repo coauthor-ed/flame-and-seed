@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0103-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "same-rungs-same-yellow",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does sodium give the same yellow light in Ajji's kitchen today as in Bunsen's lab in 1860?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both flames have the same heat" },
+      "isCorrect": false,
+      "misconception": "flame-colour-from-heat",
+      "feedback": { "en": "A kitchen burner and a lab flame do not have to be the same heat. Sodium gives the same yellow at different flame temperatures because its colour comes from its energy levels, not the flame's heat." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sodium is always in one salt" },
+      "isCorrect": false,
+      "misconception": "flame-colour-names-compound",
+      "feedback": { "en": "Sodium is in many different compounds, such as kitchen salt, eno and washing soda, and all of them give the same yellow. The colour belongs to the sodium atom, not to one salt." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its energy levels are fixed" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Electrons circle at one speed" },
+      "isCorrect": false,
+      "misconception": "electrons-circle-nucleus",
+      "feedback": { "en": "Electrons do not circle the nucleus like planets on rings. A shell is a fixed energy level, and the yellow photon comes from an electron dropping between two of those levels." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Every sodium atom anywhere has the same set of fixed energy levels. Its easiest electron drop always releases a yellow photon of the same energy, regardless of the flame or compound."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

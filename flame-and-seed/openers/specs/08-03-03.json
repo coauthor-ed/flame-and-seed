@@ -1,0 +1,99 @@
+{
+ "lesson": "08-03-03",
+ "kind": "biology (L05)",
+ "name": "LawsLiveOpener",
+ "motif": "match-cards",
+ "lighting": "night",
+ "question": "Where in the cell do Mendel's laws live?",
+ "hook": "A three-to-one pattern is matched to chromosomes moving apart.",
+ "alt": "A dining table at night under a single hanging bulb, the room dark around it.",
+ "aria": "Opening film. Under the hanging bulb a card shows three green dots and one orange dot. Beside it a cell holds a pair of sticks, one with a green band and one with an orange band. A gold line joins the card to the cell. The pair parts and the cell pinches in two, each half taking one stick. Ajji holds up a finger. The question appears: Where in the cell do Mendel's laws live?",
+ "backdropFrom": "media/L01-02-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian dining room at night, one bare bulb hanging on a wire at the top centre, a dark green wall, a steel water jug on a shelf at the far right. A plain long dark wooden dining table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep green, warm bulb yellow, dark wood. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a three-to-one card and a cell"
+  ],
+  [
+   2.6,
+   "a gold line joins them"
+  ],
+  [
+   3.2,
+   "the sticks separate"
+  ],
+  [
+   4.8,
+   "Ajji slides in, one finger up"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    418
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: at left a card with three leaf dots and one warm dot at [470,420]; at right a cell (leaf ring, r 90) with four sticks inside at [870,420]; a gold line joins them at 2.6 s and the sticks separate at 3.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.45
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 18,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,114 @@
+{
+ "lesson": "05-09-02",
+ "kind": "biology (L05)",
+ "name": "LeafColourOpener",
+ "motif": "torch-colours",
+ "lighting": "day",
+ "question": "Which colours of light does a leaf keep?",
+ "hook": "Red and blue beams stop in a leaf; the green beam bounces back.",
+ "alt": "A balcony at noon, a plain steel table top across the width.",
+ "aria": "Opening film. A potted plant stands on the balcony table. Three beams of light reach its leaf in turn from the upper left. The red beam stops in the leaf and the leaf glows. The green beam bounces off, up to the right. The blue beam stops in the leaf too. Ajji holds up a torch. The question appears: Which colours of light does a leaf keep?",
+ "backdropFrom": "media/L02-04-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A bright Indian apartment balcony at noon, a railing and blue sky behind, a potted plant at the far left. A plain steel table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: sky blue, steel, white, noon yellow. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-hold-up"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a plant on the balcony table"
+  ],
+  [
+   1.0,
+   "the red beam stops in the leaf"
+  ],
+  [
+   2.4,
+   "the green beam bounces back"
+  ],
+  [
+   3.8,
+   "the blue beam stops"
+  ],
+  [
+   4.8,
+   "Ajji slides in, holding a torch"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    672,
+    584
+   ],
+   {
+    "h": 230,
+    "droop": 0
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    392
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "ajji-hold-up",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: three beams (warm, leaf, water) arrive at the leaf at [672,380] in turn at 1.0, 2.4 and 3.8 s from the upper left; the warm and water beams stop at the leaf and it glows; the leaf-tone beam bounces back up to the right",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   442,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   447,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 32,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

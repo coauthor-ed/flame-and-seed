@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0508-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "fermentation-prevents-step-six-jam",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Microbes in covered idli batter have plenty of glucose, yet if fermentation is blocked they stop at step six. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "NAD+ gets destroyed as fuel" },
+      "isCorrect": false,
+      "misconception": "nad-used-up",
+      "feedback": { "en": "NAD+ is not destroyed or consumed as fuel. It fills to NADH at step six and just needs a way to hand off its electrons." },
+      "probe": { "en": "In the glycolysis lesson, when bucket-emptying was switched back on for jammed glycolysis, what happened to the existing NAD+ molecules?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Glycolysis needs oxygen to run" },
+      "isCorrect": false,
+      "misconception": "glycolysis-needs-oxygen",
+      "feedback": { "en": "Glycolysis runs ten steps in the cytosol without touching oxygen. It stops at step six only when no empty NAD+ remains." },
+      "whatIf": { "text": { "en": "Suppose glycolysis needed oxygen to run. Then sugar splitting could not start in covered batter at all. That does not happen: glycolysis runs all ten steps in covered batter to make two ATP per glucose, and only stalls at step six once empty NAD+ runs out." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra waste acid jams step six" },
+      "isCorrect": false,
+      "feedback": { "en": "When fermentation is blocked, no waste acid is made at all, yet step six still stalls because every NAD+ bucket is full." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All empty NAD+ buckets fill up" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Step six fills NAD+ to NADH, and NADH can only empty at the mitochondrial wall." },
+      "feedback": { "en": "Without oxygen, microbes empty NADH by fermentation instead of using a mitochondrial wall." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Step six needs empty NAD+, and without fermentation every NADH stays full." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Glucose uses up empty NAD+ to enter the microbe before fermentation can empty it." },
+      "feedback": { "en": "NAD+ does not carry glucose across the cell wall; it accepts electrons inside glycolysis at step six." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Step six of glycolysis fills NAD+ into NADH. When fermentation is blocked in covered batter, NADH cannot empty its electrons, so all empty NAD+ runs out and glycolysis jams."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

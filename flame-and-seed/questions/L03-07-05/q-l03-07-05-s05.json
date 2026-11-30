@@ -1,0 +1,62 @@
+{
+  "id": "q-l03-07-05-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A frightened girl sitting still breathes fast and deep for several minutes, blowing off far more carbon dioxide than usual. Kabir says \"breathing that hard must be making her blood more acid\". Which way does the buffer say the pH moves, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Slightly toward base. Losing carbon dioxide pulls carbonic acid apart to replace it, and that uses up hydrogen ions. She is sitting still, so her muscles are adding almost no acid to balance it."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Strongly acid."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Breathing removes carbon dioxide, and carbon dioxide is the acid side of the buffer. Less of it pushes the pH up, not down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No change at all."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Buffers resist change; they do not forbid it. Hard breathing shifts pH by a measurable tenth or two."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Strongly base, into danger."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The shift is real but small. Breathing this fast can make a person dizzy and tingly, and the pH comes back once the breathing slows."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Follow the carbon dioxide. Less in the blood means less carbonic acid, so the equilibrium pulls hydrogen ions back to make more, and pH rises a little."
+  },
+  "hints": [],
+  "tags": [
+    "mod-03-07"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

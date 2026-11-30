@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0505-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "myosin-stepping-cycle-causal-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Put the four causal steps of one myosin stepping cycle in order, from detaching to pulling. Set aside the two cards that do not happen."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "The cocked head attaches to a new spot further along the actin track" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "ATP binds the attached myosin head, causing it to let go of the actin track" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Phosphate leaves the pocket, letting the strained head snap forward and drag the track before ADP leaves" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The detached head splits ATP to ADP and phosphate, cocking its fold like a strained bow" }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "The head splits ATP while gripped to actin, using the bond break itself as the pulling stroke" }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Binding ATP snaps the head forward immediately while it stays glued to the same actin bead" }
+    }
+  ],
+  "explanation": {
+    "en": "A myosin head must bind ATP to let go of actin, then split ATP while detached so the fold cocks. Once the cocked head grabs a fresh actin bead, releasing phosphate lets the strained protein snap forward and pull the track before ADP exits."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

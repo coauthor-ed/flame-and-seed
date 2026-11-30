@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0308-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "live-vs-boiled-seed-on-hill",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A live moong seed and a boiled moong seed hold the exact same atoms and sugar. Why is the boiled seed dead?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Heat blew out its vital spark" },
+      "isCorrect": false,
+      "misconception": "vital-spark-explains-death",
+      "feedback": { "en": "A vital spark explains nothing about why brief boiling only delays sprouting while five minutes stops it. Boiling undoes the seed's folded protein shapes." },
+      "probe": { "en": "Earlier in the course, ten seconds of boiling only delayed a moong seed while five minutes stopped it. On the Hill, what changed inside the boiled seed's proteins?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Boiling removed a seed part" },
+      "isCorrect": false,
+      "misconception": "dead-means-part-missing",
+      "feedback": { "en": "Under the lens, the boiled seed still has its coat, halves, tiny shoot and food. It lost its folded molecular shapes, not a missing piece." },
+      "whatIf": { "text": { "en": "Suppose boiling killed the seed by removing a physical part. Then looking closely at a boiled seed would show a missing coat, half or tiny shoot. That does not happen: every visible part is still there, while its folded proteins have tangled onto the valley floor." } }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Live seeds break the Levelling" },
+      "isCorrect": false,
+      "misconception": "life-breaks-entropy-law",
+      "feedback": { "en": "A live seed obeys the Levelling just like everything else. It stays above the valley floor only because constant coupling pays for its uphill lifts." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its folded shapes tangled up" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Destroying all the sugar stored inside during boiling caused its folded shapes to tangle up." },
+      "feedback": { "en": "The boiled seed still holds the exact same sugar and air as the live one. It lost its folded protein machine, not its food." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heating forces live seeds to obey the Levelling for the first time, tangling their folds." },
+      "feedback": { "en": "Even a live seed obeys the Levelling. It only stays above the floor through constant coupling, and cutting off coupling lets it slide down without boiling." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Boiling loosened the folded proteins onto the valley floor, stopping its coupling." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "The boiled seed keeps all its atoms, parts and sugar, yet its folded proteins have loosened into tangles at the valley floor. Without that folded machine to couple falls to lifts, the seed cannot stay above the floor."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

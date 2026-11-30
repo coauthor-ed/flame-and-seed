@@ -1,0 +1,27 @@
+{
+  "id": "blk-l05-09-05-s05",
+  "type": "reflection@1",
+  "prompt": {
+    "en": "Why are leaves not black? Write your own view first."
+  },
+  "viewpoints": [
+    {
+      "en": "Chlorophyll's ancestors may have evolved in water beneath older microbes with a purple pigment, which caught the middle of the light, the greens and yellows. A pigment that caught the red and blue those microbes let through won, and its descendants kept it. Leaves are green because of who lived above them long ago."
+    },
+    {
+      "en": "Full sun delivers more light than a leaf can use; the towers from V.9 L03 jam if photons come too fast, and excess lifts make damaging molecules. Throwing back the brightest colour may protect the machinery. Green is a sunshade."
+    },
+    {
+      "en": "Catching red and blue, at the edges of the sun's spectrum, gives a steadier supply as clouds and canopy shift, because the middle varies most. A steady input beats a big one at the molecule: a chlorophyll molecule holding light has about a nanosecond to hand it on, and energy it cannot use turns into a molecule that damages the leaf. Better to arrive gently than in a flood."
+    },
+    {
+      "en": "None of these is proven, and more than one could be true at once. A living thing's design is history plus physics, and history does not always pick the best physics."
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

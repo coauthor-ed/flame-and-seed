@@ -1,0 +1,153 @@
+{
+ "lesson": "05-05-03",
+ "kind": "biology (L05)",
+ "name": "SugarWithdrawOpener",
+ "motif": "many-ends",
+ "lighting": "day",
+ "question": "How does a sprinter get sugar so fast?",
+ "hook": "A bushy heap gives up a bead from all six ends at once; a long chain gives up one.",
+ "alt": "A cricket ground boundary at late afternoon, a low concrete wall top.",
+ "aria": "Opening film. A bushy heap of gold beads and a long straight chain of gold beads lie on the cricket ground. Twice, every free end lets a bead fly off. The bushy heap has six ends and sends six beads each time; the chain has one free end and sends only one. Kabir watches. The question appears: How does a sprinter get sugar so fast?",
+ "backdropFrom": "media/L03-04-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian cricket ground at late afternoon, an open green field behind, a stack of plastic chairs at the far left. A plain low concrete boundary wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: field green, concrete grey, hot orange, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a branched heap and a long chain"
+  ],
+  [
+   3.0,
+   "a bead flies off every tip of the heap"
+  ],
+  [
+   3.2,
+   "the chain gives up only one"
+  ],
+  [
+   4.8,
+   "Kabir slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "zip",
+   "b1",
+   [
+    520,
+    478
+   ],
+   [
+    760,
+    338
+   ],
+   {
+    "t0": 3.0,
+    "dur": 0.7,
+    "tone": "gold",
+    "bend": -40
+   }
+  ],
+  [
+   "zip",
+   "b2",
+   [
+    480,
+    518
+   ],
+   [
+    700,
+    378
+   ],
+   {
+    "t0": 3.0,
+    "dur": 0.7,
+    "tone": "gold",
+    "bend": -40
+   }
+  ],
+  [
+   "zip",
+   "b3",
+   [
+    560,
+    448
+   ],
+   [
+    820,
+    378
+   ],
+   {
+    "t0": 3.0,
+    "dur": 0.7,
+    "tone": "gold",
+    "bend": -40
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    438
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-stand-watch",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a branched heap of gold beads at [540,440] with six ends, and a straight chain of eight beads at [900,500] with two ends; at 3.0 s the six heap ends each release a bead, the chain releases one bead from its last end",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

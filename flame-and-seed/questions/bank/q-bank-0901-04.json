@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0901-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "first-cell-loop-needed-only-core-four-not-organs",
+  "estimatedTimeSec": 45,
+  "stem": {
+    "en": "In the bench's smallest living bubble, there are no eyes, nerves, or leaves. What does this show about early cells?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Senses came before the wall" },
+      "isCorrect": false,
+      "feedback": { "en": "Sensing organs and bodies came much later. A cell needs a wall first so its parts and ATP coins stay together." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Early cells lived without walls" },
+      "isCorrect": false,
+      "feedback": { "en": "Even the smallest living bubble on the bench needed a bilayer wall. Without a wall, the parts scatter and the loop fails." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Copies formed without a tape" },
+      "isCorrect": false,
+      "feedback": { "en": "Without a tape holding recipes, worn machines are not replaced and no daughter cell gets the plan. The tape belonged to the core loop." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only the core loop came first" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The earliest cell needed only a wall, a slow fire, a tape, and machines made from the tape that copy the tape. Senses, organs, and bodies evolved later."
+  },
+  "hints": [],
+  "tags": ["mod-09-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

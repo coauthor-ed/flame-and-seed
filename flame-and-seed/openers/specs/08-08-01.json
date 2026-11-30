@@ -1,0 +1,141 @@
+{
+ "lesson": "08-08-01",
+ "kind": "biology (L05)",
+ "name": "OneCarbonOpener",
+ "motif": "follow-atom",
+ "lighting": "night",
+ "question": "Where has this carbon atom been before?",
+ "hook": "A gold atom lifts from the flame and visits a leaf, a grain of rice and a cloud.",
+ "alt": "An Indian kitchen at evening, a plain steel stove counter, a dark window.",
+ "aria": "Opening film. At dusk a small flame burns on the ground. One gold atom rises out of the flame. It drifts to a faint leaf, which turns green round it; then to a faint grain of rice, which fills in; then up to a faint cloud, which fills in too; then it drifts back down toward the flame. Ajji watches. The question appears: Where has this carbon atom been before?",
+ "backdropFrom": "media/L01-03-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian home kitchen at evening, a dark window with a deep blue sky on the left, steel vessels hanging on hooks on the back wall to the right, a tiled wall. A plain steel-topped stove counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep blue, steel, warm tile ochre. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [
+  "prop-diya"
+ ],
+ "beats": [
+  [
+   0.4,
+   "a diya burns"
+  ],
+  [
+   2.0,
+   "a gold atom lifts off"
+  ],
+  [
+   3.0,
+   "ghosts of its past flicker"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-diya",
+   [
+    672,
+    655
+   ],
+   {
+    "h": 110
+   }
+  ],
+  [
+   "flame",
+   [
+    672,
+    618
+   ],
+   {
+    "t0": 0.4,
+    "h": 85
+   }
+  ],
+  [
+   "zip",
+   "atom",
+   [
+    672,
+    543
+   ],
+   [
+    900,
+    303
+   ],
+   {
+    "t0": 2.0,
+    "dur": 2.0,
+    "tone": "gold",
+    "bend": -60
+   }
+  ],
+  [
+   "ring",
+   [
+    780,
+    433
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: faint ghost beads (lite, alpha 0.4) fade in and out in turn at a seed shape [440,300], a leaf shape [560,230] and a cloud shape [800,180] at 3.0, 3.6 and 4.2 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448.0,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 103,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

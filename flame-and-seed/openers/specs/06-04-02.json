@@ -1,0 +1,105 @@
+{
+ "lesson": "06-04-02",
+ "kind": "biology (L05)",
+ "name": "RibosomeRunOpener",
+ "motif": "thread-through",
+ "lighting": "day",
+ "question": "How does a machine build a chain from tape?",
+ "hook": "Two halves clamp a thread and walk along it, adding a bead at each step.",
+ "alt": "A weaver's loom shed in the morning, a plain wooden work platform, hanks of undyed cotton on pegs at the left.",
+ "aria": "Opening film. A tape of coloured letters runs off the loom roll and across the room. Two halves of a machine close round it and step along it, three letters at a time. At every step one more gold bead joins a chain that grows up out of the machine. Ajji leans in. The question appears: How does a machine build a chain from tape?",
+ "backdropFrom": "media/L04-04-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian weaver's shed in the morning, a plain wooden loom frame at the far right, hanks of undyed cotton thread on pegs at the far left, light through slatted windows. A plain wooden work platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cotton white, wood brown, indigo, warm gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-lean-in"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a long thread at the loom"
+  ],
+  [
+   1,
+   "two halves clamp it"
+  ],
+  [
+   2,
+   "a step and a bead"
+  ],
+  [
+   4,
+   "four beads on the chain"
+  ],
+  [
+   4.8,
+   "Ajji slides in, leaning"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-lean-in",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a long thread (warm) across the frame at y 400; two lump halves (lite upper, leaf lower) clamp it at x 520 and move to x 780 in four jerky steps between 1.0 and 4.0 s; a chain of gold beads (r 9) grows below the machine, one bead per step",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   461,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   461,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "ajji-lean-in"
+ ],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

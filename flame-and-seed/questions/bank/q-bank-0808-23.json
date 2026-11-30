@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0808-23",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "virus-copies-tape-yet-lacks-cell-loops",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A virus carries DNA or RNA and evolves by selection across generations. How does it compare with a live seed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both pass all eight Ledger lines" },
+      "isCorrect": false,
+      "feedback": { "en": "A virus has a tape that copies and evolves, but it does not run its own burning, ATP making, or sensing. It fails several lines." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Viruses copy without any host" },
+      "isCorrect": false,
+      "feedback": { "en": "A virus has no copying machinery of its own. It must borrow a host cell's tools to make new copies of its tape." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It lacks its own ATP and sensing" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Slow fire runs inside a virus" },
+      "isCorrect": false,
+      "feedback": { "en": "The slow fire of respiration runs in cells that have working proteins. A virus has no such machinery of its own." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A virus has a copying tape and evolves, but it lacks its own burning, ATP making, and sensing. A live seed runs all those processes inside its cells."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

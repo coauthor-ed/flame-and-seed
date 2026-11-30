@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0807-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "mutualisms-across-kingdoms-share-costed-trade",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "A cow hosts cellulose-cutting microbes, a tree feeds root fungi, and a lichen pairs a fungus with green cells. Do all three count as mutualism, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No, because mutualism means zero cost, whereas trees and cows spend sugar and warmth." },
+      "isCorrect": false,
+      "feedback": { "en": "Mutualism does not mean cost-free. Both partners pay a real cost, yet each ends up ahead of living alone." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No, because microbes are always harmful germs that only take from hosts without giving." },
+      "isCorrect": false,
+      "misconception": "all-microbes-are-harmful",
+      "feedback": { "en": "Many microbes help their hosts. Gut microbes cut cellulose for the cow and make vitamins for humans while getting a warm home." },
+      "probe": { "en": "Think back to the moong nodules and your own gut: are bacteria always harmful takers, or what do those microbes supply?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes, because the fungus or microbe feeds every host ready-made food pulled from soil." },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": { "en": "Soil supplies minerals and water, not finished food. The tree and the lichen's green cells make sugar themselves and pay their fungal partners with it." },
+      "whatIf": { "text": { "en": "Suppose trees and cows received ready-made food pulled out of the soil. Then a tree could thrive without sunlight, yet trees make sugar in sunlit leaves and trade it to fungi for minerals." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes, because both sides gain what they lack on their own while paying a real cost." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Measuring partners together and apart shows both sides gain without spending any sugar or ATP." },
+      "feedback": { "en": "Both sides pay real costs, such as sugar for fungi or a warm gut for microbes. It is mutualism because the gains outweigh those costs." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "All three deals give free benefits because fungi and microbes never harm any living host." },
+      "feedback": { "en": "Some fungi and microbes are parasites. These three are mutualisms because measuring each partner shows a net gain on both sides." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Measuring partners with and without each other shows net gains on both sides despite costs." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "In every mutualism, each partner trades something it can spare for something it cannot easily make or gather alone. Both sides pay a cost, and both end up better off together than apart."
+  },
+  "hints": [],
+  "tags": ["mod-08-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

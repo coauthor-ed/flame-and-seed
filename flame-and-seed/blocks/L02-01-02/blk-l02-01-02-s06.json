@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-01-02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-01-02/blk-l02-01-02-s06.md",
+  "image": {
+    "src": "media/L02-01-02/blk-l02-01-02-s06.jpg",
+    "alt": "A small sodium ion and chlorine ion pair at the bottom left; at the top right a large oxygen atom and a small hydrogen atom overlap and share a pair of electrons."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "but-what-if": {
+        "x": 0.444,
+        "y": 0.002,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "then-they-share": {
+        "x": 0.286,
+        "y": 0,
+        "w": 0.714,
+        "h": 0.714
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

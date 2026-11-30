@@ -1,0 +1,170 @@
+{
+  "lesson": "01-04-04",
+  "name": "SugarOpener",
+  "kind": "sabotage (SAB)",
+  "motif": "pour-nothing",
+  "lighting": "day",
+  "question": "Why does sugar water never light the LED?",
+  "hook": "Spoon after spoon of sugar goes in, and the LED stays dark.",
+  "alt": "A dining table at dawn, blue-grey light from a window, the house still asleep.",
+  "aria": "Opening film. Sugar pours into a glass of water, again and again, until it piles up at the bottom. The wires are in it. The LED beside it never flickers. Kabir slumps, glum. The question appears: Why does sugar water never light the LED?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A quiet Indian dining corner just after dawn, cool blue-grey light from a window on the right, a wall clock with a plain blank face at the top left, a steel water jug on a small shelf. A plain pale wooden dining table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: dawn blue-grey, pale wood, soft peach light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-glum"
+  ],
+  "props": [
+    "prop-led-battery"
+  ],
+  "needsCutouts": [
+    "kabir-glum",
+    "prop-led-battery"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a glass of water wired to the LED and battery"
+    ],
+    [
+      1.0,
+      "sugar pours in"
+    ],
+    [
+      2.6,
+      "more sugar"
+    ],
+    [
+      4.2,
+      "more: a sludge at the bottom"
+    ],
+    [
+      5.2,
+      "ring on the dark LED"
+    ],
+    [
+      5.4,
+      "Kabir slides in, glum"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "glass",
+      [
+        620,
+        560
+      ],
+      {
+        "w": 130,
+        "h": 170,
+        "tone": "lite",
+        "level": [
+          [
+            0.4,
+            0.6
+          ],
+          [
+            1.0,
+            0.6
+          ],
+          [
+            5.0,
+            0.75
+          ]
+        ]
+      }
+    ],
+    [
+      "pour",
+      "sugar",
+      [
+        620,
+        258
+      ],
+      [
+        620,
+        428
+      ],
+      {
+        "on": [
+          [
+            1.0,
+            1.8
+          ],
+          [
+            2.6,
+            3.4
+          ],
+          [
+            4.2,
+            5.0
+          ]
+        ],
+        "tone": "lite"
+      }
+    ],
+    [
+      "prop",
+      "prop-led-battery",
+      [
+        840,
+        560
+      ],
+      {
+        "h": 140
+      }
+    ],
+    [
+      "ring",
+      [
+        840,
+        458
+      ],
+      {
+        "t0": 5.2,
+        "r": 85,
+        "tone": "water"
+      }
+    ],
+    [
+      "cast",
+      "kabir-glum",
+      "left",
+      {
+        "t": 5.4,
+        "h": 0.42
+      }
+    ]
+  ],
+  "camera": [
+    [
+      0,
+      700,
+      468,
+      1.3
+    ],
+    [
+      5.0,
+      740,
+      468,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.15
+    ]
+  ],
+  "duration": 10,
+  "shifted": 8
+}

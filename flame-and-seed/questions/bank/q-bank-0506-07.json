@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0506-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "nadh-to-oxygen-in-one-drop",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Suppose NADH dropped its two electrons straight onto oxygen, skipping the staircase. What would the cell get?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "More ATP: oxygen pulls hardest" },
+      "isCorrect": false,
+      "misconception": "bigger-fall-catches-more",
+      "feedback": { "en": "A wheel catches about one ATP from a fall, however big. Most of a seven-coin drop on one wheel would be heat." },
+      "probe": { "en": "When the whole glucose fall landed on one wheel, how many ATP did the cell catch?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water would take them first" },
+      "isCorrect": false,
+      "misconception": "electrons-dump-anywhere",
+      "feedback": { "en": "NADH hands electrons on only to a stronger puller. Water is what oxygen becomes after it takes them; water does not take them itself." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "No change: it happens anyway" },
+      "isCorrect": false,
+      "misconception": "electrons-go-straight-to-oxygen",
+      "feedback": { "en": "NADH never meets oxygen face to face. A staircase step takes the electrons, so the drop is split into small falls." },
+      "whatIf": { "text": { "en": "Suppose NADH always dropped its electrons straight onto oxygen. Then each drop would land on one wheel, as the whole fall did in the one-step seed run. That does not happen: the one-step seed caught one coin and boiled, while the living seed caught about thirty and stayed cool." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "One big drop, mostly heat" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One drop meets one wheel, which catches only about one ATP; the rest becomes heat." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen is the strongest puller, so it pays out the most ATP." },
+      "feedback": { "en": "A strong pull makes a big drop, but a single wheel still catches only about one ATP of it." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "NADH holds no energy, so skipping the stairs changes nothing." },
+      "feedback": { "en": "NADH's electrons sit high on the Hill, well above oxygen. That fall is what the staircase catches." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "From NADH to oxygen is a drop of about seven coins. In one go it meets one wheel, so the cell catches about one ATP and the rest is heat."
+  },
+  "hints": [],
+  "tags": ["mod-05-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

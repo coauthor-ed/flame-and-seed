@@ -1,0 +1,103 @@
+{
+ "lesson": "08-01-05",
+ "kind": "biology (L05)",
+ "name": "GoldilocksOpener",
+ "motif": "dial-errors",
+ "lighting": "day",
+ "question": "Is zero copying errors really the best?",
+ "hook": "A dial turned from zero to a little shows which crowd survives a change.",
+ "alt": "A farm supply store in the morning, a plain concrete counter, sacks of plain beige fertiliser stacked on the left.",
+ "aria": "Opening film. Over the shop counter a dial is set to zero copying errors, and a row of eight identical green copies appears. A hot wave sweeps across and every one of them turns grey. The dial turns a little. The next row comes out in different colours, and when the wave comes again two of them stay bright. Ajji folds her arms. The question appears: Is zero copying errors really the best?",
+ "backdropFrom": "media/L04-06-01/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian farm supply store in the morning, a stack of plain beige sacks on the left, a doorway with green fields outside on the right. A plain concrete counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: concrete grey, sack beige, leaf green, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a dial at zero, identical dots"
+  ],
+  [
+   2.0,
+   "a change comes and they all fade"
+  ],
+  [
+   3.0,
+   "the dial turns a little"
+  ],
+  [
+   4.0,
+   "a few different ones survive"
+  ],
+  [
+   4.8,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    304
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a dial (lite circle, r 60, with a gold needle) at [500,420] and two rows of eight dots at y 380 and y 470 from x 600 to x 960; the top row is one tone and fades whole at 2.0 s; the needle moves a little at 3.0 s and the bottom row appears with different tones (leaf, warm, water) and two survive the fade at 4.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   324,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   329,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -96,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

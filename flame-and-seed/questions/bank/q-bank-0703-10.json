@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0703-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "two-reasons-biofilms-resist-antibiotics",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "An antibiotic kills floating bacteria quickly, yet fails to clear deep cells inside a tooth plaque biofilm. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Bacteria inside lack any genes" },
+      "isCorrect": false,
+      "feedback": { "en": "Bacteria deep in plaque still have their genes. They survive because slime slows the drug and deep cells grow very slowly." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Thick slime shields slow cells" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cells digest the drug as food" },
+      "isCorrect": false,
+      "feedback": { "en": "Plaque bacteria do not eat antibiotics as food. The slime coat holds part of the drug back and starved deep cells grow too slowly to be killed." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Drug washes away before acting" },
+      "isCorrect": false,
+      "feedback": { "en": "Even when antibiotics stay around plaque, they fail to clear it because the sticky mat blocks entry and most antibiotics only kill growing cells." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Biofilm slime slows antibiotics and holds some back, while deep cells short of food and oxygen grow slowly, escaping drugs that only kill dividing cells."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

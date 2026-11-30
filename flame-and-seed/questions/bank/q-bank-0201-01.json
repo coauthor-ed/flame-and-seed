@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0201-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "no-octet-energy-hill",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Imagine a world where a full shell of eight is not lower in energy. What happens when sodium meets chlorine?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Salt forms: atoms want eight" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Atoms have no wishes or feelings. Electrons transfer on their own only when the new arrangement sits lower in energy." },
+      "probe": { "en": "Do atoms have wishes of their own? Without a lower energy state for eight, what could move sodium's electron?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nothing: no energy drop now" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Salt forms: Na always gives 1" },
+      "isCorrect": false,
+      "feedback": { "en": "Sodium has no built-in rule to give an electron away. Without an energy drop, it keeps its outer electron." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing: heat is needed first" },
+      "isCorrect": false,
+      "feedback": { "en": "Heating cannot create an energy drop where none exists. Without a lower energy state for reaching eight, no ions form even if warmed." },
+      "whatIf": { "text": { "en": "Suppose heating alone could drive electron transfer without an energy drop. Then heating neon with chlorine in a flame would make neon give away an electron and form a compound. That does not happen: neon already sits in a low-energy full shell and does not react." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Sodium cannot lose its outer electron unless a hot flame heats both elements first." },
+      "feedback": { "en": "Heat is not what drives the transfer. In the real world, sodium gives its electron because reaching eight lowers the energy." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Electrons transfer on their own only when the new arrangement sits lower in energy." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Chlorine refuses to take any electrons whenever sodium still has fewer than eight." },
+      "feedback": { "en": "Real sodium has only one outer electron, yet chlorine takes it. Atoms do not choose; only the energy drop decides." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Atoms do not want a full shell; electrons transfer on their own only when doing so lowers energy. Without that energy drop, sodium keeps its electron and no ions or salt form."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

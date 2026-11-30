@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-04-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-04-04/blk-l05-04-04-s06.md",
+  "image": {
+    "src": "media/L05-04-04/blk-l05-04-04-s06.jpg",
+    "alt": "A dormant folded protein waking early inside its own stomach-shaped home, causing damage, a caution sign of self-harm."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "pepsin-is-born": {
+        "x": 0.0,
+        "y": 0.2,
+        "w": 0.6,
+        "h": 0.6
+      },
+      "try-it-and": {
+        "x": 0.4,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 0.6
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

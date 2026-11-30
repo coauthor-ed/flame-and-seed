@@ -1,0 +1,137 @@
+{
+ "lesson": "08-08-05",
+ "kind": "biology (L05)",
+ "name": "AncientSunOpener",
+ "motif": "co2-rises",
+ "lighting": "night",
+ "question": "What happens when the carbon dioxide doubles?",
+ "hook": "More carbon dioxide catches more of the rising heat, and the thermometer climbs.",
+ "alt": "A rooftop at night under a huge moon, a plain whitewashed parapet wall.",
+ "aria": "Opening film. On the rooftop at dusk a few carbon dioxide molecules float in the air. Wavy red heat rises from the ground: some escapes up past them, some is caught and sent back down. Then the molecules double, more of the heat is caught and sent back, and the thermometer beside them climbs. Kabir looks glum. The question appears: What happens when the carbon dioxide doubles?",
+ "backdropFrom": "media/L04-01-03/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian rooftop at night under a huge pale moon, a water tank silhouette at the far left, a sky full of stars. A plain low whitewashed parapet wall top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: night blue, moon cream, whitewash, soft grey. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-glum"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a rooftop at night"
+  ],
+  [
+   1.0,
+   "gas bubbles begin to rise"
+  ],
+  [
+   4.0,
+   "the thermometer climbs"
+  ],
+  [
+   4.8,
+   "Kabir slides in, glum"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "thermo",
+   [
+    900,
+    545
+   ],
+   {
+    "h": 220,
+    "level": [
+     [
+      0.8,
+      0.3
+     ],
+     [
+      4.0,
+      0.85
+     ]
+    ],
+    "tone": "flame",
+    "mark": null,
+    "id": "thermo"
+   }
+  ],
+  [
+   "bubbles",
+   [
+    560,
+    545
+   ],
+   {
+    "t0": 1.0,
+    "dur": 4.0,
+    "n": 14,
+    "r": 9,
+    "rise": 220,
+    "w": 220,
+    "tone": "lite"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    353
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-glum",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   433,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   438,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.55
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -7,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

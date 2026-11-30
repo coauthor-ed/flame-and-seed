@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0805-22",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-rna-first",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "What makes RNA, rather than DNA or protein, a good candidate for life's first molecule?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It can carry a code and do a job" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "It is in all cells, so proven" },
+      "isCorrect": false,
+      "misconception": "fit-means-proof",
+      "feedback": { "en": "RNA in every cell fits the idea, but a fit is a clue, not proof. The reason RNA stands out is what it can do." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "DNA alone works; RNA is faster" },
+      "isCorrect": false,
+      "misconception": "dna-does-the-work",
+      "feedback": { "en": "DNA does almost nothing by itself. It is a tape that needs protein machines to copy it, so it could not start alone." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Nothing; all parts came at once" },
+      "isCorrect": false,
+      "misconception": "all-parts-at-once",
+      "feedback": { "en": "A tape, machines and a wall all turning up together is very hard to get by chance. One molecule that does two jobs could start on its own." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "DNA holds a message but cannot act, and protein acts but cannot be copied. RNA can do a little of both, so it could start without the other two."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

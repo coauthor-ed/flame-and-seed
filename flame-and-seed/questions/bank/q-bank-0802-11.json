@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-0802-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "bundled-peas-vs-close-genes-on-chromosome",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "In Kabir's bundled-peas simulation, the height and shape factors are locked together so a TtRr hybrid can only pass TR or tr. What ratio of grandchildren appears when two such hybrids cross, and when can real genes bend independent sorting this way?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Three tall-round to one short-wrinkled; real genes bend this rule when they sit close on the same chromosome."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Nine to three to three to one; traits in every living thing always sort independently regardless of chromosomes."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "With only TR and tr passed on, two hybrids fill four boxes (3:1), not sixteen. Real genes also bend independent sorting when they sit close together on one chromosome."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Three tall-round to one short-wrinkled; factors for separate traits stay bundled together in every pea cross."
+      },
+      "isCorrect": false,
+      "misconception": "traits-stay-bundled",
+      "feedback": {
+        "en": "The ratio is 3:1 when bundled, but separate traits do not always stay bundled. Genes on different chromosomes, or far apart on the same one, sort independently."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose factors for different traits always stayed bundled together in every pea cross. Then crossing two tall-round hybrids could never make tall-wrinkled grandchildren, yet Mendel's garden produced hundreds."
+        }
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All tall-round; dominant versions always block short and wrinkled because dominant means the strongest trait."
+      },
+      "isCorrect": false,
+      "misconception": "dominant-means-common",
+      "feedback": {
+        "en": "Dominant does not mean stronger or able to block recessive copies from passing on. One box in four receives tr from both parents and grows short-wrinkled."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Four boxes give 3:1 because bundled parents still make Tr and tR, which just turn tall-round as well." },
+      "feedback": {
+        "en": "Bundled TtRr parents make only TR and tr, never Tr or tR. Also, tR has two short factors so it would grow short-round, not tall-round."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Only four boxes form because any two genes sharing the same chromosome always travel bundled, even far apart." },
+      "feedback": {
+        "en": "Genes far apart on the same chromosome still sort independently. Independent sorting bends only when two genes sit close together on the same chromosome."
+      }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With only TR and tr passed, four boxes give 3:1; real genes link only when close on one chromosome." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "When height and shape are bundled, each parent gives only TR or tr, giving four boxes: three tall-round to one short-wrinkled. Real genes bend independent sorting only when they sit close together on the same chromosome."
+  },
+  "hints": [],
+  "tags": ["mod-08-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

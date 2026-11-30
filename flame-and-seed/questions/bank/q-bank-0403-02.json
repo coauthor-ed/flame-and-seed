@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0403-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "long-tail-outweighs-one-polar-group",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "You attach one hydroxyl group to the end of a sixteen-carbon oily chain and drop it into water. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It dissolves: O-H loves water" },
+      "isCorrect": false,
+      "misconception": "polar-group-beats-any-tail",
+      "feedback": { "en": "One hydroxyl group makes one polar end, but a sixteen-carbon hydrocarbon tail is far larger. The long oily tail outweighs that single polar spot, so the molecule floats." },
+      "probe": { "en": "On the bench, what happened when you tested the long-chain alcohol in water, and which part of the molecule had the greater effect?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It floats: long tail wins out" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It turns sour: O-H gives H+" },
+      "isCorrect": false,
+      "feedback": { "en": "A hydroxyl group does not give up its hydrogen as an ion. Turning an acid indicator requires a carboxyl group, not a hydroxyl." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It sinks: oxygen makes it heavy" },
+      "isCorrect": false,
+      "feedback": { "en": "One oxygen atom does not make a long hydrocarbon sink in water. Oily chains are squeezed out by water and float on top." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The hydroxyl group loses its polarity as soon as it joins a sixteen-carbon chain." },
+      "feedback": { "en": "A functional group keeps its own behaviour wherever it sits. The hydroxyl end is still polar, but the long oily tail outweighs it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The single hydroxyl end is still polar, yet the long nonpolar tail outweighs that one polar spot." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water actively pushes the sixteen-carbon molecule upward so strongly that even the polar end cannot touch water." },
+      "feedback": { "en": "Water does not actively push oil away. Water molecules pull strongly on each other, squeezing out the large oily tail." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The single hydroxyl end is still polar, just as in lamp spirit, because a functional group keeps its behaviour on any chain. However, the sixteen-carbon oily tail is far larger and outweighs that one polar spot, so the molecule floats on water."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "blk-l03-08-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03-08-04/blk-l03-08-04-s01.md",
+  "image": {
+    "src": "media/L03-08-04/blk-l03-08-04-s01.jpg",
+    "alt": "A homemade waterwheel of a plastic bottle and a bicycle spoke under a tap, its axle thread lifting a paperclip."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "the-water-falls": {
+        "x": 0.093,
+        "y": 0.043,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "which-one-is": {
+        "x": 0.412,
+        "y": 0.306,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "both": {
+        "x": 0.368,
+        "y": 0.138,
+        "w": 0.625,
+        "h": 0.625
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

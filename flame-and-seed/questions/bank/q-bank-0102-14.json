@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0102-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "pulled-apart-stores-energy",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Kabir pulls a negative charge away from a positive one and holds it still. What has he done?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Stored energy in the pair" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Nothing; it is not moving" },
+      "isCorrect": false,
+      "misconception": "still-means-no-energy",
+      "feedback": { "en": "A still charge can still hold stored energy. Pulling opposite charges apart lifts them higher on the Hill, just as lifting a marble does." },
+      "probe": { "en": "What happens the moment Kabir lets go of that still charge, and where would its speed come from?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Used up energy that vanished" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": { "en": "Energy does not vanish when Kabir pulls the charge away. His work is stored as electrical potential energy in the separated pair." },
+      "whatIf": { "text": { "en": "Suppose Kabir's pull had used up energy so that it vanished. Then nothing would be stored in the pair, so the charge would stay put when he let go. That does not happen: the moment he releases it, the negative charge falls back toward the positive one and speeds up." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Moved it lower on the Hill" },
+      "isCorrect": false,
+      "feedback": { "en": "Opposite charges sit low on the Hill when close together. Pulling them apart moves them higher, not lower." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pulling opposite charges apart lifts them uphill, storing electrical potential energy." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Holding any object completely still always stores fresh energy inside the pair." },
+      "feedback": { "en": "Holding a thing still at the bottom of the Hill stores nothing. Energy is stored here because Kabir pulled opposite charges apart, uphill." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Pulling two charges apart creates brand-new energy that was not there before." },
+      "feedback": { "en": "Energy is never made from nothing. The stored energy came from the work Kabir did in pulling the two charges apart." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Opposite charges sit low on the Hill when close together, so pulling them apart is uphill. Kabir's pull stores electrical potential energy in the pair, which turns into speed if he lets go."
+  },
+  "hints": [],
+  "tags": ["mod-01-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

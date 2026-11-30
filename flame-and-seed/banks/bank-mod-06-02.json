@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-06-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VI.2 Copy the working page: transcription - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0602-01.json", "type": "mcq-single@2", "topicId": "mrna-copies-protect-master-and-parallelise", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-01.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-02.json", "type": "mcq-single@2", "topicId": "dna-zips-shut-intact-after-transcription", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-02-01.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-03.json", "type": "mcq-single@2", "topicId": "parallel-polymerases-ramp-up-mrna", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-01.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-04.json", "type": "mcq-single@2", "topicId": "exported-mrna-properties-and-role", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-06-02-01.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-05.json", "type": "mcq-single@2", "topicId": "promoter-shape-grip-finds-gene-start", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-02-02.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-06.json", "type": "mcq-single@2", "topicId": "opposite-genes-use-opposite-template-strands", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-02-02.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-07.json", "type": "mcq-single@2", "topicId": "no-promoters-yields-random-junk-mrna", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-02.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-08.json", "type": "sequence-order@1", "topicId": "transcription-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-06-02-02.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-09.json", "type": "mcq-single@2", "topicId": "short-mrna-life-is-the-off-switch", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-03.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-10.json", "type": "mcq-single@2", "topicId": "lag-after-transcription-stops", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-02-03.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-11.json", "type": "mcq-single@2", "topicId": "steady-mrna-level-balances-synthesis-and-decay", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-02-03.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-12.json", "type": "mcq-single@2", "topicId": "normal-fading-vs-padlocked-mrna-shutdown", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-06-02-03.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-13.json", "type": "mcq-single@2", "topicId": "ribose-hydroxyl-makes-rna-cuttable", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-04.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-14.json", "type": "mcq-single@2", "topicId": "swapped-sugars-rot-master-lock-messages", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-04.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-15.json", "type": "mcq-single@2", "topicId": "other-control-handles-block-reading-clear-protein", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-02-04.json", "chapterId": "flame-and-seed/mod-06-02"},
+    {"ref": "questions/bank/q-bank-0602-16.json", "type": "predict-grid@1", "topicId": "meal-enzyme-three-cells-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 150, "practice": "weekly", "afterLesson": "lessons/les-06-02-04.json", "chapterId": "flame-and-seed/mod-06-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

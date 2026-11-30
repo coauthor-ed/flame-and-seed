@@ -1,0 +1,32 @@
+{
+  "id": "blk-l07-03-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07-03-01/blk-l07-03-01-s06.md",
+  "image": {
+    "src": "media/L07-03-01/blk-l07-03-01-s06.jpg",
+    "alt": "A single unlit bacterium alone in the dark, leaking a molecule that drifts away, beside a crowded colony of the same bacteria, now glowing together once numerous enough."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "how-does-the": {
+        "x": 0.368,
+        "y": 0.167,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "it-does-not": {
+        "x": 0.022,
+        "y": 0.172,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

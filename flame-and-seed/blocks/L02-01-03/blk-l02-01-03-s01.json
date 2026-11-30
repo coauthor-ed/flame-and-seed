@@ -1,0 +1,38 @@
+{
+  "id": "blk-l02-01-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-01-03/blk-l02-01-03-s01.md",
+  "image": {
+    "src": "media/L02-01-03/blk-l02-01-03-s01.jpg",
+    "alt": "A boy scowling at a glass of sugar water with a dark LED, while a grandmother sets a tug-of-war rope between two atom balls on the table."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "it-dissolves-it": {
+        "x": 0,
+        "y": 0.106,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "today-says-ajji": {
+        "x": 0.412,
+        "y": 0.006,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "she-puts-the": {
+        "x": 0.372,
+        "y": 0.322,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

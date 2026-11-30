@@ -1,0 +1,28 @@
+{
+  "id": "q-bank-0507-16",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "oxygen-cutoff-cascade-order",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Oxygen supply to a mitochondrion is cut off while the ATP synthase channel stays open. Order the four steps that shut down ATP production from first to last, and set aside the two cards that do not happen."
+  },
+  "items": [
+    { "id": "a", "text": { "en": "Remaining ions drain back through the turbine without being replaced, flattening the dam." } },
+    { "id": "b", "text": { "en": "Electrons at the last puller have nowhere to go, so the electron chain stalls." } },
+    { "id": "c", "text": { "en": "With no ion flow turning its rotor, ATP synthase stops making ATP." } },
+    { "id": "d", "text": { "en": "Stalled pullers stop pumping hydrogen ions from the matrix into the gap." } }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    { "id": "e", "text": { "en": "Hydrogen ions leak back by running the pullers in reverse to make oxygen." } },
+    { "id": "f", "text": { "en": "The turbine immediately switches to making ATP directly from pyruvate." } }
+  ],
+  "explanation": {
+    "en": "Cutting off oxygen leaves electrons with nowhere to exit at the end of the chain, so the pullers stall and stop pumping hydrogen ions. With the channel open, the remaining ions drain through the turbine until the dam flattens and ATP synthase stops spinning."
+  },
+  "hints": [],
+  "tags": ["mod-05-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

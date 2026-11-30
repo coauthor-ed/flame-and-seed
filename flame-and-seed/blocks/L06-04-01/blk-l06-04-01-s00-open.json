@@ -1,0 +1,20 @@
+{
+  "id": "blk-l06-04-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06-04-01/blk-l06-04-01-s00-open.md",
+  "image": {
+    "src": "media/L04-07-04/open-bg.jpg",
+    "alt": "A small post office in the late morning, a plain wooden counter with a wall of empty pigeonholes behind."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L06-04-01/TranslatorOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

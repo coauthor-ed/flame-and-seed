@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0508-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "vinegar-spoilage-needs-air-and-second-microbe",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Wine-makers seal barrels tightly so wine does not turn into sour vinegar. What happens if air enters a finished wine barrel?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yeast turns wine into vinegar" },
+      "isCorrect": false,
+      "feedback": { "en": "Yeast makes ethanol without air and burns sugar to carbon dioxide and water in air. A different microbe in the barrel turns ethanol into vinegar when oxygen enters." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Other microbes turn wine sour" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "New microbes arise out of wine" },
+      "isCorrect": false,
+      "misconception": "life-from-nonlife",
+      "feedback": { "en": "Microbes never appear on their own from wine. Pasteur showed that microbes only come from existing microbes entering with air or dust." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Air turns sugar to lactic acid" },
+      "isCorrect": false,
+      "feedback": { "en": "Lactic acid comes from microbes fermenting sugar without air, as in dahi. Vinegar in an open barrel comes from another microbe using oxygen to turn ethanol into acid." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Pasteur found that wine turns sour in open barrels because a second kind of microbe uses oxygen from air to convert alcohol into vinegar. Sealing the barrel keeps air out so that microbe cannot spoil the wine."
+  },
+  "hints": [],
+  "tags": ["mod-05-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

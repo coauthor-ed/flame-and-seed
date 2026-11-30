@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0606-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "cuttings-and-healing-depend-on-full-tape",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "A gardener cuts a piece of moong stem, plants it in moist soil, and grows roots, leaves, and flowers from it. What would happen if specialised cells in the stem actually threw away genes they were not using, as scientists thought in 1950?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The cutting would still grow normally, because stem cells borrow missing flower genes from the soil." },
+      "isCorrect": false,
+      "feedback": { "en": "Moist soil gives water and minerals, not plant genes. Without flower genes in its own nuclei, a stem could not make flowers." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The cutting could not build roots or flowers, because stem cells would lack root and flower genes." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The cutting would grow only roots, because special root-DNA cells sit inside the stem tissue." },
+      "isCorrect": false,
+      "misconception": "different-cells-different-dna",
+      "feedback": { "en": "A stem does not store separate pockets of root-only or flower-only DNA. Every plant cell keeps the whole tape and switches different genes on." },
+      "probe": { "en": "Which cells did Gurdon's gut nucleus build in the frog, and what does that suggest about how a cell in a moong stem compares with other cells?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The cutting would grow slowly but fully, because chromosomes rewrite missing genes on demand." },
+      "isCorrect": false,
+      "feedback": { "en": "Cells cannot invent lost gene sequences from scratch. Cuttings work only because silent root and flower genes were kept all along." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Growing new organs fails if genes are lost because stem cells have only half a nucleus." },
+      "feedback": { "en": "Body cells keep full nuclei, not half nuclei. The issue under gene loss is missing unused recipes, not half-sized nuclei." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Building new organs needs the full tape, so stem cells must keep silent root and flower genes." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Building roots and flowers fails when genes are lost because stem cells also lose their ribosomes." },
+      "feedback": { "en": "All living cells keep ribosomes. Losing unused genes would stop new organs because the DNA recipes themselves are gone." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Plant cuttings, wound healing, and cloning all depend on every cell keeping the complete tape. If stem cells threw away unused genes, they could never build roots or flowers later."
+  },
+  "hints": [],
+  "tags": ["mod-06-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

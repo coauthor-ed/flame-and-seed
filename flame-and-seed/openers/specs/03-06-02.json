@@ -1,0 +1,97 @@
+{
+  "lesson": "03-06-02",
+  "name": "HumpOpener",
+  "kind": "POE",
+  "motif": "hump",
+  "lighting": "day",
+  "question": "Why does petrol wait for the match?",
+  "hook": "A marble sits behind a hump until something pushes it over.",
+  "alt": "A hillside terrace path at morning, a flat stone path across the width.",
+  "aria": "Opening film. A marble rests in a dip behind a small hump on a slope. A gentle push lifts it over the top and it rolls all the way down. Kabir points. The question appears: Why does petrol wait for the match?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian hillside terrace at morning, green tea bushes in rows on the back slope, a distant blue hill at the far left. A plain flat stone path runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: tea green, hill blue, stone grey, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-point"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "a marble behind a hump"
+    ],
+    [
+      2.0,
+      "a push lifts it up the hump"
+    ],
+    [
+      3.5,
+      "it rolls down the far side"
+    ],
+    [
+      4.5,
+      "Kabir slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        578
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-point",
+      "left",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: a smooth curve with a hump at [672,470], a marble at [560,540] that climbs the hump from 2.0 s and rolls down to [900,552] by 3.8 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      484,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      484,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": 108
+}

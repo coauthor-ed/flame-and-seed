@@ -1,0 +1,125 @@
+{
+  "lesson": "03-06-01",
+  "name": "TwoShelvesOpener",
+  "kind": "POE",
+  "motif": "two-shelves",
+  "lighting": "day",
+  "question": "Why does warm milk turn sour faster?",
+  "hook": "Two glasses of milk and only one stays fresh.",
+  "alt": "A kitchen corner in the morning, a small fridge at the far right, a plain counter.",
+  "aria": "Opening film. Two glasses of milk sit side by side, one in the warm air and one near the cool fridge. Small bubbles begin in the warm one only. Ajji folds her arms. The question appears: Why does warm milk turn sour faster?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian kitchen corner in morning light, a small white fridge at the far right, a pale green wall on the left. A plain steel counter top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: fridge white, wall green, steel grey, morning gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "ajji-arms-folded"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "two glasses of milk"
+    ],
+    [
+      2.5,
+      "bubbles in the warm glass"
+    ],
+    [
+      4.0,
+      "froth in the warm glass only"
+    ],
+    [
+      4.5,
+      "Ajji slides in"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "vessel",
+      "warm",
+      [
+        520,
+        480
+      ],
+      {
+        "w": 160,
+        "h": 200,
+        "level": 0.7,
+        "tone": "lite"
+      }
+    ],
+    [
+      "vessel",
+      "cool",
+      [
+        830,
+        480
+      ],
+      {
+        "w": 160,
+        "h": 200,
+        "level": 0.7,
+        "tone": "lite"
+      }
+    ],
+    [
+      "ring",
+      [
+        520,
+        348
+      ],
+      {
+        "t0": 3.5,
+        "r": 100,
+        "tone": "warm"
+      }
+    ],
+    [
+      "cast",
+      "ajji-arms-folded",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.44
+      }
+    ]
+  ],
+  "draw": "one small draw layer: small bubbles rising only in the left glass from 2.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      368,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      368,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -72
+}

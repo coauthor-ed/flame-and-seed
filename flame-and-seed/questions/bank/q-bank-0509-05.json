@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0509-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "green-colour-is-least-absorbed",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Sunlight holds red, green, and blue photons. Why does a healthy leaf look green to your eyes in sunlight?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Leaves absorb green light best" },
+      "isCorrect": false,
+      "misconception": "plants-use-green-light-best",
+      "feedback": { "en": "If leaves absorbed green best, almost no green light would come back to your eyes. Chlorophyll absorbs red and blue strongly and green least well." },
+      "probe": { "en": "In the leaf absorption plot from the torch test, where did the tall peaks sit and where did the dip sit?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Leaves send back more green" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Leaves turn red light to green" },
+      "isCorrect": false,
+      "feedback": { "en": "Leaves do not change photon colours into green. They absorb red and blue photons to lift electrons, leaving green as the main leftover coming back out." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Leaves use only green photons" },
+      "isCorrect": false,
+      "misconception": "plants-use-green-light-best",
+      "feedback": { "en": "Chlorophyll's electron rungs match red and blue photons, not green. Green is the colour a leaf uses least and sends back most." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Green photons bounce off the outer leaf skin before entering any chloroplast inside." },
+      "feedback": { "en": "Green photons do enter the leaf and bounce around inside, where most are kept. Chlorophyll simply catches red and blue far better than green." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Red and blue fit chlorophyll's rungs best, so more green escapes back out." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Chlorophyll turns red and blue photons into heat and reflects green light to cool the leaf down." },
+      "feedback": { "en": "Absorbed red and blue photons lift electrons up rungs rather than just warming the leaf, and green comes out because it fits no rung, not for cooling." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Chlorophyll absorbs red and blue photons strongly because their energies match its electron rungs. Green photons fit poorly, so more green light comes back out of the leaf than any other colour."
+  },
+  "hints": [],
+  "tags": ["mod-05-09"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

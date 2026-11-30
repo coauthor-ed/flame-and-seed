@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0406-08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "one-base-world-coin-works-no-message",
+  "estimatedTimeSec": 110,
+  "stem": {
+    "en": "Suppose a world has only one base ring, adenine, while the five-carbon sugar and phosphate groups still work as usual. Nucleotides in living things serve two roles: carrying a stored energy fall and chaining up to spell a message. In this one-base world, which role still works and which fails?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both roles fail completely, because a nucleotide needs all five base rings before three phosphates can store a fall." },
+      "isCorrect": false,
+      "feedback": { "en": "The stored energy fall comes from three crowded negative phosphates on the sugar, not from having five different bases. Adenine with three phosphates still works as a coin." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The message role works because adenine units still link in chains, while the energy coin fails without five bases." },
+      "isCorrect": false,
+      "feedback": { "en": "That is the wrong way round. One base is enough for a three-phosphate coin, whereas a chain of identical bases repeats the same letter and spells no message." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both roles still work, because repeating one single base in long chains can still spell out any message needed." },
+      "isCorrect": false,
+      "feedback": { "en": "A message needs letters that can differ from spot to spot. Repeating only adenine along a chain gives no contrast and spells no message." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "The energy coin still works with three phosphates, while a chain of identical bases cannot spell any message." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "explanation": {
+    "en": "One base with a sugar and three crowded phosphates still stores an energy fall, so the coin works fine. Spelling a message requires different bases along the chain, so a one-base world has no alphabet."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

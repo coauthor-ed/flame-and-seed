@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0703-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "non-diffusing-signal-ruins-census",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In Kabir's test, bacteria leak a giant signal molecule that cannot diffuse or wash away. Why does that break quorum sensing?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cells can never reach threshold" },
+      "isCorrect": false,
+      "feedback": { "en": "The problem is the opposite: because the giant signal cannot drift away, concentration crosses threshold everywhere almost at once." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Giant signal eats up the slime" },
+      "isCorrect": false,
+      "feedback": { "en": "The signal molecule does not destroy slime. Instead, trapping it at the surface makes bacteria build slime everywhere regardless of flow." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Signal piles up with few cells" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Fast flow triggers more slime" },
+      "isCorrect": false,
+      "feedback": { "en": "Fast flow does not directly trigger slime. With a non-diffusing signal, flow fails to wash it away, so cells reach threshold even when few." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A signal that cannot diffuse or wash away stays stuck right by each cell, so concentration crosses threshold even with few cells or fast flow, making the headcount useless."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

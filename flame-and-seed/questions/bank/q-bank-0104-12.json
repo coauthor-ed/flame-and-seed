@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0104-12",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "electrolysis-vs-boiling",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Electrolysis bubbles pop at a flame and relight a glowing splint. Boiling water bubbles do neither. What is different?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Kettle bubbles are trapped air" },
+      "isCorrect": false,
+      "misconception": "bubbles-in-boiling-are-air",
+      "feedback": { "en": "Bubbles in boiling water are water vapour, still the same substance as liquid water. Heat turns liquid water to gas without splitting it." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Current boils water much faster" },
+      "isCorrect": false,
+      "feedback": { "en": "Boiling water faster still makes only water vapour, which neither pops at a flame nor relights a glowing splint. Electrolysis splits water into two new gases." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Current makes two new gases" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both make steam, just hotter" },
+      "isCorrect": false,
+      "feedback": { "en": "Steam does not pop at a flame or relight a glowing splint. Electrolysis breaks water into hydrogen and oxygen, two new substances." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Boiling only turns liquid water into water vapour, without breaking it into new elements. Electrolysis uses electric current to split the compound water into two new gases, hydrogen and oxygen."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

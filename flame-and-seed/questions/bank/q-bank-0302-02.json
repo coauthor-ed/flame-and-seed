@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0302-02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-water-is-1-to-8-by-mass",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Water holds twice as many hydrogen atoms as oxygen atoms, yet oxygen makes up most of water's mass. Why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Hydrogen atoms carry zero mass" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Hydrogen is the lightest atom, yet it still has real mass. Every 9 grams of water still includes 1 gram of hydrogen." },
+      "whatIf": { "text": { "en": "Suppose hydrogen atoms weighed nothing at all. Then hydrogen would add zero grams to water, so water would be 100 percent oxygen by mass. That does not happen: water is always 1 gram of hydrogen for every 8 grams of oxygen." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Water really holds more O atoms" },
+      "isCorrect": false,
+      "misconception": "volume-ratio-equals-mass-ratio",
+      "feedback": { "en": "Every H2O molecule has two hydrogen atoms for one oxygen atom. Oxygen makes up most of the mass because each oxygen atom is 16 times heavier than hydrogen, not more numerous." },
+      "probe": { "en": "When electricity split water, which gas gave twice the volume: hydrogen or oxygen? If there really are two hydrogens for each oxygen, how can oxygen still outweigh them?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "One oxygen atom is far heavier" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Oxygen takes up far more space" },
+      "isCorrect": false,
+      "feedback": { "en": "Taking up more space does not decide mass. Mass depends on how heavy each atom is, and one oxygen atom balances sixteen hydrogens." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "One oxygen atom has relative mass 16 while two hydrogens total only 2, giving a 1 to 8 mass ratio." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Oxygen atoms gain extra mass when they bond with hydrogen to turn from an invisible gas into liquid water." },
+      "feedback": { "en": "An atom keeps its own mass whether it is in a gas or a liquid. One oxygen atom is 16 times heavier than hydrogen even before water forms." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Oxygen atoms have far more mass mainly because their outer electrons weigh much more than a hydrogen nucleus." },
+      "feedback": { "en": "Electrons carry almost none of an atom's mass. Oxygen is 16 times heavier than hydrogen because its nucleus has far more protons and neutrons." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Relative atomic mass is 1 for hydrogen and 16 for oxygen. Two hydrogens total 2 against one oxygen's 16, so water is always 1 gram of hydrogen for every 8 grams of oxygen."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,99 @@
+{
+ "lesson": "06-04-03",
+ "kind": "biology (L05)",
+ "name": "TapeEditorOpener",
+ "motif": "change-one",
+ "lighting": "night",
+ "question": "What does changing one letter do to a protein?",
+ "hook": "One letter on a tape changes and a chain of beads changes with it, once.",
+ "alt": "A long study table at night under a lamp, a plain tabletop.",
+ "aria": "Opening film. Under the night lamp a tape of nine coloured letters floats over the desk. Below it hangs a chain of three beads, one under each three-letter word. A gold pen taps the fifth letter, and it turns over into a different letter. Then the middle bead turns over into a different kind of bead. Nothing else changes. Kabir points. The question appears: What does changing one letter do to a protein?",
+ "backdropFrom": "media/L02-04-05/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian study room at night, a single desk lamp glowing at the far left, a dark window with a few stars behind, a bookshelf at the far right. A plain long wooden study table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: deep blue, lamp yellow, dark wood, warm cream. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a tape and a chain"
+  ],
+  [
+   2.2,
+   "one letter changes"
+  ],
+  [
+   3,
+   "one bead changes with it"
+  ],
+  [
+   4.6,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    407
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "warm"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a tape of nine letter boxes (lite) at y 360 from x 440 to x 900 and below it a chain of three beads (leaf) at y 480; at 2.2 s the fifth letter flips to warm; at 3.0 s the second bead changes from leaf to warm; nothing else moves",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   427,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   432,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0.5
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 7,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

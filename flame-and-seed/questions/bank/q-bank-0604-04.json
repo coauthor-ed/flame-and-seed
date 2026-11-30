@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0604-04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "translation-means-changing-alphabets",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Copying DNA into mRNA is transcription, whereas building a protein from mRNA is translation. Why does the second step switch names?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It reads DNA, not mRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Translation reads mRNA, not DNA. The name changes because the alphabet changes from bases to beads." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It reads RNA in reverse order" },
+      "isCorrect": false,
+      "feedback": { "en": "The mRNA is read forward from start to stop, not in reverse. The name changes because the alphabet changes from bases to beads." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It copies RNA letters directly" },
+      "isCorrect": false,
+      "feedback": { "en": "Protein chains are built from twenty amino acids, not RNA bases. Copying within the same base alphabet is transcription." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It moves from bases to beads" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Transcription copies a message within the same alphabet of four nucleic-acid bases. Translation switches alphabets, turning a four-letter mRNA codon sequence into a twenty-bead amino-acid chain."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

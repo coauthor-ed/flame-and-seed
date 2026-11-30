@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0301-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "displacement-driven-by-electron-pull",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "An iron nail turns pink in copper sulphate, yet a copper nail in iron sulphate does nothing. What decides this?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Copper wants to keep its shine" },
+      "isCorrect": false,
+      "feedback": { "en": "Atoms and metals do not have wants or feelings. In solution, the direction is set by which metal gives up electrons more easily." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Copper swaps iron much slower" },
+      "isCorrect": false,
+      "misconception": "displacement-runs-both-ways",
+      "feedback": { "en": "Copper does not slowly push iron out; the reaction does not run backwards at all. In solution, copper holds its electrons harder than iron does." },
+      "probe": { "en": "In the Tug-of-War readout, which metal holds onto its electrons harder: iron or copper?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Iron nails have a rougher coat" },
+      "isCorrect": false,
+      "feedback": { "en": "Surface roughness does not decide which metal pushes the other out. Even polished iron pushes copper out, while rough copper does nothing in iron sulphate." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Iron loses electrons more easily" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "In solution, iron gives up electrons more easily than copper, so iron enters and copper coats the nail." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Iron loses electrons more easily only because the blue liquid pulls iron atoms out when it is stirred." },
+      "feedback": { "en": "Stirring or liquid colour does not decide the swap. Even without stirring, iron pushes copper out because iron gives up electrons more easily than copper in the solution." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Iron gives up electrons more easily in copper sulphate, and copper would give them up if the liquid were warmed." },
+      "feedback": { "en": "Displacement runs one way only on the metal ladder. In solution, copper holds its electrons harder than iron, so it cannot push iron out." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Displacement runs one way only on the metal ladder. Because iron gives up electrons more easily than copper in solution, iron pushes copper out, while copper cannot push iron out."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

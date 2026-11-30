@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0801-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "why-lineup-checkpoint-prevents-lopsided-daughters",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A dividing cell skips lining chromosomes up across the middle before cutting joins. What happens to the daughters?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Daughters get unequal counts" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Daughters get half the full set" },
+      "isCorrect": false,
+      "misconception": "mitosis-halves-chromosomes",
+      "feedback": { "en": "Every chromosome was already copied into a joined pair before mitosis. Skipping the line-up sends both copies near one end into the same daughter, leaving uneven sets." },
+      "probe": { "en": "Before the dance began, what did the moong cell do to all twenty-two of its chromosomes?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both daughters keep double sets" },
+      "isCorrect": false,
+      "feedback": { "en": "A single parent cell only copied each chromosome once, so both daughters cannot receive double sets. One daughter gets extra copies while the other is left short." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No nuclear envelopes ever form" },
+      "isCorrect": false,
+      "feedback": { "en": "Two envelopes still form around the two sets at the ends. Kabir's skipped line-up gave two daughters, only with lopsided sets." },
+      "whatIf": { "text": { "en": "Suppose skipping the line-up stopped nuclear envelopes from forming. Then Kabir's cell would end with no daughter nuclei to count, yet his skipped line-up run ended with two lopsided daughters." } }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Skipping the line-up makes one daughter copy extra DNA while the other stops copying." },
+      "feedback": { "en": "DNA copying finishes before mitosis starts, not during division. The imbalance happens because both joined copies near one end get pulled together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without the line-up check, both joined copies near one end get pulled into the same daughter." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without lining up, the cell pinches in half first and cuts the chromosomes into uneven pieces afterwards." },
+      "feedback": { "en": "Chromosomes are not cut across into pieces. Whole joined copies near one end get pulled into the same daughter, giving one extras and leaving the other short." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "The middle line-up waits until threads from both ends hold every joined pair. Without that check, both copies near one end go to the same daughter, leaving lopsided chromosome counts."
+  },
+  "hints": [],
+  "tags": ["mod-08-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

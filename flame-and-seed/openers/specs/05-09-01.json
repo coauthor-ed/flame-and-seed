@@ -1,0 +1,137 @@
+{
+ "lesson": "05-09-01",
+ "kind": "biology (L05)",
+ "name": "WillowOpener",
+ "motif": "tub-and-tree",
+ "lighting": "day",
+ "question": "Where does a tree's mass come from?",
+ "hook": "A sapling grows tall while the soil beneath it weighs the same.",
+ "alt": "A shady courtyard in the morning under a neem tree, a plain low stone platform across the width.",
+ "aria": "Opening film. A pot of soil with a tiny sapling sits on the left pan of a balance, level with weights on the right. The sapling grows into a young tree and the left pan sinks lower and lower, but the gold mark at the top of the soil never moves. Pale puffs of air drift in to the leaves. Kabir points. The question appears: Where does a tree's mass come from?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A shady courtyard in the morning under a big neem tree, its trunk at the far left, soft dappled light on a pale wall. A plain low stone platform runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: neem green, warm stone, soft gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-point"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a seedling beside a scale of soil"
+  ],
+  [
+   2.0,
+   "the seedling grows tall, the beam stays level"
+  ],
+  [
+   4.0,
+   "a gold puff drifts to the leaves"
+  ],
+  [
+   4.8,
+   "Kabir slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    440,
+    600
+   ],
+   {
+    "h": 220,
+    "droop": 0
+   }
+  ],
+  [
+   "weigh",
+   [
+    900,
+    600
+   ],
+   {
+    "w": 300,
+    "left": 3,
+    "right": 3,
+    "full": 6,
+    "tone": "warm"
+   }
+  ],
+  [
+   "gust",
+   [
+    440,
+    298
+   ],
+   {
+    "t0": 4.0,
+    "dur": 1.4,
+    "span": 300,
+    "spread": 100,
+    "n": 4
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    448
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-point",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: fade in or scale the seedling from 0.3 to 1.0 between 0.5 and 4.0 s while the beam of the balance stays level; a gold puff drifts down to the leaves at 4.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   448,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

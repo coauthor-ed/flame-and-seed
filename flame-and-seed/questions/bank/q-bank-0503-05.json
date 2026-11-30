@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0503-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "empty-pit-does-not-pinch",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A cell's outer pits carry receptors for one rare nutrient. When that nutrient is removed from the bath, what happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pits stay open and do not pinch" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pits pinch off with plain water" },
+      "isCorrect": false,
+      "feedback": { "en": "Receptor pits only pinch off once their pockets bind the matching nutrient. Plain drinking vesicles form elsewhere on the membrane, not by emptying receptor pits." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Pits grab any random bath solute" },
+      "isCorrect": false,
+      "feedback": { "en": "By Lock and Shape, each receptor pocket fits only its matching molecule and ignores other dissolved solutes." },
+      "probe": { "en": "In Lock and Shape, how does a receptor pocket treat molecules of other shapes in the bath when its own matching molecule is absent?" }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Pits turn into open channels" },
+      "isCorrect": false,
+      "feedback": { "en": "Receptor pits are inward-dimpled patches for making vesicles, not ion channels across the membrane." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The pit's receptors only bind their matching nutrient, so empty pits do not receive the signal to pinch off." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Removing one nutrient makes the outer bilayer stiffen everywhere, so no part of the cell surface can bend inward." },
+      "feedback": { "en": "Plain drinking vesicles can still form elsewhere on the membrane. Only the receptor pits wait for their matching molecule before pinching." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Without the nutrient, water molecules push the pit edges outward so the dimple stays open and cannot pinch." },
+      "feedback": { "en": "Water does not force the pit edges apart; the pit waits because its receptor pockets are empty, not because water blocks bending." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Receptor pits pinch into vesicles only when their shaped pockets fill with the matching molecule. When that nutrient is absent, the receptors remain empty and the pits stay open."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

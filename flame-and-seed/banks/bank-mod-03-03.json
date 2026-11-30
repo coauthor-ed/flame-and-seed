@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-03-03",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "III.3 Who lost the electrons? - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0303-01.json", "type": "mcq-single@2", "topicId": "submerged-vs-waterline-nail", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-03-01.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-02.json", "type": "mcq-single@2", "topicId": "salt-speeds-electrical-rust", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-03-01.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-03.json", "type": "mcq-single@2", "topicId": "rusty-nail-gains-oxygen-mass", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-03-01.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-04.json", "type": "evidence-board@1", "topicId": "rust-needs-only-oxygen-evidence-board", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 140, "practice": "weekly", "afterLesson": "lessons/les-03-03-01.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-05.json", "type": "mcq-single@2", "topicId": "sodium-in-chlorine-is-oxidation", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-03-02.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-06.json", "type": "mcq-single@2", "topicId": "swap-oxygen-to-chlorine-midburn", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-03-02.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-07.json", "type": "mcq-single@2", "topicId": "oxidation-and-reduction-always-paired", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-03-03-02.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-08.json", "type": "predict-grid@1", "topicId": "electron-rule-vs-oxygen-rule-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 135, "practice": "weekly", "afterLesson": "lessons/les-03-03-02.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-09.json", "type": "mcq-single@2", "topicId": "oxidation-number-is-bookkeeping-not-ions", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-03-03.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-10.json", "type": "mcq-single@2", "topicId": "why-elements-score-zero", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 45, "practice": "daily", "afterLesson": "lessons/les-03-03-03.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-11.json", "type": "mcq-single@2", "topicId": "carbon-score-swing-methane-to-co2", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 95, "practice": "weekly", "afterLesson": "lessons/les-03-03-03.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-12.json", "type": "sequence-order@1", "topicId": "why-scoreboard-reveals-covalent-redox", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-03-03-03.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-13.json", "type": "mcq-single@2", "topicId": "oxidant-is-itself-reduced", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-03-03-04.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-14.json", "type": "mcq-single@2", "topicId": "periodic-table-corners-oxidant", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-03-03-04.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-15.json", "type": "mcq-single@2", "topicId": "metal-ladder-as-reductant-order", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-03-03-04.json", "chapterId": "flame-and-seed/mod-03-03"},
+    {"ref": "questions/bank/q-bank-0303-16.json", "type": "mcq-single@2", "topicId": "fuel-needs-a-thief-nitrogen-diya", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-03-03-04.json", "chapterId": "flame-and-seed/mod-03-03"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

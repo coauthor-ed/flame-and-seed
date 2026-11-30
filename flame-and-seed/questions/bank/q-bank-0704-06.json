@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0704-06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "wasp-tracks-plume-upwind",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A wasp arrives when caged downwind of a chewed maize plant, yet stays put when caged upwind. Why does direction matter?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Wasps cannot fly against wind" },
+      "isCorrect": false,
+      "feedback": { "en": "When caged downwind, the wasp flies against the wind toward the chewed plant, so headwinds do not stop its flight." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Caterpillars hide from upwind" },
+      "isCorrect": false,
+      "feedback": { "en": "The wasp tracks the smell of the chewed leaf, not the sight of caterpillars, and upwind air never carries that smell to it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Wind blows the plume downwind" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Smell rises only on calm air" },
+      "isCorrect": false,
+      "feedback": { "en": "Wind carries the volatile leaf molecules downwind, which is why the downwind wasp detects the plume and flies to the plant." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Air currents carry the chewed leaf's airborne molecules downwind. Only a wasp positioned downwind intercepts the plume on its antennae and steers toward the stronger smell."
+  },
+  "hints": [],
+  "tags": ["mod-07-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

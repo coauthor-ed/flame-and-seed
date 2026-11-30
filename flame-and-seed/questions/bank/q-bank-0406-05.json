@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0406-05",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "why-rings-are-called-bases",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Each nucleotide carries one of five flat rings called bases. Why are these flat rings called bases?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Their nitrogens take H+ ions" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "They sit at the bottom of cells" },
+      "isCorrect": false,
+      "feedback": { "en": "Base here is a chemistry word, not a position in a cell. A base is something that can accept a hydrogen ion." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Their carbons give off H+ ions" },
+      "isCorrect": false,
+      "feedback": { "en": "Giving off hydrogen ions makes a substance an acid, not a base. These rings act as bases because their nitrogen atoms can take hydrogen ions." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "They hold the phosphate chains" },
+      "isCorrect": false,
+      "feedback": { "en": "The phosphate attaches to the five-carbon sugar, not to the flat ring. The rings are called bases because their nitrogens can accept a hydrogen ion." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "In chemistry, a base accepts hydrogen ions. The five flat nucleotide rings all contain nitrogen atoms that can take a hydrogen ion, which is why they are called bases."
+  },
+  "hints": [],
+  "tags": ["mod-04-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

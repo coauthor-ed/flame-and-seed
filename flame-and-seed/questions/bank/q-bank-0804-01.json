@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0804-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "wrinkled-pea-physics-sugar-water-drying",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "An rr pea lacks starch-branching enzyme, leaving extra loose sugar. Why does that make the dried pea wrinkled instead of smooth?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Loose sugar twists the seed coat" },
+      "isCorrect": false,
+      "feedback": { "en": "Sugar does not physically twist the coat. Extra dissolved sugar pulls water into the young seed, and losing that water later leaves creases." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Wrinkle gene stores the creases" },
+      "isCorrect": false,
+      "misconception": "gene-holds-trait-directly",
+      "feedback": { "en": "A gene carries only the recipe for an enzyme, never a finished crease. The r allele simply fails to make working branching enzyme." },
+      "probe": { "en": "In the simulation's fold-it grid, what did flipping the rr box show about the protein made by the r allele?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Extra water is lost on drying" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Missing starch shrinks the coat" },
+      "isCorrect": false,
+      "feedback": { "en": "Lack of branched starch alone does not pull the coat inward. It leaves unbranched sugar that draws in water first and shrinks on drying." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Extra sugar draws water into the young pea, so losing that water on drying leaves wrinkles." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Without branched starch, the seed coat leaks extra water into the pod when ripe peas dry in sunlight." },
+      "feedback": { "en": "All ripening peas lose water as they dry. An rr pea shrinks into wrinkles because extra dissolved sugar drew extra water into the young seed first." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Loose sugar turns into extra water inside the pod, so drying removes extra water." },
+      "feedback": { "en": "Sugar does not turn into water. Dissolved sugar pulls water into the young seed from the plant, and losing that extra water on drying leaves creases." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Without the starch-branching enzyme, an rr seed keeps extra loose sugar that draws in extra water. When the ripe seed dries and loses that water, its coat shrinks into wrinkles."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

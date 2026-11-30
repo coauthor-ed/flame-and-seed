@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-0101-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "air-is-a-mixture",
+  "estimatedTimeSec": 60,
+  "confidence": true,
+  "stem": {
+    "en": "Steel wool burning in a jar of air takes up only about a fifth of the air. The rest stays. What is air?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A compound: it has several gases"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Having several gases is not the test; being joined is. Air's oxygen is not joined to its nitrogen, so the wool can take the oxygen and leave the nitrogen behind."
+      },
+      "misconception": "mixture-is-compound"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "One gas: the wool used a fifth"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "If air were one gas, the wool would keep taking it as long as it burned. It stops at about a fifth, because only the oxygen part joins it."
+      },
+      "misconception": "air-is-one-substance"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A mixture: one gas was taken"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "An element: no tool splits it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A simple bench is not the judge. Air holds more than one kind of gas, so it cannot be one element."
+      },
+      "misconception": "unsplit-means-element"
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only one of air's gases joins the wool, and the other gases stay just as they were."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Gases can never join, so any gas sample is a mixture."
+      },
+      "feedback": {
+        "en": "Gases can join: hydrogen and oxygen join to make water."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Anything with oxygen in it is a mixture."
+      },
+      "feedback": {
+        "en": "The black burned wool has oxygen in it too, but there the oxygen is joined to iron, so it is a compound."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Air is several gases sitting together. The wool takes only the oxygen, about a fifth of the air, and the other gases are left in the jar."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

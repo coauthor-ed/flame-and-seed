@@ -1,0 +1,37 @@
+{
+  "id": "bank-mod-05-05",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "V.5 Spending ATP - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0505-01.json", "type": "mcq-single@2", "topicId": "uncoupled-atp-breaks-as-heat", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-05-01.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-02.json", "type": "mcq-single@2", "topicId": "induced-fit-safety-catch-prevents-waste", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-05-01.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-03.json", "type": "mcq-single@2", "topicId": "coupled-pair-still-downhill-with-heat", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-05-01.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-04.json", "type": "predict-grid@1", "topicId": "uncoupled-water-vs-hexokinase-grid", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-05-01.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-05.json", "type": "mcq-single@2", "topicId": "osmotic-danger-of-high-blood-glucose", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-05-02.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-06.json", "type": "mcq-single@2", "topicId": "glycogenin-needed-to-start-glycogen-chain", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-05-02.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-07.json", "type": "mcq-single@2", "topicId": "branching-enzyme-moves-short-end-to-side", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-05-02.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-08.json", "type": "mcq-single@2", "topicId": "glycogen-store-pays-back-atp-vs-vault", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-05-02.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-09.json", "type": "mcq-single@2", "topicId": "debranching-fourth-bead-cut-with-water", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-05-05-03.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-10.json", "type": "mcq-single@2", "topicId": "missing-debranching-enzyme-stalls-at-forks", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-05-03.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-11.json", "type": "mcq-single@2", "topicId": "allosteric-atp-throttles-phosphorylase", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-05-03.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-12.json", "type": "match-categorize@1", "topicId": "glycogen-bank-roles-sort", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-05-03.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-13.json", "type": "mcq-single@2", "topicId": "atp-binding-detaches-myosin-head", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-05-04.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-14.json", "type": "mcq-single@2", "topicId": "adp-release-holds-fast-for-next-atp", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-05-04.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-15.json", "type": "mcq-single@2", "topicId": "motor-proteins-work-by-shape-change", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-05-04.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-16.json", "type": "sequence-order@1", "topicId": "myosin-stepping-cycle-causal-order", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-05-05-04.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-17.json", "type": "mcq-single@2", "topicId": "no-atp-locks-myosin-into-rigor", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-05-05.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-18.json", "type": "mcq-single@2", "topicId": "unbranched-store-limited-by-single-end", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-05-05-05.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-19.json", "type": "mcq-single@2", "topicId": "charger-off-halts-muscle-in-seconds", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-05-05-05.json", "chapterId": "flame-and-seed/mod-05-05"},
+    {"ref": "questions/bank/q-bank-0505-20.json", "type": "mcq-single@2", "topicId": "resting-live-muscle-soft-via-atp-trickle", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-05-05-05.json", "chapterId": "flame-and-seed/mod-05-05"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

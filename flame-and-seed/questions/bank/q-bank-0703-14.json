@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0703-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "local-slime-benefit-keeps-real-biofilms-alive",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In real biofilms, honest slime-makers survive alongside cheaters instead of dying out. What stops cheaters from winning completely?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cheaters lose all signal pockets" },
+      "isCorrect": false,
+      "feedback": { "en": "Cheaters keep their signal pockets to read when honest neighbours make slime. Honest cells survive because freshly made slime shields its makers most." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Slime helps nearest makers most" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Honest cells push cheaters away" },
+      "isCorrect": false,
+      "feedback": { "en": "Honest cells do not physically shove cheaters out. They hold their share because the sticky slime they secrete protects cells closest to its maker first." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Slime costs honest cells nothing" },
+      "isCorrect": false,
+      "feedback": { "en": "Making slime still costs honest cells fuel. They keep surviving because that cost pays back more strongly right around the cells that made it." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In real biofilms, secreted slime sticks closest to the honest cells that make it, giving makers more protection than distant cheaters so the biofilm survives."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

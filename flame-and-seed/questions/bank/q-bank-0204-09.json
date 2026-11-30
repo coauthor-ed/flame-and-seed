@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0204-09",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "smaller-box-raises-gas-pressure",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "You seal a plastic syringe tip and push the plunger in at steady temperature. Why does the air pressure inside rise?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Air particles are touching now" },
+      "isCorrect": false,
+      "misconception": "particles-of-matter-touch-no-gaps",
+      "feedback": { "en": "Gas particles stay far apart with wide empty spaces between them. Pressure rises because they strike the walls more often, not because the gaps vanish." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Pushing adds extra gas atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "The syringe is sealed, so no new air can enter from outside. The same number of particles is simply crowded into less space." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Particles hit walls more often" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Gas particles move much faster" },
+      "isCorrect": false,
+      "feedback": { "en": "The temperature stayed steady, so the average speed of the air particles did not change. They only cross a shorter space between wall hits." }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Gas pressure comes from particles hitting the walls. Squeezing the same gas into less space at steady temperature makes particles hit each bit of wall more often, so the push rises."
+  },
+  "hints": [],
+  "tags": ["mod-02-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

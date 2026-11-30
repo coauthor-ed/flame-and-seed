@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-04-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-04-04/blk-l01-04-04-s06.md",
+  "image": {
+    "src": "media/L01-04-04/blk-l01-04-04-s06.jpg",
+    "alt": "A salt crystal coming apart into charged spheres in water beside a sugar crystal staying whole, and a wall chart of the elements with deliberate gaps."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "kabir-wants-to": {
+        "x": 0.444,
+        "y": 0.322,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "how-atoms-grip": {
+        "x": 0.326,
+        "y": 0.106,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "she-unrolls-the": {
+        "x": 0.5,
+        "y": 0.25,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

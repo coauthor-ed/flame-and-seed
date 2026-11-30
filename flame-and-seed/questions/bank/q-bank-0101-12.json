@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0101-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "mixture-or-compound-by-test",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Stirred iron and sulfur: a magnet pulls the iron out. Heated hard, they form a black lump no magnet pulls apart. Which is a compound?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Both: each holds iron and sulfur"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Holding two elements is not the test; being joined is. In the stirred powder the iron comes out unchanged, so it was only mixed."
+      },
+      "misconception": "mixture-is-compound"
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Neither: no tool splits the lump"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Tools failing does not make an element. The lump formed when iron and sulfur joined, like the burned wool that joined oxygen."
+      },
+      "misconception": "unsplit-means-element"
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The lump: heat joined them"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The powder: a magnet splits it"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A magnet only un-mixes. The iron it pulls out is the same iron that went in, so nothing in the powder was joined."
+      },
+      "misconception": "mixture-is-compound"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The magnet un-mixes the powder, and the iron comes out unchanged. Heating made new stuff that is neither iron nor sulfur, so the lump is the compound."
+  },
+  "hints": [],
+  "tags": [
+    "mod-01-01"
+  ],
+  "authoring": {
+    "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)",
+    "flags": []
+  }
+}

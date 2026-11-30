@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0308-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "counting-advantage-beats-small-lean",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "In the Lens particle box, Kabir gives every ink molecule a small 1-in-10 pull toward other ink molecules. He expects the ink to stay gathered in one lump, yet it still spreads evenly through the box. Why did that small pull fail to keep the ink gathered?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The 1-in-10 pull switches off once molecules start moving, so only pure random walking remains." },
+      "isCorrect": false,
+      "feedback": { "en": "In the Lens box, the 1-in-10 lean stayed on at every step. The ink still spread because spread-out arrangements vastly outnumber clumped ones." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The vast counting advantage of spread-out ways easily beats a small pull toward clumping." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Ink molecules actively aim for empty water faster than a 1-in-10 pull can turn them back." },
+      "isCorrect": false,
+      "misconception": "particles-aim-during-diffusion",
+      "feedback": { "en": "Ink molecules do not aim for empty water at any speed. They walk blindly, and spreading wins only because spread-out arrangements vastly outnumber clumped ones." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "A single lump looks too tidy, and nature strictly forbids tidy-looking shapes from forming." },
+      "isCorrect": false,
+      "misconception": "entropy-means-visual-mess",
+      "feedback": { "en": "Nature does not forbid tidy shapes or judge by visual mess. A clumped state is rare only because far fewer arrangements put all the molecules together." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Spread-out arrangements outnumber gathered ones by an enormous counting advantage. A small 1-in-10 pull is easily overwhelmed by that count, so only a much stronger lean gathers the ink."
+  },
+  "hints": [],
+  "tags": ["mod-03-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

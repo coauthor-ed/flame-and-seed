@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-0510-22",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "tiny-steps-too-small-for-atp",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Using direct enzyme steps alone, a cell drops sugar's energy in tiny steps smaller than one ATP coin. What happens?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Steps create extra new energy" },
+      "isCorrect": false,
+      "misconception": "steps-make-more-energy",
+      "feedback": {
+        "en": "Splitting a fall into smaller steps never creates new energy. The total energy stored in sugar stays the same."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "All turns to heat, zero ATP" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Tiny drops stop at pyruvate" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The problem with sub-coin drops is their size, not stopping at pyruvate. Because no single drop reaches one ATP's energy threshold, none presses ATP."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All is caught as ATP, no heat" },
+      "isCorrect": false,
+      "misconception": "cell-catches-all-energy",
+      "feedback": {
+        "en": "Cells never catch all energy without heat, and steps smaller than one ATP coin cannot press ATP at all."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Pressing one ATP coin requires at least one coin's worth of energy in a single drop. If every step is smaller than one ATP, none of the drops can charge an ATP and all the energy goes to heat."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

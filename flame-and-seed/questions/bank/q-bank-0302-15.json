@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0302-15",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "sealed-vs-open-seed-limiting-reagent",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A sprouting seed stops in a sealed jar with sugar left. You open it before green leaves grow. What limits it now?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Nothing: room air lasts forever" },
+      "isCorrect": false,
+      "misconception": "more-excess-makes-more-product",
+      "feedback": { "en": "Plenty of oxygen in the room does not let the reaction run forever. The seed's equation needs both oxygen and stored sugar, so the seed stops when its sugar runs out." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Carbon dioxide left in the jar" },
+      "isCorrect": false,
+      "feedback": { "en": "Carbon dioxide is a product of the seed's sugar-and-oxygen reaction, not a starting reactant. Opening the jar lets fresh oxygen in, so the seed's own sugar store sets the limit." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Room oxygen is still the limit" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen was the limit only while the jar stayed sealed. With the jar open to room air, oxygen is now in huge excess." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Its stored sugar is the limit" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In a sealed jar, oxygen runs out first while sugar remains. Once the jar is opened to room air, oxygen is in excess, so the seed's stored sugar becomes the limiting reagent until green leaves can make more."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

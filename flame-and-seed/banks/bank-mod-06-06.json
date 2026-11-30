@@ -1,0 +1,41 @@
+{
+  "id": "bank-mod-06-06",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VI.6 Switches - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0606-01.json", "type": "mcq-single@2", "topicId": "gurdon-frog-proves-full-genome-kept", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-06-01.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-02.json", "type": "mcq-single@2", "topicId": "uv-destroys-egg-nucleus-as-control", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-01.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-03.json", "type": "mcq-single@2", "topicId": "egg-proteins-unwind-gut-chromatin", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-06-01.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-04.json", "type": "mcq-single@2", "topicId": "cuttings-and-healing-depend-on-full-tape", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 105, "practice": "weekly", "afterLesson": "lessons/les-06-06-01.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-05.json", "type": "mcq-single@2", "topicId": "repressor-blocks-polymerase-movement", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-06-02.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-06.json", "type": "mcq-single@2", "topicId": "allosteric-shape-change-by-collision", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-06-06-02.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-07.json", "type": "mcq-single@2", "topicId": "operon-coordinates-three-genes", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-02.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-08.json", "type": "sequence-order@1", "topicId": "lac-induction-causal-sequence", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-06-06-02.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-09.json", "type": "mcq-single@2", "topicId": "glucose-preference-saves-coins", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-06-03.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-10.json", "type": "mcq-single@2", "topicId": "scarcity-messenger-activates-helper", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-03.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-11.json", "type": "mcq-single@2", "topicId": "helper-plus-repressor-outgrows-repressor-alone", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-06-06-03.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-12.json", "type": "mcq-single@2", "topicId": "molecular-shapes-compute-and-not-logic", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-06-06-03.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-13.json", "type": "mcq-single@2", "topicId": "enhancer-dna-looping-mechanism", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-04.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-14.json", "type": "mcq-single@2", "topicId": "tight-chromatin-overrides-transcription-factors", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-06-04.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-15.json", "type": "mcq-single@2", "topicId": "multiple-enhancers-allow-context-control", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-04.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-16.json", "type": "predict-grid@1", "topicId": "cell-types-share-dna-and-housekeeping-differ-in-chromatin", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-06-06-04.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-17.json", "type": "mcq-single@2", "topicId": "all-genes-on-causes-bankruptcy-and-damage", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-05.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-18.json", "type": "mcq-single@2", "topicId": "stuck-repressor-locks-recipe-shut", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 65, "practice": "daily", "afterLesson": "lessons/les-06-06-05.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-19.json", "type": "mcq-single@2", "topicId": "switch-mutations-drive-variation-without-changing-proteins", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-05.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-20.json", "type": "mcq-single@2", "topicId": "switch-vs-recipe-diagnosis", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 120, "practice": "weekly", "afterLesson": "lessons/les-06-06-05.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-21.json", "type": "mcq-single@2", "topicId": "boiled-seed-has-intact-tape-unfolded-readers", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 70, "practice": "daily", "afterLesson": "lessons/les-06-06-06.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-22.json", "type": "mcq-single@2", "topicId": "seed-builds-its-own-readers-cookbook-cannot", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-06.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-23.json", "type": "mcq-single@2", "topicId": "dna-is-passive-tape-rna-protein-work", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-06-06-06.json", "chapterId": "flame-and-seed/mod-06-06"},
+    {"ref": "questions/bank/q-bank-0606-24.json", "type": "mcq-single@2", "topicId": "four-samples-compared-on-ledger-criteria", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 110, "practice": "weekly", "afterLesson": "lessons/les-06-06-06.json", "chapterId": "flame-and-seed/mod-06-06"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

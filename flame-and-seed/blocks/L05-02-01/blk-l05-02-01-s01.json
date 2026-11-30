@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-02-01-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-02-01/blk-l05-02-01-s01.md",
+  "image": {
+    "src": "media/L05-02-01/blk-l05-02-01-s01.jpg",
+    "alt": "Inside a 1971 refugee-camp clinic tent: steel jugs of clean water, tin mugs, packets, and bags of salt and sugar on a wooden table."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "a-young-doctor": {
+        "x": 0.138,
+        "y": 0.088,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "why-the-sugar": {
+        "x": 0.442,
+        "y": 0.444,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,149 @@
+{
+ "lesson": "07-04-03",
+ "kind": "biology (L05)",
+ "name": "TradeUndergroundOpener",
+ "motif": "two-way-threads",
+ "lighting": "day",
+ "question": "What does a tree trade with the fungus?",
+ "hook": "Sugar runs down to the fungus and minerals run back up to the tree.",
+ "alt": "A forest floor at dawn, a long flat mossy log across the width.",
+ "aria": "Opening film. A small tree stands on the mossy log. Fine pale threads grow from its roots along the log to a patch of fungus. A gold drop of sugar runs down the threads to the fungus, which swells. A blue drop of minerals runs back up to the tree, which brightens. Then both go at once and pass each other. Ajji watches. The question appears: What does a tree trade with the fungus?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. Tall straight forest trunks in soft green morning mist with shafts of pale light. A carpet of dark leaf litter and moss, small ferns at the far left and far right. In the foreground a long mossy fallen log, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of grey bark with green moss patches. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: forest green, moss, mist grey, soft gold light. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-stand-watch"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a tree and a patch of fungus"
+  ],
+  [
+   0.8,
+   "fine threads join them"
+  ],
+  [
+   1.2,
+   "sugar runs down"
+  ],
+  [
+   2.8,
+   "minerals run back up"
+  ],
+  [
+   4.8,
+   "Ajji slides in, watching"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "seedling",
+   [
+    450,
+    608
+   ],
+   {
+    "h": 230,
+    "droop": 0
+   }
+  ],
+  [
+   "zip",
+   "sugar",
+   [
+    460,
+    496
+   ],
+   [
+    800,
+    576
+   ],
+   {
+    "t0": 1.2,
+    "dur": 1.4,
+    "tone": "gold",
+    "bend": -40
+   }
+  ],
+  [
+   "zip",
+   "min",
+   [
+    820,
+    576
+   ],
+   [
+    470,
+    486
+   ],
+   {
+    "t0": 2.8,
+    "dur": 1.4,
+    "tone": "water",
+    "bend": 40
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    476
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-stand-watch",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: fine pale threads (lite, thin) spreading from the pot base at [470,540] to the right along y 540 and branching; a fungus patch (warm round bumps, r 14) at [830,530]",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   460.8,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 56,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

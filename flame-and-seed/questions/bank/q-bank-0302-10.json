@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0302-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "front-numbers-are-moles-not-grams",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "In 2 H2 + O2 gives 2 H2O, what do the front numbers 2 and 1 compare?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Gas volumes, as gas has no mass" },
+      "isCorrect": false,
+      "misconception": "gas-has-no-mass",
+      "feedback": { "en": "Gases do have real mass and can be weighed in a sealed flask. Front numbers count molecules or moles, and in water's recipe 4 g of hydrogen joins 32 g of oxygen." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Gram masses: 2 g H2 to 1 g O2" },
+      "isCorrect": false,
+      "misconception": "volume-ratio-equals-mass-ratio",
+      "feedback": { "en": "Front numbers count molecules or moles, not grams. Because oxygen molecules weigh 16 times more than hydrogen molecules, the gram ratio is 4 g to 32 g, not 2 g to 1 g." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Mole counts, not gram masses" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Mass shares: H2 outweighs O2" },
+      "isCorrect": false,
+      "feedback": { "en": "More molecules does not mean more grams when each molecule is much lighter. One O2 molecule has relative mass 32, while two H2 molecules together total only 4." },
+      "whatIf": { "text": { "en": "Suppose twice as many hydrogen molecules meant hydrogen outweighed oxygen by mass. Then water would hold more grams of hydrogen than oxygen. That does not happen: 4 g of hydrogen joins 32 g of oxygen to make 36 g of water." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Front numbers compare moles because grams can never be worked out from any balanced equation." },
+      "feedback": { "en": "You can turn a balanced equation into grams once you multiply each mole count by its molar mass. Front numbers give the mole counts first." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Front numbers compare moles because hydrogen and oxygen molecules have the exact same mass." },
+      "feedback": { "en": "If both molecules had the same mass, the gram ratio would match the 2 to 1 front numbers. It does not, because O2 has molar mass 32 g per mole and H2 has 2 g per mole." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Front numbers count molecules or moles; you multiply by molar mass to get grams." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Front numbers in a balanced equation count molecules or moles, never grams. Multiplying each mole count by its molar mass turns 2 H2 + O2 gives 2 H2O into 4 g of hydrogen joining 32 g of oxygen."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,103 @@
+{
+ "lesson": "07-03-04",
+ "kind": "biology (L05)",
+ "name": "JamSwitchOpener",
+ "motif": "deaf-jam",
+ "lighting": "day",
+ "question": "What if a medicine jams the colony switch?",
+ "hook": "A small bead sits in a switch pocket and the signals arrive to no effect.",
+ "alt": "A school science fair hall, a table with a plain green cloth.",
+ "aria": "Opening film. On the science fair table five cells each have a small switch lever. Gold signals arrive and every lever flips up with a glow, then drops back. A red bead settles into the pocket of each switch. The next gold signals arrive and bounce off, and the levers stay down. Kabir puts his hands on his hips. The question appears: What if a medicine jams the colony switch?",
+ "backdropFrom": "media/L03-07-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A school science fair hall in afternoon light, folded paper bunting on a wall at the far left, tall windows behind. A plain table with a green cloth runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cloth green, bunting red, wall cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-hands-hips"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a row of cells with switches"
+  ],
+  [
+   1,
+   "signals arrive, the switches flip"
+  ],
+  [
+   2.6,
+   "a small bead jams each pocket"
+  ],
+  [
+   3.4,
+   "the next signals do nothing"
+  ],
+  [
+   4.8,
+   "Kabir slides in, hands on hips"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    338
+   ],
+   {
+    "t0": 5.8,
+    "r": 200,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-hands-hips",
+   "right",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: five round cells (leaf, r 36) in a row at y 440 from x 440 to x 900, each with a small switch lever (lite) on its top; gold dots arrive at 1.0 s and each lever flips up with a small glow; a flame-tone bead sits in each switch pocket at 2.6 s; a second set of gold dots arrives at 3.4 s and the levers stay down",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   368,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   373,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -62,
+ "handTuned": "P-105-07: the scene file is the source; kit/beats here are the original spec"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0103-15",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "light-from-electron-fall",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A pinch of kitchen salt glows bright yellow in a blue gas flame. Where does the yellow light's energy come from?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Kitchen salt slowly burning up" },
+      "isCorrect": false,
+      "feedback": { "en": "Kitchen salt does not burn in the flame. The flame's heat only knocks sodium electrons to higher energy levels, and they give out yellow light as they fall back." },
+      "probe": { "en": "After the yellow flash in Ajji's flame, did the salt turn into ash or stay salt? If it did not burn, what could the flame's heat pass to the sodium atoms?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "New energy made by sodium atoms" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": { "en": "Sodium atoms cannot create energy out of nowhere. Every climb needs something to pay for it: the flame's heat pays to lift the electron before it falls and emits light." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "From the gas flame's own yellow" },
+      "isCorrect": false,
+      "feedback": { "en": "The gas flame is blue on its own, not yellow. The bright yellow light appears only when sodium's electrons drop between two fixed energy levels." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Heat lifts electrons; they fall" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Heat warms sodium's electrons until they glow yellow on their own without falling back." },
+      "feedback": { "en": "Electrons do not glow just by getting hot. Heat lifts an electron to a higher rung, and the yellow photon comes out only when it falls back." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Heat makes sodium's electrons circle faster and faster until yellow sparks fly off the atom." },
+      "feedback": { "en": "Electrons do not circle or fling off sparks. Heat lifts an electron to a higher energy level, and it emits a yellow photon as it drops back." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Heat knocks sodium's electrons up to a higher rung, and falling back gives yellow light." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Heat knocks sodium's electrons up to a higher energy level without burning the salt. When each electron falls back to a lower level, that energy comes out as a yellow photon."
+  },
+  "hints": [],
+  "tags": ["mod-01-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

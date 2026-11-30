@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0301-12",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "one-way-vs-both-ways-metal-ladder",
+  "estimatedTimeSec": 140,
+  "stem": {
+    "en": "Two models of metal displacement are tested on four nail-and-solution pairs. For each test, predict what each model expects, then spot which tests split the two models apart."
+  },
+  "columns": [
+    {
+      "id": "one-way",
+      "label": { "en": "One-way ladder" },
+      "note": { "en": "Order Mg > Zn > Fe > Cu: a metal higher on the ladder gives electrons up more easily in solution and pushes a lower metal out." }
+    },
+    {
+      "id": "both-ways",
+      "label": { "en": "Two-way swap" },
+      "note": { "en": "Any two metals can swap places in solution in either direction." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "An iron nail is placed in blue copper sulphate solution." },
+      "outcomes": ["reacts", "nothing"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "A copper nail is placed in pale green iron sulphate solution." },
+      "outcomes": ["reacts", "nothing"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A zinc strip is placed in pale green iron sulphate solution." },
+      "outcomes": ["reacts", "nothing"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "An iron nail is placed in clear zinc sulphate solution." },
+      "outcomes": ["reacts", "nothing"]
+    }
+  ],
+  "outcomes": [
+    { "id": "reacts", "text": { "en": "Pushes the metal out" } },
+    { "id": "nothing", "text": { "en": "No reaction" } }
+  ],
+  "answers": {
+    "one-way": { "r1": "reacts", "r2": "nothing", "r3": "reacts", "r4": "nothing" },
+    "both-ways": { "r1": "reacts", "r2": "reacts", "r3": "reacts", "r4": "reacts" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "one-way": { "en": "Because Zn sits above Fe and Fe sits above Cu on the metal ladder, iron pushes copper out and zinc pushes iron out, but neither reverse pair reacts. Real lab tests match all four rows." },
+    "both-ways": { "en": "If swaps ran in both directions, every pair would react regardless of which metal is in the strip and which is in the liquid. The two reverse tests fail this model." }
+  },
+  "explanation": {
+    "en": "Both models predict reactions when iron meets copper sulphate or zinc meets iron sulphate, so those tests alone cannot tell them apart. The reverse pairs split the models and show that displacement runs one way only."
+  },
+  "hints": [],
+  "tags": ["mod-03-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0601-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "most-human-dna-lies-between-genes",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A human cell holds forty-six chromosomes and about six billion DNA letters. Roughly how much of that genome is genes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every letter, with zero gaps" },
+      "isCorrect": false,
+      "misconception": "all-dna-is-protein-recipes",
+      "feedback": {
+        "en": "Most of the DNA thread lies between genes and carries no protein recipe. Only about twenty thousand stretches are genes."
+      },
+      "probe": {
+        "en": "When you looked at the genome map of a human chromosome, how were the gene recipes arranged along the thread?"
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Half of one single chromosome" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Genes sit spread across all forty-six chromosomes, not squeezed onto half of just one chromosome."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Exactly forty-six separate genes" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each chromosome is a packed piece of DNA holding hundreds or thousands of genes, not just one gene per chromosome."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "About twenty thousand stretches" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Only about twenty thousand stretches carry recipes for proteins or RNA tools, with long non-recipe stretches between."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Twenty thousand genes are present because a human nucleus holds twenty thousand separate tiny chromosomes, one per gene."
+      },
+      "feedback": {
+        "en": "A human cell has forty-six chromosomes in all, and each chromosome carries many genes along its coiled DNA thread."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Roughly twenty thousand stretches are genes because the remaining letters in the nucleus are protein spools."
+      },
+      "feedback": {
+        "en": "Protein spools are made of amino acids, not DNA letters. The long stretches between genes are still DNA letters."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Out of about six billion letters across forty-six human chromosomes, only around twenty thousand stretches are genes, while most of the DNA lies between them."
+  },
+  "hints": [],
+  "tags": ["mod-06-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

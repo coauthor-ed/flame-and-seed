@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0808-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "predator-loss-triggers-grazer-overgrazing",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Wolves are removed from a valley forest while deer stay. How does losing the top predator affect the forest's plants?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Plants stay untouched by loss" },
+      "isCorrect": false,
+      "misconception": "one-species-gone-affects-only-it",
+      "feedback": { "en": "Removing one link ripples through the food web. Without wolves checking deer numbers, grazing pressure on forest plants rises sharply." },
+      "probe": { "en": "In the bottle world without the snail-hunting beetle, what happened to the moong seedlings during the very first month?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Deer increase and strip the plants" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Grazers vanish without hunters" },
+      "isCorrect": false,
+      "feedback": { "en": "Wolves eat deer, so removing wolves removes the deer's main check. Deer numbers climb until they strip their own food supply." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Forest trees grow taller safely" },
+      "isCorrect": false,
+      "feedback": { "en": "Deer eat leaves and young shoots, not wolves. More deer in the valley means heavier browsing on saplings and shrubs." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With no predator checking numbers, deer multiply unchecked and overgraze plants." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Unchecked deer strip the forest because wolves normally feed soil nitrogen to trees." },
+      "feedback": { "en": "Decomposers, not live wolves, return soil nitrogen. Wolves protect plants by keeping herbivore numbers in check." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Losing wolves hurts plants since deer start eating decomposers out of the soil." },
+      "feedback": { "en": "Deer graze directly on leaves and young shoots, not soil microbes. Their population surge strips the forest floor." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every level of a food web supports the rest. Without wolves to limit their population, deer multiply rapidly and overgraze the forest plants, just as chital deer did on the Andaman Islands, where no tigers live."
+  },
+  "hints": [],
+  "tags": ["mod-08-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

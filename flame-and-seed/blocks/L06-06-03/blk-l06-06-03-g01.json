@@ -1,0 +1,14 @@
+{
+  "id": "blk-l06-06-03-g01",
+  "type": "mini-game@1",
+  "src": "simulations/L06-06-03/GeneCircuitScene-logic-challenge.js",
+  "objective": {
+    "en": "Grow the cell past 36, waste less than half a coin, and give it at least one plate of milk sugar so the gene gets used."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

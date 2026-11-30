@@ -1,0 +1,20 @@
+{
+  "id": "blk-l05-01-05-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-01-05/blk-l05-01-05-s00-open.md",
+  "image": {
+    "src": "media/L05-01-05/open-bg.jpg",
+    "alt": "A village courtyard in mango season, a plain stone platform, a mango tree trunk at the far left."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L05-01-05/MangoCellOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-30"
+  }
+}

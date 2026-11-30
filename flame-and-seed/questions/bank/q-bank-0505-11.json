@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-0505-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "allosteric-atp-throttles-phosphorylase",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A muscle cell is resting with plenty of ATP and few spent coins. How does that coin level affect glycogen phosphorylase?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "ATP speeds it to store more" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Glycogen phosphorylase breaks glycogen down, not up, and plenty of ATP signals that the cell does not need more fuel released."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "ATP denatures its protein fold" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "ATP binds gently at an allosteric side site to shift the enzyme's shape temporarily, rather than permanently destroying its fold."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "ATP pays it to build new forks" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Glycogen phosphorylase withdraws glucose from chains without spending ATP; the branching enzyme is what builds new forks during deposit."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "ATP slows it at a side pocket" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Glycogen phosphorylase is an allosteric enzyme. When ATP is plentiful in a resting muscle, ATP binds a regulatory side pocket and throttles withdrawal down until spent coins build up again."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

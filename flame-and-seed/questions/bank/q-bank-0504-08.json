@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0504-08",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "flexible-pocket-vs-rigid-shelf-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Two models of an enzyme pocket are tested with the same starch fragment: a real flexible pocket and Kabir's rigid shelf pocket. Predict what happens for each model in the four checks."
+  },
+  "columns": [
+    {
+      "id": "flexible",
+      "label": { "en": "Real enzyme" },
+      "note": { "en": "Pocket changes shape flexibly around the substrate." }
+    },
+    {
+      "id": "rigid",
+      "label": { "en": "Kabir's rigid enzyme" },
+      "note": { "en": "Pocket keeps a fixed shape like a rigid shelf." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Starch fragment enters the pocket at first" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pocket squeezes and strains the alpha link halfway to broken" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Reaction energy hump drops below the open-water height" },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Reaction valley moves lower on the free-energy Hill" },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "flexible": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "no" },
+    "rigid": { "r1": "yes", "r2": "no", "r3": "no", "r4": "no" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "flexible": { "en": "The starch fragment enters the pocket, and the pocket closes around it to strain the alpha link halfway to broken. That lowers the energy hump without moving the reaction valley." },
+    "rigid": { "en": "The starch fragment fits into the rigid shelf at first, but without closing there is no strain and no lowering of the energy hump. Neither enzyme moves the valley." }
+  },
+  "explanation": {
+    "en": "An enzyme lowers the energy hump by closing around the substrate and straining its bond. Both models leave the free-energy valley unchanged, while only the flexible pocket strains the link and lowers the hump."
+  },
+  "hints": [],
+  "tags": ["mod-05-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

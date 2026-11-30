@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-0510-27",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "green-cell-refuels-itself-from-air",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "After one week without outside fuel added, how does a sunlit green leaf cell differ from Kabir's toy steam engine?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Leaf stops while engine runs" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The steam engine runs out of spirit fuel and stops until refilled, whereas the sunlit leaf cell keeps making its own fuel from air."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Leaf makes new fuel from air" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Leaf eats soil to replace fuel" },
+      "isCorrect": false,
+      "misconception": "plants-get-food-from-soil",
+      "feedback": {
+        "en": "Soil provides water and minerals, not fuel. A green leaf cell lifts carbon dioxide from air into new sugar using sunlight."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Engine mends its worn metal" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Over a week, the steam engine wears down a little and waits for someone to refill it; only the living cell repairs and refuels itself."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "After a week, the steam engine is low on fuel and waits to be refilled by a person. A sunlit green cell replaces its parts, copies itself, and makes its own fuel from carbon dioxide in the air."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0302-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "chlorine-35-5-from-two-isotopes",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Chlorine's relative atomic mass is 35.5, not a whole number. What does that half-step tell you about chlorine?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Every atom holds half a proton" },
+      "isCorrect": false,
+      "feedback": { "en": "Protons and neutrons only come in whole numbers, so no single chlorine atom weighs 35.5. Each atom is either mass 35 or mass 37." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Natural samples mix two elements" },
+      "isCorrect": false,
+      "misconception": "isotope-is-new-element",
+      "feedback": { "en": "Both kinds of chlorine atoms have the same number of protons, so both belong to one element, chlorine. Only their neutron count and mass differ." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Its electrons add the extra 0.5" },
+      "isCorrect": false,
+      "misconception": "atom-mass-from-electrons",
+      "feedback": { "en": "Electrons are about one two-thousandth the mass of a proton, so they contribute almost nothing to atomic mass. The 35.5 comes from averaging chlorine-35 and chlorine-37." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It averages two isotope masses" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "No single chlorine atom weighs 35.5. Natural chlorine is a mix of two isotopes with masses 35 and 37, and their average works out to 35.5."
+  },
+  "hints": [],
+  "tags": ["mod-03-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

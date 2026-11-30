@@ -1,0 +1,32 @@
+{
+  "id": "blk-l04-07-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-07-04/blk-l04-07-04-s06.md",
+  "image": {
+    "src": "media/L04-07-04/blk-l04-07-04-s06.jpg",
+    "alt": "A tape of four coloured teeth spelling out the order of beads in a protein, and a dry seed in a steel dabba with a photograph of an X-shaped shadow beside it."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "so-the-order": {
+        "x": 0.115,
+        "y": 0,
+        "w": 0.769,
+        "h": 0.769
+      },
+      "it-could-says": {
+        "x": 0.444,
+        "y": 0.402,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

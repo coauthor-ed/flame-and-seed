@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0407-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "phosphates-make-rna-acidic",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "RNA stands for ribonucleic acid, built of sugars, phosphates, and four bases. Which part makes the molecule acidic?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "The base rings give up H+" },
+      "isCorrect": false,
+      "feedback": { "en": "The nitrogen-rich rings are bases, not acids. It is the phosphate groups along the spine that release hydrogen ions." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The phosphates give up H+" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "The ribose rings give up H+" },
+      "isCorrect": false,
+      "feedback": { "en": "Ribose forms the neutral sugar part of the spine. The acidic character comes from the phosphate groups between sugars." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "All three parts give up H+" },
+      "isCorrect": false,
+      "feedback": { "en": "Neither the ribose sugars nor the bases act as the acid here. Only the phosphates give up hydrogen ions." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "RNA gets the word acid in ribonucleic acid from its phosphate groups along the backbone, which give up hydrogen ions (H+) in water."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

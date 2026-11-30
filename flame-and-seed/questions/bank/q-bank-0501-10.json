@@ -1,0 +1,81 @@
+{
+  "id": "q-bank-0501-10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "incompatible-chemistries-need-walls",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "If the cell's pH 5 acid bag breaks open into the open room, what happens to the cell?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Acid turns the cell into gas" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Spilling the acid bag only shifts the open room from pH 7.2 to about pH 6. It does not turn the cell into gas."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cutters stop working harmlessly" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "When the acid bag spills, the open room shifts near pH 6 where many cutters still work, cutting new proteins and organelle membranes."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose spilled cutters stopped working harmlessly in the open room. Then breaking the acid bag would leave proteins intact. That does not happen: the water shifts near pH 6 and cutters turn the cell to soup."
+        }
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Open room turns to cellulose" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Cutters take worn-out molecules apart; they do not turn the open room into cellulose."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Cutters break cell parts apart" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Spilled cutters still work near pH 6 and break apart proteins and membranes they meet."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Water at pH 7.2 makes spilled cutters cut much faster than inside the pH 5 acid bag."
+      },
+      "feedback": {
+        "en": "Cutters work best inside the pH 5 acid bag, not at pH 7.2. They still destroy the cell when spilled because enough of them keep working near pH 6."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Spilled cutters carry strong acid that melts every phospholipid tail in the cell on contact."
+      },
+      "feedback": {
+        "en": "Cutters are protein tools that cut molecules matching their shape, not acid that dissolves all lipids on contact."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "When the acid bag spills into the open room, the water shifts only to about pH 6, where many cutters still work. With no wall sealing them off, they cut new proteins and organelle membranes."
+  },
+  "hints": [],
+  "tags": ["mod-05-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

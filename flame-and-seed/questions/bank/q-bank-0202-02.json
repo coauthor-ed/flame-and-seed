@@ -1,0 +1,45 @@
+{
+  "id": "q-bank-0202-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "orbital-cloud-not-rings",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Drawings of orbitals show an electron pair as a blurry cloud instead of a sharp ring. What does that cloud show?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Where they are likely found" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Circular tracks they ride on" },
+      "isCorrect": false,
+      "misconception": "electrons-circle-nucleus",
+      "feedback": { "en": "Electrons do not circle the nucleus on tracks. Shell rings are only a way to count energy levels, not paths that electrons travel along." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Fixed spots where they stay" },
+      "isCorrect": false,
+      "misconception": "electrons-stuck-in-place",
+      "feedback": { "en": "Electrons are not frozen at fixed dots. An orbital is a blurry region where the electrons are likely to be found, not a fixed spot." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Solid lobes glued to the core" },
+      "isCorrect": false,
+      "feedback": { "en": "An orbital cloud is not a solid object glued to the nucleus. Unlike rubber balloons, clouds are blurry regions showing where electrons are likely to be." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "An orbital is drawn as a blurry cloud to show the region where the electrons are likely to be found. Electrons do not circle on flat tracks or sit as solid parts."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

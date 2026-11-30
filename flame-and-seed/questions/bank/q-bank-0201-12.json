@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0201-12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "equal-pull-h2-sharing",
+  "estimatedTimeSec": 95,
+  "stem": {
+    "en": "Each hydrogen atom has one outer electron and fills its shell with two. What happens when two identical hydrogen atoms meet?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One steals the other's electron, forming a charged ion molecule with one plus and one minus." },
+      "isCorrect": false,
+      "misconception": "ions-are-molecules",
+      "feedback": { "en": "Two identical hydrogen atoms pull equally, so neither can steal an electron. A molecule is neutral, not a pair of ions." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "A tiny solid rod welds the two nuclei together so neither atom needs any extra electrons." },
+      "isCorrect": false,
+      "misconception": "bond-is-a-stick",
+      "feedback": { "en": "No solid rod links atoms in a molecule. A covalent bond is a shared pair of electrons held between the two atoms." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Neither bonds, because hydrogen can only give away its electron and never forms a shared pair." },
+      "isCorrect": false,
+      "misconception": "bond-type-fixed-by-element",
+      "feedback": { "en": "No element is locked to one bond type. With another hydrogen the pulls match, so both share their electrons to form H2." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both pull equally, so they share the two electrons and each atom counts that shared pair." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Two identical hydrogen atoms pull equally in the Tug-of-War, so neither steals. They share the two electrons as a covalent pair, and each atom counts both electrons to fill its shell of two."
+  },
+  "hints": [],
+  "tags": ["mod-02-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

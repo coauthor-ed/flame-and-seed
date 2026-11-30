@@ -1,0 +1,101 @@
+{
+ "lesson": "04-07-04",
+ "kind": "biochemistry (L04)",
+ "name": "OneLetterOpener",
+ "motif": "count-tape",
+ "lighting": "day",
+ "question": "Can a tape of one letter say anything?",
+ "hook": "A paper tape unrolls with the same gold dot again and again. One more dot is added, and the tape is one longer.",
+ "alt": "A small post office in the late morning, a plain wooden counter with a wall of empty pigeonholes behind.",
+ "aria": "Opening film. A paper tape unrolls across a counter, marked with identical gold dots. Twelve dots, a pause, then a thirteenth with a small pop. Kabir counts on his fingers. The question appears: Can a tape of one letter say anything?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian post office in the late morning, a wall of empty wooden pigeonholes at the back right, a barred window with white light on the left. A plain wooden post-office counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, paper cream, post-box red, morning white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-count-fingers"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "a paper tape unrolls"
+  ],
+  [
+   1.2,
+   "gold dots appear one by one"
+  ],
+  [
+   4.0,
+   "twelve dots, a pause"
+  ],
+  [
+   5.0,
+   "a thirteenth dot pops on"
+  ],
+  [
+   5.2,
+   "Kabir slides in, counting"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    880,
+    340
+   ],
+   {
+    "t0": 5.2,
+    "r": 90,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-count-fingers",
+   "right",
+   {
+    "t": 5.2,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a paper tape (lite strip, 36 px high) along y 500 from x 300 to x 900 that unrolls left to right from 0.8 to 1.6 s; identical gold dots (r 9) appear along it at 50 px spacing, one by one, twelve of them by 4.0 s (x 330 to 880); a short pause; the thirteenth dot pops on at 5.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   640,
+   334,
+   1.15
+  ],
+  [
+   6.5,
+   640,
+   336,
+   1.15
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -140
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0803-01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "mitosis-gametes-double-count-each-generation",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Suppose a fern made sperm and egg by ordinary mitosis instead of halving. What happens to chromosome count after fertilisation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Count doubles each generation" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Extra copies vanish on joining" },
+      "isCorrect": false,
+      "feedback": { "en": "Joining two cells does not erase DNA. Each mitosis-made gamete brings a full set, so the fertilised cell receives both sets together." },
+      "probe": { "en": "In the simulation, when two mitosis-made sex cells fused, what happened to the child's chromosome count across three generations?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Count stays equal to one parent" },
+      "isCorrect": false,
+      "feedback": { "en": "Joining two full-count cells adds both parents' chromosomes together, so the new cell cannot keep just one parent's count." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only egg threads form the embryo" },
+      "isCorrect": false,
+      "feedback": { "en": "Both sperm and egg deliver a nucleus at fertilisation, so the child inherits chromosomes from both parents rather than the egg alone." }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Mitosis copies DNA twice before splitting, so every sex cell already carries a doubled set." },
+      "feedback": { "en": "Mitosis copies chromosomes only once before dividing, so each sex cell carries one full set, not two. Fertilisation is what adds two full sets together." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Joining two full-count cells adds both sets together, so each round multiplies the total by two." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Fertilisation keeps both parents' full counts and then adds an extra copy while building the embryo." },
+      "feedback": { "en": "Fertilisation adds only the sperm's set and the egg's set together; building the embryo adds no extra copies." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "When gametes form by mitosis, each carries a full chromosome set instead of half. Joining two full sets at fertilisation doubles the count every generation."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

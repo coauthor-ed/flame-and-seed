@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0202-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-electron-pairs-repel",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Tied balloons push apart because their rubber bodies cannot overlap. Why do electron pairs around an atom push apart?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "They want space to stay happy" },
+      "isCorrect": false,
+      "misconception": "atoms-want-things",
+      "feedback": { "en": "Electrons have no wishes or feelings. Pairs spread out because every electron is negative and like charges repel." },
+      "probe": { "en": "Do electrons have wishes of their own? What electric charge does each electron carry?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hard electron balls bump apart" },
+      "isCorrect": false,
+      "feedback": { "en": "Electrons are not hard solid balls that bump off one another. They are blurry negative clouds that push apart by electric repulsion." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Like negative charges repel" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Flat ring tracks keep them out" },
+      "isCorrect": false,
+      "misconception": "electrons-circle-nucleus",
+      "feedback": { "en": "Electrons do not ride flat ring tracks around a nucleus. Their blurry clouds spread in three dimensions because negative charges repel." },
+      "whatIf": { "text": { "en": "Suppose electrons rode flat ring tracks around a nucleus. Then four shared electron pairs around an atom would lie in a flat 90-degree cross. They do not: four pairs spread into a 3D pyramid at about 109 degrees." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Every electron is negative, so electron clouds around the same atom push each other away." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The nucleus is also negative, so it pushes all electron pairs outward into corners." },
+      "feedback": { "en": "The nucleus is positive, not negative; it attracts electrons inward. It is the negative electron pairs pushing one another that sets the angles." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Every electron is negative, so one pair pushes away only the single closest pair next to it." },
+      "feedback": { "en": "Each negative electron cloud repels every other pair around the central atom, not just one neighbour. That all-way push spreads four pairs to 109 degrees." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Every electron carries a negative charge, and like charges repel. Because of that electric push, electron pairs around an atom spread out as far apart as they can."
+  },
+  "hints": [],
+  "tags": ["mod-02-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

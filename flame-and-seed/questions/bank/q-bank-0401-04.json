@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-0401-04",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "only-life-makes-organic-board",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "Only living things can make organic molecules."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "Before 1828, every known sample of sugar, seed oil, and urea had come from plants or animals, never from a lab flask." },
+      "source": { "en": "Chemistry before 1828" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Wohler heated a mineral salt with nothing alive near it and got crystals matching urine urea in shape and melting point." },
+      "source": { "en": "Wohler's 1828 flask" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "Molecular checks show flask urea and body urea are the exact same molecule: one carbon, one oxygen, two nitrogens, and four hydrogens." },
+      "source": { "en": "Molecular structure check" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "Within decades of 1828, chemists made dyes and medicines from coal tar in lab flasks with no living organism present." },
+      "source": { "en": "19th-century lab record" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Wohler had originally set out to prepare a different mineral salt when he heated his flask in 1828." },
+      "source": { "en": "Wohler's lab notes" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "against",
+    "c3": "against",
+    "c4": "against",
+    "c5": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The claim still stands, because urea is only one chemical and living things still make sugar." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The claim fails, because a flask made the exact same urea molecule as a body, and labs made many more later." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The claim cannot be judged, because Wohler made urea by accident while trying to prepare a different mineral salt." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "pivot": {
+    "cards": ["c2", "c3"],
+    "feedback": { "en": "Wohler's flask crystals and the molecular match carry the case. If the flask crystals had turned out to be a different compound from body urea, the claim that only life makes organic molecules would have survived that test." }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Before 1828, every known organic sample came from life, which supported the claim. Wohler's mineral-salt flask, the exact molecular match with body urea, and later lab-made dyes and medicines all count against it. What Wohler originally planned to make does not change what came out of the flask."
+  },
+  "explanation": {
+    "en": "One verified counterexample retires an 'only life can make it' rule. Because a flask produced the exact same urea molecule as a body, organic molecules do not need a living source."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

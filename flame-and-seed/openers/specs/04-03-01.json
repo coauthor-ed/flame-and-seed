@@ -1,0 +1,173 @@
+{
+ "lesson": "04-03-01",
+ "kind": "chemistry (L04)",
+ "name": "SpiritOpener",
+ "motif": "mix-or-float",
+ "lighting": "day",
+ "question": "Why does spirit mix with water but kerosene floats?",
+ "hook": "Two glasses of water get a splash each. One splash mixes in. The other floats on top.",
+ "alt": "A chemist's shop in the afternoon, a plain wooden counter with glass-fronted cupboards behind.",
+ "aria": "Opening film. Two glasses of water stand side by side. A green liquid is poured into the left glass and mixes through it. A gold liquid is poured into the right glass and floats on top. Ajji folds her arms. The question appears: Why does spirit mix with water but kerosene floats?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An old Indian chemist's shop in the afternoon, glass-fronted wooden cupboards of plain unlabelled bottles on the back wall, warm light from a front window. A plain wooden shop counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, glass green, cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-arms-folded"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.8,
+   "two glasses of water"
+  ],
+  [
+   1.5,
+   "a thread of green liquid into the left, gold into the right"
+  ],
+  [
+   2.8,
+   "green swirls and mixes through the left glass"
+  ],
+  [
+   4.2,
+   "gold stays as a layer on top of the right glass"
+  ],
+  [
+   5.0,
+   "Ajji slides in, arms folded"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "vessel",
+   "water-1",
+   [
+    480,
+    525
+   ],
+   {
+    "w": 150,
+    "h": 170,
+    "level": 0.6,
+    "tone": "water"
+   }
+  ],
+  [
+   "vessel",
+   "water-2",
+   [
+    864,
+    525
+   ],
+   {
+    "w": 150,
+    "h": 170,
+    "level": 0.6,
+    "tone": "water"
+   }
+  ],
+  [
+   "pour",
+   "spirit",
+   [
+    480,
+    273
+   ],
+   [
+    480,
+    425
+   ],
+   {
+    "on": [
+     [
+      1.5,
+      2.7
+     ]
+    ],
+    "tone": "leaf",
+    "liquid": true
+   }
+  ],
+  [
+   "pour",
+   "kero",
+   [
+    864,
+    273
+   ],
+   [
+    864,
+    425
+   ],
+   {
+    "on": [
+     [
+      1.5,
+      2.7
+     ]
+    ],
+    "tone": "gold",
+    "liquid": true
+   }
+  ],
+  [
+   "ring",
+   [
+    864,
+    373
+   ],
+   {
+    "t0": 5.4,
+    "r": 120,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-arms-folded",
+   "right",
+   {
+    "t": 5.0,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer over the glasses: in the left glass the green swirls and spreads until the whole glass is pale green by 4.5 s; in the right glass a thin gold layer settles on the water surface at y about 455 and stays",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   413,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   419,
+   1.2
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "duration": 10,
+ "needsCutouts": [],
+ "shifted": -27
+}

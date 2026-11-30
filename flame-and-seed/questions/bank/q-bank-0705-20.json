@@ -1,0 +1,30 @@
+{
+  "id": "q-bank-0705-20",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "regulated-repair-vs-tumour-vs-depleted-reserve",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Each case shows what happens when a body grows or tries to mend a wound. Sort each case into the outcome it produces."
+  },
+  "categories": [
+    { "id": "normal", "label": { "en": "Healthy start-and-stop control" } },
+    { "id": "tumour", "label": { "en": "Runaway division ignoring limits" } },
+    { "id": "depleted", "label": { "en": "Missing reserve stops renewal" } }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Scattered skin stem cells divide after a cut until neighbours touch." }, "correctCategoryId": "normal" },
+    { "id": "chip-2", "text": { "en": "Tip meristem supplies new cells that specialise behind the growing shoot." }, "correctCategoryId": "normal" },
+    { "id": "chip-3", "text": { "en": "A gut lining cell loses its neighbour-signal receptor and piles up." }, "correctCategoryId": "tumour" },
+    { "id": "chip-4", "text": { "en": "Daughter cells inherit broken stop sensors and push functional tissue aside." }, "correctCategoryId": "tumour" },
+    { "id": "chip-5", "text": { "en": "Every dividing tip is removed from a seedling before a leaf is damaged." }, "correctCategoryId": "depleted" },
+    { "id": "chip-6", "text": { "en": "An animal with dividing cells only at its head suffers a tail wound." }, "correctCategoryId": "depleted" }
+  ],
+  "explanation": {
+    "en": "Healthy repair happens when dividing reserves sit near damage and obey start and stop signals. Tumours form when cells lose stop receptors and keep dividing, while removing or misplacing reserves leaves a body unable to replace lost cells."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

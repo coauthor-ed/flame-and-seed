@@ -1,0 +1,117 @@
+{
+ "lesson": "08-01-04",
+ "kind": "biology (L05)",
+ "name": "CuttingTwinOpener",
+ "motif": "cutting-roots",
+ "lighting": "day",
+ "question": "Is a cutting a twin of its parent?",
+ "hook": "A twig in a glass of water grows pale root tips.",
+ "alt": "A sunny kitchen window ledge with a garden outside, a plain tiled ledge across the width.",
+ "aria": "Opening film. On the window ledge a potted plant has green leaves with two gold spots each. A twig is snipped off and set in a glass of water. White roots grow down into the water and branch, and new leaves open on the twig with the very same gold spots. Kabir kneels to look. The question appears: Is a cutting a twin of its parent?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Composition from top to bottom. A bright sunny garden seen through a wide kitchen window, green bushes and a pale sky. White window frame with a plain curtain tied at the far left. In the foreground a tiled kitchen window ledge, one long flat slab with a crisp straight horizontal top edge, runs across the whole width; that top edge sits exactly three quarters of the way down the picture, and its plain front face fills the bottom quarter of plain cream tiles with a thin green border. The middle 60 percent of the picture width, from the horizon down to the ledge, is calm and empty: no objects stand there, so things can be added later. The lower left and lower right corners are calm and plain. Palette: garden green, cream tile, white, soft sky blue. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-kneel-look"
+ ],
+ "props": [
+  "prop-glass-water"
+ ],
+ "beats": [
+  [
+   0.5,
+   "a twig in a glass"
+  ],
+  [
+   1.5,
+   "white roots grow down"
+  ],
+  [
+   3.0,
+   "the roots branch"
+  ],
+  [
+   4.0,
+   "a faint twin of the parent appears"
+  ],
+  [
+   4.8,
+   "Kabir slides in, kneeling"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "prop",
+   "prop-glass-water",
+   [
+    672,
+    660
+   ],
+   {
+    "h": 200
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    508
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "leaf"
+   }
+  ],
+  [
+   "cast",
+   "kabir-kneel-look",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a green twig (leaf, with two small leaves) standing in the glass; from 1.5 s five thin white root lines (lite) grow down into the water and branch; a faint twin of the parent plant (leaf, alpha 0.3) fades in at [900,430] at 4.0 s",
+ "camera": [
+  [
+   0,
+   672,
+   384.0,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   472.6,
+   1.3
+  ],
+  [
+   6.5,
+   672,
+   472.6,
+   1.3
+  ],
+  [
+   8.0,
+   672,
+   384.0,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [
+  "prop-glass-water"
+ ],
+ "duration": 10,
+ "shifted": 108,
+ "handTuned": "P-105-08: the scene file is the source; kit/beats here are the original spec"
+}

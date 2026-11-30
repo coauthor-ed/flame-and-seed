@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0104-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-pinch-of-soda",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Ajji adds a tiny pinch of baking soda to the bowl before splitting water. Why is the pinch needed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Pure water has almost no ions" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Soda supplies the hydrogen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "The hydrogen and oxygen come from splitting water itself, not from the tiny pinch of soda. The soda only lets current travel through the bowl." },
+      "probe": { "en": "Only a tiny pinch of baking soda went into the whole bowl. If the soda itself were turning into gas, could the tubes keep collecting hydrogen and oxygen in water's exact 2-to-1 ratio?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Water needs heat from the soda" },
+      "isCorrect": false,
+      "feedback": { "en": "Baking soda does not heat the water to split it. Even boiling water does not split into hydrogen and oxygen; the battery's electric current does." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Electrons swim only in soda" },
+      "isCorrect": false,
+      "misconception": "electrons-carry-current-in-salt-water",
+      "feedback": { "en": "Free electrons do not swim through water or soda solution. Ions from the baking soda carry the current across the water." }
+    }
+  ],
+  "correctOptionId": "a",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Pure water lacks ions, and once soda adds them, the ions split water even without a battery." },
+      "feedback": { "en": "Ions only let current cross the bowl; without the battery's push, baking-soda water gives zero bubbles." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Pure water has almost no ions because the graphite pencil leads soak up any ions it had." },
+      "feedback": { "en": "Graphite leads do not soak up ions from water. Pure water naturally has almost no ions, which is why distilled water left the LED dark." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Adding the soda puts ions in the bowl so current can cross the water." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Pure water has almost no ions of its own, so it barely conducts current. A pinch of baking soda turns the bowl into an electrolyte so the battery's current can flow and split the water."
+  },
+  "hints": [],
+  "tags": ["mod-01-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

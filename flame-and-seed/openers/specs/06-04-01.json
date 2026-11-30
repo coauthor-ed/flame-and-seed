@@ -1,0 +1,103 @@
+{
+ "lesson": "06-04-01",
+ "kind": "biology (L05)",
+ "name": "TranslatorOpener",
+ "motif": "match-keys",
+ "lighting": "day",
+ "question": "What matches a three-letter word to its bead?",
+ "hook": "A clover-leaf piece is matched to its bead by an enzyme with two pockets.",
+ "alt": "A small post office in the late morning, a plain wooden counter with a wall of empty pigeonholes behind.",
+ "aria": "Opening film. A green clover-leaf piece stands on the hall counter, three letter boxes at its foot and an empty hook on top. A warm enzyme with two pockets slides in, and a gold bead drops into one pocket. The enzyme moves up to the clover leaf, the bead hops onto its hook, and the enzyme drifts away. Kabir kneels to look. The question appears: What matches a three-letter word to its bead?",
+ "backdropFrom": "media/L04-07-04/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A small Indian post office in the late morning, a wall of empty wooden pigeonholes at the back right, a barred window with white light on the left. A plain wooden post-office counter runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: wood brown, paper cream, post-box red, morning white. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-kneel-look"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a clover leaf with a loop and a hook"
+  ],
+  [
+   1.6,
+   "a two-pocket enzyme comes in"
+  ],
+  [
+   2.6,
+   "a bead fits one pocket"
+  ],
+  [
+   3.8,
+   "the bead snaps on the hook"
+  ],
+  [
+   4.6,
+   "Kabir slides in, kneeling"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    260
+   ],
+   {
+    "t0": 5.8,
+    "r": 170,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "kabir-kneel-look",
+   "left",
+   {
+    "t": 4.6,
+    "h": 0.42
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a clover-leaf (leaf tone, three round lobes on a stem) at [600,420] with a loop of three tiny boxes at its foot; an enzyme (warm, two notches) at [740,420]; a gold bead from the right fits one notch at 2.6 s; at 3.8 s the bead sits on the clover leaf hook and the enzyme drifts off",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   307,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   307,
+   1.25
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": -140,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

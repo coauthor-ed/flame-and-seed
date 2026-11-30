@@ -1,0 +1,115 @@
+{
+ "lesson": "05-02-01",
+ "kind": "biology (L05)",
+ "name": "CampOpener",
+ "motif": "bubble-test",
+ "lighting": "day",
+ "question": "Which things can cross the wall of a cell?",
+ "hook": "Three small dots drift to a cell wall; only one slips in.",
+ "alt": "Inside a large canvas tent in the afternoon, a plain wooden camp table across the width.",
+ "aria": "Opening film. A round cell bubble rests on the camp table. Three dots drift toward its wall. A pale dot and a warm dot knock on the wall and bounce back. The gold dot slips through the wall and stays inside. Ajji points. The question appears: Which things can cross the wall of a cell?",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. Inside a large canvas relief tent in warm afternoon light, pale canvas walls, an open flap at the far right showing a plain sky. A plain wooden camp table runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: canvas cream, warm brown, soft orange. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "ajji-point-explain"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a cell bubble over the table"
+  ],
+  [
+   1.0,
+   "three dots drift toward its wall"
+  ],
+  [
+   2.6,
+   "two bounce off"
+  ],
+  [
+   3.0,
+   "the gold one slips in"
+  ],
+  [
+   4.6,
+   "Ajji slides in, pointing"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "cells",
+   [
+    672,
+    428
+   ],
+   {
+    "r": 120,
+    "splits": [],
+    "threads": 0,
+    "tone": "water"
+   }
+  ],
+  [
+   "ring",
+   [
+    672,
+    428
+   ],
+   {
+    "t0": 5.6,
+    "r": 140,
+    "tone": "gold"
+   }
+  ],
+  [
+   "cast",
+   "ajji-point-explain",
+   "right",
+   {
+    "t": 4.6,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: three small dots (r 12) at x 380 and y 300, 380, 460 drift right; the gold one passes through the cell wall at x 552 and stays inside at 3.0 s; the lite one and the warm one touch the wall at 2.6 s and bounce back left",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1.0
+  ],
+  [
+   1.0,
+   672,
+   448,
+   1.25
+  ],
+  [
+   6.5,
+   672,
+   453,
+   1.25
+  ],
+  [
+   8.0,
+   672,
+   384,
+   1.0
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 48,
+ "handTuned": "P-105-05: the scene file is the source; kit/beats here are the original spec"
+}

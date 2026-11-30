@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0401-09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "why-si-si-weaker-than-c-c",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Silicon sits right under carbon and forms four bonds too. How does a silicon-silicon bond compare with carbon-carbon?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Weaker: fewer nuclear protons" },
+      "isCorrect": false,
+      "feedback": { "en": "Silicon sits below carbon, so it actually has more protons than carbon, not fewer. Its bond is weaker because its outer electrons sit a full shell further out." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Stronger: extra protons pull" },
+      "isCorrect": false,
+      "misconception": "more-protons-always-pulls-harder",
+      "feedback": { "en": "Silicon does have more protons, but it also has an extra electron shell. That extra shell puts the outer electrons further from the nucleus, making the Si-Si bond longer and weaker." },
+      "probe": { "en": "Going down a column of the periodic table, how does adding another electron shell change the distance between the nucleus and the outer bonding electrons?" }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Weaker: outer shell is further" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Same: same column, same shells" },
+      "isCorrect": false,
+      "misconception": "same-column-same-shells",
+      "feedback": { "en": "Sharing a column means the same outer-electron count, not the same number of shells. Going down a row adds a shell, so silicon is larger and its self-bond is only two-thirds as strong." },
+      "whatIf": { "text": { "en": "Suppose silicon and carbon had the same number of shells just because they sit in the same column. Then silicon would match carbon's atomic size and self-bond strength. That does not happen: silicon sits one row lower with an extra shell, so its bond to itself is only two-thirds as strong." } }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Silicon's outer electrons sit a shell further out, making its self-bond longer and weaker." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Silicon's extra shell holds more than four outer electrons, crowding the shared bond and making it weak." },
+      "feedback": { "en": "Silicon sits in carbon's column, so it still has exactly four outer electrons. Its self-bond is weaker because those four electrons sit a shell further from the nucleus." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Silicon's extra inner shells steal electrons away from the shared pair so the bond cannot stay strong." },
+      "feedback": { "en": "Inner shells do not steal electrons from the bond. They put the outer electrons a shell further out, making the Si-Si bond longer and weaker." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Silicon sits one row below carbon, so its outer electrons sit in a further shell. That extra shell makes silicon atoms larger and their shared bond longer and weaker than carbon-carbon."
+  },
+  "hints": [],
+  "tags": ["mod-04-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

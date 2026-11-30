@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-0603-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "third-letter-redundancy-vs-stop-mutation",
+  "estimatedTimeSec": 70,
+  "stem": {
+    "en": "In a gene, AAG changes to AAA in Cell 1 and to UAG in Cell 2. How do the two proteins turn out?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Cell 1 stops; Cell 2 unchanged" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "It is the other way round: AAA still codes for lysine, whereas UAG is a stop codon that ends the chain early."
+      }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Both swap one single amino acid" },
+      "isCorrect": false,
+      "misconception": "every-typo-changes-protein",
+      "feedback": {
+        "en": "Because the code has redundancy, AAA and AAG both code for lysine, so Cell 1 keeps the same amino acid. Meanwhile UAG names no amino acid and stops the chain in Cell 2."
+      },
+      "probe": {
+        "en": "In the genetic code table, how do the amino acids named by AAA and AAG compare?"
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Cell 1 unchanged; Cell 2 stops" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Both stop early at that codon" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only UAG is a stop codon. AAA still names lysine just like AAG, so Cell 1 builds the complete normal protein."
+      },
+      "whatIf": {
+        "text": {
+          "en": "Suppose both AAA and UAG stopped the chain at that spot. Then changing AAG to AAA would stop lysine chains too, yet AAA and AAG both code for lysine."
+        }
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Cell 1 stays unchanged because cells fix third-letter changes, while UAG marks a start signal that resets." },
+      "feedback": {
+        "en": "Cells do not rewrite AAA back to AAG; AAA simply codes for lysine too. Also, UAG is a stop codon that lets the chain go, not a start signal."
+      }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Changing G to A leaves the bead identical because third letters are skipped during reading." },
+      "feedback": {
+        "en": "The reader checks all three letters of each codon. AAA and AAG match the same bead because redundancy gives lysine both codons, whereas UAG is a stop codon."
+      }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "AAG and AAA both name lysine so Cell 1 keeps the same bead, while UAG is a stop codon in Cell 2." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Most amino acids have spare codons differing in the third letter, so AAG to AAA still inserts lysine in Cell 1. Changing AAG to UAG creates a stop codon, ending Cell 2's protein early."
+  },
+  "hints": [],
+  "tags": ["mod-06-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

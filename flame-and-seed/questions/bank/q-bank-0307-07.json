@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-0307-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "strong-vs-weak-acid-same-concentration",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Hydrochloric acid and vinegar have the same acid concentration, yet hydrochloric acid reads a much lower pH. Why does it hold more H+?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It has more acid in each drop" },
+      "isCorrect": false,
+      "misconception": "strong-acid-means-concentrated",
+      "feedback": { "en": "Both liquids were mixed at the exact same acid concentration. Strong versus weak is about how completely molecules release H+, not how crowded the bottle is." },
+      "probe": { "en": "Both beakers were mixed at the exact same acid concentration. In the Lens cut-away, how did each hydrochloric acid molecule behave compared with each acetic acid molecule?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Vinegar holds no hydrogen atoms" },
+      "isCorrect": false,
+      "feedback": { "en": "Vinegar's acetic acid molecules do have hydrogen atoms to give, and a small fraction do come off as H+ ions, which is why vinegar is acidic." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "It gives up every H+ ion" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Vinegar stops giving up H+ ions" },
+      "isCorrect": false,
+      "misconception": "equilibrium-means-stopped",
+      "feedback": { "en": "Acetic acid sits at dynamic equilibrium where H+ ions keep leaving and rejoining at equal rates, with most molecules holding their hydrogen at any instant." }
+    }
+  ],
+  "correctOptionId": "c",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Diluting hydrochloric acid with water is the only reason it gives up every H+ ion." },
+      "feedback": { "en": "Diluting changes concentration, not acid strength. Hydrochloric acid gives up all its H+ ions whether dilute or concentrated." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Strong hydrochloric acid releases every H+, while weak acetic acid holds most." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Hydrochloric acid frees all its H+ because chlorine atoms exert no pull at all." },
+      "feedback": { "en": "Chlorine pulls electrons strongly; hydrochloric acid still separates completely into H+ and Cl- ions in water, unlike acetic acid." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Strong and weak describe how completely an acid lets go of its hydrogen ions, not how concentrated the beaker is. At the same concentration, strong hydrochloric acid releases every H+, whereas weak acetic acid in vinegar sits at equilibrium holding most of its H+ back."
+  },
+  "hints": [],
+  "tags": ["mod-03-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

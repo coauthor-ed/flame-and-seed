@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-07-04-s03-dam",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-07-04/blk-l05-07-04-s03-dam.md",
+  "simulation": {
+    "src": "simulations/L05-07-04/DamTurbineScene-dam.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

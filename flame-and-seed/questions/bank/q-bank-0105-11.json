@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0105-11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "equal-pull-world-no-ions",
+  "estimatedTimeSec": 105,
+  "stem": {
+    "en": "Suppose every element pulled on electrons with the exact same strength. If you put sodium and chlorine together in that world and stirred the mix into distilled water, what would happen to the circuit LED?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "It lights up, because the mix still dissolves" },
+      "isCorrect": false,
+      "misconception": "conducts-because-dissolves",
+      "feedback": { "en": "Dissolving alone never lights the LED, as sugar water proved. Current across water needs charged ions, and equal pulls cannot make them." },
+      "probe": { "en": "If sodium and chlorine pull with the exact same strength, does sodium lose an electron to chlorine? Without charged particles in the water, what did sugar water do to the LED?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "It stays dark, because no ions can form" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "It lights up, because sodium and chlorine conduct" },
+      "isCorrect": false,
+      "feedback": { "en": "Salt water conducts only because chlorine won sodium's electron to form ions. With equal pulls, every tug-of-war is a tie and no ions exist." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "It stays dark, because pure water destroys ions" },
+      "isCorrect": false,
+      "feedback": { "en": "Distilled water does not destroy ions; in the real world it separates salt's ions so they can move. Here the LED stays dark because no ions formed in the first place." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "With equal pulls, neither atom wins an electron, so no ions exist to carry current in water." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "With equal pulls, sodium and chlorine stay locked as a hard solid that cannot dissolve in water." },
+      "feedback": { "en": "Even when a solid dissolves, dissolving alone does not make current, as sugar water proved. Current fails here because equal pulls prevent ions from forming at all." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "With equal pulls, sodium and chlorine form neutral ions that are too heavy to drift across water." },
+      "feedback": { "en": "There is no such thing as a neutral ion; an ion is an atom with a charge. With equal pulls, no electron moves across, so no ions form in the first place." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Ions exist only because one atom pulls an electron away from another. When every element pulls equally, no electron is won or lost, no ions form, and the LED stays dark."
+  },
+  "hints": [],
+  "tags": ["mod-01-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

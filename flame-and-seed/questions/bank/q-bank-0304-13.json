@@ -1,0 +1,82 @@
+{
+  "id": "q-bank-0304-13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "sprint-protection-from-water-shc",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "In a short sprint, sweat cannot catch up in time. Why does a watery body still stay below fever temperature?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Water needs much heat to warm" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Short sprints make zero heat" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Hard-working muscles burn sugar fast and make a burst of heat during a sprint. That is why a body with oil's heat capacity would shoot past 40 degrees on the same sprint."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Little rise means no heat made" },
+      "isCorrect": false,
+      "misconception": "no-temp-change-means-no-heat",
+      "feedback": {
+        "en": "A small temperature rise does not mean little or no heat was made. Water's hydrogen bonds soak up much of that heat, so the thermometer climbs only a little."
+      },
+      "probe": {
+        "en": "During Kabir's sprint, his muscles are burning sugar fast. If his temperature rises only a little, does that mean his muscles made no heat, or where did the heat go?"
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Muscle heat vanishes right away" },
+      "isCorrect": false,
+      "misconception": "energy-used-up",
+      "feedback": {
+        "en": "Energy never vanishes. The heat from the muscles stays in the body's water until sweat and the skin carry it out later."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Water has a high specific heat capacity, so a large burst of muscle heat gives only a small temperature rise."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Water warms slowly because muscle heat breaks the strong covalent O-H bonds inside each H2O molecule."
+      },
+      "feedback": {
+        "en": "Body heat never breaks the strong covalent O-H bonds inside water molecules. It loosens the weaker hydrogen bonds between neighbouring water molecules."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Water has a high specific heat capacity only because a whole human body holds many kilograms of water at once."
+      },
+      "feedback": {
+        "en": "Specific heat capacity is a per-gram property of water itself, not a result of holding many kilograms. Even a single gram of water warms much slower than a gram of oil."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A human body is about two-thirds water, and water's high specific heat capacity means a large burst of muscle heat causes only a small rise in temperature. Even before sweat catches up, water holds a sprinter below fever level."
+  },
+  "hints": [],
+  "tags": ["mod-03-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

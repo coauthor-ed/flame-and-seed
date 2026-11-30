@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-0705-04",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "stick-vs-signal-vs-switches-grid",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Compare three cell colonies with different abilities turned on. Predict whether each event happens in each colony."
+  },
+  "columns": [
+    {
+      "id": "stick",
+      "label": { "en": "Stick only" },
+      "note": { "en": "Cells stay joined after dividing, with no signals and identical switches." }
+    },
+    {
+      "id": "stick-sig",
+      "label": { "en": "Stick and signal" },
+      "note": { "en": "Cells stay joined and warn neighbours fast, yet every cell runs the same switches." }
+    },
+    {
+      "id": "all-three",
+      "label": { "en": "Stick, signal, and switches" },
+      "note": { "en": "Cells stay joined, warn each other, and flip different switches for separate jobs." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "The clump is harder for a small predator to swallow than one single cell." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "When one edge dries out, cells on the far side detect the warning within seconds." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Surface cells build a tough coat while base cells grip soil, dividing the work." },
+      "outcomes": ["yes", "no"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "The colony grows past one millimetre and survives a dry day." },
+      "outcomes": ["yes", "no"]
+    }
+  ],
+  "outcomes": [
+    { "id": "yes", "text": { "en": "Yes" } },
+    { "id": "no", "text": { "en": "No" } }
+  ],
+  "answers": {
+    "stick": { "r1": "yes", "r2": "no", "r3": "no", "r4": "no" },
+    "stick-sig": { "r1": "yes", "r2": "yes", "r3": "no", "r4": "no" },
+    "all-three": { "r1": "yes", "r2": "yes", "r3": "yes", "r4": "yes" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "stick": { "en": "Sticking alone makes a bigger target that is harder to eat, but the clump cannot warn its far side, divide jobs, or survive drying." },
+    "stick-sig": { "en": "Adding signals lets the far edge learn of danger fast, yet every cell still tries to do every job, so the ball stays tiny and dies in a drought." },
+    "all-three": { "en": "Adding different switches lets surface, inner, and base cells specialise and coordinate, turning the clump into a body that grows past a millimetre." }
+  },
+  "explanation": {
+    "en": "Sticking makes a clump and signalling coordinates warnings, but only different gene switches let cells specialise into a true multicellular body."
+  },
+  "hints": [],
+  "tags": ["mod-07-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

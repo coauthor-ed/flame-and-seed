@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0503-01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "endocytosis-topological-outside",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "A macrophage wraps and pinches a bacterium inside. Has the bacterium entered the cell's open room yet?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes, it drops bare in the soup" },
+      "isCorrect": false,
+      "misconception": "endocytosis-dumps-into-cytosol",
+      "feedback": { "en": "A pinched bubble does not drop its catch loose into the cell's open room. The wrapped bilayer stays intact around the bacterium." },
+      "probe": { "en": "In the cut-away view of the macrophage, what sits between the bacterium and the cell's open room, and where did that layer's inner face come from?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No, the outer face wraps it" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes, the wrapping melts away" },
+      "isCorrect": false,
+      "misconception": "endocytosis-dumps-into-cytosol",
+      "feedback": { "en": "The bilayer bubble does not dissolve once pinched inside. It keeps the bacterium sealed inside a separate membrane room." },
+      "whatIf": { "text": { "en": "Suppose the wrapping melted away once pinched inside. Then the bacterium would float loose in the cell's open room. That does not happen: the cut-away view shows an unbroken bilayer room still keeping it out of the cell's insides." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No, a protein shell holds it" },
+      "isCorrect": false,
+      "feedback": { "en": "Surface proteins only gripped the bacterium at the start. The cell's outer lipid bilayer is what wrapped around it and sealed it inside." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The outer face hardens into a stiff solid coat as it folds inside, locking the bacterium away from the open room." },
+      "feedback": { "en": "The lipid bilayer stays fluid rather than hardening into a solid coat. It keeps the bacterium out of the open room simply by sealing into a closed bubble." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The outer bilayer wraps inward and fuses closed, so its former outer face still surrounds the bacterium." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "A wide membrane channel first pulls the bacterium inside, and then the former outer face seals around it." },
+      "feedback": { "en": "No membrane channel can pass a bacterium a thousand times wider than a molecule. The outer bilayer flows directly around the bacterium and fuses closed." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "During endocytosis, the outer bilayer folds inward and pinches off a closed bubble. The bubble's inner face was the cell's outer face, so the bacterium has not touched the cell's insides."
+  },
+  "hints": [],
+  "tags": ["mod-05-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

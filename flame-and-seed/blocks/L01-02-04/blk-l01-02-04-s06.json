@@ -1,0 +1,38 @@
+{
+  "id": "blk-l01-02-04-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01-02-04/blk-l01-02-04-s06.md",
+  "image": {
+    "src": "media/L01-02-04/blk-l01-02-04-s06.jpg",
+    "alt": "A pinch of salt sprinkled into a diya flame, which flares a vivid yellow, a boy jumping back."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "now-says-ajji": {
+        "x": 0,
+        "y": 0.072,
+        "w": 0.556,
+        "h": 0.556
+      },
+      "she-sprinkles-a": {
+        "x": 0.223,
+        "y": 0.093,
+        "w": 0.714,
+        "h": 0.714
+      },
+      "the-salt-did": {
+        "x": 0.186,
+        "y": 0.306,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

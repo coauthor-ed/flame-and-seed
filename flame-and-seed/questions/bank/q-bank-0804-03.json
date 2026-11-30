@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0804-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "genotype-vs-phenotype-counted-in-punnett-square",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Two round Rr pea plants are crossed. Why does Mendel count 3 round to 1 wrinkled while the Punnett square shows 1:2:1?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "RR and Rr share one phenotype" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "Rr hybrids turn into RR plants" },
+      "isCorrect": false,
+      "feedback": { "en": "An Rr plant keeps its broken r allele for life and passes it to half its pollen or eggs. It looks round only because one R copy does the job." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "RR and Rr carry same genotype" },
+      "isCorrect": false,
+      "feedback": { "en": "Genotype means the spellings carried, so RR and Rr are two different genotypes. They match only in phenotype because both dry smooth and round." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Square counts alleles separately" },
+      "isCorrect": false,
+      "feedback": { "en": "Each box in the Punnett square shows one complete genotype of an offspring, giving 1 RR : 2 Rr : 1 rr." }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The Punnett square counts genotypes (1 RR : 2 Rr : 1 rr), while Mendel counted visible phenotypes. Because both RR and Rr make enough enzyme to dry smooth, they combine into 3 round to 1 wrinkled."
+  },
+  "hints": [],
+  "tags": ["mod-08-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bank-mod-08-02",
+  "type": "question-bank@1",
+  "subject": "science",
+  "grade": null,
+  "title": {
+    "en": "VIII.2 Mendel's peas - Practice Questions"
+  },
+  "questions": [
+    {"ref": "questions/bank/q-bank-0802-01.json", "type": "mcq-single@2", "topicId": "why-blending-cannot-explain-reappearing-recessive", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-02-01.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-02.json", "type": "mcq-single@2", "topicId": "f1-hybrids-show-one-pure-version-only", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-02-01.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-03.json", "type": "mcq-single@2", "topicId": "what-defines-a-pure-line", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-02-01.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-04.json", "type": "mcq-single@2", "topicId": "consistent-3-to-1-across-seven-traits", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-02-01.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-05.json", "type": "mcq-single@2", "topicId": "dominant-does-not-mean-common-or-strongest", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-02-02.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-06.json", "type": "mcq-single@2", "topicId": "why-tt-x-tt-gives-3-to-1-in-punnett-square", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-02-02.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-07.json", "type": "mcq-single@2", "topicId": "why-three-factors-per-trait-breaks-mendel-ratios", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-02-02.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-08.json", "type": "mcq-single@2", "topicId": "crossing-tt-and-tt-with-pure-tall-tt", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-02-02.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-09.json", "type": "mcq-single@2", "topicId": "new-trait-combinations-in-f2-prove-independent-sorting", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-02-03.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-10.json", "type": "mcq-single@2", "topicId": "why-two-traits-make-sixteen-boxes", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-02-03.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-11.json", "type": "mcq-single@2", "topicId": "bundled-peas-vs-close-genes-on-chromosome", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 100, "practice": "weekly", "afterLesson": "lessons/les-08-02-03.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-12.json", "type": "mcq-single@2", "topicId": "double-recessive-reveals-hidden-factors-immediately", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 50, "practice": "daily", "afterLesson": "lessons/les-08-02-03.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-13.json", "type": "mcq-single@2", "topicId": "why-blending-shrinks-variation-over-50-generations", "difficulty": "easy", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-02-04.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-14.json", "type": "mcq-single@2", "topicId": "why-blending-nearly-sank-darwin", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 60, "practice": "daily", "afterLesson": "lessons/les-08-02-04.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-15.json", "type": "mcq-single@2", "topicId": "particles-preserve-hidden-recessives-for-selection", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 55, "practice": "daily", "afterLesson": "lessons/les-08-02-04.json", "chapterId": "flame-and-seed/mod-08-02"},
+    {"ref": "questions/bank/q-bank-0802-16.json", "type": "predict-grid@1", "topicId": "paint-world-vs-particle-world-compared", "difficulty": "medium", "weight": 1, "estimatedTimeSec": 130, "practice": "weekly", "afterLesson": "lessons/les-08-02-04.json", "chapterId": "flame-and-seed/mod-08-02"}
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

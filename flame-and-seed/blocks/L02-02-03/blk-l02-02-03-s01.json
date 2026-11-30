@@ -1,0 +1,38 @@
+{
+  "id": "blk-l02-02-03-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-02-03/blk-l02-02-03-s01.md",
+  "image": {
+    "src": "media/L02-02-03/blk-l02-02-03-s01.jpg",
+    "alt": "A nitrogen atom with five outer electrons, three shared with hydrogens and a spare pair left over, sitting on a glowing screen."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "count-nitrogen-s": {
+        "x": 0.412,
+        "y": 0.106,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "kabir-counts-five": {
+        "x": 0.036,
+        "y": 0.156,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "and-where-does": {
+        "x": 0.17,
+        "y": 0.17,
+        "w": 0.5,
+        "h": 0.5
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

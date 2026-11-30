@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-01-04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02-01-04/blk-l02-01-04-s01.md",
+  "image": {
+    "src": "media/L02-01-04/blk-l02-01-04-s01.jpg",
+    "alt": "A heavily dented copper square wired into a circuit, its LED glowing, a boy proudly holding the hammer."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "it-never-breaks": {
+        "x": 0,
+        "y": 0.088,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "so-the-electrons": {
+        "x": 0.412,
+        "y": 0.006,
+        "w": 0.588,
+        "h": 0.588
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

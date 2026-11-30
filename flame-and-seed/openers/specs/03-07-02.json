@@ -1,0 +1,97 @@
+{
+  "lesson": "03-07-02",
+  "name": "TenStepOpener",
+  "kind": "DET",
+  "motif": "bars-ten",
+  "lighting": "day",
+  "question": "Why is each pH step ten times?",
+  "hook": "One cube, then ten, then a hundred: each step is ten times.",
+  "alt": "A school science fair hall, a table with a plain green cloth.",
+  "aria": "Opening film. Three bars stand side by side. Each is ten times taller than the one before. Kabir holds up three fingers. The question appears: Why is each pH step ten times?",
+  "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. A school science fair hall in afternoon light, folded paper bunting on a wall at the far left, tall windows behind. A plain table with a green cloth runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: cloth green, bunting red, wall cream, afternoon gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+  "cast": [
+    "kabir-count-fingers"
+  ],
+  "props": [],
+  "beats": [
+    [
+      0.5,
+      "an empty table"
+    ],
+    [
+      1.5,
+      "a short bar grows"
+    ],
+    [
+      3.0,
+      "a taller bar, ten times"
+    ],
+    [
+      4.5,
+      "a tallest bar, ten times again"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "ring",
+      [
+        672,
+        338
+      ],
+      {
+        "t0": 5.0,
+        "r": 100,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "kabir-count-fingers",
+      "right",
+      {
+        "t": 4.5,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "one small draw layer: three bars at [520,552], [672,552], [820,552] growing to heights 20, 200 and 400 at 1.5 s, 3.0 s and 4.5 s",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      672,
+      378,
+      1.35
+    ],
+    [
+      6.5,
+      672,
+      378,
+      1.35
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "shifted": -62
+}

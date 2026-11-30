@@ -1,0 +1,32 @@
+{
+  "id": "blk-l05-10-01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05-10-01/blk-l05-10-01-s06.md",
+  "image": {
+    "src": "media/L05-10-01/blk-l05-10-01-s06.jpg",
+    "alt": "A six-carbon intermediate immediately splitting into two identical three-carbon pieces after the carbon dioxide is added."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "two-three-carbon": {
+        "x": 0.412,
+        "y": 0.386,
+        "w": 0.588,
+        "h": 0.588
+      },
+      "it-adds-up": {
+        "x": 0.093,
+        "y": 0,
+        "w": 0.714,
+        "h": 0.714
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

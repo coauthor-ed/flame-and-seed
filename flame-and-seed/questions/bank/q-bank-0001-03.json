@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0001-03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "virus-inactive-outside-living-thing",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A virus sits on a dry door handle for a day. What is it doing there?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Slowly feeding on the handle" },
+      "isCorrect": false,
+      "feedback": { "en": "A virus does not eat, even inside a living thing. On a dry handle it takes in no food at all." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Making more viruses on the door" },
+      "isCorrect": false,
+      "feedback": { "en": "A virus can only make copies once it gets inside a living thing. On a bare door handle it cannot reproduce." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Doing nothing on the handle" },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": { "en": "Breathing in the air around it" },
+      "isCorrect": false,
+      "feedback": { "en": "A virus does not breathe, grow or move outside a living thing. Sitting on a handle, it does none of those." }
+    }
+  ],
+  "correctOptionId": "c",
+  "confidence": true,
+  "explanation": {
+    "en": "Outside a living thing, a virus does not eat, breathe, grow, move or reproduce. It only makes copies of itself once it gets inside a living thing."
+  },
+  "hints": [],
+  "tags": ["mod-00-01"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

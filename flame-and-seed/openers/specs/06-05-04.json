@@ -1,0 +1,99 @@
+{
+ "lesson": "06-05-04",
+ "kind": "biology (L05)",
+ "name": "OffByOneOpener",
+ "motif": "shifted-frame",
+ "lighting": "day",
+ "question": "What breaks when a cut lands one letter off?",
+ "hook": "A cut one letter off shifts every word after it.",
+ "alt": "A garden cafe table under a tree at noon, a plain round table top.",
+ "aria": "Opening film. A row of eight three-letter words floats over the courtyard bench, with a bead under each word. A gold cut lands one letter past the end of a word. Every word after the cut regroups, shifted by one letter, and every bead after it changes to a different kind. Kabir rests his chin in his hands. The question appears: What breaks when a cut lands one letter off?",
+ "backdropFrom": "media/L03-05-02/open-bg.jpg",
+ "backdropPrompt": "Flat vector illustration in Kurzgesagt style: bold saturated colours, simple rounded geometric shapes, minimal outlines, soft cel shading, generous empty space. Straight-on front view, no perspective tilt, wide 16:9 composition. An Indian garden cafe at noon, dappled shade under a big tree on the left, a plain hedge behind. A plain wooden table top runs straight across the whole width; its flat top edge sits about three quarters of the way down. The middle of that surface and the space above it are plain and empty, for objects added later; the lower left and lower right corners are calm and plain. Palette: tree green, wood brown, white, dappled gold. No people, no hands, no faces, no animals, no text, no letters, no numbers, no labels. no people, no text, no symbols, no diagrams, no molecules.",
+ "cast": [
+  "kabir-chin-in-hands"
+ ],
+ "props": [],
+ "beats": [
+  [
+   0.5,
+   "a row of clear words"
+  ],
+  [
+   2.4,
+   "a cut lands one letter off"
+  ],
+  [
+   3,
+   "every word after it shifts"
+  ],
+  [
+   4.8,
+   "Kabir slides in, chin in hands"
+  ],
+  [
+   7.7,
+   "question"
+  ]
+ ],
+ "kit": [
+  [
+   "ring",
+   [
+    672,
+    408
+   ],
+   {
+    "t0": 5.8,
+    "r": 190,
+    "tone": "flame"
+   }
+  ],
+  [
+   "cast",
+   "kabir-chin-in-hands",
+   "left",
+   {
+    "t": 4.8,
+    "h": 0.43
+   }
+  ]
+ ],
+ "draw": "one small draw layer: a row of eight three-box words at y 440 from x 340 to x 1010 in alternating leaf and warm tones; at 2.4 s a gold cut lands one box to the right of a boundary, and every group after it re-forms shifted by one box, changing to water and flame tones",
+ "camera": [
+  [
+   0,
+   672,
+   384,
+   1
+  ],
+  [
+   1,
+   672,
+   428,
+   1.2
+  ],
+  [
+   6.5,
+   672,
+   433,
+   1.2
+  ],
+  [
+   8,
+   672,
+   384,
+   1
+  ]
+ ],
+ "night": [
+  [
+   0,
+   0
+  ]
+ ],
+ "needsCutouts": [],
+ "duration": 10,
+ "shifted": 8,
+ "handTuned": "P-105-06: the scene file is the source; kit/beats here are the original spec"
+}

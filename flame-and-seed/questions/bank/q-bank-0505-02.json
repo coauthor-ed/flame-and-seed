@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-0505-02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "induced-fit-safety-catch-prevents-waste",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "Why does hexokinase close its pocket only after glucose binds, instead of holding an open spot that breaks ATP anytime?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "To stop wasting ATP on water" },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": { "en": "To lose zero energy as heat" },
+      "isCorrect": false,
+      "misconception": "coupling-wastes-no-energy",
+      "feedback": {
+        "en": "Every coupled reaction still loses some energy as heat. Waiting for glucose prevents empty ATP splitting, not heat loss."
+      }
+    },
+    {
+      "id": "c",
+      "text": { "en": "To double the fall of each ATP" },
+      "isCorrect": false,
+      "misconception": "machine-makes-energy",
+      "feedback": {
+        "en": "An enzyme never increases the free-energy fall of ATP. It only stops ATP from breaking when no glucose is bound."
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "To keep ADP stuck in the pocket" },
+      "isCorrect": false,
+      "feedback": {
+        "en": "ADP must leave the pocket after the transfer so the enzyme can run again. Keeping ADP stuck would jam the enzyme."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Binding glucose first swings hexokinase closed over ATP as a safety catch. Without that trigger, the enzyme would split ATP on water and drain the cell's coins."
+  },
+  "hints": [],
+  "tags": ["mod-05-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

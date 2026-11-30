@@ -1,0 +1,15 @@
+{
+  "id": "blk-l09-01-03-a01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L09-01-03/blk-l09-01-03-a01.md",
+  "simulation": {
+    "src": "simulations/L09-01-03/CourseMythsJudgeScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0404-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "moong-seed-alpha-store-vs-beta-wall",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A sprouting moong seed stores alpha starch and builds beta walls. Both hold equal burning energy per gram. Which do its cutters break?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Both: both hold the same energy" },
+      "isCorrect": false,
+      "misconception": "burning-energy-means-digestible-food",
+      "feedback": { "en": "Equal burning energy does not make a wall edible to the seed. Its alpha cutters slide off beta cellulose walls instead of eating them." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only starch: cutters fit alpha" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Both: both use glucose beads" },
+      "isCorrect": false,
+      "misconception": "same-atoms-same-properties",
+      "feedback": { "en": "Both chains share the same glucose bead, yet the link shape decides what gets cut. The seed's cutters fit alpha starch and slide off beta walls." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Only walls: flat chains break" },
+      "isCorrect": false,
+      "feedback": { "en": "Flat beta chains stack into tough, hydrogen-bonded walls, and the seed's alpha cutters cannot grip them. That keeps the seed from eating its own walls." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "The seed breaks only starch because its cutters fit alpha links and slide harmlessly off beta walls." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "The seed breaks only starch because beta cellulose walls hold zero burning energy." },
+      "feedback": { "en": "Cellulose holds the exact same burning energy per gram as starch. The walls survive because the seed's alpha cutters do not fit beta links." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The seed breaks only starch because its cellulose walls contain no glucose beads to break free." },
+      "feedback": { "en": "Plant cellulose walls are made from the exact same glucose beads as starch. Only the beta link shape keeps the seed's cutters from breaking them." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A sprouting moong seed stores alpha starch for food and builds beta cellulose for its walls. Its cutters are shaped for alpha links, so they free glucose from starch while sliding harmlessly off the walls."
+  },
+  "hints": [],
+  "tags": ["mod-04-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,140 @@
+{
+  "lesson": "01-01-02",
+  "name": "SealedJarOpener",
+  "kind": "history (HIS), reuses the Book I room",
+  "motif": "sealed-burn",
+  "lighting": "night",
+  "question": "Does burning give something off, or take something in?",
+  "hook": "A bit of tin burns inside a sealed jar on the balance, and the balance does not move.",
+  "alt": "A kitchen table at night under a hanging lamp, a small scale in the pool of light.",
+  "aria": "Opening film. A glass jar sits sealed on the balance under the lamp. Inside it a small flame burns a bit of tin. The flame burns and dies, and the balance never moves. Ajji waits with her arms folded. The question appears: Does burning give something off, or take something in?",
+  "backdropFrom": "media/part-01/opener-bg.jpg",
+  "backdropPrompt": "(reuses media/part-01/opener-bg.jpg: the Book I kitchen table under a hanging lamp at night)",
+  "cast": [
+    "ajji-arms-folded"
+  ],
+  "beats": [
+    [
+      0.4,
+      "a sealed glass jar on the balance pans, level"
+    ],
+    [
+      1.0,
+      "a flame lights inside the jar"
+    ],
+    [
+      3.5,
+      "the flame shrinks as the jar air is used"
+    ],
+    [
+      5.0,
+      "the beam is still dead level; ring on the beam"
+    ],
+    [
+      5.4,
+      "Ajji slides in, arms folded"
+    ],
+    [
+      7.7,
+      "question"
+    ]
+  ],
+  "kit": [
+    [
+      "weigh",
+      [
+        672,
+        520
+      ],
+      {
+        "w": 420,
+        "left": 3,
+        "right": 3,
+        "full": 6
+      }
+    ],
+    [
+      "vessel",
+      "jar",
+      [
+        566,
+        420
+      ],
+      {
+        "w": 130,
+        "h": 160,
+        "tone": "lite",
+        "level": 0
+      }
+    ],
+    [
+      "flame",
+      [
+        566,
+        420
+      ],
+      {
+        "t0": 1.0,
+        "h": 70
+      }
+    ],
+    [
+      "ring",
+      [
+        672,
+        438
+      ],
+      {
+        "t0": 5.0,
+        "r": 120,
+        "tone": "gold"
+      }
+    ],
+    [
+      "cast",
+      "ajji-arms-folded",
+      "right",
+      {
+        "t": 5.4,
+        "h": 0.42
+      }
+    ]
+  ],
+  "draw": "the jar is a clear lid over the left pan; the flame inside shrinks to nothing between 3.0 and 4.6 s (a scale key on the flame, or a small draw layer)",
+  "camera": [
+    [
+      0,
+      672,
+      384,
+      1.0
+    ],
+    [
+      1.0,
+      620,
+      398,
+      1.35
+    ],
+    [
+      6.5,
+      620,
+      398,
+      1.4000000000000001
+    ],
+    [
+      8.0,
+      672,
+      384,
+      1.0
+    ]
+  ],
+  "night": [
+    [
+      0,
+      0.4
+    ]
+  ],
+  "duration": 10,
+  "needsCutouts": [],
+  "props": [],
+  "shifted": -32
+}

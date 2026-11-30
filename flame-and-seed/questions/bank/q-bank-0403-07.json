@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0403-07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "topicId": "fat-digestion-adds-water-to-esters",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A sprouting moong seed breaks a stored triglyceride back into glycerol and three fatty acids. What must go into its three ester links?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Three molecules of oxygen gas" },
+      "isCorrect": false,
+      "feedback": { "en": "Oxygen gas is used for burning a fat into carbon dioxide and water, not for undoing ester links. Splitting the three esters cleanly puts three water molecules back in." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "No new molecules from outside" },
+      "isCorrect": false,
+      "misconception": "condensation-keeps-all-atoms",
+      "feedback": { "en": "Jiggling alone cannot rebuild the missing hydroxyl and carboxyl ends. Three water molecules left when the fat was built, so three water molecules must go back in to split it." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Three extra fatty acid chains" },
+      "isCorrect": false,
+      "feedback": { "en": "Adding more fatty acids cannot break existing ester links. Each ester link comes apart only when a water molecule goes back in to restore the hydroxyl and carboxyl." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Three whole water molecules" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Water dissolves the solid fat into a liquid, which automatically snaps every bond in the chain." },
+      "feedback": { "en": "Triglycerides do not dissolve in water, and dissolving never snaps covalent bonds. Water enters each ester link chemically to restore the original end groups." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each ester formed by losing one water, so putting water back restores both groups." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Water supplies three oxygen atoms so the sprouting seed can burn the fat inside its store." },
+      "feedback": { "en": "Digesting a fat is not burning it. Each water molecule supplies an H and an O-H to rebuild glycerol's hydroxyls and the fatty acids' carboxyls." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Building a triglyceride squeezed out three water molecules, one at each ester link. Digesting it reverses that exact move: three water molecules go back in so glycerol regains its hydroxyls and each fatty acid regains its carboxyl."
+  },
+  "hints": [],
+  "tags": ["mod-04-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

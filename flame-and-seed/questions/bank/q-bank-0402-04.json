@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0402-04",
+  "type": "predict-grid@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "real-world-vs-methane-stickiness-grid",
+  "estimatedTimeSec": 135,
+  "stem": {
+    "en": "Compare the real world with Kabir's world, where every alkane sticks only as weakly as methane no matter how long its chain is. Predict the state of each fuel at room temperature and ordinary pressure."
+  },
+  "columns": [
+    {
+      "id": "real-world",
+      "label": { "en": "Real world" },
+      "note": { "en": "Dispersion forces grow stronger as alkane chains get longer." }
+    },
+    {
+      "id": "kabir-world",
+      "label": { "en": "Kabir's world" },
+      "note": { "en": "Every alkane has only methane's tiny stickiness, whatever its length." }
+    }
+  ],
+  "rows": [
+    {
+      "id": "r1",
+      "text": { "en": "Methane (1 carbon) in room air at ordinary pressure." },
+      "outcomes": ["gas", "liquid", "solid"]
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Propane (3 carbons) released into room air at ordinary pressure." },
+      "outcomes": ["gas", "liquid", "solid"]
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Octane (8 carbons, main part of petrol) in a bottle at room temperature." },
+      "outcomes": ["gas", "liquid", "solid"]
+    },
+    {
+      "id": "r4",
+      "text": { "en": "Candle wax (20 to 30 carbons) on a table at room temperature." },
+      "outcomes": ["gas", "liquid", "solid"]
+    }
+  ],
+  "outcomes": [
+    { "id": "gas", "text": { "en": "Gas" } },
+    { "id": "liquid", "text": { "en": "Liquid" } },
+    { "id": "solid", "text": { "en": "Solid" } }
+  ],
+  "answers": {
+    "real-world": { "r1": "gas", "r2": "gas", "r3": "liquid", "r4": "solid" },
+    "kabir-world": { "r1": "gas", "r2": "gas", "r3": "gas", "r4": "gas" }
+  },
+  "confidence": true,
+  "skin": "table",
+  "explain": {
+    "real-world": { "en": "Short chains like methane and propane have weak dispersion forces and stay gases at room pressure, while 8-carbon octane sticks enough to sit as a liquid and 20- to 30-carbon wax sticks hard enough to hold as a solid." },
+    "kabir-world": { "en": "When dispersion forces no longer grow with chain length, even octane and candle wax have only methane's tiny stickiness, so every alkane floats away as a gas at room temperature." }
+  },
+  "explanation": {
+    "en": "Both worlds agree on short gases like methane and propane, but they split on octane and candle wax. Growing dispersion stickiness along longer chains is what makes liquid petrol and solid wax possible."
+  },
+  "hints": [],
+  "tags": ["mod-04-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0806-11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "conifers-separated-from-ferns-by-seeds",
+  "estimatedTimeSec": 50,
+  "stem": {
+    "en": "A fern has water pipes but no seeds; a moss has neither. Which feature separates conifers from ferns on the plant tree?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Conifers lack water pipes" },
+      "isCorrect": false,
+      "feedback": { "en": "Conifers are woody seed plants that do have water pipes; what separates them from ferns is carrying seeds." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Conifers carry true seeds" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Conifers produce flowers" },
+      "isCorrect": false,
+      "feedback": { "en": "Flowering plants form a later branch on the plant tree. Conifers make seeds in cones without flowers." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Conifers lack chlorophyll" },
+      "isCorrect": false,
+      "feedback": { "en": "Conifers have green needles with chlorophyll for photosynthesis, just as ferns and mosses do." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "On the plant tree, mosses branch off before water pipes, ferns have pipes without seeds, conifers carry seeds without flowers, and flowering plants come next."
+  },
+  "hints": [],
+  "tags": ["mod-08-06"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

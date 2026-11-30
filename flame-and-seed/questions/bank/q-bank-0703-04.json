@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0703-04",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "quorum-sensing-causal-chain-in-pouch",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Put these four steps in order to show how a few dark bacteria in a squid's small pouch come to glow together. Set aside the two cards that do not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "Signal concentration climbs past threshold and molecules drift back inside every cell." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "The few bacteria divide inside the small pouch until many cells are crowded together." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "The signal bends transcription factors in every cell, switching on the glow genes at once." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Each bacterium makes and leaks a small signal molecule that cannot drift far from the pouch." }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Each bacterium swims around touching neighbours to tally an exact headcount." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "The squid sends a nerve signal down to each bacterium telling it when to light up." }
+    }
+  ],
+  "explanation": {
+    "en": "As bacteria multiply in the small pouch, leaked signal molecules build up past threshold, drift back into every cell, and bend transcription factors to turn on glow genes together. Neither cell touching nor squid nerves run the switch."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-0407-10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "sequence-determines-rna-fold",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A cell makes many copies of a seventy-six-letter RNA strand. What happens to their shape?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Proteins bend each copy alike" },
+      "isCorrect": false,
+      "feedback": { "en": "No protein press is needed to force the shape. An RNA strand folds by itself wherever its own bases can pair." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Sequence sets one shared fold" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Random bends give varied shapes" },
+      "isCorrect": false,
+      "feedback": { "en": "The fold is not random. Every copy shares the exact same base order, so the same stretches always pair and lock in the same clover-leaf shape." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Straight strands never fold up" },
+      "isCorrect": false,
+      "misconception": "rna-cannot-fold",
+      "feedback": { "en": "An RNA strand does not stay straight when its sequence has reverse-matching stretches. It bends back and pairs into hairpins and clover-leaf shapes." }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "All RNA strands carry identical ribose sugars that lock every copy into the exact same shape." },
+      "feedback": { "en": "Every RNA shares the same ribose-phosphate spine, yet different sequences fold into different shapes. Pairing depends on the base order." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Matching stretches along the sequence pair in the same places, locking in one fold." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Neighbouring bases along the straight spine pair up side by side in the same order each time." },
+      "feedback": { "en": "Neighbouring bases along a straight spine cannot pair with each other; the strand bends back so reverse-matching stretches face across a hairpin." }
+    }
+  ],
+  "correctReasonId": "r2",
+  "explanation": {
+    "en": "Just as a protein's amino acid order sets its fold, an RNA strand's base sequence sets where its hairpins zip together, so every identical copy folds into the same working shape."
+  },
+  "hints": [],
+  "tags": ["mod-04-07"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

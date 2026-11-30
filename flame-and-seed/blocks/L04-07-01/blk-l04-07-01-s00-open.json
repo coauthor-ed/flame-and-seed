@@ -1,0 +1,20 @@
+{
+  "id": "blk-l04-07-01-s00-open",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04-07-01/blk-l04-07-01-s00-open.md",
+  "image": {
+    "src": "media/L04-07-01/open-bg.jpg",
+    "alt": "A railway platform at dawn, a plain concrete platform edge, a dark train window at the far left."
+  },
+  "simulationStep": 0,
+  "simulation": {
+    "src": "simulations/L04-07-01/SpineOpener.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-25T12:17:58.266Z"
+  }
+}

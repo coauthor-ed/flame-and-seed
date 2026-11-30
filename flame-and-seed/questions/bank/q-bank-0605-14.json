@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0605-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "coupled-bacterial-transcription-translation-speed",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "A bacterium finishes making a protein in about a minute, far faster than a plant cell. What gives it that speed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Ribosomes skip making mRNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Bacteria still copy DNA into mRNA first. They gain speed because ribosomes start reading that mRNA while it is still being written." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Introns splice in the workshop" },
+      "isCorrect": false,
+      "feedback": { "en": "Bacterial genes have almost no introns and no splicing machine. Skipping splicing saves time instead of adding a step." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Copyists read both strands" },
+      "isCorrect": false,
+      "misconception": "both-strands-copied-together",
+      "feedback": { "en": "For any gene, the copyist reads only one template strand into single-stranded mRNA. Bacterial speed comes from coupling copying and reading in one room." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Ribosomes read while copying" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A bacterium has no nuclear envelope and essentially no introns. Its ribosomes attach to the mRNA and begin translating it while the copyist enzyme is still writing the strand, finishing a protein in about a minute."
+  },
+  "hints": [],
+  "tags": ["mod-06-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

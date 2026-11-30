@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-0303-12",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "why-scoreboard-reveals-covalent-redox",
+  "estimatedTimeSec": 130,
+  "stem": {
+    "en": "When hydrogen burns in oxygen to make water, no ions form, yet chemists still call it a redox reaction. Put the steps in causal order to show how the Tug-of-War scoreboard reveals that redox, and set aside the two cards that do not belong."
+  },
+  "items": [
+    {
+      "id": "a",
+      "text": { "en": "For scoring, the board hands every shared pair wholly to the stronger puller, giving H plus 1 and O minus 2." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Hydrogen burns in oxygen to make water, where atoms share electron pairs instead of forming full ions." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Compared with H2 and O2 at 0, hydrogen's score rose (oxidised) and oxygen's fell (reduced), showing a redox." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "On the Tug-of-War, oxygen pulls each shared electron pair much harder than hydrogen does." }
+    }
+  ],
+  "correctOrder": ["b", "d", "a", "c"],
+  "decoys": [
+    {
+      "id": "e",
+      "text": { "en": "Oxygen steals hydrogen's electrons completely so liquid water consists of separate H+ and O2- ions." }
+    },
+    {
+      "id": "f",
+      "text": { "en": "Splitting every shared pair evenly between both atoms gives different scores that reveal which atom burned." }
+    }
+  ],
+  "explanation": {
+    "en": "Water is covalent, so no ions form, yet oxygen pulls the shared pairs harder than hydrogen. Handing each shared pair wholly to oxygen for scoring gives H plus 1 and O minus 2, revealing the shift from 0 in H2 and O2. Water does not hold real H+ and O2- ions, and splitting pairs evenly would leave every atom at 0 and hide the redox."
+  },
+  "hints": [],
+  "tags": ["mod-03-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

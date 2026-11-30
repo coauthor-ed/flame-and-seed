@@ -1,0 +1,89 @@
+{
+  "id": "q-bank-0510-28",
+  "type": "evidence-board@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "steam-engine-vs-ledger-evidence",
+  "estimatedTimeSec": 150,
+  "skin": "case",
+  "claim": {
+    "en": "A spirit-burner steam engine passes the Ledger's test for being alive."
+  },
+  "cards": [
+    {
+      "id": "c1",
+      "text": { "en": "The engine oxidises spirit fuel and releases energy as heat and work." },
+      "source": { "en": "Ledger duel readout" }
+    },
+    {
+      "id": "c2",
+      "text": { "en": "Unlike an open flame, the engine catches about one-twentieth of the fall on a piston load." },
+      "source": { "en": "Steam engine run" }
+    },
+    {
+      "id": "c3",
+      "text": { "en": "The flywheel work goes outside the engine and never repairs worn metal or builds new parts." },
+      "source": { "en": "One-week run" }
+    },
+    {
+      "id": "c4",
+      "text": { "en": "After a full week of running, the engine has worn down slightly and never made a copy of itself." },
+      "source": { "en": "Condition readout" }
+    },
+    {
+      "id": "c5",
+      "text": { "en": "Unlike the engine, a living cell spends its caught work on pumps that keep its inside different from outside." },
+      "source": { "en": "Cell column readout" }
+    },
+    {
+      "id": "c6",
+      "text": { "en": "In Melvin Calvin's algae flask, boiling alcohol unfolded enzymes in seconds to freeze the cycle." },
+      "source": { "en": "Calvin label test" }
+    }
+  ],
+  "answers": {
+    "c1": "support",
+    "c2": "support",
+    "c3": "against",
+    "c4": "against",
+    "c5": "against",
+    "c6": "irrelevant"
+  },
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Two cards show load capture, yet three show the engine cannot maintain, repair, or copy itself, so the claim fails."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Two cards show the engine burns fuel and drives a piston load, which is enough to pass the Ledger's test."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Because the engine catches only one-twentieth of its fuel's energy instead of one-third, it fails the Ledger purely on low efficiency."
+      }
+    }
+  ],
+  "correctReasonId": "r1",
+  "pivot": {
+    "cards": ["c3"],
+    "feedback": {
+      "en": "How the caught work is spent is the dividing line. If the engine spent its work maintaining and rebuilding itself instead of turning an outside flywheel, the Ledger case against it would change."
+    }
+  },
+  "confidence": true,
+  "explain": {
+    "en": "Two cards show the engine oxidises fuel and catches some energy on a load. Three cards count against the claim because the engine spends its work outside itself and cannot keep its inside different, repair worn parts, or copy itself as a living cell does. The Calvin flask card shows how heat unfolds enzymes in a separate experiment and does not test the steam engine."
+  },
+  "explanation": {
+    "en": "Catching energy on a load is not enough to be alive. A living cell spends its caught coins on keeping its inside different, repairing parts, and copying itself, whereas a steam engine wears down and stalls."
+  },
+  "hints": [],
+  "tags": ["mod-05-10"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-0408-14",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "gc-rich-helix-opens-at-higher-temp",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "One DNA helix is G-C rich and an equal-length one is A-T rich. What makes the G-C helix need more heat to unzip?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Covalent links across G-C rungs" },
+      "isCorrect": false,
+      "misconception": "hydrogen-bond-is-covalent",
+      "feedback": { "en": "Both A-T and G-C rungs are held by hydrogen bonds, not covalent bonds, which is why gentle heating can unzip both." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Three H-bonds and snug stacks" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Wider G-C pairs gripping rails" },
+      "isCorrect": false,
+      "feedback": { "en": "Both A-T and G-C rungs have the exact same 2.0 nm width, so G-C does not grip the rails by being wider." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Extra phosphates along G-C DNA" },
+      "isCorrect": false,
+      "feedback": { "en": "Every nucleotide adds one phosphate to the backbone regardless of its base, so G-C rich DNA has no extra phosphates." }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each G-C rung is held by three hydrogen bonds instead of two, and its flat face stacks more snugly onto neighbouring rungs, so the helix holds together to a higher temperature."
+  },
+  "hints": [],
+  "tags": ["mod-04-08"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

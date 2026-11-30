@@ -1,0 +1,32 @@
+{
+  "id": "blk-l08-05-04-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08-05-04/blk-l08-05-04-s07.md",
+  "image": {
+    "src": "media/L08-05-04/blk-l08-05-04-s07.jpg",
+    "alt": "Two finch populations tested for successful interbreeding, the key test for whether time and separate selection have made them two separate species."
+  },
+  "reveal": {
+    "focusMode": "camera",
+    "focus": {
+      "you-keep-saying": {
+        "x": 0.188,
+        "y": 0.037,
+        "w": 0.625,
+        "h": 0.625
+      },
+      "a-frenchman-named": {
+        "x": 0.444,
+        "y": 0.402,
+        "w": 0.556,
+        "h": 0.556
+      }
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "flags": [],
+    "reviewedAt": "2026-11-11"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "q-bank-0604-14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "one-surface-swap-can-clump-copies",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Haemoglobin has hundreds of amino acids. If position six changes from glutamate to valine, what happens to the protein?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "One bead is too small to matter" },
+      "isCorrect": false,
+      "misconception": "one-swap-too-small-to-matter",
+      "feedback": { "en": "Even one bead change can matter if it alters the surface. Replacing negatively charged glutamate with oily valine creates a sticky patch." },
+      "whatIf": { "text": { "en": "Suppose changing one amino acid in a long chain were always too small to matter. Then swapping surface glutamate for oily valine would leave red blood cells round. That does not happen: in low oxygen, haemoglobin copies stack into stiff rods." } }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Iron rings drop out of the fold" },
+      "isCorrect": false,
+      "feedback": { "en": "The swap sits on the outside surface of the chain, away from the iron-holding ring. The protein still folds and holds oxygen." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Chains unwind inside red cells" },
+      "isCorrect": false,
+      "feedback": { "en": "The rest of the chain and its fold remain intact. Instead of unwinding, separate haemoglobin copies stick together into stiff rods when oxygen is low." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Copies stack when oxygen drops" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Oily valine causes copies to stack at low oxygen because low oxygen melts peptide bonds between chains." },
+      "feedback": { "en": "Peptide bonds hold each chain together and do not melt in low oxygen. Copies stack because low oxygen changes the protein's shape and opens a surface pocket." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Low oxygen makes copies stack because valine pulls iron rings out to glue proteins." },
+      "feedback": { "en": "The iron rings stay inside their pockets and do not glue chains together. Stacking happens because the outer valine patch fits a pocket that opens on the next copy." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Low oxygen opens a pocket on the next copy, and the oily valine patch locks copies into rods." }
+    }
+  ],
+  "correctReasonId": "r3",
+  "explanation": {
+    "en": "Replacing a surface glutamate with oily valine creates a sticky patch. When oxygen is low, haemoglobin shifts shape and opens a pocket on the next copy, so copies stack into stiff rods."
+  },
+  "hints": [],
+  "tags": ["mod-06-04"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

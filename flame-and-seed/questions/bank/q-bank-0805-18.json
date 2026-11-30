@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-0805-18",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "topicId": "cut-never-reaches-gametes",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Weismann cut the tails off mice for five generations, and the pups were still born with full tails. Kabir says: \"Five is too few. Try fifty.\" Would fifty generations give short-tailed pups?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Yes; a small change builds up slowly over fifty." },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "If each cut left even a small mark on the young, five generations would already show some shortening. Weismann's pups had full tails." },
+      "probe": { "en": "How long were the tails of the fifth-generation pups? If each cut passed on a little, what should five generations already show?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Only if the mice needed shorter tails to survive." },
+      "isCorrect": false,
+      "misconception": "evolution-is-needs-driven",
+      "feedback": { "en": "Need does not change what is passed on. A need cannot edit the egg and sperm cells toward a goal, and a cut never reaches them." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Yes; tails shrink when the mice go without them." },
+      "isCorrect": false,
+      "misconception": "acquired-traits-inherited",
+      "feedback": { "en": "Life without a tail changes that one mouse's body. Its eggs or sperm come from cells set aside early, and the cut never touches them." },
+      "whatIf": { "text": { "en": "Suppose a part shrank in the young whenever the parents went without it. Then pups born after five generations of tailless parents would have shorter tails. They do not: Weismann's pups had full tails every time." } }
+    },
+    {
+      "id": "d",
+      "text": { "en": "No; a cut never reaches the egg and sperm cells." },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Egg and sperm cells come from cells set aside early, which a cut or exercise cannot reach." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Fifty generations is long enough for any change to build up." },
+      "feedback": { "en": "Time builds only on what is passed on. No change in each generation still adds up to no change after fifty." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "The mice will lose their tails once they stop needing them." },
+      "feedback": { "en": "Need does not reach the egg and sperm. Only random copying slips change what the young inherit." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "A cut changes the parent's body, not the DNA in its eggs or sperm. No inherited change in each generation is still no change after fifty."
+  },
+  "hints": [],
+  "tags": ["mod-08-05"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

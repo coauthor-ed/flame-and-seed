@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-0703-13",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "cheaters-win-short-lose-long",
+  "estimatedTimeSec": 55,
+  "stem": {
+    "en": "Cheater bacteria read the quorum signal without paying to make slime. Why do cheaters eventually lose if they take over?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Honest cells steal their signal" },
+      "isCorrect": false,
+      "feedback": { "en": "Signal leaks into shared space for every cell. Cheaters lose later because too few honest cells remain to hold the protective slime mat together." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Cheaters stop dividing at once" },
+      "isCorrect": false,
+      "feedback": { "en": "Cheaters actually divide faster at first because they save the cost of making slime. They lose only after the shared mat breaks down." }
+    },
+    {
+      "id": "c",
+      "text": { "en": "Signal kills non-paying cells" },
+      "isCorrect": false,
+      "feedback": { "en": "The signal molecule does not kill cheaters. Without enough honest payers to build the slime mat, the whole colony collapses." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Shared mat fails without payers" },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Cheaters out-divide honest neighbours at first by skipping the cost of slime, until too few payers remain, the shared mat fails, and all cells lose."
+  },
+  "hints": [],
+  "tags": ["mod-07-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

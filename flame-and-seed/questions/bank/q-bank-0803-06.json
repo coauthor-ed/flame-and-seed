@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-0803-06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "topicId": "independent-lineup-mixes-grandparent-chromosomes",
+  "estimatedTimeSec": 65,
+  "stem": {
+    "en": "Crossing over is turned off in a cell with 23 pairs. Can a gamete carry mixed chromosomes from both grandparents?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "No: grandparent sets stay whole" },
+      "isCorrect": false,
+      "misconception": "chromosomes-stay-bundled-by-parent",
+      "feedback": { "en": "Different homologous pairs do not move together as one mother's or father's bundle. Each of the 23 pairs lines up independently." },
+      "probe": { "en": "In the three-pair simulation with exchange off, how did each pair decide which side to go to during the first division?" }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Yes: pairs choose sides alone" },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "No: swaps are the only shuffle" },
+      "isCorrect": false,
+      "feedback": { "en": "Crossing over shuffles genes within a single pair, while independent line-up shuffles whole chromosomes across different pairs." },
+      "whatIf": {
+        "text": { "en": "Suppose crossing over were the only shuffle. Then with exchange off, three pairs could make only two gamete types instead of eight, yet three pairs still make eight types." }
+      }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Yes: mitosis shuffles pairs too" },
+      "isCorrect": false,
+      "feedback": { "en": "Mitosis copies every chromosome and sends identical full sets to each cell without separating or shuffling homologous pairs." }
+    }
+  ],
+  "correctOptionId": "b",
+  "confidence": true,
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "Independent line-up sends mother's and father's chromosomes of different pairs to either side at random." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "Each pair picks its side at random only because enzymes erase grandparent markers before lining up." },
+      "feedback": { "en": "Grandparent origin is not erased; instead, each matching pair simply faces either pole by chance during the first division." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Random line-up lets chromosome one pair up with chromosome seven, mixing both grandparents' whole chromosomes." },
+      "feedback": { "en": "Chromosome one pairs only with its matching chromosome one partner, never with chromosome seven. Mixing happens because different pairs orient independently." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "Even without crossing over, each of the 23 pairs lines up independently in the first division. A gamete receives a random mix of mother's and father's whole chromosomes."
+  },
+  "hints": [],
+  "tags": ["mod-08-03"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}

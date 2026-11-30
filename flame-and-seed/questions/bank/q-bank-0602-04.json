@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-0602-04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "exported-mrna-properties-and-role",
+  "estimatedTimeSec": 100,
+  "stem": {
+    "en": "A cell sends a copy of one gene from the nucleus out to the workshop. What leaves the nucleus, and how does it hold up outside?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": { "en": "Double-stranded RNA copied from both DNA strands, built to resist cutting and stay permanent." },
+      "isCorrect": false,
+      "misconception": "both-strands-copied-together",
+      "feedback": { "en": "RNA polymerase reads only one DNA strand, the template, to make a single-stranded mRNA, and RNA's sugar leaves its backbone open to cutting." }
+    },
+    {
+      "id": "b",
+      "text": { "en": "Single-stranded RNA spelling one protein, whose ribose hydroxyl leaves it open to cutting." },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": { "en": "Single-stranded RNA carrying a finished trait straight from DNA, protected from enzymes." },
+      "isCorrect": false,
+      "misconception": "gene-holds-trait-directly",
+      "feedback": { "en": "An mRNA copy carries a recipe for a protein, not a finished trait, and enzymes cut its ribose backbone rather than leaving it protected." }
+    },
+    {
+      "id": "d",
+      "text": { "en": "Master DNA itself sent through the pores, tough enough to return unharmed after use." },
+      "isCorrect": false,
+      "misconception": "dna-leaves-nucleus-to-work",
+      "feedback": { "en": "Master DNA stays inside the nucleus because workshop enzymes would nick and damage it if it went out." },
+      "whatIf": { "text": { "en": "Suppose the master DNA itself went out to the workshop for every protein batch. Then workshop enzymes would nick the DNA and only one workshop could read it at once, yet DNA stays intact inside." } }
+    }
+  ],
+  "correctOptionId": "b",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": { "en": "RNA polymerase reads one strand into ribose RNA, whose extra hydroxyl lets enzymes cut it." }
+    },
+    {
+      "id": "r2",
+      "text": { "en": "One RNA strand leaves because DNA strands always melt into single pieces once warmed." },
+      "feedback": { "en": "DNA stays double-stranded and zips shut after copying; RNA polymerase builds a fresh single RNA strand across one template." }
+    },
+    {
+      "id": "r3",
+      "text": { "en": "Single-stranded ribose RNA leaves the nucleus because RNA polymerase turns DNA directly into a folded protein trait." },
+      "feedback": { "en": "RNA polymerase builds an mRNA message made of nucleotides, not a folded protein." }
+    }
+  ],
+  "correctReasonId": "r1",
+  "explanation": {
+    "en": "RNA polymerase transcribes one DNA strand into a single-stranded mRNA recipe. Its ribose sugar carries a hydroxyl group that leaves the backbone open to cutting."
+  },
+  "hints": [],
+  "tags": ["mod-06-02"],
+  "authoring": { "status": "human-approved", "reviewedAt": "2026-11-30", "reviewedBy": "owner (auto-approve)", "flags": [] }
+}
